@@ -1034,6 +1034,91 @@ const SEEDS: RawTrackSeed[] = [
       ? 'Cross-Domain Assessment'
       : 'Executive Competency Assessment') as TrackCategory,
   })),
+  // 201–204 Dedicated Foundational & Emerging Security/Hardware Tracks
+  {
+    number: 201,
+    trackId: 'BASIC-CHIP',
+    groupCode: 'O',
+    groupName: GROUPS.O!,
+    nameEn: 'Basic Chip & Semiconductor Architecture',
+    nameId: 'Dasar Chip, Semikonduktor & Arsitektur Mikroprosesor',
+    provider: 'ACM/IEEE CS2023 & Semiconductor Core',
+    category: 'Academic Curriculum Assessment' as TrackCategory,
+    blueprint: {
+      domains: makeDomains([
+        ['semiconductor_cmos', 'CMOS Transistors & Silicon Wafer Physics', 'Transistor CMOS & Fisika Wafer Silikon', 25, false],
+        ['digital_logic', 'Boolean Logic Gates & Clock Timing', 'Gerbang Logika Boolean & Sinkronisasi Clock', 25, false],
+        ['cpu_pipeline', 'CPU Pipelining, Cache Hierarchy & Memory', 'Pipelining CPU, Hierarki Cache & Memori', 25, false],
+        ['soc_tpm', 'SoC Interfaces, Power TDP & Hardware TPM', 'Antarmuka SoC, Daya TDP & Chip Keamanan TPM', 25, false],
+      ]),
+      sourceTitle: 'ACM/IEEE CS2023 Architecture & Digital Logic Core',
+      sourceUrl: 'https://csed.acm.org/',
+      verificationStatus: 'Academically Supported',
+    },
+  },
+  {
+    number: 202,
+    trackId: 'BLOCKCHAIN',
+    groupCode: 'M',
+    groupName: GROUPS.M!,
+    nameEn: 'Blockchain & Distributed Ledger Systems',
+    nameId: 'Blockchain, Distributed Ledger & Smart Contract',
+    provider: 'NISTIR 8202 & Distributed Systems Curriculum',
+    category: 'Independent Professional Assessment' as TrackCategory,
+    blueprint: {
+      domains: makeDomains([
+        ['ledger_crypto', 'Hash Chains, Merkle Trees & Signatures', 'Rantai Hash, Pohon Merkle & Tanda Tangan', 25, false],
+        ['consensus', 'Consensus Mechanisms (PoW, PoS, PBFT)', 'Mekanisme Konsensus (PoW, PoS, PBFT)', 25, false],
+        ['smart_contracts', 'Smart Contracts, Oracles & Reentrancy', 'Smart Contract, Oracle & Celah Reentrancy', 25, false],
+        ['enterprise_fit', 'Permissioned vs Public Ledger Architecture', 'Arsitektur Ledger Permissioned vs Publik', 25, false],
+      ]),
+      sourceTitle: 'NISTIR 8202: Blockchain Technology Overview',
+      sourceUrl: 'https://csrc.nist.gov/publications/detail/nistir/8202/final',
+      verificationStatus: 'Officially Verified',
+    },
+  },
+  {
+    number: 203,
+    trackId: 'CRYPTOGRAPHY',
+    groupCode: 'G',
+    groupName: GROUPS.G!,
+    nameEn: 'Kripto: Applied Cryptography & Crypto-Asset Security',
+    nameId: 'Kripto: Kriptografi Terapan & Keamanan Aset Kripto',
+    provider: 'NIST FIPS Cryptographic Standards',
+    category: 'Independent Professional Assessment' as TrackCategory,
+    blueprint: {
+      domains: makeDomains([
+        ['symmetric_aead', 'Symmetric Ciphers & AEAD (AES-256-GCM)', 'Sandi Simetris & AEAD (AES-256-GCM)', 25, false],
+        ['asymmetric_pki', 'Asymmetric Signatures (ECDSA/Ed25519) & PKI', 'Tanda Tangan Asimetris (ECDSA) & PKI', 25, false],
+        ['hashing_kdf', 'SHA-256, Merkle Integrity & Argon2id KDF', 'Fungsi Hash SHA-256 & Derivasi Kunci Argon2id', 25, false],
+        ['crypto_custody', 'MPC Key Governance, HSM & Crypto Custody Risk', 'Tata Kelola Kunci MPC, HSM & Kustodi Aset Kripto', 25, false],
+      ]),
+      sourceTitle: 'NIST FIPS 197, FIPS 180-4, FIPS 186-5 & SP 800-57',
+      sourceUrl: 'https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines',
+      verificationStatus: 'Officially Verified',
+    },
+  },
+  {
+    number: 204,
+    trackId: 'ANTIVIRUS-EDR',
+    groupCode: 'G',
+    groupName: GROUPS.G!,
+    nameEn: 'Antivirus, Endpoint Detection (EDR) & Malware Defense',
+    nameId: 'Antivirus, Deteksi Endpoint (EDR) & Pertahanan Malware',
+    provider: 'NIST SP 800-83 Rev. 1 & CIS Control 10',
+    category: 'Independent Professional Assessment' as TrackCategory,
+    blueprint: {
+      domains: makeDomains([
+        ['av_detection', 'Signatures, Heuristics & Behavioral EDR/XDR', 'Signature, Heuristik & Deteksi Perilaku EDR/XDR', 25, false],
+        ['sandbox_analysis', 'AMSI Script Scanning & Malware Sandboxing', 'Inspeksi Skrip AMSI & Sandbox Detonasi Malware', 25, false],
+        ['prevention_hardening', 'Application Allowlisting & Anti-Tamper Controls', 'Allowlisting Aplikasi & Proteksi Anti-Tamper', 25, false],
+        ['ransomware_ir', 'Endpoint Containment & Immutable Backup Recovery', 'Kontainmen Titik Akhir & Pemulihan Ransomware', 25, false],
+      ]),
+      sourceTitle: 'NIST SP 800-83 Rev. 1 & CIS Critical Security Control 10',
+      sourceUrl: 'https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final',
+      verificationStatus: 'Officially Verified',
+    },
+  },
 ];
 
 export const MASTER_CATALOG: CatalogTrack[] = SEEDS.map((seed) => {
@@ -1087,7 +1172,7 @@ const PACK_QUESTION_COUNTS: Record<string, number> = {
     reviewStatus: 'STRUCTURALLY_VERIFIED',
     empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION',
     packageId: `pkg-${seed.trackId.toLowerCase()}`,
-    packageVersion: '1.0.0',
+    packageVersion: '1.0.1',
   };
 });
 

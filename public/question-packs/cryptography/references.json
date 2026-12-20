@@ -1,0 +1,74 @@
+[
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  }
+]

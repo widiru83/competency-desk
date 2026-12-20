@@ -14,7 +14,8 @@ import {
 } from 'lucide-react';
 import { db } from '../database/db';
 import { PaginationControls } from '../components/PaginationControls';
-import { REFERENCE_CATALOG } from '../data/referenceCatalog';
+import { getReferenceEntry, REFERENCE_CATALOG } from '../data/referenceCatalog';
+import { STUDY_MATERIALS } from '../data/studyMaterials';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
 import type {
@@ -26,7 +27,7 @@ import type {
   ReferenceCatalogEntry,
 } from '../types/domain';
 
-type LibraryTab = 'catalog' | 'reading_list' | 'notes' | 'history';
+type LibraryTab = 'guides' | 'catalog' | 'reading_list' | 'notes' | 'history';
 
 export const KnowledgeLibraryPage: React.FC = () => {
   const { settings } = useAppStore();
@@ -34,7 +35,13 @@ export const KnowledgeLibraryPage: React.FC = () => {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
-  const [tab, setTab] = useState<LibraryTab>('catalog');
+  const initialTabParam = searchParams.get('tab');
+  const [tab, setTab] = useState<LibraryTab>(
+    initialTabParam === 'guides' || (!searchParams.get('ref') && !searchParams.get('track')) ? 'guides' : 'catalog'
+  );
+  const [selectedGuideId, setSelectedGuideId] = useState(
+    searchParams.get('topic') || STUDY_MATERIALS[0]!.id
+  );
   const [query, setQuery] = useState(searchParams.get('ref') || '');
   const [trackFilter, setTrackFilter] = useState(searchParams.get('track') || 'ALL');
   const [accessFilter, setAccessFilter] = useState<'ALL' | AccessClassification>('ALL');
@@ -199,6 +206,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
           <div className="flex flex-wrap gap-1.5 rounded-xl border border-slate-200 p-1 text-xs dark:border-slate-700">
             {(
               [
+                ['guides', lang === 'id' ? `Materi Belajar (${STUDY_MATERIALS.length})` : `Study Guides (${STUDY_MATERIALS.length})`],
                 ['catalog', `Catalog (${REFERENCE_CATALOG.length})`],
                 ['reading_list', `Reading List (${readingList.length})`],
                 ['notes', `Notes (${notes.length})`],
@@ -315,6 +323,117 @@ export const KnowledgeLibraryPage: React.FC = () => {
           </div>
         )}
       </div>
+
+      {tab === 'guides' && (
+        <div className="grid gap-6 lg:grid-cols-3">
+          <div className="space-y-3">
+            {STUDY_MATERIALS.map((mod) => {
+              const active = selectedGuideId === mod.id;
+              return (
+                <button
+                  key={mod.id}
+                  type="button"
+                  onClick={() => setSelectedGuideId(mod.id)}
+                  className={`w-full rounded-2xl border p-4 text-left transition ${
+                    active
+                      ? 'border-blue-600 bg-blue-50/70 ring-1 ring-blue-600 dark:border-blue-500 dark:bg-blue-950/40'
+                      : 'border-slate-200 bg-white hover:border-blue-300 dark:border-slate-800 dark:bg-slate-900'
+                  }`}
+                >
+                  <div className="mb-1 flex items-center justify-between gap-2 text-[11px]">
+                    <span className="rounded bg-blue-100 px-2 py-0.5 font-semibold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
+                      {mod.categoryBadge[lang]}
+                    </span>
+                    <span className="font-mono font-bold text-slate-500">{mod.trackId}</span>
+                  </div>
+                  <h2 className="text-sm font-bold text-slate-900 dark:text-white">{mod.title[lang]}</h2>
+                  <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{mod.subtitle[lang]}</p>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="lg:col-span-2">
+            {(() => {
+              const mod = STUDY_MATERIALS.find((m) => m.id === selectedGuideId) ?? STUDY_MATERIALS[0]!;
+              const refs = mod.referenceIds
+                .map((id) => getReferenceEntry(id))
+                .filter((r): r is NonNullable<typeof r> => Boolean(r));
+              return (
+                <article className="space-y-5 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4 dark:border-slate-800">
+                    <div>
+                      <span className="text-xs font-bold text-blue-700 dark:text-blue-400">
+                        {mod.id} · {mod.trackId} · ~{mod.estimatedMinutes} min
+                      </span>
+                      <h2 className="mt-1 text-xl font-bold text-slate-900 dark:text-white">{mod.title[lang]}</h2>
+                      <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{mod.overview[lang]}</p>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      <button
+                        type="button"
+                        onClick={() => navigate(`/downloads?focus=${encodeURIComponent(mod.trackId)}`)}
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-800"
+                      >
+                        <Play className="h-3.5 w-3.5" />
+                        {lang === 'id' ? `Unduh & Latih ${mod.trackId}` : `Get Pack & Practice ${mod.trackId}`}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    {mod.sections.map((sec, sIdx) => (
+                      <section
+                        key={sIdx}
+                        className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/60"
+                      >
+                        <h3 className="text-sm font-bold text-slate-900 dark:text-white">{sec.heading[lang]}</h3>
+                        <p className="mt-1 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
+                          {sec.summary[lang]}
+                        </p>
+                        <ul className="mt-2.5 list-disc space-y-1 pl-5 text-xs text-slate-600 dark:text-slate-400">
+                          {sec.keyPoints[lang].map((pt, pIdx) => (
+                            <li key={pIdx}>{pt}</li>
+                          ))}
+                        </ul>
+                      </section>
+                    ))}
+                  </div>
+
+                  <div className="rounded-xl border border-slate-200 p-4 text-xs dark:border-slate-800">
+                    <div className="mb-2 font-bold text-slate-800 uppercase dark:text-slate-200">
+                      {lang === 'id' ? 'Referensi Resmi Shahih Terlampir' : 'Verified Authoritative Sources'}
+                    </div>
+                    <ul className="space-y-2">
+                      {refs.map((r) => (
+                        <li key={r.referenceId} className="flex flex-wrap items-center justify-between gap-2">
+                          <div>
+                            <span className="font-semibold text-slate-900 dark:text-white">{r.exactTitle}</span>
+                            <span className="ml-2 text-slate-500">
+                              ({r.authorOrOrg}, {r.publicationYear})
+                            </span>
+                          </div>
+                          {(r.freeAlternativeUrl || r.officialUrl) && (
+                            <a
+                              href={r.freeAlternativeUrl || r.officialUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 rounded bg-blue-50 px-2 py-0.5 font-semibold text-blue-700 hover:underline dark:bg-blue-950/60 dark:text-blue-300"
+                            >
+                              <ExternalLink className="h-3 w-3" />
+                              {lang === 'id' ? 'Buka Sumber' : 'Open Source'}
+                            </a>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </article>
+              );
+            })()}
+          </div>
+        </div>
+      )}
 
       {tab === 'catalog' && (
         <div className="grid gap-6 lg:grid-cols-3">

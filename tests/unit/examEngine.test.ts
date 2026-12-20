@@ -100,9 +100,13 @@ const TEST_PROFILE: UserProfile = {
 };
 
 describe('Master Catalog & Blueprints', () => {
-  it('contains all 200 distinct learning tracks with unique IDs and verified blueprint distributions', () => {
-    expect(MASTER_CATALOG.length).toBe(200);
-    expect(new Set(MASTER_CATALOG.map((t) => t.trackId)).size).toBe(200);
+  it('contains all 204 distinct learning tracks (core 200 + Chip/Blockchain/Crypto/Antivirus) with unique IDs and verified blueprint distributions', () => {
+    expect(MASTER_CATALOG.length).toBe(204);
+    expect(new Set(MASTER_CATALOG.map((t) => t.trackId)).size).toBe(204);
+    expect(MASTER_CATALOG_MAP.has('BASIC-CHIP')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('BLOCKCHAIN')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('CRYPTOGRAPHY')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('ANTIVIRUS-EDR')).toBe(true);
     expect(MASTER_CATALOG_MAP.get('PMP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([33, 41, 26]);
     expect(MASTER_CATALOG_MAP.get('PgMP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([15, 44, 11, 16, 14]);
     expect(MASTER_CATALOG_MAP.get('PMI-CP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([50, 30, 15, 5]);

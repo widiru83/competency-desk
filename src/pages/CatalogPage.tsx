@@ -56,10 +56,10 @@ const SCOPE_TITLES: Record<AcademyScope, { en: string; id: string; descEn: strin
     descId: 'Arsitektur perusahaan, intelijen keputusan eksekutif, tata kelola, dan kepemimpinan transformasi lintas domain.',
   },
   all: {
-    en: '200-Track Master Catalog',
-    id: 'Katalog Induk 200 Jalur',
-    descEn: 'Complete 200-track Free Web Edition catalog — every track ships an offline downloadable practice package.',
-    descId: 'Katalog lengkap 200 jalur Edisi Web Gratis — seluruh jalur dilengkapi paket soal siap unduh offline.',
+    en: `Master Catalog (${MASTER_CATALOG.length} Tracks)`,
+    id: `Katalog Induk (${MASTER_CATALOG.length} Jalur)`,
+    descEn: `Complete ${MASTER_CATALOG.length}-track Free Web Edition catalog — every track ships an offline downloadable practice package.`,
+    descId: `Katalog lengkap ${MASTER_CATALOG.length} jalur Edisi Web Gratis — seluruh jalur dilengkapi paket soal siap unduh offline.`,
   },
 };
 

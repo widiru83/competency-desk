@@ -129,8 +129,21 @@ export const DownloadCenterPage: React.FC = () => {
   };
 
   const installAllVisible = async () => {
-    const notInstalled = filteredManifests.filter((m) => !installedMap[m.trackId]);
-    for (const m of notInstalled) {
+    const targets = filteredManifests.filter(
+      (m) => !installedMap[m.trackId] || installedMap[m.trackId]!.version !== m.version
+    );
+    for (const m of targets) {
+      await installOne(m);
+    }
+  };
+
+  const outdatedInstalled = useMemo(
+    () => manifests.filter((m) => installedMap[m.trackId] && installedMap[m.trackId]!.version !== m.version),
+    [manifests, installedMap]
+  );
+
+  const updateAllInstalled = async () => {
+    for (const m of outdatedInstalled) {
       await installOne(m);
     }
   };
@@ -248,7 +261,7 @@ export const DownloadCenterPage: React.FC = () => {
           <div className="flex flex-wrap gap-1 rounded-xl border border-slate-200 p-1 dark:border-slate-700">
             {(
               [
-                ['all', 'All (200)'],
+                ['all', `All (${manifests.length || totalCatalogCapacity})`],
                 ['certifications', 'Certs'],
                 ['professional', 'Prof'],
                 ['academic', 'Academic'],
@@ -268,6 +281,20 @@ export const DownloadCenterPage: React.FC = () => {
               </button>
             ))}
           </div>
+
+          {outdatedInstalled.length > 0 && (
+            <button
+              type="button"
+              disabled={Boolean(busyId)}
+              onClick={() => void updateAllInstalled()}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-amber-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-amber-700 disabled:opacity-60"
+            >
+              <Download className="h-3.5 w-3.5" />
+              {lang === 'id'
+                ? `Perbarui Paket Terpasang (${outdatedInstalled.length})`
+                : `Update Installed (${outdatedInstalled.length})`}
+            </button>
+          )}
 
           {filteredManifests.some((m) => !installedMap[m.trackId]) && (
             <button
@@ -355,7 +382,12 @@ export const DownloadCenterPage: React.FC = () => {
                     <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[11px] dark:bg-slate-800">
                       v{m.version} · {m.blueprintVersion}
                     </span>
-                    {inst && (
+                    {inst && inst.version !== m.version && (
+                      <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-900 dark:bg-amber-950 dark:text-amber-300">
+                        Update Available (v{inst.version} → v{m.version})
+                      </span>
+                    )}
+                    {inst && inst.version === m.version && (
                       <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
                         Installed
                       </span>
@@ -385,9 +417,13 @@ export const DownloadCenterPage: React.FC = () => {
                       type="button"
                       disabled={isBusy}
                       onClick={() => void installOne(m)}
-                      className="rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                      className={`rounded-xl px-3 py-1.5 text-xs font-semibold ${
+                        inst.version !== m.version
+                          ? 'bg-amber-600 text-white hover:bg-amber-700'
+                          : 'border border-slate-300 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800'
+                      }`}
                     >
-                      Reinstall
+                      {inst.version !== m.version ? `Update v${m.version}` : 'Reinstall'}
                     </button>
                     <button
                       type="button"

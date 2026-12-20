@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-corp-comm-mgr",
   "trackId": "CORP-COMM-MGR",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31927,
+  "compressedSizeBytes": 31929,
   "uncompressedSizeBytes": 381234,
-  "sha256": "bfb377fc46df03ca8cdb84735915905f685f646778bd0f02ebcada4d78c7372f",
-  "uncompressedSha256": "f83e03e4a1c3e82eb74bf2617f1f2c37f94cd751923dd5281cb3432367a4ce92",
+  "sha256": "46d3c6af8f4b072b866b9c806adad585312af47417d61db6e18a415c48cea4c0",
+  "uncompressedSha256": "d3ba38d5bdf16bd50457a730194d50faa485b235b658e1f70673e679bb281f51",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/corp-comm-mgr/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/corp-comm-mgr/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

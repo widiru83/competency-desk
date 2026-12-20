@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pfmp",
   "trackId": "PfMP",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "ECO-PfMP",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,20 +36,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31433,
+  "compressedSizeBytes": 31432,
   "uncompressedSizeBytes": 365239,
-  "sha256": "9483c0903c2a88123c19228689076fb055c9628d4e39fc296c13857b75cd1607",
-  "uncompressedSha256": "7618446b613a327d94bf61638b1f4afcf7fb08d921ae4bfad5056d4f747e3f09",
+  "sha256": "c6456b0f6ac12b529a1a0ed932f1374f21db580b4d31fdb60e23a2c39474fc91",
+  "uncompressedSha256": "7da13b1742dfdd1399e9c619162c920a82eec350674fcb9f26c8da7e5c085820",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pfmp/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/pfmp/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

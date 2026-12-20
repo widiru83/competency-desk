@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-psd",
   "trackId": "PSD",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 30980,
+  "compressedSizeBytes": 30981,
   "uncompressedSizeBytes": 368321,
-  "sha256": "3da7b8b6a704184fc9b15b5e0ce38678035b95cf47cf6c09b6c3932f55fb6821",
-  "uncompressedSha256": "8b812ba84dbbec43c2d832b92df1546940e0b588c1ac16f62a7a597d11285861",
+  "sha256": "b6be0e5fa57d5b358e3895a64aa7d9ec9b3467d771c49ef609ef8279f3659783",
+  "uncompressedSha256": "d4451b86e9beec7b8061f39f49b826869d014b1df938d84cb1c48f8881554bf3",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/psd/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/psd/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -651,6 +651,72 @@ function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom
   return { primaryMeta, mappings, furtherIds };
 }
 
+const TRACK_CONCEPT_OVERRIDES = {
+  'BASIC-CHIP': [
+    ['CMOS NMOS/PMOS Transistor Switching', 'Sakelar Transistor CMOS NMOS/PMOS', 'pair complementary p-type and n-type MOSFET gates cleanly to eliminate steady-state leakage current', 'memasangkan gerbang MOSFET tipe-P dan tipe-N secara komplementer guna menekan arus bocor statis'],
+    ['Silicon Wafer Doping & Photolithography', 'Doping Wafer Silikon & Fotolitografi', 'verify EUV lithography mask alignment and wafer defect density yield before volume chip fabrication', 'memverifikasi kesejajaran masker fotolitografi EUV dan tingkat kelolosan cacat wafer silikon'],
+    ['Dynamic Power Equation (C * V^2 * f)', 'Persamaan Daya Dinamis Chip (CV²f)', 'reduce core operating voltage cleanly alongside clock scaling to curb exponential chip heat', 'menurunkan tegangan inti bersama penskalaan clock guna meredam disipasi panas chip secara drastis'],
+    ['Boolean Combinational Logic Gates (NAND/XOR)', 'Gerbang Logika Boolean (NAND/XOR)', 'verify truth-table propagation delays before synthesizing arithmetic-logic adders in RTL silicon', 'memverifikasi waktu rambat tabel kebenaran sebelum menyintesis unit aritmetika dalam desain RTL'],
+    ['Flip-Flop Setup & Hold Clock Timing', 'Batas Waktu Setup & Hold Flip-Flop', 'enforce synchronous clock-skew margins across sequential registers to prevent metastability faults', 'menjaga margin clock skew antar register sekuensial guna mencegah kegagalan metastabilitas'],
+    ['CPU Fetch-Decode-Execute-Writeback Pipeline', 'Siklus Pipeline Instruksi CPU', 'resolve data and structural hazards via forwarding paths rather than stalling entire clock cycles', 'mengatasi hazard data melalui jalur forwarding tanpa menghentikan seluruh siklus clock'],
+    ['Speculative Branch Prediction Flushing', 'Prediksi Cabang & Pipeline Flush', 'balance branch predictor table capacity against misprediction rollback energy penalties cleanly', 'menyeimbangkan akurasi tabel prediktor cabang terhadap penalti energi rollback saat meleset'],
+    ['On-Die SRAM L1 Cache vs Off-Chip DRAM', 'Cache SRAM L1 On-Die vs DRAM Utama', 'keep hot working data spatially local inside L1/L2 SRAM caches rather than hammering slow DRAM buses', 'menjaga data kerja aktif tetap lokal di cache SRAM L1/L2 dibanding sering mengakses DRAM lambat'],
+    ['MESI Cache Coherence Across Cores', 'Koherensi Cache MESI Multi-Core', 'invalidate stale shared cache lines cleanly across CPU cores so atomic variables never diverge', 'menyinkronkan invalidasi baris cache lintas inti prosesor agar nilai variabel atomik tetap konsisten'],
+    ['System-on-Chip (SoC) AMBA/AXI Interconnect', 'Interkoneksi Bus SoC (AMBA/AXI)', 'arbitrate DMA bandwidth priorities between CPU, GPU, NPU, and memory controllers without starvation', 'mengatur prioritas bandwidth DMA antara CPU, GPU, NPU, dan pengendali memori secara adil'],
+    ['Instruction Set Architecture (RISC-V vs x86)', 'Arsitektur Set Instruksi (RISC-V vs x86)', 'match load-store simplicity or SIMD vector width to embedded power budgets and compiler targets', 'menyesuaikan kesederhanaan set instruksi load-store atau lebar vektor SIMD dengan anggaran daya'],
+    ['Hardware Root of Trust (TPM 2.0 Silicon)', 'Modul Chip Keamanan TPM 2.0', 'seal disk encryption keys inside isolated non-volatile silicon rather than plain OS filesystems', 'menyegel kunci enkripsi disk di dalam silikon TPM terisolasi bukan pada berkas sistem operasi'],
+  ],
+  BLOCKCHAIN: [
+    ['Cryptographic Hash Chaining & Immutability', 'Penautan Hash Kriptografis Blok', 'link every block header via collision-resistant SHA-256 pointers so history tampering breaks consensus', 'menautkan tiap header blok via hash SHA-256 tahan tabrakan agar perubahan data lama langsung terdeteksi'],
+    ['Merkle Tree Transaction Inclusion Proofs', 'Pohon Merkle & Bukti Transaksi', 'verify compact logarithmic Merkle branch proofs cleanly without downloading full ledger terabytes', 'memverifikasi cabang logaritmik pohon Merkle secara ringkas tanpa mengunduh seluruh ukuran ledger'],
+    ['Proof-of-Work (PoW) & Probabilistic Finality', 'Konsensus Proof-of-Work & Finalitas', 'wait sufficient confirmation block depth to guard against orphan-chain reorgs and 51% double spends', 'menunggu kedalaman blok konfirmasi memadai guna mencegah pembatalan rantai dan belanja ganda'],
+    ['Proof-of-Stake (PoS) Slashing & Validators', 'Proof-of-Stake (PoS) & Penalti Slashing', 'enforce economic validator stake bonding and equivocation slashing rules to preserve finality safety', 'menerapkan jaminan taruhan validator beserta hukuman slashing atas penandatanganan ganda'],
+    ['Permissioned PBFT / Consortium Consensus', 'Konsensus PBFT pada Ledger Tertutup', 'choose deterministic Byzantine fault-tolerant ordering when participant identities are vetted', 'memilih konsensus BFT deterministik ketika seluruh simpul konsorsium sudah teridentifikasi'],
+    ['Smart Contract Reentrancy Guard', 'Proteksi Reentrancy pada Smart Contract', 'follow Checks-Effects-Interactions order cleanly before calling external untrusted contract addresses', 'mengubah saldo negara internal terlebih dahulu (Checks-Effects-Interactions) sebelum memanggil kontrak luar'],
+    ['Blockchain Oracle Data Integrity', 'Keamanan & Integritas Data Oracle', 'aggregate decentralized signed price feeds with staleness thresholds rather than single API feeds', 'mengagregasi umpan data oracle terdesentralisasi bertanda tangan dengan batas kedaluwarsa yang jelas'],
+    ['Public Permissionless vs Private Permissioned Fit', 'Ledger Publik vs Konsorsium Berizin', 'evaluate transparency, throughput latency, and regulatory access constraints objectively before build', 'mengevaluasi transparansi publik, latensi transaksi, dan batas regulasi secara objektif'],
+    ['Zero-Knowledge Proofs & Layer-2 Rollups', 'Bukti Zero-Knowledge & Skalabilitas Rollup', 'compress transaction batch validity proofs off-chain cleanly while inheriting base-layer settlement integrity', 'memverifikasi bukti keabsahan batch off-chain menggunakan zero-knowledge proof pada Layer-2'],
+    ['Cross-Chain Bridge Custody Verification', 'Keamanan Jembatan Lintas Rantai (Bridge)', 'verify cryptographic light-client state proofs rather than trusting small unbonded relay quorums', 'memvalidasi bukti status light-client daripada mengandalkan kuorum relayer kecil yang rentan'],
+    ['ACID Relational Database vs Distributed Ledger', 'Basis Data ACID vs Distributed Ledger', 'keep single-organization mutable records inside SQL engines instead of forced ledger overhead', 'mempertahankan data milik satu organisasi pada basis data ACID yang jauh lebih cepat dan mudah diedit'],
+    ['Governance Upgrades & Timelock Controls', 'Tata Kelola Upgrade & Kunci Waktu Timelock', 'require transparent multisig timelock delays before modifying immutable production contract logic', 'mewajibkan penundaan timelock multisig transparan sebelum mengganti proxy logika smart contract'],
+  ],
+  CRYPTOGRAPHY: [
+    ['AES-256-GCM Authenticated Encryption (AEAD)', 'Enkripsi Terotentikasi AES-256-GCM', 'pair unique 96-bit nonces cleanly with GCM tags to guarantee confidentiality and tampering detection', 'memasangkan nonce 96-bit unik dengan tag autentikasi GCM demi kerahasiaan dan keutuhan data'],
+    ['Cryptographic Hash Collision Resistance (SHA-256)', 'Ketahanan Tabrakan Hash SHA-256', 'verify deterministic one-way digest integrity without falsely treating hashes as reversible encryption', 'memanfaatkan ringkasan satu arah deterministik tanpa salah menganggap hash sebagai enkripsi dua arah'],
+    ['Salted Password KDFs (Argon2id / PBKDF2)', 'Derivasi Sandi Argon2id & Garam Acak', 'apply per-user random salts and memory-hard Argon2id work factors instead of fast raw SHA digests', 'menerapkan salt acak per pengguna dan faktor kerja Argon2id tahan GPU bukan hash cepat mentah'],
+    ['ECDSA / Ed25519 Digital Signatures', 'Tanda Tangan Digital ECDSA / Ed25519', 'sign canonical message hashes with protected private keys so anyone can verify authenticity openly', 'menandatangani ringkasan pesan memakai kunci privat agar integritas dapat diverifikasi kunci publik'],
+    ['TLS 1.3 Ephemeral ECDHE Forward Secrecy', 'Kerahasiaan Maju ECDHE pada TLS 1.3', 'negotiate per-session ephemeral ECDHE keys cleanly so past traffic stays safe if server keys leak', 'membentuk kunci sesi sementara ECDHE sehingga rekaman lalu lintas lama tetap aman bila sertifikat bocor'],
+    ['X.509 PKI Certificate Revocation & Pinning', 'PKI X.509 & Pencabutan Sertifikat', 'check short-lived OCSP stapling validity and CA chain constraints rigorously on every connection', 'memeriksa status pencabutan OCSP stapling serta rantai otoritas sertifikat CA pada setiap koneksi'],
+    ['NIST SP 800-57 Key Separation & Rotation', 'Pemisahan & Rotasi Kunci NIST SP 800-57', 'isolate encryption keys from signing keys and enforce automated cryptoperiod rotation schedules', 'memisahkan kunci enkripsi dari kunci tanda tangan serta menjadwalkan rotasi masa berlaku kunci'],
+    ['Hardware Security Modules (HSM) Key Protection', 'Perlindungan Kunci dalam Modul HSM', 'generate and retain root keys strictly inside FIPS-validated tamper-evident HSM hardware', 'membangkitkan dan menjaga kunci akar secara eksklusif di dalam modul perangkat keras HSM tersertifikasi'],
+    ['Crypto-Asset Cold Storage vs Hot Wallet Limits', 'Cold Storage vs Batas Risiko Hot Wallet', 'hold treasury crypto reserves in offline cold vaults while strictly capping online hot wallet liquidity', 'menyimpan mayoritas cadangan aset kripto pada brankas cold luring sembari membatasi saldo hot wallet'],
+    ['Multi-Party Computation (MPC) Threshold Signing', 'Tanda Tangan Ambang Batas MPC Dompet Kripto', 'split signing key shares across independent custodians cleanly to eliminate single-key compromise', 'memecah bagian kunci tanda tangan lintas pihak independen untuk meniadakan titik gagal tunggal'],
+    ['Seed Phrase BIP-39 Entropy & Backup Safety', 'Entropi Seed Phrase & Cadangan Offline', 'generate high-entropy mnemonic backups offline cleanly without cloud screenshots or plaintext drafts', 'membangkitkan cadangan frasa pemulihan secara luring tanpa tangkapan layar maupun penyimpanan cloud'],
+    ['Post-Quantum Cryptography Migration Planning', 'Perencanaan Kriptografi Pasca-Kuantum', 'inventory cryptographic agility dependencies early to adopt ML-KEM and ML-DSA standards smoothly', 'menginventarisasi ketergantungan kriptografi organisasi guna memudahkan transisi ke standar ML-KEM'],
+  ],
+  'ANTIVIRUS-EDR': [
+    ['Static Signature Hash Scanning Limits', 'Batas Pemindaian Signature Statis Antivirus', 'combine fast known-hash matching with behavioral detection so polymorphic payloads cannot slip past', 'menggabungkan pemindaian hash dikenal dengan deteksi perilaku agar varian polimorfik tetap terblokir'],
+    ['Heuristic & Behavioral EDR Process Trees', 'Deteksi Perilaku Proses EDR/XDR', 'flag suspicious parent-child spawns like Office launching encoded PowerShell in real time', 'mengenali rantai proses mencurigakan seperti aplikasi perkantoran menjalankan skrip terenkripsi secara langsung'],
+    ['AMSI In-Memory Script Buffer Inspection', 'Inspeksi Skrip Memori via AMSI', 'inspect deobfuscated PowerShell and script payloads in memory immediately before runtime execution', 'memeriksa isi skrip yang sudah dibuka dari obfuskasi sesaat sebelum dieksekusi oleh interpreter'],
+    ['Dynamic Malware Sandboxing & Detonation', 'Analisis Dinamis pada Sandbox Malware', 'detonate suspicious attachments inside isolated telemetry sandboxes before releasing them to endpoints', 'mengeksekusi lampiran mencurigakan di dalam sandbox terisolasi sebelum diizinkan masuk ke perangkat kerja'],
+    ['Ransomware Host Isolation & Containment', 'Isolasi Jaringan Endpoint Saat Ransomware', 'quarantine compromised endpoints at EDR console immediately while preserving volatile RAM forensics', 'mengisolasi jaringan endpoint terdampak melalui konsol EDR sambil tetap mengamankan bukti memori RAM'],
+    ['Antivirus Agent Anti-Tamper Protection', 'Proteksi Anti-Tamper Layanan Antivirus', 'lock endpoint sensor services cleanly against administrative stop commands or registry disabling', 'mengunci layanan agen antivirus agar tidak dapat dimatikan oleh skrip berhak akses administrator'],
+    ['Application Allowlisting (Zero-Trust Execution)', 'Allowlisting Aplikasi Titik Akhir', 'restrict high-value servers to cryptographically signed and approved software binaries', 'membatasi server kritis agar menjalankan biner bertanda tangan yang terotorisasi resmi'],
+    ['Living-off-the-Land (LOLBins) Behavioral Rules', 'Deteksi Penyalahgunaan Utilitas Bawaan OS', 'monitor anomalous command-line arguments on native admin tools rather than relying on file signatures', 'memantau argumen baris perintah mencurigakan pada alat administrasi bawaan sistem operasi'],
+    ['False-Positive Quarantine Triage Discipline', 'Triase Karantina & Pengelolaan False Positive', 'verify file hash provenance and behavior logs in SOC before globally whitelisting blocked binaries', 'memverifikasi asal hash dan jejak perilaku sebelum mengeluarkan berkas terblokir secara global'],
+    ['Cloud Reputation & Threat Intelligence Feeds', 'Umpan Reputasi Cloud & Intelijen Ancaman', 'correlate unknown executable telemetry against real-time prevalence feeds without halting offline defenses', 'mencocokkan telemetri berkas baru dengan umpan reputasi cloud tanpa melumpuhkan proteksi saat luring'],
+    ['Kernel Driver & Bootkit Rootkit Integrity', 'Integritas Driver Kernel & Pencegahan Rootkit', 'enforce Secure Boot and ELAM driver launch ordering prior to third-party kernel driver initialization', 'mewajibkan Secure Boot serta urutan muat ELAM sebelum inisialisasi driver pihak ketiga'],
+    ['Immutable Offline Backups Against Malware', 'Cadangan Tak Terubah Terhadap Malware', 'test air-gapped or immutable snapshot restores regularly so wiper and ransomware recovery holds cleanly', 'menguji pemulihan cadangan terisolasi dan tak terubah guna menjamin kebangkitan sistem pasca-serangan'],
+  ],
+};
+
+function getConceptsForTrack(track) {
+  if (TRACK_CONCEPT_OVERRIDES[track.trackId]) {
+    return TRACK_CONCEPT_OVERRIDES[track.trackId];
+  }
+  return getGroupConcepts(track.groupCode);
+}
+
 export function generateCurriculumQuestionsForTrack(track) {
   const ITEMS_PER_TRACK = 50;
   const rng = makeRng(hashStr(track.trackId));
@@ -665,7 +731,7 @@ export function generateCurriculumQuestionsForTrack(track) {
     }
   });
 
-  const concepts = getGroupConcepts(track.groupCode);
+  const concepts = getConceptsForTrack(track);
   const groupRef = GROUP_REFS[track.groupCode] || GROUP_REFS.A;
   const safeRefId = REFERENCE_CATALOG_MAP.has(groupRef.id) ? groupRef.id : 'REF-PMI-PMBOK-7ED-2021';
   const refMeta = REFERENCE_CATALOG_MAP.get(safeRefId);
@@ -689,7 +755,7 @@ export function generateCurriculumQuestionsForTrack(track) {
       const mathObj = mFn(track.trackId, dom.key, safeRefId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.0',
+        version: '1.0.1',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -797,7 +863,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.0',
+      version: '1.0.1',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,

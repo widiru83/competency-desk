@@ -1,0 +1,55 @@
+{
+  "trackId": "CRYPTOGRAPHY",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "symmetric_aead",
+      "label": {
+        "en": "Symmetric Ciphers & AEAD (AES-256-GCM)",
+        "id": "Sandi Simetris & AEAD (AES-256-GCM)"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "asymmetric_pki",
+      "label": {
+        "en": "Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+        "id": "Tanda Tangan Asimetris (ECDSA) & PKI"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "hashing_kdf",
+      "label": {
+        "en": "SHA-256, Merkle Integrity & Argon2id KDF",
+        "id": "Fungsi Hash SHA-256 & Derivasi Kunci Argon2id"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "crypto_custody",
+      "label": {
+        "en": "MPC Key Governance, HSM & Crypto Custody Risk",
+        "id": "Tata Kelola Kunci MPC, HSM & Kustodi Aset Kripto"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "NIST FIPS 197, FIPS 180-4, FIPS 186-5 & SP 800-57",
+  "sourceUrl": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+  "verificationStatus": "Officially Verified"
+}

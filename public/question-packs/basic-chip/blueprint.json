@@ -1,0 +1,55 @@
+{
+  "trackId": "BASIC-CHIP",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "semiconductor_cmos",
+      "label": {
+        "en": "CMOS Transistors & Silicon Wafer Physics",
+        "id": "Transistor CMOS & Fisika Wafer Silikon"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "digital_logic",
+      "label": {
+        "en": "Boolean Logic Gates & Clock Timing",
+        "id": "Gerbang Logika Boolean & Sinkronisasi Clock"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "cpu_pipeline",
+      "label": {
+        "en": "CPU Pipelining, Cache Hierarchy & Memory",
+        "id": "Pipelining CPU, Hierarki Cache & Memori"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "soc_tpm",
+      "label": {
+        "en": "SoC Interfaces, Power TDP & Hardware TPM",
+        "id": "Antarmuka SoC, Daya TDP & Chip Keamanan TPM"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "ACM/IEEE CS2023 Architecture & Digital Logic Core",
+  "sourceUrl": "https://csed.acm.org/",
+  "verificationStatus": "Academically Supported"
+}

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mlops-llmops",
   "trackId": "MLOPS-LLMOPS",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32123,
+  "compressedSizeBytes": 32122,
   "uncompressedSizeBytes": 373787,
-  "sha256": "3377d6a05521920fc31f78569271f7d4693caee53021c3715f2edc374259e7eb",
-  "uncompressedSha256": "968ea4eb0727aa756e9bc9fbbcfe5b8ac6153f0e6939fe5c157763c9f631c9a3",
+  "sha256": "404ed37318eb18fe1dcbf52a873b0fa80189716970b3b1315cc103090164afd7",
+  "uncompressedSha256": "88bbb637da055d44483d5711a838b28ea7d5f9966a650cd217d652586ef31ff3",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mlops-llmops/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/mlops-llmops/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

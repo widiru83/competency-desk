@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-pub-trans",
   "trackId": "EXEC-PUB-TRANS",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32174,
+  "compressedSizeBytes": 32172,
   "uncompressedSizeBytes": 396106,
-  "sha256": "dfc38fe65590082f7f6154aaca511693d97f0cefeab31442b00121abc398d0e7",
-  "uncompressedSha256": "7a821fed56b460aa22f7e73a251e85d7c0646cb5aee1a5c01bafb965921888b4",
+  "sha256": "bf8fe0f6c2e45def01098c9ef1d59bb7c7f33ed760d4b93331c7f0e24f1ee1cb",
+  "uncompressedSha256": "9e16352e5752374e62cbd6b1d128dc4662850fa8176998b40f3f8dad1cc67101",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-pub-trans/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/exec-pub-trans/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

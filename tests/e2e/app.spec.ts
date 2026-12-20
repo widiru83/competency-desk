@@ -96,7 +96,10 @@ function buildTestOnlyCertifiedPackJson() {
 }
 
 function getPsm2SampleQuestions() {
-  const gz = fs.readFileSync(path.join(ROOT, 'public/question-packs/psm-ii/questions-v1.0.0.json.gz'));
+  const m = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/question-packs/psm-ii/manifest.json'), 'utf8')) as {
+    downloadPath: string;
+  };
+  const gz = fs.readFileSync(path.join(ROOT, 'public', m.downloadPath));
   return JSON.parse(strFromU8(gunzipSync(new Uint8Array(gz))));
 }
 
@@ -120,23 +123,27 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByText(/Welcome back, Widi Raspito Utomo/i)).toBeVisible();
 
-    // 2. Verify Download Center pagination reaches #200/200, then install PSM-II & GEN-AI packs
+    // 2. Verify Download Center pagination reaches #204/204, Study Guides show new topics, and install PSM-II & BASIC-CHIP packs
+    await page.goto('./#/knowledge-library?tab=guides');
+    await expect(page.getByText(/Basic Chip, Semiconductors & Microprocessor Architecture/i).first()).toBeVisible();
+    await expect(page.getByText(/Antivirus, Behavioral EDR/i).first()).toBeVisible();
+
     await page.goto('./#/downloads');
-    await expect(page.getByText(/Catalog Packages: 200 \/ 200/i)).toBeVisible();
-    await expect(page.getByText(/Showing 1–20 of 200 packages/i).first()).toBeVisible();
+    await expect(page.getByText(/Catalog Packages: 204 \/ 204/i)).toBeVisible();
+    await expect(page.getByText(/Showing 1–20 of 204 packages/i).first()).toBeVisible();
 
     await page.getByRole('button', { name: /Last page/i }).first().click();
-    await expect(page.getByText(/#200\/200/)).toBeVisible();
+    await expect(page.getByText(/#204\/204/)).toBeVisible();
     await page.getByRole('button', { name: /First page/i }).first().click();
 
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.1 installed/i);
 
-    await page.getByPlaceholder(/Search track ID/i).fill('GEN-AI');
-    const genAiRow = page.getByTestId('pack-row-GEN-AI');
-    await genAiRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/GEN-AI v1\.0\.0 installed/i);
+    await page.getByPlaceholder(/Search track ID/i).fill('BASIC-CHIP');
+    const chipRow = page.getByTestId('pack-row-BASIC-CHIP');
+    await chipRow.getByRole('button', { name: /Download/i }).click();
+    await expect(page.getByRole('status')).toContainText(/BASIC-CHIP v1\.0\.1 installed/i);
 
     // 3. Study Mode renders Complete 11-Field Learning Experience + Save to Reading List + Personal Note
     await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
@@ -188,7 +195,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.1 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

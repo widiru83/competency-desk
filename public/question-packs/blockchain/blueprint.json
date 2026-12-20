@@ -1,0 +1,55 @@
+{
+  "trackId": "BLOCKCHAIN",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "ledger_crypto",
+      "label": {
+        "en": "Hash Chains, Merkle Trees & Signatures",
+        "id": "Rantai Hash, Pohon Merkle & Tanda Tangan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "consensus",
+      "label": {
+        "en": "Consensus Mechanisms (PoW, PoS, PBFT)",
+        "id": "Mekanisme Konsensus (PoW, PoS, PBFT)"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "smart_contracts",
+      "label": {
+        "en": "Smart Contracts, Oracles & Reentrancy",
+        "id": "Smart Contract, Oracle & Celah Reentrancy"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "enterprise_fit",
+      "label": {
+        "en": "Permissioned vs Public Ledger Architecture",
+        "id": "Arsitektur Ledger Permissioned vs Publik"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "NISTIR 8202: Blockchain Technology Overview",
+  "sourceUrl": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+  "verificationStatus": "Officially Verified"
+}

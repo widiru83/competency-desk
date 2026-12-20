@@ -169,7 +169,7 @@ export const HomePage: React.FC = () => {
             {lang === 'id' ? 'Paket Terpasang' : 'Installed Learning Packs'}
           </p>
           <p className="tnum mt-1 text-2xl font-bold text-slate-900 dark:text-white">
-            {installedPackIds.length} / 200 <span className="text-xs font-normal text-slate-500">packs</span>
+            {installedPackIds.length} / {MASTER_CATALOG.length} <span className="text-xs font-normal text-slate-500">packs</span>
           </p>
         </div>
 
@@ -212,6 +212,75 @@ export const HomePage: React.FC = () => {
       )}
 
       {/* 5 Pilot Tracks Action Grid */}
+      {/* New Dedicated Modules Spotlight: Basic Chip, Blockchain, Kripto & Antivirus */}
+      <section className="rounded-2xl border border-blue-200 bg-blue-50/60 p-5 dark:border-blue-900 dark:bg-blue-950/30">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-base font-bold text-slate-900 dark:text-white">
+              {lang === 'id'
+                ? 'Materi & Paket Baru: Basic Chip, Blockchain, Kripto & Antivirus'
+                : 'New Modules & Packs: Basic Chip, Blockchain, Crypto & Antivirus'}
+            </h2>
+            <p className="text-xs text-slate-600 dark:text-slate-300">
+              {lang === 'id'
+                ? 'Baca ringkasan materi terstruktur dengan referensi resmi atau langsung pasang paket 50 soal per topik.'
+                : 'Read structured study guides with verified official citations or install the 50-question pack per topic.'}
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => navigate('/knowledge-library?tab=guides')}
+            className="rounded-xl bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-800"
+          >
+            {lang === 'id' ? 'Buka Semua Materi Belajar' : 'Open Study Guides'}
+          </button>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { tid: 'BASIC-CHIP', mat: 'MAT-BASIC-CHIP', titleEn: 'Basic Chip & Semiconductors', titleId: 'Dasar Chip & Semikonduktor' },
+            { tid: 'BLOCKCHAIN', mat: 'MAT-BLOCKCHAIN', titleEn: 'Blockchain & Ledgers', titleId: 'Blockchain & Distributed Ledger' },
+            { tid: 'CRYPTOGRAPHY', mat: 'MAT-CRYPTO', titleEn: 'Kripto & Cryptography', titleId: 'Kripto & Kriptografi Terapan' },
+            { tid: 'ANTIVIRUS-EDR', mat: 'MAT-ANTIVIRUS', titleEn: 'Antivirus & EDR Defense', titleId: 'Antivirus & Pertahanan EDR' },
+          ].map((item) => {
+            const installed = installedPackIds.includes(item.tid);
+            return (
+              <div
+                key={item.tid}
+                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-3.5 text-xs dark:border-slate-800 dark:bg-slate-900"
+              >
+                <div>
+                  <span className="font-mono text-[11px] font-bold text-blue-700 dark:text-blue-400">{item.tid}</span>
+                  <div className="mt-0.5 font-bold text-slate-900 dark:text-white">
+                    {lang === 'id' ? item.titleId : item.titleEn}
+                  </div>
+                </div>
+                <div className="mt-3 flex gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => navigate(`/knowledge-library?tab=guides&topic=${item.mat}`)}
+                    className="flex-1 rounded-lg border border-slate-300 px-2 py-1 font-semibold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+                  >
+                    {lang === 'id' ? 'Materi' : 'Guide'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      installed
+                        ? navigate(`/exam-simulator?track=${item.tid}`)
+                        : void handleQuickInstall(item.tid)
+                    }
+                    className="flex-1 rounded-lg bg-blue-700 px-2 py-1 font-semibold text-white hover:bg-blue-800"
+                  >
+                    {installed ? (lang === 'id' ? 'Ujian' : 'Exam') : lang === 'id' ? 'Unduh' : 'Install'}
+                  </button>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Pilot Packages Quick Launcher */}
       <section className="space-y-3">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
@@ -220,8 +289,8 @@ export const HomePage: React.FC = () => {
             </h2>
             <p className="text-xs text-slate-600 dark:text-slate-400">
               {lang === 'id'
-                ? '284 soal bilingual terverifikasi secara struktural & anti-bias (menunggu validasi empiris). Bagian dari peta jalan 200 jalur.'
-                : '284 structurally & bias-verified bilingual questions across 5 pilot packages (pending empirical validation) within the 200-track roadmap.'}
+                ? `284 soal bilingual pilot + 199 paket domain lengkap tersedia pada katalog ${MASTER_CATALOG.length} jalur.`
+                : `284 pilot bilingual items plus full packs ready across all ${MASTER_CATALOG.length} tracks.`}
             </p>
           </div>
           <button
@@ -229,7 +298,9 @@ export const HomePage: React.FC = () => {
             onClick={() => navigate('/certifications')}
             className="text-xs font-semibold text-blue-700 hover:underline dark:text-blue-400"
           >
-            {lang === 'id' ? 'Lihat Katalog 200 Jalur →' : 'Browse Full 200-Track Roadmap →'}
+            {lang === 'id'
+              ? `Lihat Seluruh ${MASTER_CATALOG.length} Jalur →`
+              : `Browse All ${MASTER_CATALOG.length} Tracks →`}
           </button>
         </div>
 

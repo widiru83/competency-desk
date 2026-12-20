@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-antivirus-edr",
+  "trackId": "ANTIVIRUS-EDR",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "av_detection": 13,
+    "sandbox_analysis": 13,
+    "prevention_hardening": 12,
+    "ransomware_ir": 12
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 36052,
+  "uncompressedSizeBytes": 428434,
+  "sha256": "5f66a4d9c714aba29e7305fddba44350a53e130e36262f4f28a807b14f3d1701",
+  "uncompressedSha256": "3b212cf655fbcd9d92ba2a0e37177b11ce76874ce179823bce4d26a468cf3457",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/antivirus-edr/questions-v1.0.1.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

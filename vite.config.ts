@@ -57,19 +57,35 @@ export default defineConfig({
         ],
       },
       workbox: {
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json,webmanifest}'],
-        globIgnores: ['question-packs/**/*.json'],
+        globIgnores: ['question-packs/**/*.json', 'catalog/**/*.json'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: `${basePath}index.html`,
         navigateFallbackDenylist: [/^\/api\//],
         runtimeCaching: [
           {
+            urlPattern: /\/catalog\/.*\.json$/,
+            handler: 'NetworkFirst',
+            options: {
+              cacheName: 'cd-catalog-v2',
+              networkTimeoutSeconds: 3,
+              expiration: {
+                maxEntries: 10,
+                maxAgeSeconds: 60 * 60 * 24 * 30,
+              },
+            },
+          },
+          {
             urlPattern: /\/question-packs\/.*\.json(\.gz)?$/,
             handler: 'NetworkFirst',
             options: {
-              cacheName: 'cd-question-packs-v1',
+              cacheName: 'cd-question-packs-v2',
+              networkTimeoutSeconds: 4,
               expiration: {
-                maxEntries: 220,
+                maxEntries: 250,
                 maxAgeSeconds: 60 * 60 * 24 * 90,
               },
             },

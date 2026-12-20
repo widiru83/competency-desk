@@ -1,0 +1,55 @@
+{
+  "trackId": "ANTIVIRUS-EDR",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "av_detection",
+      "label": {
+        "en": "Signatures, Heuristics & Behavioral EDR/XDR",
+        "id": "Signature, Heuristik & Deteksi Perilaku EDR/XDR"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "sandbox_analysis",
+      "label": {
+        "en": "AMSI Script Scanning & Malware Sandboxing",
+        "id": "Inspeksi Skrip AMSI & Sandbox Detonasi Malware"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "prevention_hardening",
+      "label": {
+        "en": "Application Allowlisting & Anti-Tamper Controls",
+        "id": "Allowlisting Aplikasi & Proteksi Anti-Tamper"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ransomware_ir",
+      "label": {
+        "en": "Endpoint Containment & Immutable Backup Recovery",
+        "id": "Kontainmen Titik Akhir & Pemulihan Ransomware"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "NIST SP 800-83 Rev. 1 & CIS Critical Security Control 10",
+  "sourceUrl": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+  "verificationStatus": "Officially Verified"
+}

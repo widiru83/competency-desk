@@ -103,8 +103,8 @@ export const CommandPalette: React.FC = () => {
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
               lang === 'id'
-                ? 'Cari 200 jalur, halaman, atau rumus...'
-                : 'Search 200 tracks, pages, or formulas...'
+                ? `Cari ${MASTER_CATALOG.length} jalur, halaman, atau rumus...`
+                : `Search ${MASTER_CATALOG.length} tracks, pages, or formulas...`
             }
             className="w-full bg-transparent text-sm text-slate-900 outline-none dark:text-slate-100"
           />

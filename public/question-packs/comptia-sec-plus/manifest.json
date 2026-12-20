@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-comptia-sec-plus",
   "trackId": "COMPTIA-SEC-PLUS",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33898,
+  "compressedSizeBytes": 33896,
   "uncompressedSizeBytes": 384538,
-  "sha256": "74f31a7066d9c10c2e8a20c1c51a10c2d638a4892130ea31ac8c2782608a6d03",
-  "uncompressedSha256": "540d62a78ca9ca09478006ce5d6d1d76d8f8e754a35544e542daf625f52f6503",
+  "sha256": "cd8a94efe07728ef9c5220bcfb9ff6aaee87355cb475065c2bfafd85623bccf0",
+  "uncompressedSha256": "fcc8ad35619e5e665564d5ce0af779be1bcd890a3fec6af30783fc5dd7d41906",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/comptia-sec-plus/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/comptia-sec-plus/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

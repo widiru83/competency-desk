@@ -36,7 +36,7 @@ for (const pack of ALL_PACKS) {
 
   const bp = BLUEPRINT_META[pack.trackId];
   const packageId = `pkg-${slug}`;
-  const version = '1.0.0';
+  const version = '1.0.1';
   const domainDistribution = {};
   const countByDifficulty = {
     foundation: 0,
@@ -91,6 +91,11 @@ for (const pack of ALL_PACKS) {
   const gzFileName = `questions-v${version}.json.gz`;
   const downloadPath = `question-packs/${slug}/${gzFileName}`;
 
+  for (const oldFile of fs.readdirSync(packDir)) {
+    if (oldFile.endsWith('.json.gz') && oldFile !== gzFileName) {
+      fs.unlinkSync(path.join(packDir, oldFile));
+    }
+  }
   fs.writeFileSync(path.join(packDir, gzFileName), compressedBytes);
 
   const manifest = {

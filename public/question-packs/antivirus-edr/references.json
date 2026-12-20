@@ -1,0 +1,74 @@
+[
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "version": "Rev. 1",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "version": "Rev. 1",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "version": "Rev. 1",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "version": "Rev. 1",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  }
+]

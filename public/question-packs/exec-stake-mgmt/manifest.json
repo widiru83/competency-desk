@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-stake-mgmt",
   "trackId": "EXEC-STAKE-MGMT",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31599,
+  "compressedSizeBytes": 31601,
   "uncompressedSizeBytes": 380904,
-  "sha256": "87422f956d2561aea8fd14fe9dee3be28a6900112fceb71718262118b9e536e3",
-  "uncompressedSha256": "29d30d692822e95247fad0ce89283475071237fe9b1ac4d243a3da5e9e70c55e",
+  "sha256": "d1061c1452b95076d4df6fcbe40aa782b551d97fdf032da5942a514dcd468fe9",
+  "uncompressedSha256": "bcc4d8fb8b83692958b6df7c90c96cb3c64379d4f187d76925fd81a83ac247b1",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-stake-mgmt/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/exec-stake-mgmt/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

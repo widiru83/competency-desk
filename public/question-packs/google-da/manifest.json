@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-google-da",
   "trackId": "GOOGLE-DA",
-  "version": "1.0.0",
-  "publishedAt": "2026-12-20T15:08:11.009Z",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31617,
+  "compressedSizeBytes": 31616,
   "uncompressedSizeBytes": 376114,
-  "sha256": "19c22ad3c6f8f320fcc835fdd86cd44d03cf45d6d28ee033bbe846d3b835f96f",
-  "uncompressedSha256": "4048567d56a41181a3a1ba199375f833a1ee68bccb411f901a34ab68ae558860",
+  "sha256": "4c6495e3d1780092a7f0c9765a2b1a8c81f8d543bd938cdbabe1681baee17900",
+  "uncompressedSha256": "95d8e25b141b0fc3b1fdf9ed5c76683246911eacb6fdc3c35ad22f79052cd520",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/google-da/questions-v1.0.0.json.gz",
+  "downloadPath": "question-packs/google-da/questions-v1.0.1.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

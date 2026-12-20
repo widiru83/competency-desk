@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-20T15:08:11.009Z",
+  "generatedAt": "2026-12-20T15:18:00.489Z",
   "totalCatalogReferences": 52,
   "catalog": [
     {
@@ -15038,6 +15038,326 @@
       "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
       "verificationStatus": "Officially Verified",
       "trackId": "EXEC-ELGM"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — CMOS Transistors & Silicon Wafer Physics",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — CMOS Transistors & Silicon Wafer Physics",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Boolean Logic Gates & Clock Timing",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Boolean Logic Gates & Clock Timing",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — CPU Pipelining, Cache Hierarchy & Memory",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — CPU Pipelining, Cache Hierarchy & Memory",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — SoC Interfaces, Power TDP & Hardware TPM",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — SoC Interfaces, Power TDP & Hardware TPM",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Hash Chains, Merkle Trees & Signatures",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Hash Chains, Merkle Trees & Signatures",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Hash Chains, Merkle Trees & Signatures",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Consensus Mechanisms (PoW, PoS, PBFT)",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Consensus Mechanisms (PoW, PoS, PBFT)",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Consensus Mechanisms (PoW, PoS, PBFT)",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
     }
   ]
 }

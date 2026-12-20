@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-blockchain",
+  "trackId": "BLOCKCHAIN",
+  "version": "1.0.1",
+  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "ledger_crypto": 13,
+    "consensus": 13,
+    "smart_contracts": 12,
+    "enterprise_fit": 12
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 35075,
+  "uncompressedSizeBytes": 420584,
+  "sha256": "14912c017c324336334d28e951549e41c73f490169709a470b3862d1f77c71aa",
+  "uncompressedSha256": "7d28f95404c77ed0caf4ddbd6ab9867f530c91fd8bb0922f28dfab347fd90a20",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/blockchain/questions-v1.0.1.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}
