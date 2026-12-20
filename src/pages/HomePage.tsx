@@ -301,6 +301,31 @@ export const HomePage: React.FC = () => {
             </button>
           ))}
         </div>
+
+        <div className="mt-2.5 flex flex-wrap items-center gap-2 border-t border-blue-200/70 pt-2.5 text-[11px] dark:border-blue-800/60">
+          <span className="font-bold text-slate-700 dark:text-slate-200">
+            {lang === 'id' ? 'Kanban Pro & Keterampilan Global:' : 'Kanban Pro & Global Market Tracks:'}
+          </span>
+          {[
+            ['KANBAN-PRO-PK1', 'Kanban Pro (PK I)', 'MAT-KANBAN-PK1'],
+            ['AWS-SAA-C03', 'AWS SAA-C03', 'MAT-AWS-SAA'],
+            ['AZURE-AZ-104', 'Azure AZ-104', 'MAT-AZURE-AZ104'],
+            ['K8S-TERRAFORM-DEVOPS', 'Kubernetes & Terraform', 'MAT-K8S-TF'],
+            ['EXCEL-SQL-MODELING', 'Excel & SQL Modeling', 'MAT-EXCEL-SQL'],
+            ['PROMPT-AI-WORKPLACE', 'Prompt AI & Copilot', 'MAT-PROMPT-COPILOT'],
+            ['UIUX-PRODUCT-DESIGN', 'UI/UX & WCAG 2.2', 'MAT-UIUX-WCAG'],
+            ['DIGITAL-MKT-ANALYTICS', 'Digital Mkt, SEO & GA4', 'MAT-DIGITAL-MKT'],
+          ].map(([tid, label, mat]) => (
+            <button
+              key={tid}
+              type="button"
+              onClick={() => navigate(`/knowledge-library?tab=guides&topic=${mat}`)}
+              className="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-1 font-semibold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-200 dark:hover:bg-emerald-900/60"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </section>
 
       {/* Pilot Packages Quick Launcher */}

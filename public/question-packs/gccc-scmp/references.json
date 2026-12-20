@@ -8,6 +8,14 @@
     "trackId": "GCCC-SCMP"
   },
   {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GCCC-SCMP"
+  },
+  {
     "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
     "version": "2024",
     "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
@@ -24,6 +32,14 @@
     "trackId": "GCCC-SCMP"
   },
   {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GCCC-SCMP"
+  },
+  {
     "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
     "version": "2024",
     "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
@@ -36,6 +52,14 @@
     "version": "2024",
     "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
     "url": "https://gcccouncil.org/get-certified/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GCCC-SCMP"
+  },
+  {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
+    "url": "https://www.w3.org/TR/WCAG22/",
     "verificationStatus": "Officially Verified",
     "trackId": "GCCC-SCMP"
   }

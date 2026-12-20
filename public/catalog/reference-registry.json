@@ -1,7 +1,7 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-20T15:44:10.128Z",
-  "totalCatalogReferences": 57,
+  "generatedAt": "2026-12-20T16:11:20.045Z",
+  "totalCatalogReferences": 63,
   "catalog": [
     {
       "referenceId": "REF-PMI-PMP-ECO-2026",
@@ -2453,6 +2453,256 @@
       "educationalSummary": {
         "en": "Covers Indonesian self-assessment tax compliance, withholding obligations (PPh 21/23), VAT crediting mechanics (PPN Keluaran minus Masukan), and commercial-to-fiscal profit adjustments.",
         "id": "Mencakup sistem self-assessment perpajakan RI, kewajiban potong-pungut PPh 21 dan PPh 23 (2%), mekanisme pengkreditan PPN Keluaran vs Masukan, serta rekonsiliasi fiskal beda tetap/waktu."
+      }
+    },
+    {
+      "referenceId": "REF-PROKANBAN-GUIDE",
+      "exactTitle": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
+      "authorOrOrg": "Daniel Vacanti, Colleen Johnson, John Coleman — ProKanban.org",
+      "publisher": "KanbanGuides.org / ProKanban.org",
+      "publicationYear": 2020,
+      "frameworkEdition": "December 2020 Edition (The Kanban Guide)",
+      "version": "KanbanGuide-2020 / PK I",
+      "officialUrl": "https://kanbanguides.org/the-kanban-guide/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Freely published official Kanban Guide and ProKanban.org PK I flow metrics competency reference (WIP, Cycle Time, Throughput, Work Item Age, SLE).",
+        "id": "Panduan resmi gratis The Kanban Guide dan kompetensi PK I ProKanban.org mengenai sistem tarik, batas WIP, metrik aliran, dan peramalan probabilistik."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2020-12-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).",
+      "framework": "ProKanban / The Kanban Guide",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "KANBAN-PRO-PK1",
+        "PSK",
+        "PSM-II",
+        "PAL-EBM"
+      ],
+      "competencies": [
+        "Active WIP Control",
+        "Cycle Time & Work Item Age",
+        "Throughput & Little's Law",
+        "Service Level Expectation (SLE) Forecasting"
+      ],
+      "educationalSummary": {
+        "en": "Defines Kanban as optimizing value by optimizing flow through Definition of Workflow, explicit policies, active WIP management, and empirical flow metrics.",
+        "id": "Mendefinisikan Kanban untuk mengoptimalkan nilai melalui kelancaran aliran kerja berbasis Definition of Workflow, batas WIP aktif, dan empat metrik aliran empiris."
+      }
+    },
+    {
+      "referenceId": "REF-AWS-SAA-C03",
+      "exactTitle": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+      "authorOrOrg": "Amazon Web Services (AWS Training & Certification)",
+      "publisher": "Amazon Web Services, Inc.",
+      "publicationYear": 2025,
+      "frameworkEdition": "SAA-C03 Exam Guide & AWS Well-Architected 6 Pillars",
+      "version": "SAA-C03",
+      "officialUrl": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official AWS SAA-C03 exam outline (Secure 30%, Resilient 26%, High-Performing 24%, Cost-Optimized 20%) and public Well-Architected Whitepapers.",
+        "id": "Panduan ujian resmi gratis AWS SAA-C03 beserta pilar arsitektur aman, tangguh, berkinerja tinggi, dan hemat biaya."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2025-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "AWS Public Documentation & Certification Exam Guide.",
+      "framework": "AWS Well-Architected / SAA-C03",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "AWS-SAA-C03",
+        "BIT-CE",
+        "MIT-SE",
+        "ENT-ARCH"
+      ],
+      "competencies": [
+        "IAM & Multi-Account Security (30%)",
+        "Multi-AZ/Region Resilience (26%)",
+        "Compute/Storage/DB Performance (24%)",
+        "FinOps & Cost Optimization (20%)"
+      ],
+      "educationalSummary": {
+        "en": "Establishes cloud architecture design patterns across IAM least-privilege boundaries, multi-AZ resilience, managed storage/compute scaling, and FinOps cost trade-offs.",
+        "id": "Menetapkan pola arsitektur cloud AWS lintas keamanan IAM, ketahanan Multi-AZ, pemilihan layanan komputasi/basis data berkinerja tinggi, dan efisiensi biaya FinOps."
+      }
+    },
+    {
+      "referenceId": "REF-MS-AZ104-LEARN",
+      "exactTitle": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "authorOrOrg": "Microsoft Corporation (Microsoft Learn)",
+      "publisher": "Microsoft Learn Documentation",
+      "publicationYear": 2025,
+      "frameworkEdition": "AZ-104 Skills Measured & Azure Architecture Center",
+      "version": "AZ-104",
+      "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official Microsoft Learn study guide and cloud administration reference covering Entra ID RBAC, Azure Storage, Compute, VNet peering/NSG, and Azure Monitor.",
+        "id": "Panduan belajar resmi gratis Microsoft Learn mencakup Entra ID RBAC, Azure Storage, Compute, Jaringan Virtual (VNet/NSG), dan pemantauan Azure Monitor."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2025-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Microsoft Learn Public Documentation.",
+      "framework": "Microsoft Azure Administrator (AZ-104)",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "AZURE-AZ-104",
+        "MS-SC-900",
+        "ENT-ARCH"
+      ],
+      "competencies": [
+        "Entra ID & Azure RBAC",
+        "Blob/Files & Lifecycle Policies",
+        "VMs, Bicep/ARM & Containers",
+        "VNet, NSG, Load Balancing & Backup"
+      ],
+      "educationalSummary": {
+        "en": "Covers enterprise Azure infrastructure governance via Microsoft Entra ID, RBAC/locks, encrypted storage tiers, declarative ARM/Bicep deployment, virtual networking, and recovery vaults.",
+        "id": "Mencakup administrasi operasional Azure mulai dari tata kelola Entra ID, kebijakan RBAC, tiering penyimpanan, orkestrasi komputasi/VNet, hingga pencadangan dan pemulihan bencana."
+      }
+    },
+    {
+      "referenceId": "REF-CNCF-CKA-TF",
+      "exactTitle": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "authorOrOrg": "Cloud Native Computing Foundation (CNCF) & HashiCorp",
+      "publisher": "Linux Foundation / CNCF & HashiCorp Developer Portal",
+      "publicationYear": 2025,
+      "frameworkEdition": "CNCF CKA Exam Curriculum & Terraform 003 Objectives",
+      "version": "CKA / Terraform 003",
+      "officialUrl": "https://kubernetes.io/docs/home/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Open-source Kubernetes documentation, CNCF CKA curriculum weights, and HashiCorp Terraform state/module documentation freely readable online.",
+        "id": "Dokumentasi terbuka Kubernetes CNCF (CKA) serta objektif resmi Infrastructure-as-Code HashiCorp Terraform Associate (003)."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2025-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Creative Commons CC BY 4.0 (Kubernetes Docs) & HashiCorp Public Docs.",
+      "framework": "Kubernetes (CNCF CKA) & Terraform IaC",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "K8S-TERRAFORM-DEVOPS",
+        "MIT-SE",
+        "BIT-SE"
+      ],
+      "competencies": [
+        "Cluster Architecture & RBAC",
+        "Workloads, HPA & Scheduling",
+        "Services, Ingress & NetworkPolicy",
+        "Terraform Remote State, Locking & Drift"
+      ],
+      "educationalSummary": {
+        "en": "Unifies production Kubernetes cluster administration (etcd backup, scheduling, CoreDNS/Ingress, PV/PVC) with declarative Terraform state locking, drift mitigation, and CI/CD pipelines.",
+        "id": "Menggabungkan tata kelola klaster Kubernetes (etcd, penjadwalan pod, Service/Ingress, NetworkPolicy) dengan manajemen Infrastructure-as-Code deklaratif dan state locking Terraform."
+      }
+    },
+    {
+      "referenceId": "REF-EXCEL-SQL-PG",
+      "exactTitle": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
+      "authorOrOrg": "PostgreSQL Global Development Group & Microsoft Support",
+      "publisher": "PostgreSQL.org & Microsoft Corporation",
+      "publicationYear": 2025,
+      "frameworkEdition": "PostgreSQL 17 SQL Reference & Modern Dynamic Array Excel Functions",
+      "version": "SQL:2023 / Modern Excel",
+      "officialUrl": "https://www.postgresql.org/docs/current/sql.html",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Freely accessible official relational SQL specification (joins, CTEs, window functions, indexing) and Microsoft Excel dynamic array / Power Query guides.",
+        "id": "Referensi publik gratis standar SQL relasional (JOIN, CTE, Window Functions) serta fungsi Excel modern (XLOOKUP, SUMIFS, Power Query ETL)."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2025-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "PostgreSQL License & Microsoft Public Documentation.",
+      "framework": "SQL & Spreadsheet Financial/BI Modeling",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "EXCEL-SQL-MODELING",
+        "MS-PL-300",
+        "DATA-ANALYTICS",
+        "GOOGLE-DA"
+      ],
+      "competencies": [
+        "Relational Joins, CTE & Window Functions",
+        "Power Query M & Star Schema ETL",
+        "Dynamic Arrays & Financial Modeling",
+        "Reconciliation & Query Indexing"
+      ],
+      "educationalSummary": {
+        "en": "Establishes verifiable analytical computation rules spanning relational query selectivity, multi-table cardinality hygiene, Power Query cleansing, and auditable Excel formulas.",
+        "id": "Menetapkan kaidah pemodelan analisis data bisnis dari integritas JOIN/Window Function SQL, transformasi Power Query tanpa duplikasi, hingga rumus pemodelan Excel yang dapat diaudit."
+      }
+    },
+    {
+      "referenceId": "REF-W3C-UX-SEO-OWASP",
+      "exactTitle": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "authorOrOrg": "World Wide Web Consortium (W3C), Google Search Central & OWASP Foundation",
+      "publisher": "W3C / Google / OWASP Foundation",
+      "publicationYear": 2025,
+      "frameworkEdition": "WCAG 2.2 (2023), Google Search Essentials & OWASP LLM Top 10 v2.0",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "officialUrl": "https://www.w3.org/TR/WCAG22/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Open web standards for UI/UX accessibility (WCAG 2.2 AA), technical search indexing guidelines, and AI application security/prompt injection controls.",
+        "id": "Standar terbuka aksesibilitas antarmuka W3C WCAG 2.2, panduan resmi Google Search Central SEO, dan kontrol keamanan LLM/Prompt OWASP."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2025-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "W3C Document License, Apache 2.0 / CC BY-SA 4.0 (OWASP).",
+      "framework": "W3C WCAG 2.2 / Search Central / OWASP GenAI",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PROMPT-AI-WORKPLACE",
+        "UIUX-PRODUCT-DESIGN",
+        "DIGITAL-MKT-ANALYTICS",
+        "GENAI"
+      ],
+      "competencies": [
+        "Prompt Engineering & RAG Grounding",
+        "Prompt Injection & AI Guardrails",
+        "UI/UX Design Systems & WCAG 2.2 AA",
+        "Technical SEO, GA4 & Attribution Math"
+      ],
+      "educationalSummary": {
+        "en": "Combines human-centered UI accessibility and contrast/keyboard conformance (WCAG 2.2) with search crawlability standards and defensive prompt/RAG automation safeguards.",
+        "id": "Menggabungkan standar aksesibilitas UI/UX WCAG 2.2 AA, kaidah pengindeksan SEO teknis & atribusi pemasaran digital, serta pengamanan alur kerja Copilot/Prompt AI."
       }
     }
   ],
@@ -7658,6 +7908,14 @@
       "trackId": "GCCC-CMP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GCCC-CMP"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Quantitative Analysis",
@@ -7674,6 +7932,14 @@
       "trackId": "GCCC-CMP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GCCC-CMP"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
@@ -7682,10 +7948,26 @@
       "trackId": "GCCC-CMP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GCCC-CMP"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GCCC-SCMP"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "GCCC-SCMP"
     },
@@ -7706,6 +7988,14 @@
       "trackId": "GCCC-SCMP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GCCC-SCMP"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
@@ -7722,6 +8012,22 @@
       "trackId": "GCCC-SCMP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GCCC-SCMP"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CORP-COMM-MGR"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
@@ -7734,6 +8040,14 @@
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CORP-COMM-MGR"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "CORP-COMM-MGR"
     },
@@ -7754,10 +8068,26 @@
       "trackId": "CORP-COMM-MGR"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CORP-COMM-MGR"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CORP-COMM-MGR"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "CORP-COMM-MGR"
     },
@@ -8170,10 +8500,26 @@
       "trackId": "PROJ-PROG-COMM"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROJ-PROG-COMM"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROJ-PROG-COMM"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROJ-PROG-COMM"
     },
@@ -8190,6 +8536,14 @@
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROJ-PROG-COMM"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROJ-PROG-COMM"
     },
@@ -8210,6 +8564,14 @@
       "trackId": "GOV-COMM-MGR"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOV-COMM-MGR"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
@@ -8234,10 +8596,26 @@
       "trackId": "GOV-COMM-MGR"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOV-COMM-MGR"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOV-COMM-MGR"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "GOV-COMM-MGR"
     },
@@ -8250,10 +8628,26 @@
       "trackId": "CRISIS-COMM-MGR"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Communication Strategy & Planning",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRISIS-COMM-MGR"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRISIS-COMM-MGR"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "CRISIS-COMM-MGR"
     },
@@ -8270,6 +8664,14 @@
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRISIS-COMM-MGR"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "CRISIS-COMM-MGR"
     },
@@ -8290,6 +8692,14 @@
       "trackId": "EXEC-STAKE-COMM"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXEC-STAKE-COMM"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Stakeholder & Executive Advisory",
@@ -8314,10 +8724,26 @@
       "trackId": "EXEC-STAKE-COMM"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Reputation, Crisis & Ethics",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXEC-STAKE-COMM"
+    },
+    {
       "title": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
       "version": "2024",
       "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
       "url": "https://gcccouncil.org/get-certified/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXEC-STAKE-COMM"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Strategic Communication Planning, Advisory & Evaluation — Research, Channels & Measurement",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "EXEC-STAKE-COMM"
     },
@@ -11130,9 +11556,33 @@
       "trackId": "AI-FUND"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-FUND"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-FUND"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-FUND"
+    },
+    {
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+      "version": "1.0 / 2023",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-FUND"
@@ -11146,10 +11596,10 @@
       "trackId": "AI-FUND"
     },
     {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-FUND"
     },
@@ -11170,6 +11620,14 @@
       "trackId": "ML-FUND"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ML-FUND"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11194,10 +11652,26 @@
       "trackId": "ML-FUND"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ML-FUND"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ML-FUND"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "ML-FUND"
     },
@@ -11210,6 +11684,14 @@
       "trackId": "ADV-ML"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ADV-ML"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11226,10 +11708,26 @@
       "trackId": "ADV-ML"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ADV-ML"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ADV-ML"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "ADV-ML"
     },
@@ -11242,6 +11740,14 @@
       "trackId": "ADV-ML"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DEEP-LEARNING"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
@@ -11254,6 +11760,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DEEP-LEARNING"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "DEEP-LEARNING"
     },
@@ -11274,10 +11788,26 @@
       "trackId": "DEEP-LEARNING"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DEEP-LEARNING"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DEEP-LEARNING"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "DEEP-LEARNING"
     },
@@ -11290,6 +11820,14 @@
       "trackId": "GEN-AI"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GEN-AI"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11302,6 +11840,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GEN-AI"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "GEN-AI"
     },
@@ -11322,6 +11868,14 @@
       "trackId": "GEN-AI"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GEN-AI"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
@@ -11330,10 +11884,26 @@
       "trackId": "LLM"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "LLM"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "LLM"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "LLM"
     },
@@ -11354,6 +11924,14 @@
       "trackId": "LLM"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "LLM"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
@@ -11370,6 +11948,14 @@
       "trackId": "NLP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "NLP"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11382,6 +11968,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "NLP"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "NLP"
     },
@@ -11402,6 +11996,14 @@
       "trackId": "NLP"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "NLP"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
@@ -11410,10 +12012,26 @@
       "trackId": "COMP-VISION"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMP-VISION"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMP-VISION"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "COMP-VISION"
     },
@@ -11434,6 +12052,14 @@
       "trackId": "COMP-VISION"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMP-VISION"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
@@ -11446,6 +12072,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-ENG"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-ENG"
     },
@@ -11474,10 +12108,26 @@
       "trackId": "AI-ENG"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-ENG"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-ENG"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-ENG"
     },
@@ -11490,6 +12140,14 @@
       "trackId": "MLOPS-LLMOPS"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11506,10 +12164,26 @@
       "trackId": "MLOPS-LLMOPS"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
@@ -11530,6 +12204,14 @@
       "trackId": "AI-PRODUCT"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-PRODUCT"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11554,10 +12236,26 @@
       "trackId": "AI-PRODUCT"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-PRODUCT"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-PRODUCT"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PRODUCT"
     },
@@ -11570,6 +12268,14 @@
       "trackId": "AI-PROJECT"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-PROJECT"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11586,10 +12292,26 @@
       "trackId": "AI-PROJECT"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-PROJECT"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-PROJECT"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PROJECT"
     },
@@ -11610,10 +12332,26 @@
       "trackId": "AI-GOV"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-GOV"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-GOV"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-GOV"
     },
@@ -11634,10 +12372,26 @@
       "trackId": "AI-GOV"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-GOV"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-GOV"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-GOV"
     },
@@ -11650,6 +12404,14 @@
       "trackId": "ETHICAL-AI"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ETHICAL-AI"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11662,6 +12424,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ETHICAL-AI"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "ETHICAL-AI"
     },
@@ -11682,6 +12452,14 @@
       "trackId": "ETHICAL-AI"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ETHICAL-AI"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
@@ -11690,10 +12468,26 @@
       "trackId": "AI-RISK"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-RISK"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-RISK"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-RISK"
     },
@@ -11714,6 +12508,14 @@
       "trackId": "AI-RISK"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AI-RISK"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
@@ -11730,6 +12532,14 @@
       "trackId": "ENT-AI-TRANS"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-AI-TRANS"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
@@ -11742,6 +12552,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-AI-TRANS"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-AI-TRANS"
     },
@@ -11762,6 +12580,14 @@
       "trackId": "ENT-AI-TRANS"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-AI-TRANS"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
@@ -11770,9 +12596,33 @@
       "trackId": "AGENTIC-AI"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AGENTIC-AI"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AGENTIC-AI"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AGENTIC-AI"
+    },
+    {
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+      "version": "1.0 / 2023",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "verificationStatus": "Officially Verified",
       "trackId": "AGENTIC-AI"
@@ -11786,10 +12636,10 @@
       "trackId": "AGENTIC-AI"
     },
     {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "AGENTIC-AI"
     },
@@ -11806,6 +12656,14 @@
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAIO"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "CAIO"
     },
@@ -11834,10 +12692,26 @@
       "trackId": "CAIO"
     },
     {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAIO"
+    },
+    {
       "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
       "version": "1.0 / 2023",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAIO"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "verificationStatus": "Officially Verified",
       "trackId": "CAIO"
     },
@@ -16696,6 +17570,414 @@
       "url": "https://bnsp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "BNSP-K3-HSE"
+    },
+    {
+      "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
+      "version": "KanbanGuide-2020 / PK I",
+      "section": "Scrum Empiricism, Accountabilities & Artifacts — Understanding Kanban & Optimization of Flow",
+      "url": "https://kanbanguides.org/the-kanban-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "KANBAN-PRO-PK1"
+    },
+    {
+      "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
+      "version": "KanbanGuide-2020 / PK I",
+      "section": "Scrum Empiricism, Accountabilities & Artifacts — Designing & Operating a Kanban System (WIP & Policies)",
+      "url": "https://kanbanguides.org/the-kanban-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "KANBAN-PRO-PK1"
+    },
+    {
+      "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
+      "version": "KanbanGuide-2020 / PK I",
+      "section": "Scrum Empiricism, Accountabilities & Artifacts — Quantitative Analysis",
+      "url": "https://kanbanguides.org/the-kanban-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "KANBAN-PRO-PK1"
+    },
+    {
+      "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
+      "version": "KanbanGuide-2020 / PK I",
+      "section": "Scrum Empiricism, Accountabilities & Artifacts — Predictability, Little's Law, SLE & Flow Metrics",
+      "url": "https://kanbanguides.org/the-kanban-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "KANBAN-PRO-PK1"
+    },
+    {
+      "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+      "version": "SAA-C03",
+      "section": "CS2023 Core Computing Foundations & Engineering — Domain 1: Design Secure Architectures",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AWS-SAA-C03"
+    },
+    {
+      "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+      "version": "SAA-C03",
+      "section": "CS2023 Core Computing Foundations & Engineering — Domain 2: Design Resilient Architectures",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AWS-SAA-C03"
+    },
+    {
+      "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+      "version": "SAA-C03",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AWS-SAA-C03"
+    },
+    {
+      "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+      "version": "SAA-C03",
+      "section": "CS2023 Core Computing Foundations & Engineering — Domain 3: Design High-Performing Architectures",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AWS-SAA-C03"
+    },
+    {
+      "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+      "version": "SAA-C03",
+      "section": "CS2023 Core Computing Foundations & Engineering — Domain 4: Design Cost-Optimized Architectures",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AWS-SAA-C03"
+    },
+    {
+      "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "version": "AZ-104",
+      "section": "CS2023 Core Computing Foundations & Engineering — Manage Azure Identities & Governance (Entra ID / RBAC)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AZURE-AZ-104"
+    },
+    {
+      "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "version": "AZ-104",
+      "section": "CS2023 Core Computing Foundations & Engineering — Implement & Manage Azure Storage (Blob / Files / SAS)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AZURE-AZ-104"
+    },
+    {
+      "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "version": "AZ-104",
+      "section": "CS2023 Core Computing Foundations & Engineering — Deploy & Manage Compute (VMs, Bicep & Containers)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AZURE-AZ-104"
+    },
+    {
+      "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "version": "AZ-104",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AZURE-AZ-104"
+    },
+    {
+      "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "version": "AZ-104",
+      "section": "CS2023 Core Computing Foundations & Engineering — Implement & Manage Virtual Networking (VNet / NSG / LB)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AZURE-AZ-104"
+    },
+    {
+      "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+      "version": "AZ-104",
+      "section": "CS2023 Core Computing Foundations & Engineering — Monitor & Back Up Azure Resources",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "verificationStatus": "Officially Verified",
+      "trackId": "AZURE-AZ-104"
+    },
+    {
+      "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "version": "CKA / Terraform 003",
+      "section": "CS2023 Core Computing Foundations & Engineering — Cluster Architecture, Installation & Terraform IaC State",
+      "url": "https://kubernetes.io/docs/home/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CS2023 Core Computing Foundations & Engineering — Cluster Architecture, Installation & Terraform IaC State",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "version": "CKA / Terraform 003",
+      "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
+      "url": "https://kubernetes.io/docs/home/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "version": "CKA / Terraform 003",
+      "section": "CS2023 Core Computing Foundations & Engineering — Services, Ingress, CoreDNS & NetworkPolicies",
+      "url": "https://kubernetes.io/docs/home/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "version": "CKA / Terraform 003",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://kubernetes.io/docs/home/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CS2023 Core Computing Foundations & Engineering — Services, Ingress, CoreDNS & NetworkPolicies",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "version": "CKA / Terraform 003",
+      "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
+      "url": "https://kubernetes.io/docs/home/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
+      "version": "CKA / Terraform 003",
+      "section": "CS2023 Core Computing Foundations & Engineering — Node/Pod Troubleshooting, Logging & Drift Remediation",
+      "url": "https://kubernetes.io/docs/home/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CS2023 Core Computing Foundations & Engineering — Node/Pod Troubleshooting, Logging & Drift Remediation",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "K8S-TERRAFORM-DEVOPS"
+    },
+    {
+      "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Dynamic Array Excel Formulas (XLOOKUP, SUMIFS, IFERROR)",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Dynamic Array Excel Formulas (XLOOKUP, SUMIFS, IFERROR)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Power Query ETL, Star Schema & Data Hygiene",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Power Query ETL, Star Schema & Data Hygiene",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Relational SQL Joins, CTEs & Window Functions",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Relational SQL Joins, CTEs & Window Functions",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Pivot Sensitivity Modeling, Reconciliation & Indexing",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Pivot Sensitivity Modeling, Reconciliation & Indexing",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "EXCEL-SQL-MODELING"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Structured Prompt Architecture, Few-Shot & Schemas",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROMPT-AI-WORKPLACE"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — RAG Context Grounding, Citations & Hallucination Control",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROMPT-AI-WORKPLACE"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROMPT-AI-WORKPLACE"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Copilot Productivity & Human-in-the-Loop Automation",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROMPT-AI-WORKPLACE"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Prompt Injection Defense, PII Redaction & AI Policy",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROMPT-AI-WORKPLACE"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "CS2023 Core Computing Foundations & Engineering — User Research, Information Architecture & User Flows",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UIUX-PRODUCT-DESIGN"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "CS2023 Core Computing Foundations & Engineering — Design Systems, Tokens, Components & Responsive Grids",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UIUX-PRODUCT-DESIGN"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UIUX-PRODUCT-DESIGN"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "CS2023 Core Computing Foundations & Engineering — WCAG 2.2 AA Contrast, Focus Order & Assistive Semantics",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UIUX-PRODUCT-DESIGN"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "CS2023 Core Computing Foundations & Engineering — Usability Testing, Heuristic Evaluation & Handoff QA",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UIUX-PRODUCT-DESIGN"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Undergraduate Business Core & Quantitative Operations — Technical SEO, Crawling, Structured Data & Core Web Vitals",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DIGITAL-MKT-ANALYTICS"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Undergraduate Business Core & Quantitative Operations — Performance Funnels, ROAS, CAC & Paid Attribution",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DIGITAL-MKT-ANALYTICS"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DIGITAL-MKT-ANALYTICS"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Undergraduate Business Core & Quantitative Operations — Landing Page CRO, Experiment Design & Statistical Lift",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DIGITAL-MKT-ANALYTICS"
+    },
+    {
+      "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+      "version": "WCAG 2.2 / OWASP LLM 2.0",
+      "section": "Undergraduate Business Core & Quantitative Operations — Event Analytics, Consent Governance & Data Privacy",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DIGITAL-MKT-ANALYTICS"
     }
   ]
 }

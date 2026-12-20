@@ -1,0 +1,55 @@
+{
+  "trackId": "AWS-SAA-C03",
+  "blueprintVersion": "SAA-C03-2025",
+  "effectiveDate": "2025-01-01",
+  "officialQuestionCount": 65,
+  "scoredQuestionCount": 50,
+  "pretestQuestionCount": 15,
+  "officialDurationMinutes": 130,
+  "officialPassNote": {
+    "en": "Verified AWS SAA-C03 weights (30/26/24/20%). Official exam uses scaled scoring (720/1000). Independent preparation only.",
+    "id": "Bobot domain resmi SAA-C03 (30/26/24/20%). Skor ujian resmi menggunakan skala 720/1000; modul ini hanya untuk latihan mandiri."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "aws_secure",
+      "label": {
+        "en": "Domain 1: Design Secure Architectures",
+        "id": "Domain 1: Desain Arsitektur Aman (IAM, KMS, VPC)"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "aws_resilient",
+      "label": {
+        "en": "Domain 2: Design Resilient Architectures",
+        "id": "Domain 2: Desain Arsitektur Tangguh & Multi-AZ"
+      },
+      "weightPct": 26,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "aws_perf",
+      "label": {
+        "en": "Domain 3: Design High-Performing Architectures",
+        "id": "Domain 3: Desain Arsitektur Kinerja Tinggi"
+      },
+      "weightPct": 24,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "aws_cost",
+      "label": {
+        "en": "Domain 4: Design Cost-Optimized Architectures",
+        "id": "Domain 4: Desain Arsitektur Hemat Biaya (FinOps)"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "AWS Certified Solutions Architect – Associate (SAA-C03) Official Exam Guide",
+  "sourceUrl": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+  "verificationStatus": "Officially Verified"
+}

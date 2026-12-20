@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-strat-proc",
   "trackId": "STRAT-PROC",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 32573,
   "uncompressedSizeBytes": 391049,
-  "sha256": "586c6dfaed457122c64d4de90afa439e3ff7e252a61aad28fd1010f00ceb483c",
-  "uncompressedSha256": "44ebeff4f76d2646e1e8ec81c3121c5c2e9c228f833736cf3dc4f532d35870cb",
+  "sha256": "dafeb1d972a0a8fac8bc93b4094c874003f2962e35df1da78b60ebf9c7bf8bf5",
+  "uncompressedSha256": "a309d5d6cb1b02a66690327fe4f34ed01c28163d4c8d8242d056bae1a6bf8a04",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/strat-proc/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/strat-proc/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

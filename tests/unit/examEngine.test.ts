@@ -100,9 +100,9 @@ const TEST_PROFILE: UserProfile = {
 };
 
 describe('Master Catalog & Blueprints', () => {
-  it('contains all 210 distinct learning tracks (core 200 + 4 emerging tech + 6 Indonesian domestic tracks) with unique IDs and verified blueprint distributions', () => {
-    expect(MASTER_CATALOG.length).toBe(210);
-    expect(new Set(MASTER_CATALOG.map((t) => t.trackId)).size).toBe(210);
+  it('contains all 218 distinct learning tracks (core 200 + 4 emerging tech + 6 Indonesian domestic + 8 Kanban Pro & global market tracks) with unique IDs and verified blueprint distributions', () => {
+    expect(MASTER_CATALOG.length).toBe(218);
+    expect(new Set(MASTER_CATALOG.map((t) => t.trackId)).size).toBe(218);
     expect(MASTER_CATALOG_MAP.has('BASIC-CHIP')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('BLOCKCHAIN')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('CRYPTOGRAPHY')).toBe(true);
@@ -113,6 +113,15 @@ describe('Master Catalog & Blueprints', () => {
     expect(MASTER_CATALOG_MAP.has('BSMR-BANK-RISK')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('TAX-BREVET-AB')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('BNSP-K3-HSE')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('KANBAN-PRO-PK1')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('AWS-SAA-C03')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('AZURE-AZ-104')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('K8S-TERRAFORM-DEVOPS')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('EXCEL-SQL-MODELING')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('PROMPT-AI-WORKPLACE')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('UIUX-PRODUCT-DESIGN')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('DIGITAL-MKT-ANALYTICS')).toBe(true);
+    expect(MASTER_CATALOG_MAP.get('AWS-SAA-C03')?.blueprint.domains.map((d) => d.weightPct)).toEqual([30, 26, 24, 20]);
     expect(MASTER_CATALOG_MAP.get('PMP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([33, 41, 26]);
     expect(MASTER_CATALOG_MAP.get('PgMP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([15, 44, 11, 16, 14]);
     expect(MASTER_CATALOG_MAP.get('PMI-CP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([50, 30, 15, 5]);

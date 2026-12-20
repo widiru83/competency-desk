@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mit-ai",
   "trackId": "MIT-AI",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 32874,
   "uncompressedSizeBytes": 392567,
-  "sha256": "176b7a2b9d5b8b1b46412e17bd9aedfe6ed97fe798de30aaf6650762fbf23258",
-  "uncompressedSha256": "1188d583904f945e19147c1ca077dc034cf93f87dc8e17af3b5ddb60e223ae90",
+  "sha256": "5fe4a62978a6cb721ca6fb350928ad58292351e72a2451a655bc16769fad4b60",
+  "uncompressedSha256": "9f98c8b0c1c1cc17398816fbb86ab2585d264663607a67628dc21bbbd456b4b8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mit-ai/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/mit-ai/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

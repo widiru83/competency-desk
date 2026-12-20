@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-gov-comm-mgr",
   "trackId": "GOV-COMM-MGR",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31686,
-  "uncompressedSizeBytes": 394001,
-  "sha256": "0b3105ab05a539ed8ddce9230394c78754f68a890b1428e8220387ec1c8d7fcc",
-  "uncompressedSha256": "04597b3f2d430c260efde965ddbde479c2450f047ae1c5494dd104bc5f819c18",
+  "compressedSizeBytes": 32810,
+  "uncompressedSizeBytes": 397012,
+  "sha256": "409913f731c0f2afb99ca678c746775a2d6426618785b5bc84830888d04f4970",
+  "uncompressedSha256": "79d64fa184ac18ff9b64c0b0b5fd94720cfb36c093982e51a7f2f8797acc6ede",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/gov-comm-mgr/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/gov-comm-mgr/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

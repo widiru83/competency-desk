@@ -559,4 +559,326 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     referenceIds: ['REF-BNSP-SKKNI-PM-K3', 'REF-ISO-31000-2018'],
     estimatedMinutes: 12,
   },
+  // ================= KANBAN PRO & GLOBAL HIGH-DEMAND MARKET STUDY GUIDES =================
+  {
+    id: 'MAT-KANBAN-PK1',
+    trackId: 'KANBAN-PRO-PK1',
+    categoryBadge: { en: 'ProKanban (PK I / Kanban Pro)', id: 'Kanban Pro (PK I — ProKanban.org)' },
+    title: {
+      en: 'ProKanban.org PK I: The Kanban Guide, Active WIP & Flow Metrics',
+      id: 'Kanban Pro (PK I): The Kanban Guide, Batas WIP & Metrik Aliran',
+    },
+    subtitle: {
+      en: 'Optimize value by optimizing flow: Definition of Workflow, explicit policies, 4 core flow metrics, Little\'s Law, and SLE forecasting.',
+      id: 'Mengoptimalkan nilai melalui aliran kerja: Definition of Workflow, kebijakan eksplisit, 4 metrik aliran, Hukum Little & peramalan SLE.',
+    },
+    overview: {
+      en: 'Built around The Kanban Guide by Daniel Vacanti & Colleen Johnson (ProKanban.org). Distinguishes pull-based active WIP control and Work Item Age monitoring from individual resource utilization traps.',
+      id: 'Disusun berdasarkan The Kanban Guide (ProKanban.org). Menekankan sistem tarik, pemantauan Work Item Age sebelum batas Service Level Expectation (SLE) terlewati, serta peramalan probabilistik.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Four Mandatory Flow Metrics & Little\'s Law', id: '1. Empat Metrik Aliran & Penerapan Hukum Little' },
+        summary: {
+          en: 'Kanban requires tracking Work in Progress (WIP), Cycle Time, Throughput, and Work Item Age continuously to steer active items.',
+          id: 'Setiap sistem Kanban wajib mengukur WIP, Cycle Time, Throughput, dan Work Item Age untuk mengambil keputusan harian berbasis data.',
+        },
+        keyPoints: {
+          en: [
+            'Average Cycle Time = Average WIP / Average Throughput under steady workflow states.',
+            'Work Item Age acts as a real-time leading indicator so teams intervene before violating the 85th-percentile SLE.',
+          ],
+          id: [
+            'Rata-rata Cycle Time = Rata-rata WIP / Rata-rata Throughput pada kondisi sistem stabil.',
+            'Work Item Age menjadi indikator peringatan dini saat item berjalan mendekati batas SLE persentil ke-85.',
+          ],
+        },
+      },
+      {
+        heading: { en: '2. Explicit Policies & Pull-Based WIP Limits', id: '2. Kebijakan Eksplisit & Pengendalian WIP Aktif' },
+        summary: {
+          en: 'Visualize the work—not workers—across explicit started/finished boundaries and clear Blocker Policies.',
+          id: 'Visualisasikan aliran pekerjaan (bukan kesibukan individu) lengkap dengan batas mulai-selesai dan kebijakan penanganan hambatan (Blocker Policy).',
+        },
+        keyPoints: {
+          en: [
+            'Finishing started work ranks higher priority than pulling new work into an overloaded column.',
+            'Avoid the Resource Utilization Trap: 100% busy individuals dramatically inflate queue wait times.',
+          ],
+          id: [
+            'Utamakan menyelesaikan pekerjaan yang sudah berjalan (stop starting, start finishing) dibanding menambah WIP baru.',
+            'Hindari jebakan utilisasi 100% yang justru memperpanjang antrean dan menurunkan prediktabilitas pengiriman.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-PROKANBAN-GUIDE', 'REF-SCRUM-GUIDE-2020'],
+    estimatedMinutes: 14,
+  },
+  {
+    id: 'MAT-AWS-SAA',
+    trackId: 'AWS-SAA-C03',
+    categoryBadge: { en: 'Cloud Architecture (AWS)', id: 'Arsitektur Cloud AWS (SAA-C03)' },
+    title: {
+      en: 'AWS Solutions Architect (SAA-C03): Secure, Resilient, High-Performing & FinOps',
+      id: 'Arsitek Solusi Cloud AWS (SAA-C03): Aman, Tangguh & Hemat Biaya',
+    },
+    subtitle: {
+      en: 'Domain blueprint: Secure (30%), Resilient (26%), High-Performing (24%), and Cost-Optimized (20%) cloud patterns.',
+      id: 'Peta ujian resmi SAA-C03: Keamanan IAM/KMS (30%), Ketahanan Multi-AZ (26%), Kinerja (24%) & FinOps (20%).',
+    },
+    overview: {
+      en: 'Synthesizes AWS Well-Architected best practices including IAM least privilege, VPC private subnets, Multi-AZ failover, S3 lifecycle tiers, and Compute Savings Plans.',
+      id: 'Merangkum arsitektur cloud AWS berstandar produksi mulai dari batas izin IAM/VPC, failover Multi-AZ, pemilihan penyimpanan S3/EFS/EBS, hingga penghematan FinOps.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Multi-AZ Composite Availability & FinOps Selection', id: '1. Ketersediaan Komposit Multi-AZ & Optimasi Biaya' },
+        summary: {
+          en: 'Combine stateless load balancing across multiple Availability Zones with automated S3 lifecycle transitions and Savings Plans.',
+          id: 'Gabungkan load balancer antar Availability Zone dengan otomatisasi kelas penyimpanan S3 serta komitmen kapasitas terukur.',
+        },
+        keyPoints: {
+          en: [
+            'Parallel independent zones follow 1 - (1 - A)^n, raising 99% per-zone endpoints toward 99.99%.',
+            'Prefer VPC Gateway/Interface Endpoints over NAT Gateway egress charges for private S3/DynamoDB traffic.',
+          ],
+          id: [
+            'Dua zona paralel independen 99% menghasilkan ketersediaan komposit 99,99% melalui rumus 1 - (1 - A)^n.',
+            'Gunakan VPC Endpoint untuk akses internal S3/DynamoDB agar terhindar dari biaya trafik NAT Gateway yang tinggi.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-AWS-SAA-C03', 'REF-NIST-CSF-20'],
+    estimatedMinutes: 14,
+  },
+  {
+    id: 'MAT-AZURE-AZ104',
+    trackId: 'AZURE-AZ-104',
+    categoryBadge: { en: 'Cloud Administration (Azure)', id: 'Administrasi Cloud Microsoft Azure' },
+    title: {
+      en: 'Microsoft Azure Administrator (AZ-104): Entra ID, VNet, Storage & Recovery',
+      id: 'Administrator Microsoft Azure (AZ-104): Entra ID, VNet & Recovery Vault',
+    },
+    subtitle: {
+      en: 'RBAC scope inheritance, Storage SAS vs Managed Identity, VNet peering, NSG rule priority, and Azure Monitor alerts.',
+      id: 'Hierarki RBAC, SAS vs Managed Identity, peering VNet, evaluasi aturan NSG, serta pencadangan Azure Backup.',
+    },
+    overview: {
+      en: 'Follows the Microsoft Learn AZ-104 study guide across governance, resilient storage redundancy (LRS/ZRS/GRS), ARM/Bicep repeatability, and virtual network segmentation.',
+      id: 'Mengacu panduan resmi Microsoft Learn AZ-104 untuk administrasi langganan, penyimpanan tangguh LRS/ZRS/GRS, Bicep/ARM, dan segmentasi VNet.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Governance Inheritance & Zero-Secret Storage Access', id: '1. Tata Kelola Langganan & Akses Penyimpanan Aman' },
+        summary: {
+          en: 'Enforce Azure Policy guardrails and Resource Locks above RBAC assignments, favoring Managed Identities over static SAS tokens.',
+          id: 'Terapkan Azure Policy dan Resource Lock untuk melindungi sumber daya kritikal serta utamakan Managed Identity dibanding kunci statis.',
+        },
+        keyPoints: {
+          en: [
+            'Lower priority numbers in Network Security Group (NSG) rules are evaluated first before default DenyAll.',
+            'ZRS replicates synchronously across 3 Availability Zones within a region without cross-region latency.',
+          ],
+          id: [
+            'Aturan NSG dengan nomor prioritas terkecil dievaluasi lebih dahulu sebelum aturan default DenyAll.',
+            'Zone-Redundant Storage (ZRS) mereplikasi data secara sinkron lintas 3 zona dalam satu region.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-MS-AZ104-LEARN', 'REF-NIST-CSF-20'],
+    estimatedMinutes: 12,
+  },
+  {
+    id: 'MAT-K8S-TF',
+    trackId: 'K8S-TERRAFORM-DEVOPS',
+    categoryBadge: { en: 'Kubernetes & Terraform DevOps', id: 'DevOps Kubernetes (CKA) & Terraform IaC' },
+    title: {
+      en: 'Cloud-Native Kubernetes (CKA) & HashiCorp Terraform IaC Operations',
+      id: 'Operasi Klaster Kubernetes (CKA) & Infrastructure-as-Code Terraform',
+    },
+    subtitle: {
+      en: 'etcd snapshots, Pod scheduling & HPA, Ingress/NetworkPolicy isolation, remote state locking, and drift remediation.',
+      id: 'Snapshot etcd, penjadwalan Pod & HPA, NetworkPolicy, state locking jarak jauh Terraform & perbaikan drift.',
+    },
+    overview: {
+      en: 'Bridges CNCF CKA production troubleshooting (30% weight) with declarative HashiCorp Terraform workflows (plan -> apply, modules, remote state lock).',
+      id: 'Menyatukan keterampilan troubleshooting klaster Kubernetes CNCF dengan praktik deklaratif modul, state locking, dan drift check Terraform.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Control Plane Backup, NetworkPolicy & State Locking', id: '1. Backup etcd, NetworkPolicy & Penguncian State' },
+        summary: {
+          en: 'Protect control plane resilience via verified etcd snapshots and guard shared Terraform state using remote backend locking.',
+          id: 'Amankan kendali klaster melalui backup etcd teruji dan cegah bentrokan tim dengan remote backend locking Terraform.',
+        },
+        keyPoints: {
+          en: [
+            'Always run terraform plan before apply inside CI/CD PR checks to review destructive resource replacements.',
+            'Default-deny NetworkPolicies enforce explicit pod-to-pod least privilege across namespaces.',
+          ],
+          id: [
+            'Selalu jalankan terraform plan pada pipeline CI/CD sebelum apply guna meninjau potensi penggantian infrastruktur.',
+            'NetworkPolicy default-deny membatasi komunikasi antar-pod agar sesuai prinsip hak akses minimum.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-CNCF-CKA-TF'],
+    estimatedMinutes: 14,
+  },
+  {
+    id: 'MAT-EXCEL-SQL',
+    trackId: 'EXCEL-SQL-MODELING',
+    categoryBadge: { en: 'Excel & SQL Business Analytics', id: 'Pemodelan Excel & Analitik SQL' },
+    title: {
+      en: 'Business Excel Modeling, Power Query ETL & Relational SQL Queries',
+      id: 'Pemodelan Keuangan Excel, Power Query ETL & Kueri SQL Relasional',
+    },
+    subtitle: {
+      en: 'XLOOKUP, SUMIFS, Power Query unpivoting, SQL LEFT JOIN fan-out traps, CTEs, window functions & weighted margins.',
+      id: 'XLOOKUP/SUMIFS, pembersihan Power Query, pencegahan duplikasi JOIN SQL, CTE, Window Function & margin tertimbang.',
+    },
+    overview: {
+      en: 'Addresses the single most purchased daily analytics toolkit globally: eliminating spreadsheet copy-paste fragility and SQL aggregation inflation.',
+      id: 'Menguasai keterampilan analitik kantor paling dibutuhkan: mencegah error VLOOKUP indeks rapuh, menghindari fan-out JOIN SQL, dan menghitung rasio tertimbang secara akurat.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Relational Join Cardinality & Weighted Excel Models', id: '1. Kardinalitas JOIN SQL & Model Excel Tertimbang' },
+        summary: {
+          en: 'Validate 1-to-many join cardinality before summing revenue rows and calculate blended margins with SUMPRODUCT.',
+          id: 'Periksa kardinalitas 1-ke-banyak sebelum menjumlah transaksi dan gunakan SUMPRODUCT untuk margin gabungan.',
+        },
+        keyPoints: {
+          en: [
+            'Joining an unaggregated child table onto headers inflates SUM(amount) unless aggregated inside a CTE first.',
+            'Use XLOOKUP with explicit missing-value handling rather than column-number-dependent VLOOKUP.',
+          ],
+          id: [
+            'Melakukan JOIN langsung ke tabel detail tanpa agregasi CTE terlebih dahulu menyebabkan angka omzet terhitung ganda.',
+            'Gunakan XLOOKUP atau SUMIFS agar struktur rumus tetap tahan saat kolom tabel bergeser.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-EXCEL-SQL-PG'],
+    estimatedMinutes: 12,
+  },
+  {
+    id: 'MAT-PROMPT-COPILOT',
+    trackId: 'PROMPT-AI-WORKPLACE',
+    categoryBadge: { en: 'Applied Prompt & Copilot AI', id: 'Prompt Engineering & Copilot Kerja' },
+    title: {
+      en: 'Applied Prompt Engineering, RAG Grounding & AI Workflow Safety',
+      id: 'Prompt Engineering Terapan, Landasan RAG & Keamanan Alur Copilot',
+    },
+    subtitle: {
+      en: 'Structured JSON schemas, retrieval grounding citations, prompt injection defense (OWASP LLM Top 10) & PII minimization.',
+      id: 'Prompt terstruktur JSON, sitasi RAG anti-halusinasi, pertahanan Prompt Injection (OWASP LLM) & proteksi PII.',
+    },
+    overview: {
+      en: 'Equips cross-functional professionals to evaluate, ground, and safely automate daily work with AI copilots without leaking sensitive records.',
+      id: 'Membekali pekerja non-programmer maupun analis agar mampu menyusun prompt terverifikasi, memvalidasi sitasi RAG, dan mencegah kebocoran data rahasia.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Evidence Grounding & OWASP Prompt Injection Controls', id: '1. Verifikasi RAG & Pengendalian Prompt Injection' },
+        summary: {
+          en: 'Separate system instructions from untrusted retrieved text and enforce human approval before external tool execution.',
+          id: 'Pisahkan instruksi sistem dari konten dokumen tak tepercaya dan wajibkan konfirmasi manusia sebelum aksi eksternal.',
+        },
+        keyPoints: {
+          en: [
+            'Require verbatim source quotes or explicit "insufficient evidence" fallbacks to curb factual hallucinations.',
+            'Redact customer PII before submitting prompts to external inference tools outside approved enterprise boundaries.',
+          ],
+          id: [
+            'Wajibkan model menyertakan kutipan sumber atau menyatakan data tidak cukup daripada menebak jawaban.',
+            'Hilangkan/samarkan data pribadi (PII) sebelum diproses asisten AI eksternal yang tidak memiliki jaminan privasi korporat.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-W3C-UX-SEO-OWASP', 'REF-NIST-AI-RMF'],
+    estimatedMinutes: 12,
+  },
+  {
+    id: 'MAT-UIUX-WCAG',
+    trackId: 'UIUX-PRODUCT-DESIGN',
+    categoryBadge: { en: 'UI/UX Design & WCAG 2.2 AA', id: 'Desain Produk UI/UX & Aksesibilitas WCAG' },
+    title: {
+      en: 'UI/UX Product Design, Design Systems & WCAG 2.2 AA Conformance',
+      id: 'Desain UI/UX, Sistem Desain Token & Standar Aksesibilitas WCAG 2.2 AA',
+    },
+    subtitle: {
+      en: 'Task-based usability testing, semantic design tokens, 4.5:1 contrast & 24×24 CSS target sizing, and keyboard focus safety.',
+      id: 'Uji kebergunaan berbasis tugas, token sistem desain, rasio kontras 4.5:1, ukuran target klik & akses papan ketik.',
+    },
+    overview: {
+      en: 'Grounds product design decisions in empirical user observation and verifiable W3C WCAG 2.2 AA criteria rather than aesthetic preference alone.',
+      id: 'Mendasarkan desain produk digital pada riset kebutuhan pengguna, konsistensi token komponen, dan kepatuhan standar aksesibilitas global W3C WCAG 2.2 AA.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Contrast Ratios, Target Size & Non-Color State Indicators', id: '1. Rasio Kontras, Ukuran Target & Indikator Non-Warna' },
+        summary: {
+          en: 'Ensure normal body text meets 4.5:1 contrast, never convey errors by color alone, and preserve visible focus indicators.',
+          id: 'Pastikan teks normal memenuhi rasio kontras minimal 4,5:1, sertakan ikon/label selain warna, serta pertahankan cincin fokus keyboard.',
+        },
+        keyPoints: {
+          en: [
+            'WCAG 2.2 AA specifies 4.5:1 minimum contrast for normal text (3:1 for large text and UI boundaries).',
+            'Interactive targets should meet minimum spacing/size criteria (24×24 CSS px baseline in WCAG 2.2 AA Target Size Minimum).',
+          ],
+          id: [
+            'WCAG 2.2 AA menetapkan rasio kontras minimum 4,5:1 untuk teks biasa dan 3:1 untuk komponen antarmuka/teks besar.',
+            'Area klik tombol minimal memenuhi standar ukuran target WCAG 2.2 AA (24×24 CSS px) dengan urutan fokus Tab yang logis.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-W3C-UX-SEO-OWASP'],
+    estimatedMinutes: 12,
+  },
+  {
+    id: 'MAT-DIGITAL-MKT',
+    trackId: 'DIGITAL-MKT-ANALYTICS',
+    categoryBadge: { en: 'Digital Marketing, SEO & GA4', id: 'Pemasaran Digital, SEO & Analitik GA4' },
+    title: {
+      en: 'Performance Digital Marketing, Technical SEO & Conversion Analytics',
+      id: 'Pemasaran Digital Kinerja, SEO Teknis & Analitik Konversi (GA4)',
+    },
+    subtitle: {
+      en: 'Canonical URLs & crawl budget, ROAS vs CAC unit economics, A/B statistical significance & privacy-first consent tracking.',
+      id: 'Canonical URL & indeksasi SEO, ekonomi unit ROAS vs CAC, validitas uji A/B serta tata kelola persetujuan analitik.',
+    },
+    overview: {
+      en: 'Connects technical search discoverability and Core Web Vitals with disciplined conversion measurement and transparent attribution economics.',
+      id: 'Menghubungkan fondasi SEO teknis dan Core Web Vitals dengan pengukuran konversi GA4 yang bebas duplikasi dan perhitungan profitabilitas ROAS/CAC.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Technical Crawlability & ROAS/CAC Attribution Rigor', id: '1. Indeksasi SEO Teknis & Ketelitian Rasio ROAS/CAC' },
+        summary: {
+          en: 'Consolidate duplicate URL parameters via rel=canonical and evaluate campaign scaling using gross-margin-adjusted CAC payback.',
+          id: 'Konsolidasikan parameter URL ganda lewat rel=canonical dan ukur keberhasilan iklan tidak hanya dari klik tetapi ROAS terhadap margin bersih.',
+        },
+        keyPoints: {
+          en: [
+            'Blocking URLs via robots.txt stops crawling—not always indexing if linked externally; use noindex carefully when removal is desired.',
+            'ROAS = Attributed Revenue / Ad Spend must exceed contribution margin break-even before scaling spend.',
+          ],
+          id: [
+            'Gunakan rel=canonical untuk menyatukan sinyal tautan URL serupa; jangan memblokir halaman lewat robots.txt bila ingin tag noindex terbaca.',
+            'Pastikan rasio ROAS melampaui titik impas margin kotor produk sebelum menaikkan anggaran kampanye.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-W3C-UX-SEO-OWASP'],
+    estimatedMinutes: 12,
+  },
 ];

@@ -10,12 +10,12 @@ import type { QuestionItem, QuestionPackageManifest } from '../../src/types/doma
 const ROOT = path.resolve(__dirname, '../..');
 const MANIFEST_PATH = path.join(ROOT, 'public/catalog/package-manifest.json');
 
-describe('Built All-210 Question Packages Integrity & Academic Remediation QA', () => {
-  it('validates SHA-256 checksums, substantive reference mappings, genuine cognitive tiers & honest review backlog across all 210 downloadable packages (10,534 items)', () => {
+describe('Built All-218 Question Packages Integrity & Academic Remediation QA', () => {
+  it('validates SHA-256 checksums, substantive reference mappings, genuine cognitive tiers & honest review backlog across all 218 downloadable packages (10,934 items)', () => {
     const manifestIndex = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')) as {
       packages: QuestionPackageManifest[];
     };
-    expect(manifestIndex.packages.length).toBe(210);
+    expect(manifestIndex.packages.length).toBe(218);
 
     let totalItems = 0;
     for (const pkg of manifestIndex.packages) {
@@ -62,6 +62,6 @@ describe('Built All-210 Question Packages Integrity & Academic Remediation QA', 
       expect(audit.empiricalStatus).toBe('PENDING_EMPIRICAL_VALIDATION');
     }
 
-    expect(totalItems).toBe(10534);
+    expect(totalItems).toBe(10934);
   });
 });

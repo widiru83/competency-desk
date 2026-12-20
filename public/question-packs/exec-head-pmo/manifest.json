@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-head-pmo",
   "trackId": "EXEC-HEAD-PMO",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 31784,
   "uncompressedSizeBytes": 398263,
-  "sha256": "dc75568e0182f2fd64d7cd52aa5a3a127d17941fb29b864d2a4fdb2201fa6714",
-  "uncompressedSha256": "fb73c4c4b13d5016fefa0714d073f1387f55615ea4866aee1e8e24f5e3543b0f",
+  "sha256": "d944d4a3adf31295a29a6add4a3d68f8d59c8e7a60f0ba29d85e9a18a6d2d864",
+  "uncompressedSha256": "cf1754bf768d0b48e1046150be6947b2e4055e38867ab0451ec23080d9c9a62d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-head-pmo/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/exec-head-pmo/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

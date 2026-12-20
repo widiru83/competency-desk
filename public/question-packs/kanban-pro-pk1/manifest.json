@@ -1,0 +1,55 @@
+{
+  "packageId": "pkg-kanban-pro-pk1",
+  "trackId": "KANBAN-PRO-PK1",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "blueprintVersion": "KanbanGuide-2020",
+  "effectiveDate": "2020-12-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "pk_principles": 15,
+    "pk_system_design": 20,
+    "pk_flow_metrics": 15
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 33511,
+  "uncompressedSizeBytes": 468660,
+  "sha256": "a632cab4fa92cfcf7f808a2c3b63514c1133472c82c69f5bc10efe8e25946e40",
+  "uncompressedSha256": "d59dc3046df524e9d12a5ccbfe01338a14a5fd20339cc580a7cd7b045ec0d582",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/kanban-pro-pk1/questions-v1.0.3.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

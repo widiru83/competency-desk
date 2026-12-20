@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dit-aids",
   "trackId": "DIT-AIDS",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33047,
+  "compressedSizeBytes": 33046,
   "uncompressedSizeBytes": 402978,
-  "sha256": "7ef6975b4dea6d99b1bdfd969c3773a2dd7d9f3496e1c8b913ff95f77080904c",
-  "uncompressedSha256": "3661c7e806fe6239cb6eb6e0858d1d800f71661b6e71e03d9aba5070ebb28246",
+  "sha256": "6839d35fa1697dd2414bbd58b8fc6586e865aa95d9237be2e2e4ebc05c3a5798",
+  "uncompressedSha256": "0f0053ceba880858ffff8a47f248836557c1cf946acd43162d78f3867b210678",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dit-aids/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/dit-aids/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

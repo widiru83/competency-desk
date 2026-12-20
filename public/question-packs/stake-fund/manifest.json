@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-stake-fund",
   "trackId": "STAKE-FUND",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31114,
+  "compressedSizeBytes": 31116,
   "uncompressedSizeBytes": 382470,
-  "sha256": "88af0f82cb3050f759aa20dc99fcd568fbd1a735edd01f71a4a1badeb09ec293",
-  "uncompressedSha256": "a300465a182272c4b751572a92f7f85a5d378d63aa12b1a1102bd59e5ad72b87",
+  "sha256": "5d0e507b2af3ce55604a7e38feffdb80a7c533d5053c53c0d240f8c80fe1891f",
+  "uncompressedSha256": "41cd5c4109362bc081d3b71c7fa51e8f7f53429879c54aefe24dff34eebb78f8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/stake-fund/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/stake-fund/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

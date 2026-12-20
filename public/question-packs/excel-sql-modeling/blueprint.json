@@ -1,0 +1,55 @@
+{
+  "trackId": "EXCEL-SQL-MODELING",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "ex_formulas",
+      "label": {
+        "en": "Dynamic Array Excel Formulas (XLOOKUP, SUMIFS, IFERROR)",
+        "id": "Fungsi Excel Modern & Pengolahan Array Dinamis"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ex_powerquery",
+      "label": {
+        "en": "Power Query ETL, Star Schema & Data Hygiene",
+        "id": "ETL Power Query, Skema Bintang & Kebersihan Data"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "sql_joins_cte",
+      "label": {
+        "en": "Relational SQL Joins, CTEs & Window Functions",
+        "id": "Kueri Relasional SQL (JOIN, CTE & Window Function)"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bi_recon_perf",
+      "label": {
+        "en": "Pivot Sensitivity Modeling, Reconciliation & Indexing",
+        "id": "Pemodelan Sensitivitas, Rekonsiliasi & Indeks SQL"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "PostgreSQL ISO/IEC 9075 SQL Standard & Microsoft Excel Documentation",
+  "sourceUrl": "https://www.postgresql.org/docs/current/sql.html",
+  "verificationStatus": "Officially Verified"
+}

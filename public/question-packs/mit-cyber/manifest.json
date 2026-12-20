@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mit-cyber",
   "trackId": "MIT-CYBER",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32828,
+  "compressedSizeBytes": 32829,
   "uncompressedSizeBytes": 389251,
-  "sha256": "1721df8cad4cad25b1f1840de3319d70c79ce419aebf1a3b3c7af18cfedc6f01",
-  "uncompressedSha256": "273a9b72e2de47e50c4225cfcfb33bb1eda3afc2c26200a7aa5cdf25b5c62f40",
+  "sha256": "ab62a9e3e4904cec83d7c50ec6ae3ed4cd562cdf0c6d7201b15ff189ef8e170a",
+  "uncompressedSha256": "8c346810701d0a0925c43d98e17ca707bbe141d053c1b32a3ec0d7ab7a72d5a7",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mit-cyber/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/mit-cyber/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,0 +1,57 @@
+{
+  "packageId": "pkg-azure-az-104",
+  "trackId": "AZURE-AZ-104",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "blueprintVersion": "AZ-104-2025",
+  "effectiveDate": "2025-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "az_identity_gov": 11,
+    "az_storage": 9,
+    "az_compute": 12,
+    "az_networking": 10,
+    "az_monitoring": 8
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 34334,
+  "uncompressedSizeBytes": 472985,
+  "sha256": "6287ae935425aa54d6f27ded05fbe1b3fdf15c11fe1be63cd2ec4fd02a78a311",
+  "uncompressedSha256": "4d889326a3aaaee2b042310c6f79cfbc173defacc3c0c54cd573d85c42004cd9",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/azure-az-104/questions-v1.0.3.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

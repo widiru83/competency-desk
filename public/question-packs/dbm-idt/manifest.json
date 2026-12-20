@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dbm-idt",
   "trackId": "DBM-IDT",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32663,
+  "compressedSizeBytes": 32664,
   "uncompressedSizeBytes": 406803,
-  "sha256": "49e01d5640591ced9c0bc2e3ea51eb12d4218fa6ccaa6ae2d2bab34db844e5e6",
-  "uncompressedSha256": "0f531bd62fba27eec4277b1c6a449c692ebc92109ec9f3a98c743219583d0699",
+  "sha256": "c50c181d32b8d245c7e5e063a376ffcdc48c98a71622b4e35115d7ec438ebd6d",
+  "uncompressedSha256": "b1ddc4537ef9cebd72322e4d53951fffa701c46b9521374800c4784f634b2cc4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dbm-idt/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/dbm-idt/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

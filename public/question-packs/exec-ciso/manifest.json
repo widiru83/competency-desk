@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-ciso",
   "trackId": "EXEC-CISO",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31733,
+  "compressedSizeBytes": 31734,
   "uncompressedSizeBytes": 397065,
-  "sha256": "1de74d3515360de4fbf98fdf36593033117b804e912393dbd597b35d85a7277e",
-  "uncompressedSha256": "14438a0645547466828ff8443cd04ececae3ee4f20e9f71b2f1c7331da715063",
+  "sha256": "cf6f0b8cb66e03620bbdafae5d3904cc394fdd06e04bb2e21935d72f5b8d7043",
+  "uncompressedSha256": "49631a0c668f857aace22c406abeb578e6f2a73ad0541edb5fbf68823a39e6ea",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-ciso/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/exec-ciso/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

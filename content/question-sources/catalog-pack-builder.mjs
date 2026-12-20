@@ -607,6 +607,18 @@ function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom
     primaryId = 'REF-NIST-8202-BLOCKCHAIN';
   } else if (/cryptograph|crypto|ecdsa|aes|key lifecycle|custody/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-CRYPTO-SUITE')) {
     primaryId = 'REF-NIST-CRYPTO-SUITE';
+  } else if (track.trackId === 'KANBAN-PRO-PK1' || /little's law|work item age|service level expectation|kanban guide/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-PROKANBAN-GUIDE')) primaryId = 'REF-PROKANBAN-GUIDE';
+  } else if (track.trackId === 'AWS-SAA-C03' || /multi-az|s3 lifecycle|aws iam|vpc endpoint/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-AWS-SAA-C03')) primaryId = 'REF-AWS-SAA-C03';
+  } else if (track.trackId === 'AZURE-AZ-104' || /entra id|azure vnet|zrs|nsg rule|bicep/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-MS-AZ104-LEARN')) primaryId = 'REF-MS-AZ104-LEARN';
+  } else if (track.trackId === 'K8S-TERRAFORM-DEVOPS' || /etcd|kubernetes|networkpolicy|terraform|hpa/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-CNCF-CKA-TF')) primaryId = 'REF-CNCF-CKA-TF';
+  } else if (track.trackId === 'EXCEL-SQL-MODELING' || /xlookup|power query|window function|cte|join cardinality/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-EXCEL-SQL-PG')) primaryId = 'REF-EXCEL-SQL-PG';
+  } else if (['PROMPT-AI-WORKPLACE', 'UIUX-PRODUCT-DESIGN', 'DIGITAL-MKT-ANALYTICS'].includes(track.trackId) || /wcag|prompt injection|canonical|roas|ga4/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-W3C-UX-SEO-OWASP')) primaryId = 'REF-W3C-UX-SEO-OWASP';
   } else if (/antivirus|malware|edr|ransomware|allowlist/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-SP800-83-MALWARE')) {
     primaryId = 'REF-NIST-SP800-83-MALWARE';
   }
@@ -781,6 +793,86 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['Confined Space Entry & Gas Testing Permits', 'Izin Kerja Ruang Terbatas & Uji Gas Atmosfer', 'measure oxygen levels, flammable LEL, and toxic H2S/CO continuously with standby rescue outside', 'mengukur kadar oksigen, gas mudah terbakar, dan gas beracun sebelum serta selama memasuki ruang terbatas'],
     ['Fire Triangle & APAR Extinguisher Classes', 'Segitiga Api & Klasifikasi Alat Pemadam (APAR)', 'match Class A, B, C, or D extinguishing agents accurately to solid, liquid fuel, electrical, or metal fires', 'memilih media APAR sesuai kelas kebakaran bahan padat, cairan mudah terbakar, instalasi listrik, atau logam'],
     ['Accident Frequency Rate (FR) & Severity Rate (SR)', 'Statistik Kecelakaan FR & SR per 1 Juta Jam Kerja', 'track normalized FR and SR injury rates per million exposure hours alongside near-miss root causes', 'menghitung rasio FR dan SR per 1.000.000 jam kerja orang beserta analisis akar masalah nyaris celaka'],
+  ],
+  'KANBAN-PRO-PK1': [
+    ['Optimizing Value by Optimizing Flow', 'Mengoptimalkan Nilai Melalui Kelancaran Aliran Kerja', 'prioritize shortening active end-to-end delivery flow over local individual busywork targets', 'mengutamakan kelancaran aliran pengiriman nilai dibanding sekadar menjaga kesibukan tiap individu'],
+    ['Definition of Workflow (Started & Finished)', 'Definition of Workflow (Batas Mulai & Selesai Eksplisit)', 'establish unambiguous entry policies, workflow states, and exit criteria shared across the whole system', 'menetapkan definisi kondisi item dimulai, status proses, dan kriteria selesai secara eksplisit bagi tim'],
+    ['Active Management of Work in Progress (WIP)', 'Pengendalian Aktif Work in Progress (WIP Limits)', 'cap started uncompleted work items and focus team collaboration on finishing aged items before starting new ones', 'membatasi jumlah pekerjaan berjalan dan memprioritaskan penyelesaian item tertua sebelum menarik tugas baru'],
+    ['Four Core Empirical Flow Metrics', 'Empat Metrik Aliran Empiris (WIP, CT, TH, WIA)', 'track WIP, Cycle Time, Throughput, and Work Item Age jointly rather than velocity story points alone', 'memantau WIP, Cycle Time, Throughput, dan Work Item Age secara utuh ketimbang hanya poin estimasi'],
+    ['Work Item Age as Leading Signal', 'Work Item Age sebagai Sinyal Peringatan Dini Aktif', 'inspect currently active items approaching historical 85th-percentile limits during daily flow reviews', 'meninjau usia item yang masih berjalan agar intervensi dilakukan sebelum melewati batas SLE persentil ke-85'],
+    ['Service Level Expectation (SLE) Forecasting', 'Peramalan Probabilistik Berbasis Service Level Expectation', 'express delivery forecasts as probability percentiles derived from historical cycle time distribution', 'menyatakan perkiraan penyelesaian berbasis probabilitas riwayat waktu siklus aktual tim'],
+    ['Debunking the 100% Resource Utilization Trap', 'Menghindari Jebakan Utilisasi Sumber Daya 100%', 'preserve slack capacity against arrival variability because queues spike exponentially near full utilization', 'menjaga kapasitas penyangga agar waktu antrean tidak melonjak tajam akibat beban kerja penuh 100%'],
+    ['Explicit Blocker Policies & Flow Events', 'Kebijakan Penanganan Hambatan (Blocker Policy) & Review Aliran', 'visualize blocked states explicitly and resolve downstream constraints collaboratively during flow cadences', 'menandai item terhambat secara transparan dan membebaskan sumbatan hilir dalam tinjauan berkala'],
+  ],
+  'AWS-SAA-C03': [
+    ['IAM Least Privilege, Roles & SCP Boundaries', 'Prinsip Least Privilege IAM, Role & Service Control Policies', 'enforce temporary STS credentials and AWS Organizations SCP guardrails over static long-lived IAM keys', 'menerapkan kredensial sementara IAM Role serta batas SCP organisasi alih-alih kunci akses statis'],
+    ['Multi-AZ Failover & Read-Replica Resilience', 'Ketahanan Multi-AZ Failover & Read Replica Basis Data', 'deploy stateful RDS databases in synchronous Multi-AZ standby and stateless apps across isolated subnets', 'menempatkan basis data pada konfigurasi sinkron Multi-AZ dan aplikasi stateless lintas zona'],
+    ['VPC Private Endpoints (Gateway/Interface) & Security', 'VPC Endpoint Privat, Security Group & Isolasi Subnet', 'route internal S3 and DynamoDB traffic privately via Gateway Endpoints rather than paying NAT egress fees', 'mengarahkan trafik S3 dan DynamoDB melalui VPC Endpoint privat guna menghindari biaya dan paparan NAT'],
+    ['S3 Storage Classes & Intelligent-Tiering Lifecycle', 'Kebijakan Siklus Hidup S3 & Intelligent-Tiering', 'transition cold compliance archives automatically toward Glacier Instant/Deep Archive under audit rules', 'memindahkan data arsip jangka panjang secara otomatis ke kelas Glacier sesuai kebijakan retensi'],
+    ['SQS Decoupling, EventBridge & Lambda Buffering', 'Pemisahan Beban Antrean SQS, EventBridge & Serverless', 'absorb traffic bursts cleanly using SQS queues and Dead-Letter Queues instead of overprovisioning EC2', 'meredam lonjakan beban trafik melalui antrean SQS dan Dead-Letter Queue agar sistem tidak jatuh'],
+    ['CloudFront Edge Caching, WAF & Shield Mitigation', 'CloudFront Edge Caching, WAF & Perlindungan DDoS Shield', 'cache static and API responses at global edge locations while filtering Layer-7 injections at AWS WAF', 'menyimpan respons di edge CloudFront serta menyaring serangan lapis aplikasi melalui AWS WAF'],
+    ['FinOps Savings Plans & Compute Right-Sizing', 'Optimasi Biaya Cloud (Savings Plans & Spot/Auto Scaling)', 'match predictable baseline workloads to Compute Savings Plans while placing fault-tolerant batch jobs on Spot', 'mengunci beban dasar stabil ke Savings Plans serta menaruh pemrosesan batch toleran-gagal pada Spot Instance'],
+    ['Cross-Account KMS Encryption & Auditability', 'Enkripsi KMS CMK Lintas Akun & Jejak Audit CloudTrail', 'encrypt EBS/S3/RDS volumes with Customer-Managed KMS keys and enforce tamper-evident multi-region logs', 'mengenkripsi penyimpanan dengan kunci KMS terkontrol dan mengamankan log audit CloudTrail lintas wilayah'],
+  ],
+  'AZURE-AZ-104': [
+    ['Microsoft Entra ID RBAC Scope Inheritance', 'Hierarki Pewarisan Azure RBAC & Entra ID Groups', 'assign role permissions cleanly at management group or resource group scopes using security groups cleanly', 'memberikan izin RBAC secara terukur pada level resource group melalui keanggotaan grup Entra ID'],
+    ['Azure Policy Guardrails & Resource Locks', 'Pencegahan Perubahan via Azure Policy & CanNotDelete Locks', 'apply Resource Locks on critical production databases and deny non-compliant regions via Azure Policy', 'memasang Resource Lock pada basis data produksi serta memblokir wilayah tak sesuai melalui Azure Policy'],
+    ['Zone-Redundant Storage (ZRS/GZRS) & Lifecycle Rules', 'Redundansi Penyimpanan Azure ZRS/GZRS & Manajemen Siklus', 'select synchronous Zone-Redundant Storage across 3 AZs before shifting cold blobs to Cool/Archive tiers', 'memilih ZRS lintas 3 Availability Zone dan mengatur pemindahan otomatis ke tier Cool atau Archive'],
+    ['Managed Identities vs Shared Access Signatures (SAS)', 'Managed Identity vs Token Time-Bound SAS Penyimpanan', 'eliminate hardcoded storage keys using System/User-Assigned Managed Identities across Azure compute', 'menghapus kunci akun statis dengan memanfaatkan Managed Identity untuk akses antar-layanan Azure'],
+    ['ARM Templates & Declarative Bicep Infrastructure', 'Otomatisasi Infrastruktur Deklaratif via Template ARM & Bicep', 'validate idempotent infrastructure changes with what-if deployment previews prior to production execution', 'menguji perubahan infrastruktur deklaratif menggunakan pratinjau what-if sebelum diterapkan ke produksi'],
+    ['VNet Peering, NSG Rule Priorities & Azure Bastion', 'Peering VNet, Evaluasi Prioritas NSG & Azure Bastion', 'connect spoke-hub virtual networks privately via non-overlapping CIDRs and remove public RDP/SSH ports', 'menghubungkan VNet hub-spoke tanpa tumpang tindih CIDR serta mengganti akses SSH/RDP publik dengan Bastion'],
+    ['Azure Load Balancer vs Application Gateway Routing', 'Load Balancer L4 vs Application Gateway Layer-7 Routing', 'deploy Application Gateway with WAF for HTTP path/TLS routing and L4 Load Balancer for raw TCP/UDP', 'memakai Application Gateway untuk perutean HTTP Layer-7/WAF serta Load Balancer L4 untuk trafik TCP cepat'],
+    ['Azure Monitor, Log Analytics & Recovery Services Vault', 'Pemantauan Log Analytics KQL & Pencadangan Recovery Vault', 'forward VM diagnostics to Log Analytics workspaces with actionable alert rules and cross-region backups', 'mengumpulkan log VM ke Log Analytics Workspace disertai peringatan proaktif dan cadangan Recovery Vault'],
+  ],
+  'K8S-TERRAFORM-DEVOPS': [
+    ['Kubernetes Control Plane, kubeadm & etcd Backup', 'Tata Kelola Control Plane Kubernetes, kubeadm & Backup etcd', 'snapshot etcd state regularly to off-cluster storage and test restore workflows before upgrading nodes', 'melakukan snapshot rutin basis data etcd ke luar klaster dan menguji pemulihan sebelum pembaruan node'],
+    ['Pod Scheduling, Affinity, Taints & Requests/Limits', 'Penjadwalan Pod, Taint/Toleration & Alokasi CPU/Memory', 'align Pod resource requests carefully and use taints/tolerations to isolate specialized GPU or PCI workloads', 'menetapkan resource requests/limits akurat serta taint/toleration untuk mengisolasi beban kerja khusus'],
+    ['Horizontal Pod Autoscaler (HPA) & Rolling Zero-Downtime', 'Penskalaan Otomatis HPA, ReadinessProbe & Rolling Update', 'configure readinessProbes and PodDisruptionBudgets alongside HPA so traffic routes to verified ready containers', 'memasang readinessProbe dan PodDisruptionBudget agar pembaruan rilis berjalan menuju kontainer yang terverifikasi siap'],
+    ['Services (ClusterIP/LoadBalancer), Ingress & NetworkPolicy', 'Service Kubernetes, Ingress TLS & Isolasi NetworkPolicy', 'apply default-deny Ingress/Egress NetworkPolicies per namespace restricting database access to authorized API pods', 'menerapkan NetworkPolicy default-deny per namespace yang membatasi akses basis data bagi pod API terotorisasi'],
+    ['PersistentVolumes (PV/PVC) & StorageClass Binding', 'Manajemen PersistentVolume (PV/PVC) & StorageClass Dinamis', 'specify Retain reclaim policies cleanly for stateful workloads requiring survival past pod deletion', 'memilih kebijakan Retain pada StorageClass beban kerja stateful agar data aman saat pod dihapus'],
+    ['Declarative Terraform State Locking & Remote Backends', 'Manajemen Remote State Terraform & Penguncian (State Locking)', 'store terraform.tfstate encrypted in remote locking backends rather than sharing local state files in Git', 'menyimpan berkas state secara terenkripsi di backend jarak jauh dengan mekanisme penguncian tim'],
+    ['Terraform Modules, Plan Reviews & Drift Remediation', 'Penggunaan Modul Terraform, Tinjauan Plan & Penanganan Drift', 'run terraform plan inside CI pull requests to inspect destructive replacements and detect manual drift', 'menjalankan terraform plan dalam CI PR untuk meninjau perubahan sebelum apply serta mendeteksi drift'],
+    ['Node/Pod Log Diagnostics & CrashLoopBackOff Triage', 'Troubleshooting CrashLoopBackOff, CoreDNS & Event Klaster', 'inspect kubectl describe events, container previous logs, and probe timing instead of blind restarts', 'memeriksa kubectl describe, log kontainer sebelumnya, dan konfigurasi probe untuk mendiagnosis CrashLoopBackOff'],
+  ],
+  'EXCEL-SQL-MODELING': [
+    ['Modern Dynamic Array Excel (XLOOKUP, FILTER, SUMIFS)', 'Rumus Array Dinamis Excel (XLOOKUP, FILTER & SUMIFS)', 'replace brittle positional VLOOKUP formulas with XLOOKUP exact matches across structured Excel Tables', 'mengganti VLOOKUP berbasis nomor kolom dengan XLOOKUP yang kebal terhadap sisipan kolom baru'],
+    ['Power Query (M) ETL Hygiene & Unpivoting', 'Pembersihan Data Power Query, Unpivot & Skema Bintang', 'automate CSV/ERP cleaning, date normalization, and column unpivoting inside reproducible Power Query steps', 'mengotomatiskan pembersihan teks, format tanggal, dan unpivot tabel melalui langkah Power Query berulang'],
+    ['Preventing Relational SQL Join Multiplication (Fan-Out)', 'Mencegah Penggandaan Baris Akibat Kardinalitas JOIN SQL', 'aggregate one-to-many child detail tables inside a CTE prior to joining parent order headers safely', 'mengagregasi tabel anak satu-ke-banyak di dalam CTE terlebih dahulu sebelum di-JOIN ke tabel induk'],
+    ['SQL Window Functions (ROW_NUMBER, PARTITION BY, LAG)', 'Fungsi Jendela SQL (ROW_NUMBER, SUM OVER & Analisis Kohort)', 'compute running totals, period-over-period growth, and top-N per category cleanly via Window Functions', 'menghitung total kumulatif, pertumbuhan antartanggal, dan peringkat per kategori dengan Window Function'],
+    ['Weighted Average vs Simple Average Ratio Integrity', 'Keutuhan Rasio Tertimbang (SUMPRODUCT / Weighted SQL)', 'weight margins and conversion ratios by revenue or volume rather than averaging already-divided rates', 'membobot margin atau rasio dengan nilai omzet/volume dibanding merata-ratakan kolom persentase langsung'],
+    ['Data Validation, XNPV & Audit Reconciliation Controls', 'Kontrol Rekonsiliasi, XNPV & Validasi Masukan Sel', 'embed cross-check balance rows (Assets - Liabilities = Equity) and dropdown constraints in financial models', 'menyematkan baris uji keseimbangan serta validasi daftar sel pada model keuangan perusahaan'],
+    ['Composite SQL Indexing & SARGable Query Optimization', 'Pengindeksan Komposit SQL & Penulisan Kueri SARGable', 'keep filter predicates un-wrapped on indexed columns so the database planner uses B-Tree index seeks', 'mempertahankan kolom terindeks bersih dari fungsi pada klausa WHERE agar kueri memakai B-Tree index scan'],
+    ['Dealing Safely with NULL Logic & Divide-by-Zero', 'Penanganan NULL Tiga-Nilai & Perlindungan Pembagian Nol SQL', 'handle SQL NULL propagation via COALESCE/IS NULL and guard denominator expressions with NULLIF/IFERROR', 'menangani nilai NULL lewat COALESCE dan melindungi penyebut pembagian dengan NULLIF atau IFERROR'],
+  ],
+  'PROMPT-AI-WORKPLACE': [
+    ['Role-Task-Context-Schema Prompt Engineering', 'Arsitektur Prompt Terstruktur (Peran, Konteks & Skema JSON)', 'specify explicit output format, negative constraints, and evaluation criteria to stabilize Copilot responses', 'menetapkan format keluaran eksplisit, batasan larangan, dan contoh format agar hasil AI konsisten'],
+    ['Few-Shot Calibration & Chain-of-Thought Verification', 'Kalibrasi Contoh Few-Shot & Penalaran Bertahap Terverifikasi', 'supply representative boundary examples for classification tasks before enforcing structured confidence checks', 'menyediakan contoh klasifikasi kasus batas agar keluaran model patuh pada taksonomi internal'],
+    ['Retrieval-Augmented Generation (RAG) & Citation Checks', 'Landasan RAG Berbasis Dokumen & Kewajiban Verifikasi Sitasi', 'constrain answers to verified retrieved policy passages and inspect primary links prior to executive circulation', 'mendasarkan jawaban pada dokumen sumber terambil serta memverifikasi kutipan sebelum disebarluaskan'],
+    ['Hallucination Refusal Design ("Insufficient Evidence")', 'Pencegahan Halusinasi Melalui Opsi Penolakan Eksplisit', 'instruct prompts explicitly to declare insufficient data when context omits exact dates, rates, or figures', 'memerintahkan sistem AI menyatakan bukti belum cukup daripada mengarang angka atau pasal hukum'],
+    ['OWASP LLM01 Indirect Prompt Injection Mitigation', 'Mitigasi Injeksi Prompt Tidak Langsung (OWASP LLM Top 10)', 'isolate untrusted web/email text from privileged system instructions and forbid unconfirmed external sends', 'memisahkan teks eksternal dari instruksi sistem utama serta menolak aksi otomatis tanpa izin pengguna'],
+    ['Workplace PII Redaction & Tenant Data Privacy', 'Penyaringan Data Pribadi (PII) & Kepatuhan Privasi AI Kerja', 'redact customer identities, salaries, and contracts prior to invoking unapproved public consumer AI tools', 'menyembunyikan data pribadi, gaji, dan kontrak rahasia sebelum memproses ringkasan pada model publik'],
+    ['No-Code Copilot Workflow Automation & Human Gate', 'Otomatisasi Copilot Kerja dengan Titik Persetujuan Manusia', 'place mandatory human review gates before AI workflows commit financial updates, customer emails, or tickets', 'menempatkan persetujuan manusia sebelum otomatisasi Copilot mengirim email eksternal atau mengubah catatan keuangan'],
+    ['Measuring Output Accuracy, Cost & Latency Trade-offs', 'Evaluasi Akurasi, Biaya Token & Kelayakan Model untuk Tugas', 'benchmark prompt iterations on curated test rubrics instead of relying on single anecdotal chat impressions', 'menguji perubahan prompt memakai set evaluasi terkurasi agar peningkatan akurasi benar-benar terukur'],
+  ],
+  'UIUX-PRODUCT-DESIGN': [
+    ['Task-Focused User Research & Information Architecture', 'Riset Pengguna Berbasis Tugas & Arsitektur Informasi (IA)', 'map real user mental models via contextual inquiry and tree testing ahead of visual screen layout work', 'memetakan alur kerja pengguna lewat observasi nyata dan uji pohon navigasi sebelum mendesain layar'],
+    ['Design Systems, Semantic Tokens & Variant Governance', 'Sistem Desain UI, Token Semantik & Standar Komponen', 'tie colors, spacing, and states to semantic design tokens (surface, feedback, border) rather than raw hex codes', 'mengikat warna dan spasi pada token semantik agar tema terang/gelap serta pemeliharaan komponen konsisten'],
+    ['WCAG 2.2 AA Contrast Ratios (4.5:1 / 3:1 Non-Text)', 'Rasio Kontras WCAG 2.2 AA (4,5:1 Teks & 3:1 Elemen UI)', 'verify text meets >=4.5:1 contrast and pair red/green error states with clear labels and icons', 'memverifikasi kontras teks minimal 4,5:1 serta menyertakan teks/ikon jelas selain perbedaan warna'],
+    ['Keyboard Navigation, Visible Focus & ARIA Semantics', 'Aksesibilitas Papan Ketik, Urutan Fokus & Semantik ARIA', 'preserve visible focus outlines, logical Tab order, and native HTML semantics across modals and custom menus', 'menjaga indikator fokus terlihat, urutan Tab logis, serta semantik tombol asli untuk pembaca layar'],
+    ['Touch & Pointer Target Sizing (24x24 CSS px Baseline)', 'Ukuran Target Klik/Sentuh WCAG 2.2 & Jarak Aman UI Mobile', 'provide adequate interactive hit targets and spacing to prevent accidental taps on dense mobile dashboards', 'memberikan ukuran target tombol minimal 24×24 CSS px dan jarak cukup guna mencegah salah sentuh di ponsel'],
+    ['Progressive Disclosure & Cognitive Load Reduction', 'Progressive Disclosure & Penurunan Beban Kognitif Antarmuka', 'reveal advanced configuration filters contextually so primary user workflows remain calm and legible', 'menampilkan opsi lanjutan secara bertahap agar pengguna tetap fokus menyelesaikan tugas utama dengan cepat'],
+    ['Moderated Usability Testing & Task Completion Metrics', 'Pengujian Kebergunaan Terukur & Evaluasi Heuristik Nielsen', 'observe unassisted task success rates and friction points on interactive prototypes before engineering build', 'mengamati tingkat keberhasilan tugas pengguna pada purwarupa sebelum pengembangan kode dimulai'],
+    ['Design-to-Engineering Handoff, States & Edge Cases', 'Serah Terima Desain ke Developer (State Kosong, Muat & Galat)', 'document empty, loading, error, truncation, and keyboard-focus states alongside responsive breakpoints', 'mendokumentasikan kondisi kosong, memuat, galat, pemotongan teks panjang, serta responsivitas antarmuka'],
+  ],
+  'DIGITAL-MKT-ANALYTICS': [
+    ['Technical SEO, Robots Crawlability & rel=canonical', 'SEO Teknis, Crawlability, Sitemap & Konsolidasi Canonical', 'consolidate duplicate filtered URLs using rel=canonical while keeping noindex pages crawlable until dropped', 'menyatukan sinyal URL serupa lewat rel=canonical dan menghindari pemblokiran robots.txt atas halaman noindex'],
+    ['Core Web Vitals (LCP, INP, CLS) & Page Experience', 'Optimasi Core Web Vitals (LCP <=2.5s, INP, CLS) untuk SEO', 'optimize hero image priority, minimize render-blocking scripts, and reserve image dimensions to eliminate CLS', 'mempercepat pemuatan gambar utama (LCP), memangkas skrip penghambat, dan mengunci dimensi elemen anti-CLS'],
+    ['Structured Schema.org Data & Rich Result Validation', 'Data Terstruktur Schema.org JSON-LD & Validitas Hasil Kaya', 'annotate product, article, FAQ, and breadcrumb schemas accurately matching visible on-page user content', 'menyematkan markup JSON-LD Schema.org yang sesuai persis dengan konten nyata pada halaman web'],
+    ['Performance Funnel Unit Economics (ROAS, CAC & LTV)', 'Ekonomi Unit Corong Kinerja (ROAS, CAC, CPA & Rasio LTV:CAC)', 'evaluate campaign scaling against gross-margin break-even ROAS and CAC payback period rather than CTR', 'menilai keberlanjutan iklan dari titik impas margin ROAS serta masa balik modal CAC bukan sekadar klik'],
+    ['Multi-Touch Attribution vs Incrementality Lift Testing', 'Atribusi Pemasaran & Uji Eksperimen Inkremenalitas (Holdout)', 'use controlled geo/audience holdout tests to separate true incremental sales from organic demand capture', 'menggunakan eksperimen kelompok kontrol guna membedakan penjualan tambahan murni dari lalu lintas organik'],
+    ['Landing Page CRO & Statistically Valid A/B Testing', 'Optimasi Tingkat Konversi (CRO) & Ketentuan Uji Statistik A/B', 'pre-calculate sample size and complete full weekly business cycles before declaring an A/B test winner', 'menetapkan ukuran sampel dan durasi siklus mingguan penuh sebelum menghentikan uji A/B agar tidak bias'],
+    ['GA4 Event Schema, UTM Hygiene & Cross-Domain Integrity', 'Pelacakan Event GA4, Standar Parameter UTM & Kebersihan Data', 'enforce lowercase standardized UTM naming conventions cleanly so dark/social traffic stops fragmenting', 'menyeragamkan penamaan parameter UTM kampanye agar pelaporan sumber lalu lintas GA4 tetap utuh'],
+    ['First-Party Data Strategy & Consent Mode Compliance', 'Strategi Data Pihak Pertama & Kepatuhan Persetujuan Analitik', 'collect zero/first-party subscriber data transparently with explicit consent controls ahead of tag firing', 'mengumpulkan data pelanggan pihak pertama secara transparan sesuai persetujuan analitik pengguna'],
   ],
 };
 
@@ -1207,6 +1299,488 @@ function buildIndonesianMath(trackId, domainKey, refId, itemIndex) {
   };
 }
 
+function buildProExpansionMath(trackId, domainKey, refId, itemIndex) {
+  const slot = itemIndex === 21 ? 0 : itemIndex === 31 ? 1 : 2;
+  const rotateIdx = (vals, labelsEn, labelsId, rightExplainEn, rightExplainId, wrongExplainEn, wrongExplainId, formulaStr, stemEn, stemId, mathBreakdown) => {
+    const pos = (itemIndex + trackId.length) % 4;
+    const rotated = vals.map((_, k) => vals[(k + 4 - pos) % 4]);
+    const correctVal = vals[0];
+    const correctSlot = rotated.indexOf(correctVal);
+    return {
+      isMath: true,
+      formula: formulaStr,
+      stemEn: `[${trackId}] ${stemEn}`,
+      stemId: `[${trackId}] ${stemId}`,
+      options: rotated.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: { en: labelsEn(v), id: labelsId(v) },
+        distractorRationale: {
+          en: sIdx === correctSlot ? rightExplainEn : wrongExplainEn,
+          id: sIdx === correctSlot ? rightExplainId : wrongExplainId,
+        },
+      })),
+      correctOptionIds: [`opt_${correctSlot + 1}`],
+      explanation: { en: rightExplainEn, id: rightExplainId },
+      mathBreakdown: { ...mathBreakdown, formulaReferenceId: refId },
+    };
+  };
+
+  if (trackId === 'KANBAN-PRO-PK1') {
+    if (slot === 0) {
+      return rotateIdx(
+        ['4.00', '36.00', '0.25', '9.00'],
+        (v) => `Average Cycle Time = ${v} weeks`,
+        (v) => `Rata-rata Cycle Time = ${v} minggu`,
+        'Correct: Under Little\'s Law, Avg Cycle Time = WIP / Throughput = 12 / 3 = 4.00 weeks.',
+        'Benar: Sesuai Hukum Little, rata-rata Cycle Time = WIP / Throughput = 12 / 3 = 4,00 minggu.',
+        'Incorrect ratio: Divide Average WIP (12) by Average Throughput (3 items/week) = 4.00 weeks.',
+        'Perhitungan keliru: Bagi rata-rata WIP (12) dengan Throughput (3 item/minggu) = 4,00 minggu.',
+        'Avg Cycle Time = Avg WIP / Avg Throughput',
+        'A ProKanban delivery board maintains an average WIP of 12 items with a stable weekly throughput of 3 items. Using Little\'s Law under steady flow, what is the Average Cycle Time?',
+        'Sebuah papan kerja Kanban menjaga rata-rata WIP sebanyak 12 item dengan Throughput stabil 3 item per minggu. Berapa rata-rata Cycle Time menurut Hukum Little?',
+        {
+          knownVariables: { en: 'Avg WIP = 12 items, Avg Throughput = 3 items/week', id: 'WIP = 12 item, Throughput = 3 item/minggu' },
+          requiredResult: { en: 'Average Cycle Time', id: 'Rata-rata Cycle Time' },
+          formula: 'Cycle Time = WIP / Throughput',
+          variableDefinitions: { en: 'Units must match weekly throughput periods', id: 'Satuan periode WIP dan Throughput harus seragam' },
+          calculationSteps: { en: '12 items / 3 items per week = 4.00 weeks.', id: '12 / 3 = 4,00 minggu.' },
+          unitConversions: { en: 'Weeks', id: 'Minggu' },
+          assumptions: { en: 'Arrival rate equals departure rate across window.', id: 'Laju kedatangan rata-rata seimbang dengan penyelesaian.' },
+          finalResult: { en: '4.00 weeks', id: '4,00 minggu' },
+          interpretation: { en: 'Reducing WIP toward 6 items cuts average Cycle Time to 2 weeks at equal flow speed.', id: 'Menurunkan WIP ke 6 item memangkas Cycle Time menjadi 2 minggu pada throughput sama.' },
+        }
+      );
+    }
+    if (slot === 1) {
+      return rotateIdx(
+        ['4.0', '2.0', '16.0', '1.5'],
+        (v) => `Throughput = ${v} items per week`,
+        (v) => `Throughput = ${v} item per minggu`,
+        'Correct: Avg Throughput = Avg WIP / Avg Cycle Time = 8 / 2.0 = 4.0 items/week.',
+        'Benar: Throughput = WIP / Cycle Time = 8 / 2,0 = 4,0 item/minggu.',
+        'Incorrect rearrangement: Throughput = WIP / Cycle Time = 8 / 2 = 4.0 items/week.',
+        'Keliru: Throughput = 8 / 2 = 4,0 item per minggu.',
+        'Throughput = Avg WIP / Avg Cycle Time',
+        'A workflow team stabilizes active WIP at 8 items and observes an average Cycle Time of 2.0 weeks. What weekly Throughput results from Little\'s Law?',
+        'Tim menstabilkan WIP aktif sebanyak 8 item dengan rata-rata Cycle Time 2,0 minggu. Berapakah Throughput mingguan menurut Hukum Little?',
+        {
+          knownVariables: { en: 'WIP = 8 items, Avg Cycle Time = 2.0 weeks', id: 'WIP = 8 item, Cycle Time = 2,0 minggu' },
+          requiredResult: { en: 'Weekly Throughput', id: 'Throughput Mingguan' },
+          formula: 'TH = WIP / CT',
+          variableDefinitions: { en: 'Throughput = completed items per time period', id: 'Throughput = jumlah item selesai per minggu' },
+          calculationSteps: { en: '8 / 2.0 = 4.0 items/week.', id: '8 / 2,0 = 4,0 item/minggu.' },
+          unitConversions: { en: 'Items per week', id: 'Item per minggu' },
+          assumptions: { en: 'Steady system flow without unbounded aging.', id: 'Aliran stabil tanpa item terabaikan.' },
+          finalResult: { en: '4.0 items/week', id: '4,0 item/minggu' },
+          interpretation: { en: 'Provides baseline empirical input for SLE forecasting.', id: 'Menjadi dasar empiris peramalan target SLE.' },
+        }
+      );
+    }
+    return rotateIdx(
+      ['90', '70', '100', '45'],
+      (v) => `${v}% historical items finished within SLE`,
+      (v) => `${v}% item historis selesai sesuai batas SLE`,
+      'Correct: 18 / 20 × 100% = 90%, exceeding an 85th-percentile SLE compliance threshold.',
+      'Benar: 18 / 20 × 100% = 90%, melampaui ambang kepatuhan SLE persentil ke-85.',
+      'Incorrect ratio: 18 completed within target out of 20 total = 90%.',
+      'Keliru: 18 dari 20 item = 90%.',
+      'SLE Attainment % = (Items <= SLE Target / Total Finished) × 100%',
+      'Out of 20 completed tickets, 18 finished within the 10-day Service Level Expectation (SLE) against an 85% target percentile. What percentage met the SLE?',
+      'Dari 20 tiket yang selesai, 18 item tuntas di bawah target 10 hari Service Level Expectation (SLE) terhadap patokan persentil 85%. Berapa persen pencapaian SLE aktual?',
+      {
+        knownVariables: { en: 'Met SLE = 18, Total Finished = 20', id: 'Tepat SLE = 18, Total = 20' },
+        requiredResult: { en: 'Empirical SLE Compliance %', id: 'Persentase Kepatuhan SLE' },
+        formula: '(18 / 20) × 100%',
+        variableDefinitions: { en: 'Share finishing on or under SLE target days', id: 'Proporsi item selesai <= target hari SLE' },
+        calculationSteps: { en: '(18 / 20) × 100% = 90%.', id: '(18 / 20) × 100% = 90%.' },
+        unitConversions: { en: 'Percentage', id: 'Persen' },
+        assumptions: { en: 'Measured from explicit Start to Finish workflow columns.', id: 'Diukur konsisten dari status Mulai hingga Selesai.' },
+        finalResult: { en: '90%', id: '90%' },
+        interpretation: { en: '90% exceeds the 85% SLE commitment.', id: 'Capaian 90% memenuhi komitmen probabilistik 85%.' },
+      }
+    );
+  }
+
+  if (['AWS-SAA-C03', 'AZURE-AZ-104', 'K8S-TERRAFORM-DEVOPS'].includes(trackId)) {
+    if (slot === 0) {
+      return rotateIdx(
+        ['99.99%', '98.01%', '99.00%', '99.50%'],
+        (v) => `Composite SLA = ${v}`,
+        (v) => `SLA Komposit = ${v}`,
+        'Correct: Parallel failover availability = 1 − (1 − 0.99)^2 = 1 − 0.0001 = 99.99%.',
+        'Benar: Ketersediaan redundansi paralel = 1 − (1 − 0,99)^2 = 99,99%.',
+        'Incorrect availability logic: Parallel failover is 1 − (1 − 0.99)^2 = 99.99% (not 0.99×0.99 serial).',
+        'Logika keliru: Zona paralel memakai 1 − (1 − 0,99)^2 = 99,99%, bukan dikali secara serial.',
+        'Parallel Availability = 1 − (1 − A)^n',
+        'A multi-zone cloud workload spans 2 independent Availability Zones behind a load balancer where each zone provides 99.0% availability. What is the composite service availability?',
+        'Sebuah beban kerja cloud aktif berjalan paralel pada 2 Availability Zone independen yang masing-masing memberi SLA 99,0%. Berapa ketersediaan komposit layanannya?',
+        {
+          knownVariables: { en: 'A = 0.99, n = 2 independent parallel zones', id: 'A = 0,99, n = 2 zona paralel' },
+          requiredResult: { en: 'Composite Parallel SLA', id: 'Ketersediaan Komposit' },
+          formula: '1 - (1 - 0.99)^2',
+          variableDefinitions: { en: 'System stays up while at least one zone survives', id: 'Sistem tetap hidup selama minimal satu zona aktif' },
+          calculationSteps: { en: '1 - (0.01 × 0.01) = 0.9999 = 99.99%.', id: '1 - 0,0001 = 0,9999 = 99,99%.' },
+          unitConversions: { en: 'Percentage', id: 'Persen' },
+          assumptions: { en: 'Independent zone failure modes and health-checked routing.', id: 'Kegagalan antar-zona independen.' },
+          finalResult: { en: '99.99%', id: '99,99%' },
+          interpretation: { en: 'Multi-AZ active-active architecture eliminates single-zone outage risk.', id: 'Arsitektur aktif-aktif Multi-AZ menaikkan SLA signifikan.' },
+        }
+      );
+    }
+    if (slot === 1) {
+      return rotateIdx(
+        ['$720', '$1,200', '$480', '$1,080'],
+        (v) => `Annualized Savings = ${v}`,
+        (v) => `Penghematan Tahunan = ${v}`,
+        'Correct: On-Demand $200/mo - Reserved $140/mo = $60/mo savings × 12 months = $720/year.',
+        'Benar: Selisih ($200 - $140) = $60/bulan × 12 bulan = $720/tahun.',
+        'Incorrect FinOps math: Compute ($200 - $140) × 12 months = $720/year saved.',
+        'Perhitungan FinOps keliru: ($200 - $140) × 12 bulan = $720/tahun.',
+        'Annual FinOps Savings = (OnDemand_Mo - Commitment_Mo) × 12',
+        'Moving a 24/7 steady stateless compute cluster from $200/month On-Demand pricing to a $140/month 1-year Compute commitment saves how much per year?',
+        'Memindahkan klaster komputasi konstan 24/7 dari tarif On-Demand $200/bulan ke paket komitmen 1 tahun $140/bulan menghemat berapa per tahun?',
+        {
+          knownVariables: { en: 'On-Demand = $200/mo, Commitment = $140/mo', id: 'On-Demand = $200/bln, Komitmen = $140/bln' },
+          requiredResult: { en: 'Annual Cost Reduction', id: 'Penghematan Biaya Tahunan' },
+          formula: '(200 - 140) * 12',
+          variableDefinitions: { en: 'Steady baseline capacity discount evaluation', id: 'Evaluasi diskon kapasitas dasar 12 bulan' },
+          calculationSteps: { en: '$60/mo * 12 months = $720/year (30% savings).', id: '$60/bln * 12 = $720/tahun (hemat 30%).' },
+          unitConversions: { en: 'USD per year', id: 'USD per tahun' },
+          assumptions: { en: 'Baseline cluster runs continuously 100% of billing hours.', id: 'Beban kerja dasar aktif sepanjang bulan.' },
+          finalResult: { en: '$720/year', id: '$720/tahun' },
+          interpretation: { en: 'FinOps commitments lower cost strictly on predictable baseline compute.', id: 'Komitmen tepat digunakan pada beban konstan terprediksi.' },
+        }
+      );
+    }
+    return rotateIdx(
+      ['8 replicas', '4 replicas', '6 replicas', '2 replicas'],
+      (v) => `HPA Target = ${v}`,
+      (v) => `Target HPA = ${v}`,
+      'Correct: ceil(4 × (100% / 50%)) = 8 replicas to bring per-pod utilization back to the 50% HPA threshold.',
+      'Benar: ceil(4 × (100% / 50%)) = 8 replika agar utilisasi rata-rata kembali ke target 50%.',
+      'Incorrect HPA calculation: ceil(4 * 100 / 50) = 8 replicas.',
+      'Perhitungan skala HPA keliru: ceil(4 × 100 / 50) = 8 replika.',
+      'DesiredReplicas = ceil(CurrentReplicas × (CurrentMetric / TargetMetric))',
+      'A Kubernetes Deployment currently runs 4 pods averaging 100% target CPU against an HPA targetUtilization of 50%. How many desired replicas will HPA compute (ignoring caps)?',
+      'Deployment Kubernetes berjalan dengan 4 pod yang rata-rata CPU-nya mencapai 100% terhadap target HPA 50%. Berapa jumlah replika yang dihitung HPA?',
+      {
+        knownVariables: { en: 'CurrentReplicas = 4, CurrentCPU = 100%, TargetCPU = 50%', id: 'Replika = 4, CPU = 100%, Target = 50%' },
+        requiredResult: { en: 'Desired HPA Replica Count', id: 'Jumlah Replika Target HPA' },
+        formula: 'ceil(4 * (100 / 50))',
+        variableDefinitions: { en: 'Kubernetes standard HPA proportional scaling law', id: 'Rumus standar penskalaan proporsional HPA' },
+        calculationSteps: { en: 'ceil(4 * 2.0) = 8 replicas.', id: 'ceil(4 × 2,0) = 8 replika.' },
+        unitConversions: { en: 'Integer pods', id: 'Jumlah unit pod' },
+        assumptions: { en: 'Within maxReplicas ceiling and stable pod startup time.', id: 'Dalam batas maxReplicas klaster.' },
+        finalResult: { en: '8 replicas', id: '8 replika' },
+        interpretation: { en: 'Doubles replica capacity to restore 50% headroom.', id: 'Menggandakan replika untuk memulihkan ruang kapasitas 50%.' },
+      }
+    );
+  }
+
+  if (trackId === 'EXCEL-SQL-MODELING') {
+    if (slot === 0) {
+      return rotateIdx(
+        ['34.0%', '32.5%', '30.0%', '36.0%'],
+        (v) => `Weighted Margin = ${v}`,
+        (v) => `Margin Tertimbang = ${v}`,
+        'Correct: ((400 × 25%) + (600 × 40%)) / (400 + 600) = 340 / 1,000 = 34.0%.',
+        'Benar: ((400 × 25%) + (600 × 40%)) / 1.000 = 340 / 1.000 = 34,0%.',
+        'Incorrect weighting trap: Unweighted (25%+40%)/2 = 32.5% distorts mix; weighted SUMPRODUCT/SUM = 34.0%.',
+        'Terjebak rata-rata sederhana (32,5%): Gunakan pembobotan omzet SUMPRODUCT = 34,0%.',
+        'Weighted Margin = SUM(Revenue × Margin%) / SUM(Revenue)',
+        'Product A generates 400 revenue at 25% margin and Product B generates 600 revenue at 40% margin. What is the exact blended portfolio margin using SUMPRODUCT?',
+        'Produk A menghasilkan omzet 400 dengan margin 25% dan Produk B omzet 600 dengan margin 40%. Berapa margin portofolio gabungan tertimbang yang benar?',
+        {
+          knownVariables: { en: 'R1=400, M1=25%; R2=600, M2=40%', id: 'R1=400, M1=25%; R2=600, M2=40%' },
+          requiredResult: { en: 'Blended Weighted Margin %', id: 'Margin Gabungan Tertimbang (%)' },
+          formula: '((400*0.25) + (600*0.40)) / 1000',
+          variableDefinitions: { en: 'Revenue-weighted sum divided by total revenue', id: 'Laba kotor total dibagi total omzet' },
+          calculationSteps: { en: '(100 + 240) / 1000 = 340 / 1000 = 34.0%.', id: '(100 + 240) / 1.000 = 34,0%.' },
+          unitConversions: { en: 'Percentage', id: 'Persen' },
+          assumptions: { en: 'Clean non-duplicated revenue rows.', id: 'Baris transaksi bersih tanpa duplikasi JOIN.' },
+          finalResult: { en: '34.0%', id: '34,0%' },
+          interpretation: { en: 'Eliminates the unweighted AVERAGE() error.', id: 'Menghindari kesalahan fatal fungsi AVERAGE() langsung.' },
+        }
+      );
+    }
+    if (slot === 1) {
+      return rotateIdx(
+        ['$500', '$1,500', '$250', '$1,000'],
+        (v) => `Exact Invoice Total = ${v}`,
+        (v) => `Total Faktur Sah = ${v}`,
+        'Correct: The true header amount is $500 (an unaggregated 1:3 child-table join inflated SUM() 3× to $1,500).',
+        'Benar: Nilai faktur asli adalah $500 (JOIN 1:3 yang belum diagregasi menggandakan total menjadi $1.500).',
+        'Incorrect join deduplication: Pre-aggregate child lines in a CTE to preserve the true $500 total.',
+        'Keliru akibat fan-out JOIN 1:3: Agregasi tabel detail dulu di CTE agar total tetap $500.',
+        'Header SUM without Join Fan-Out = Aggregate Child Table per Foreign Key First',
+        'An invoice header row of $500 links to 3 line-item shipment logs. Joining them directly before SUM(invoice_amount) shows $1,500. What is the true invoice total after fixing join fan-out?',
+        'Satu baris faktur senilai $500 berelasi ke 3 log pengiriman. JOIN langsung membuat SUM(invoice_amount) tampil $1.500. Berapa total faktur sebenarnya setelah perbaikan CTE?',
+        {
+          knownVariables: { en: '1 Header ($500) joined to 3 Shipment Rows', id: '1 Faktur ($500) berelasi ke 3 Pengiriman' },
+          requiredResult: { en: 'True Deduplicated Invoice Total', id: 'Total Faktur Aktual Anti Fan-Out' },
+          formula: 'SUM once per distinct Invoice ID',
+          variableDefinitions: { en: 'Cardinality 1-to-3 row replication trap', id: 'Jebakan duplikasi baris relasi 1-ke-banyak' },
+          calculationSteps: { en: '1500 / 3 replicated headers = $500 true invoice total.', id: '1.500 / 3 baris replikasi = $500 nilai faktur asli.' },
+          unitConversions: { en: 'USD', id: 'USD' },
+          assumptions: { en: 'Single distinct invoice record.', id: 'Satu ID faktur unik.' },
+          finalResult: { en: '$500', id: '$500' },
+          interpretation: { en: 'Pre-aggregating child tables inside CTEs protects revenue totals.', id: 'Mengagregasikan tabel detail di CTE melindungi keakuratan omzet.' },
+        }
+      );
+    }
+    return rotateIdx(
+      ['25.0%', '20.0%', '125.0%', '15.0%'],
+      (v) => `Period Growth = +${v}`,
+      (v) => `Pertumbuhan = +${v}`,
+      'Correct: Period-over-Period Growth using SQL LAG() = (1,000 − 800) / 800 = +25.0%.',
+      'Benar: Pertumbuhan periode lewat fungsi SQL LAG() = (1.000 − 800) / 800 = +25,0%.',
+      'Incorrect denominator: Divide delta (200) by prior period baseline (800) = +25.0%, not current 1,000 (20.0%).',
+      'Penyebut keliru: Bagi selisih (200) dengan bulan dasar (800) = +25,0%, bukan 1.000.',
+      'Growth % = (Current − LAG(Current)) / NULLIF(LAG(Current), 0)',
+      'Monthly sales via SQL LAG() rose from 800 units in Month 1 to 1,000 units in Month 2. What exact Period-over-Period growth percentage does the window expression compute?',
+      'Penjualan bulanan melalui fungsi SQL LAG() naik dari 800 unit di Bulan 1 menjadi 1.000 unit di Bulan 2. Berapa persentase pertumbuhan periode-ke-periode yang tepat?',
+      {
+        knownVariables: { en: 'Prior = 800, Current = 1,000', id: 'Sebelumnya = 800, Kini = 1.000' },
+        requiredResult: { en: 'Period-over-Period Growth %', id: 'Pertumbuhan Periode (%)' },
+        formula: '(1000 - 800) / NULLIF(800, 0)',
+        variableDefinitions: { en: 'NULLIF guards against divide-by-zero errors', id: 'NULLIF melindungi kueri dari pembagian nol' },
+        calculationSteps: { en: '200 / 800 = 0.25 (+25.0%).', id: '200 / 800 = 0,25 (+25,0%).' },
+        unitConversions: { en: 'Percentage', id: 'Persen' },
+        assumptions: { en: 'Ordered calendar grain via PARTITION BY / ORDER BY.', id: 'Urutan tanggal lengkap sesuai klausa OVER(ORDER BY).' },
+        finalResult: { en: '+25.0%', id: '+25,0%' },
+        interpretation: { en: 'Window functions compute growth trends in one index pass without self-joins.', id: 'Window function menghitung tren pertumbuhan tanpa self-join mahal.' },
+      }
+    );
+  }
+
+  if (trackId === 'DIGITAL-MKT-ANALYTICS') {
+    if (slot === 0) {
+      return rotateIdx(
+        ['6.00x', '0.17x', '5.00x', '1.80x'],
+        (v) => `ROAS = ${v}`,
+        (v) => `ROAS = ${v}`,
+        'Correct: ROAS = Attributed Revenue / Ad Spend = 180 / 30 = 6.00x.',
+        'Benar: ROAS = Pendapatan Iklan / Biaya Iklan = 180 / 30 = 6,00x.',
+        'Incorrect ratio: Divide Attributed Revenue (180) by Ad Spend (30) = 6.00x.',
+        'Keliru: Bagi Pendapatan (180) dengan Biaya Iklan (30) = 6,00x.',
+        'ROAS = Attributed Revenue / Ad Spend',
+        'A search campaign generates Rp 180M in GA4-attributed purchases from Rp 30M in ad spend. What is the Return on Ad Spend (ROAS)?',
+        'Sebuah kampanye iklan menghasilkan penjualan terukur GA4 Rp 180 juta dari belanja iklan Rp 30 juta. Berapakah rasio Return on Ad Spend (ROAS)?',
+        {
+          knownVariables: { en: 'Revenue = Rp 180M, Spend = Rp 30M', id: 'Omzet = Rp 180 jt, Iklan = Rp 30 jt' },
+          requiredResult: { en: 'ROAS Multiplier', id: 'Pengali ROAS' },
+          formula: '180 / 30 = 6.00x',
+          variableDefinitions: { en: 'Gross revenue returned per unit ad spend', id: 'Omzet kotor per unit biaya iklan' },
+          calculationSteps: { en: '180 / 30 = 6.00x (600%).', id: '180 / 30 = 6,00x (600%).' },
+          unitConversions: { en: 'Multiplier (x)', id: 'Rasio (x)' },
+          assumptions: { en: 'Consistent 30-day attribution window.', id: 'Jendela atribusi konsisten 30 hari.' },
+          finalResult: { en: '6.00x', id: '6,00x' },
+          interpretation: { en: 'Compare 6.00x ROAS against product gross margin break-even.', id: 'Bandingkan ROAS 6,00x dengan titik impas margin kotor produk.' },
+        }
+      );
+    }
+    if (slot === 1) {
+      return rotateIdx(
+        ['Rp 150k', 'Rp 30k', 'Rp 600k', 'Rp 75k'],
+        (v) => `CAC = ${v} per customer`,
+        (v) => `CAC = ${v} per pelanggan`,
+        'Correct: CAC = Rp 30,000,000 / 200 new customers = Rp 150,000 (Rp 150k).',
+        'Benar: CAC = Rp 30.000.000 / 200 pelanggan baru = Rp 150.000 (Rp 150 rb).',
+        'Incorrect division: Divide Rp 30,000k by 200 new customers = Rp 150k.',
+        'Keliru: Bagi Rp 30.000 rb dengan 200 pelanggan baru = Rp 150 rb.',
+        'CAC = Campaign Spend / New Customers Acquired',
+        'Spending Rp 30,000k acquires 200 verified new paying customers. What is the Customer Acquisition Cost (CAC)?',
+        'Dengan belanja pemasaran Rp 30.000 rb diperoleh 200 pelanggan berbayar baru. Berapakah Customer Acquisition Cost (CAC)?',
+        {
+          knownVariables: { en: 'Spend = Rp 30,000k, Customers = 200', id: 'Biaya = Rp 30.000 rb, Pelanggan = 200' },
+          requiredResult: { en: 'Customer Acquisition Cost (CAC)', id: 'Biaya Akuisisi Pelanggan (CAC)' },
+          formula: '30,000 / 200 = 150k',
+          variableDefinitions: { en: 'Average cost per new acquired buyer', id: 'Rata-rata biaya per pelanggan baru' },
+          calculationSteps: { en: '30,000,000 / 200 = Rp 150,000.', id: '30.000.000 / 200 = Rp 150.000.' },
+          unitConversions: { en: 'IDR thousands', id: 'Ribuan Rupiah' },
+          assumptions: { en: 'All 200 buyers are deduplicated new acquisitions.', id: 'Seluruh 200 pembeli merupakan pelanggan baru unik.' },
+          finalResult: { en: 'Rp 150k', id: 'Rp 150 rb' },
+          interpretation: { en: 'Must remain well below customer Lifetime Value (LTV).', id: 'Wajib terjaga jauh di bawah nilai Lifetime Value (LTV).' },
+        }
+      );
+    }
+    return rotateIdx(
+      ['+25% relative lift', '+1.0% relative lift', '+20% relative lift', '+5.0% relative lift'],
+      (v) => `Conversion Lift = ${v}`,
+      (v) => `Kenaikan Konversi = ${v}`,
+      'Correct: Relative Conversion Lift = (5.0% − 4.0%) / 4.0% = +1.0pp / 4.0% = +25% relative uplift.',
+      'Benar: Kenaikan relatif uji A/B = (5,0% − 4,0%) / 4,0% = +25% dibanding varian kontrol.',
+      'Incorrect denominator: Compare +1.0pp improvement against the 4.0% control baseline = +25% relative lift.',
+      'Penyebut keliru: Bagi peningkatan 1,0 poin dengan baseline kontrol 4,0% = +25% kenaikan relatif.',
+      'Relative Lift % = (Variant CVR − Control CVR) / Control CVR',
+      'In a 2-week landing-page A/B experiment, Control converts at 4.0% while Variant converts at 5.0%. What is the relative conversion lift?',
+      'Dalam eksperimen A/B halaman arahan selama 2 minggu, kontrol berkonversi 4,0% dan varian mencapai 5,0%. Berapa persentase kenaikan relatif (relative lift) konversinya?',
+      {
+        knownVariables: { en: 'Control CVR = 4.0%, Variant CVR = 5.0%', id: 'Kontrol = 4,0%, Varian = 5,0%' },
+        requiredResult: { en: 'Relative Conversion Lift %', id: 'Kenaikan Relatif Uji A/B (%)' },
+        formula: '(5.0 - 4.0) / 4.0',
+        variableDefinitions: { en: 'Distinguishes percentage-point gap (+1pp) from relative lift (+25%)', id: 'Membedakan selisih mutlak 1 poin persentase dengan kenaikan relatif 25%' },
+        calculationSteps: { en: '1.0 / 4.0 = 0.25 (+25% relative lift).', id: '1,0 / 4,0 = 0,25 (+25% kenaikan relatif).' },
+        unitConversions: { en: 'Percentage', id: 'Persen' },
+        assumptions: { en: 'Full sample size reached with statistical significance p < 0.05.', id: 'Ukuran sampel tercapai penuh pada p < 0,05.' },
+        finalResult: { en: '+25% relative lift', id: '+25% kenaikan relatif' },
+        interpretation: { en: 'Report both relative lift (+25%) and absolute gain (+1.0pp) transparently.', id: 'Laporkan kenaikan relatif sekaligus selisih poin agar manajemen tidak salah tafsir.' },
+      }
+    );
+  }
+
+  if (trackId === 'UIUX-PRODUCT-DESIGN') {
+    if (slot === 0) {
+      return rotateIdx(
+        ['4.5:1 min', '1.5:1 min', '2.0:1 min', '3.0:1 body limit'],
+        (v) => `WCAG AA normal text = ${v}`,
+        (v) => `Teks normal WCAG AA = ${v}`,
+        'Correct: WCAG 2.2 Level AA mandates a minimum 4.5:1 luminance contrast ratio for normal body text (3:1 for large text).',
+        'Benar: WCAG 2.2 Level AA mewajibkan rasio kontras minimal 4,5:1 untuk teks biasa (dan 3:1 untuk teks besar).',
+        'Incorrect threshold: Normal body copy requires 4.5:1 under WCAG 2.2 Level AA.',
+        'Keliru: Teks ukuran normal membutuhkan rasio kontras minimal 4,5:1 di WCAG 2.2 AA.',
+        'Relative Luminance Contrast Ratio = (L1 + 0.05) / (L2 + 0.05)',
+        'When auditing button and body text contrast for WCAG 2.2 Level AA accessibility compliance, what minimum contrast ratio applies to normal-sized body text?',
+        'Saat mengaudit kontras warna antarmuka sesuai W3C WCAG 2.2 Level AA, berapakah rasio kontras luminans minimum untuk teks paragraf ukuran normal?',
+        {
+          knownVariables: { en: 'Standard = W3C WCAG 2.2 Level AA, Normal Text', id: 'Standar = WCAG 2.2 Level AA, Teks Normal' },
+          requiredResult: { en: 'Minimum Contrast Ratio', id: 'Rasio Kontras Minimum' },
+          formula: '(L1 + 0.05) / (L2 + 0.05) >= 4.5',
+          variableDefinitions: { en: 'L1 = lighter relative luminance, L2 = darker luminance', id: 'L1 = luminans terang, L2 = luminans gelap' },
+          calculationSteps: { en: 'WCAG 2.2 SC 1.4.3 requires >= 4.5:1 for normal text.', id: 'Kriteria WCAG 1.4.3 mewajibkan minimal 4,5:1 untuk teks normal.' },
+          unitConversions: { en: 'Contrast ratio', id: 'Rasio luminans' },
+          assumptions: { en: 'Standard non-bold text below 18pt / 24px.', id: 'Teks reguler di bawah 18pt.' },
+          finalResult: { en: '4.5:1', id: '4,5:1' },
+          interpretation: { en: 'Protects legibility for low-vision users and outdoor screens.', id: 'Menjamin keterbacaan bagi pengguna berpenglihatan rendah.' },
+        }
+      );
+    }
+    if (slot === 1) {
+      return rotateIdx(
+        ['24 x 24 CSS px', '8 x 8 CSS px', '12 x 12 CSS px', '16 x 16 CSS px'],
+        (v) => `Minimum Target = ${v}`,
+        (v) => `Target Minimum = ${v}`,
+        'Correct: WCAG 2.2 SC 2.5.8 Target Size (Minimum, AA) establishes a 24 × 24 CSS pixel baseline for pointer inputs.',
+        'Benar: Kriteria WCAG 2.2 AA SC 2.5.8 menetapkan ukuran minimum target sentuh/klik 24 × 24 piksel CSS.',
+        'Incorrect dimension: WCAG 2.2 AA requires at least 24 × 24 CSS px pointer target bounds.',
+        'Keliru: WCAG 2.2 Level AA menetapkan batas minimum target 24 × 24 CSS px.',
+        'WCAG 2.2 SC 2.5.8 Target Size >= 24 × 24 CSS px',
+        'A dense mobile table includes tiny icon buttons. Under WCAG 2.2 Level AA (SC 2.5.8 Target Size Minimum), what baseline pixel box dimension satisfies target size compliance?',
+        'Tabel seluler memuat tombol ikon rapat. Sesuai kriteria baru WCAG 2.2 Level AA (SC 2.5.8 Target Size Minimum), berapa ukuran kotak piksel CSS minimum standar agar lolos audit?',
+        {
+          knownVariables: { en: 'Standard = W3C WCAG 2.2 AA SC 2.5.8', id: 'Standar = W3C WCAG 2.2 AA SC 2.5.8' },
+          requiredResult: { en: 'Pointer Target Minimum Box', id: 'Ukuran Minimum Target Pointer' },
+          formula: 'width >= 24 CSS px && height >= 24 CSS px',
+          variableDefinitions: { en: 'Prevents mis-taps on adjacent interactive controls', id: 'Mencegah salah tekan pada tombol rapat di layar sentuh' },
+          calculationSteps: { en: 'Verify 24 × 24 CSS px bounding box (or equivalent spacing clearance).', id: 'Pastikan area target minimal 24 × 24 CSS px.' },
+          unitConversions: { en: 'CSS pixels', id: 'Piksel CSS' },
+          assumptions: { en: 'Interactive UI controls outside inline prose links.', id: 'Kontrol tombol antarmuka non-tautan paragraf.' },
+          finalResult: { en: '24 x 24 CSS px', id: '24 x 24 CSS px' },
+          interpretation: { en: 'Directly reduces mobile form friction and error taps.', id: 'Menurunkan tingkat kesalahan sentuh pengguna ponsel.' },
+        }
+      );
+    }
+    return rotateIdx(
+      ['80%', '20%', '64%', '95%'],
+      (v) => `Unassisted Success Rate = ${v}`,
+      (v) => `Tingkat Keberhasilan = ${v}`,
+      'Correct: 12 / 15 × 100% = 80% unassisted task completion rate in moderated usability testing.',
+      'Benar: 12 / 15 × 100% = 80% peserta berhasil menyelesaikan tugas utama secara mandiri.',
+      'Incorrect rate: Divide 12 completed tasks by 15 test participants = 80%.',
+      'Keliru: Bagi 12 keberhasilan dengan 15 peserta uji = 80%.',
+      'Task Success % = (Unassisted Completed Tasks / Total Participants) × 100%',
+      'During usability testing of a checkout flow, 12 out of 15 representative participants complete payment without moderator hints. What is the unassisted task completion rate?',
+      'Saat pengujian kebergunaan alur checkout, 12 dari 15 peserta berhasil menyelesaikan transaksi tanpa bantuan moderator. Berapa tingkat keberhasilan tugas (task completion rate)?',
+      {
+        knownVariables: { en: 'Succeeded = 12, Total Participants = 15', id: 'Berhasil = 12, Total Peserta = 15' },
+        requiredResult: { en: 'Unassisted Task Success Rate', id: 'Rasio Keberhasilan Tugas' },
+        formula: '(12 / 15) × 100%',
+        variableDefinitions: { en: 'Measures intuitive clarity of information architecture', id: 'Mengukur kejelasan alur desain tanpa bantuan moderator' },
+        calculationSteps: { en: '12 / 15 = 0.80 = 80%.', id: '12 / 15 = 0,80 = 80%.' },
+        unitConversions: { en: 'Percentage', id: 'Persen' },
+        assumptions: { en: 'Representative sample across target user segments.', id: 'Sampel representatif segmen pengguna.' },
+        finalResult: { en: '80%', id: '80%' },
+        interpretation: { en: 'Investigate where the remaining 20% failed before coding UI.', id: 'Telusuri titik hambatan 20% peserta sebelum masuk tahap koding.' },
+      }
+    );
+  }
+
+  // PROMPT-AI-WORKPLACE (3 distinct quant checks)
+  if (slot === 0) {
+    return rotateIdx(
+      ['60.0%', '62.5%', '75.0%', '50.0%'],
+      (v) => `Harmonic F1 = ${v}`,
+      (v) => `Skor F1 Harmonik = ${v}`,
+      'Correct: F1 = 2 × (0.75 × 0.50) / (0.75 + 0.50) = 0.75 / 1.25 = 60.0%.',
+      'Benar: F1 = 2 × (0,75 × 0,50) / (0,75 + 0,50) = 0,75 / 1,25 = 60,0%.',
+      'Incorrect harmonic mean: Use F1 = 2 × (0.75 × 0.50) / (0.75 + 0.50) = 60.0% (not unweighted 62.5%).',
+      'Keliru: Gunakan rata-rata harmonik F1 = 2 × (0,75 × 0,50) / (0,75 + 0,50) = 60,0%, bukan rata-rata 62,5%.',
+      'F1 = 2 × (Precision × Recall) / (Precision + Recall)',
+      'During RAG prompt benchmarking on 100 test tickets, Precision = 75.0% and Recall = 50.0%. What is the exact F1 score?',
+      'Pada pengujian benchmark prompt RAG terhadap 100 tiket uji, diperoleh Precision = 75,0% dan Recall = 50,0%. Berapakah skor F1 eksaknya?',
+      {
+        knownVariables: { en: 'Precision = 0.75, Recall = 0.50', id: 'Precision = 0,75, Recall = 0,50' },
+        requiredResult: { en: 'Balanced Prompt Benchmark F1', id: 'Skor F1 Evaluasi Prompt' },
+        formula: '2 * (0.75 * 0.50) / (0.75 + 0.50)',
+        variableDefinitions: { en: 'Harmonic balance between accuracy and completeness', id: 'Keseimbangan ketepatan dan cakupan penarikan bukti' },
+        calculationSteps: { en: '0.75 / 1.25 = 0.600 (60.0%).', id: '0,75 / 1,25 = 0,600 (60,0%).' },
+        unitConversions: { en: 'Percentage', id: 'Persen' },
+        assumptions: { en: 'Binary grounded classification rubric.', id: 'Rubrik uji ground-truth terkurasi.' },
+        finalResult: { en: '60.0%', id: '60,0%' },
+        interpretation: { en: 'Prevents optimizing precision at the expense of missed answers.', id: 'Mencegah pengetatan prompt yang justru membuang banyak jawaban benar.' },
+      }
+    );
+  }
+  if (slot === 1) {
+    return rotateIdx(
+      ['94.0%', '97.0%', '90.0%', '88.0%'],
+      (v) => `Grounded Citation Accuracy = ${v}`,
+      (v) => `Akurasi Sitasi Terlandasi = ${v}`,
+      'Correct: 470 verified answers out of 500 sampled Copilot responses = 470 / 500 = 94.0%.',
+      'Benar: 470 jawaban terverifikasi dari 500 sampel respons Copilot = 470 / 500 = 94,0%.',
+      'Incorrect denominator: 470 / 500 = 94.0% (6.0% unsupported rate).',
+      'Keliru: Bagi 470 respons valid dengan 500 sampel = 94,0%.',
+      'Grounded Rate % = (Responses Supported by Retrieved Context / Total Evaluated) × 100%',
+      'In an internal audit of 500 RAG Copilot outputs, 470 answers cite valid supporting policy passages while 30 extrapolate unsupported statements. What is the grounded accuracy rate?',
+      'Dalam audit internal atas 500 keluaran RAG Copilot, 470 jawaban merujuk pasal kebijakan yang sah sementara 30 menyertakan pernyataan tak berdasar. Berapa tingkat akurasi terlandasinya?',
+      {
+        knownVariables: { en: 'Grounded = 470, Sample = 500', id: 'Terverifikasi = 470, Sampel = 500' },
+        requiredResult: { en: 'RAG Groundedness %', id: 'Persentase Landasan RAG' },
+        formula: '(470 / 500) × 100%',
+        variableDefinitions: { en: 'Measures empirical faithfulness to source documents', id: 'Mengukur kepatuhan jawaban pada dokumen sumber' },
+        calculationSteps: { en: '470 / 500 = 0.94 (94.0%).', id: '470 / 500 = 0,94 (94,0%).' },
+        unitConversions: { en: 'Percentage', id: 'Persen' },
+        assumptions: { en: 'Human SME golden dataset evaluation.', id: 'Evaluasi menggunakan set sampel terkurasi.' },
+        finalResult: { en: '94.0%', id: '94,0%' },
+        interpretation: { en: 'Remaining 6% hallucinations guide retrieval chunk tuning.', id: 'Sisa 6% menuntun perbaikan ukuran potongan dokumen RAG.' },
+      }
+    );
+  }
+  return rotateIdx(
+    ['6.5 hours', '3.5 hours', '13.0 hours', '1.5 hours'],
+    (v) => `Net Time Saved = ${v} per week`,
+    (v) => `Penghematan Bersih = ${v} per minggu`,
+    'Correct: 8.0 hrs gross summarization time saved minus 1.5 hrs human verification review = 6.5 hours net saved weekly.',
+    'Benar: 8,0 jam hemat draf awal dikurangi 1,5 jam waktu tinjauan validasi manusia = 6,5 jam bersih per minggu.',
+    'Incorrect net ROI: Subtract mandatory human review overhead (1.5h) from gross time saved (8.0h) = 6.5h.',
+    'Keliru: Kurangkan waktu review wajib manusia (1,5 jam) dari penghematan kotor (8,0 jam) = 6,5 jam.',
+    'Net Automation Time Saved = Gross Draft Time Saved − Human Review Overhead',
+    'A workplace Copilot drafts weekly summaries saving 8.0 manual hours, while human staff spend 1.5 hours reviewing citations and edge cases. What is the net weekly time saved?',
+    'Copilot kerja menghemat 8,0 jam penyusunan ringkasan mingguan, sementara staf menghabiskan 1,5 jam untuk memeriksa sitasi dan pengecualian kasus. Berapa penghematan waktu bersih per minggu?',
+    {
+      knownVariables: { en: 'Gross Saved = 8.0h, Human Review = 1.5h', id: 'Hemat Kotor = 8,0 jam, Review = 1,5 jam' },
+      requiredResult: { en: 'Net Time Savings', id: 'Penghematan Waktu Bersih' },
+      formula: '8.0 - 1.5 = 6.5 hours',
+      variableDefinitions: { en: 'Accounts for mandatory human-in-the-loop quality control', id: 'Memperhitungkan waktu kontrol mutu manusia secara realistis' },
+      calculationSteps: { en: '8.0 − 1.5 = 6.5 net hours/week.', id: '8,0 − 1,5 = 6,5 jam bersih/minggu.' },
+      unitConversions: { en: 'Hours per week', id: 'Jam per minggu' },
+      assumptions: { en: 'No downstream rework escaped review.', id: 'Review menyaring galat sebelum rilis eksternal.' },
+      finalResult: { en: '6.5 hours/week', id: '6,5 jam/minggu' },
+      interpretation: { en: 'Realistic AI productivity models include human review time.', id: 'Perhitungan ROI AI sehat selalu memperhitungkan waktu validasi manusia.' },
+    }
+  );
+}
+
 export function generateCurriculumQuestionsForTrack(track) {
   const ITEMS_PER_TRACK = 50;
   const rng = makeRng(hashStr(track.trackId));
@@ -1241,14 +1815,17 @@ export function generateCurriculumQuestionsForTrack(track) {
     // Inject verified quantitative math questions at indices 21, 31, 41 across tracks
     if (i === 21 || i === 31 || i === 41) {
       const isIndoQuantTrack = ['PBJ-LKPP-L1', 'BSMR-BANK-RISK', 'TAX-BREVET-AB', 'BNSP-K3-HSE'].includes(track.trackId);
+      const isProExpansionQuant = ['KANBAN-PRO-PK1', 'AWS-SAA-C03', 'AZURE-AZ-104', 'K8S-TERRAFORM-DEVOPS', 'EXCEL-SQL-MODELING', 'PROMPT-AI-WORKPLACE', 'UIUX-PRODUCT-DESIGN', 'DIGITAL-MKT-ANALYTICS'].includes(track.trackId);
       const { primaryMeta, mappings, furtherIds } = resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom);
       const mFn = MATH_GENERATORS[(i + track.number) % MATH_GENERATORS.length];
       const mathObj = isIndoQuantTrack
         ? buildIndonesianMath(track.trackId, dom.key, primaryMeta.referenceId, i)
-        : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
+        : isProExpansionQuant
+          ? buildProExpansionMath(track.trackId, dom.key, primaryMeta.referenceId, i)
+          : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.2',
+        version: '1.0.3',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -1337,7 +1914,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.2',
+      version: '1.0.3',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,

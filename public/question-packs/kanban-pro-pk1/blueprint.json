@@ -1,0 +1,47 @@
+{
+  "trackId": "KANBAN-PRO-PK1",
+  "blueprintVersion": "KanbanGuide-2020",
+  "effectiveDate": "2020-12-01",
+  "officialQuestionCount": 80,
+  "scoredQuestionCount": 80,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 60,
+  "officialPassNote": {
+    "en": "ProKanban.org PK I assesses The Kanban Guide (80 questions, 60 minutes, 85% score; fixed topic weights are not published).",
+    "id": "Ujian PK I ProKanban.org menguji The Kanban Guide (80 soal, 60 menit, ambang 85%; bobot per topik bersifat internal latihan)."
+  },
+  "passingRuleType": "OFFICIAL_THRESHOLD",
+  "officialPassPct": 85,
+  "domains": [
+    {
+      "key": "pk_principles",
+      "label": {
+        "en": "Understanding Kanban & Optimization of Flow",
+        "id": "Pemahaman Kanban & Optimalisasi Aliran Nilai"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pk_system_design",
+      "label": {
+        "en": "Designing & Operating a Kanban System (WIP & Policies)",
+        "id": "Desain & Operasi Sistem Kanban (Batas WIP & Kebijakan)"
+      },
+      "weightPct": 40,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pk_flow_metrics",
+      "label": {
+        "en": "Predictability, Little's Law, SLE & Flow Metrics",
+        "id": "Prediktabilitas, Hukum Little, SLE & 4 Metrik Aliran"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "The Kanban Guide (ProKanban.org / KanbanGuides.org)",
+  "sourceUrl": "https://kanbanguides.org/the-kanban-guide/",
+  "verificationStatus": "Officially Verified"
+}

@@ -895,4 +895,193 @@ export const FORMULA_LAB_ITEMS: FormulaItem[] = [
       expectedOutput: 'FR 6.00 | SR 90.0',
     },
   },
+  {
+    id: 'kanban-littles-law',
+    domain: 'operations',
+    name: { en: "Kanban Flow Metrics & Little's Law", id: 'Metrik Aliran Kanban Pro & Hukum Little' },
+    equation: 'Average Cycle Time = Avg WIP / Avg Throughput',
+    definition: {
+      en: "Relates average Work in Progress (WIP), Throughput, and Cycle Time in stable Kanban systems under The Kanban Guide.",
+      id: 'Menghubungkan rata-rata Work in Progress (WIP), Throughput, dan Cycle Time pada sistem Kanban stabil sesuai The Kanban Guide (ProKanban).',
+    },
+    applicability: {
+      en: 'ProKanban PK I workflow calibration, WIP limit tuning, and delivery forecasting.',
+      id: 'Kalibrasi aliran Kanban PK I, penentuan batas WIP, serta evaluasi Service Level Expectation (SLE).',
+    },
+    assumptions: {
+      en: 'Average arrival rate equals departure rate over the measurement window with conserved units.',
+      id: 'Laju kedatangan item rata-rata seimbang dengan laju penyelesaian pada jendela ukur yang sama.',
+    },
+    commonMistakes: {
+      en: 'Assuming Little’s Law predicts single-item completion dates or applying it with mismatched time units (days vs weeks).',
+      id: 'Mengira Hukum Little memprediksi tanggal selesai satu item tunggal atau mencampur satuan hari dan minggu.',
+    },
+    variables: [
+      { key: 'wip', symbol: 'WIP', label: { en: 'Average WIP (items)', id: 'Rata-rata WIP (item)' }, defaultValue: 12, min: 0, step: 1 },
+      { key: 'throughput', symbol: 'TH', label: { en: 'Throughput (items / period)', id: 'Throughput (item / periode)' }, defaultValue: 3, min: 0.1, step: 0.5 },
+    ],
+    compute: ({ wip = 0, throughput = 1 }) => {
+      const ct = wip / (throughput || 1);
+      return {
+        value: ct,
+        formatted: `${ct.toFixed(2)} periods`,
+        interpretation: {
+          en: `Average Cycle Time = ${ct.toFixed(2)} periods. Cutting active WIP in half at equal throughput cuts average Cycle Time in half.`,
+          id: `Rata-rata Cycle Time = ${ct.toFixed(2)} periode. Menurunkan WIP aktif secara terkontrol memangkas waktu tunggu rata-rata.`,
+        },
+        steps: {
+          en: `Cycle Time = ${wip} / ${throughput} = ${ct.toFixed(2)} periods`,
+          id: `Cycle Time = ${wip} / ${throughput} = ${ct.toFixed(2)} periode`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: '12 items in active WIP with steady throughput of 3 items per week.', id: '12 item aktif dalam WIP dengan throughput stabil 3 item per minggu.' },
+      inputs: { wip: 12, throughput: 3 },
+      expectedOutput: '4.00 periods',
+    },
+  },
+  {
+    id: 'cloud-composite-sla',
+    domain: 'operations',
+    name: { en: 'Cloud Parallel Redundancy Composite Availability SLA', id: 'Ketersediaan Komposit Redundansi Cloud Paralel (Multi-AZ)' },
+    equation: 'Parallel Availability = 1 − (1 − A)^n',
+    definition: {
+      en: 'Calculates effective availability across n independent failover zones or replicas (AWS SAA-C03 / Azure AZ-104 Resilience).',
+      id: 'Menghitung ketersediaan sistem komposit dari n zona atau replika failover paralel yang independen (AWS SAA-C03 / Azure AZ-104).',
+    },
+    applicability: {
+      en: 'Multi-AZ active-active load balancing, multi-zone cluster architectures, and SLA governance.',
+      id: 'Perancangan beban kerja aktif-aktif Multi-AZ dan perhitungan target SLA infrastruktur cloud.',
+    },
+    assumptions: {
+      en: 'Each replica/AZ fails independently with identical individual availability ratio A.',
+      id: 'Setiap zona/replika memiliki tingkat kegagalan independen dengan rasio ketersediaan tunggal A.',
+    },
+    commonMistakes: {
+      en: 'Multiplying single-tier availabilities (serial dependency) instead of parallel failover complement 1 − (1 − A)^n.',
+      id: 'Mengalikan rasio seperti arsitektur serial padahal node paralel tetap berjalan selama minimal satu zona hidup.',
+    },
+    variables: [
+      { key: 'singlePct', symbol: 'A%', label: { en: 'Single-Zone Availability (%)', id: 'Ketersediaan 1 Zona (%)' }, defaultValue: 99, min: 1, max: 99.999, step: 0.1 },
+      { key: 'zones', symbol: 'n', label: { en: 'Independent Active Zones (n)', id: 'Jumlah Zona Independen (n)' }, defaultValue: 2, min: 1, max: 5, step: 1 },
+    ],
+    compute: ({ singlePct = 99, zones = 2 }) => {
+      const a = Math.min(0.999999, Math.max(0, singlePct / 100));
+      const n = Math.max(1, Math.round(zones));
+      const comp = (1 - Math.pow(1 - a, n)) * 100;
+      return {
+        value: comp,
+        formatted: `${comp.toFixed(2)}%`,
+        interpretation: {
+          en: `${n} independent zones at ${singlePct}% achieve ${comp.toFixed(2)}% composite SLA.`,
+          id: `${n} zona independen pada ${singlePct}% menghasilkan SLA komposit ${comp.toFixed(2)}%.`,
+        },
+        steps: {
+          en: `1 - (1 - ${a.toFixed(4)})^${n} = ${(comp / 100).toFixed(6)} (${comp.toFixed(2)}%)`,
+          id: `1 - (1 - ${a.toFixed(4)})^${n} = ${(comp / 100).toFixed(6)} (${comp.toFixed(2)}%)`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: '2 independent active zones each providing 99% availability behind a resilient load balancer.', id: '2 zona independen aktif masing-masing bersertifikat 99% SLA di balik load balancer.' },
+      inputs: { singlePct: 99, zones: 2 },
+      expectedOutput: '99.99%',
+    },
+  },
+  {
+    id: 'marketing-roas-cac',
+    domain: 'communication',
+    name: { en: 'Return on Ad Spend (ROAS) & Customer Acquisition Cost (CAC)', id: 'Return on Ad Spend (ROAS) & Biaya Akuisisi Pelanggan (CAC)' },
+    equation: 'ROAS = Attributed Revenue / Ad Spend; CAC = Total Spend / Customers',
+    definition: {
+      en: 'Measures paid digital acquisition efficiency by comparing gross attributed sales return against marketing spend and new customer volume.',
+      id: 'Mengukur efektivitas belanja iklan digital dari rasio pendapatan terhadap biaya kampanye serta biaya akuisisi per pelanggan baru.',
+    },
+    applicability: {
+      en: 'Performance marketing budget allocation, funnel attribution auditing, and e-commerce unit economics.',
+      id: 'Alokasi anggaran kampanye berbayar, audit atribusi corong penjualan, dan ekonomi unit e-commerce.',
+    },
+    assumptions: {
+      en: 'Attributed revenue and customer count share consistent GA4 attribution windows.',
+      id: 'Pendapatan terukur dan jumlah pelanggan baru berasal dari jendela atribusi yang konsisten.',
+    },
+    commonMistakes: {
+      en: 'Confusing gross revenue ROAS with net contribution profit after COGS (gross margin deduction).',
+      id: 'Menyamakan ROAS omzet kotor dengan profitabilitas bersih tanpa menghitung HPP produk.',
+    },
+    variables: [
+      { key: 'revenue', symbol: 'Rev', label: { en: 'Attributed Revenue (M)', id: 'Pendapatan Iklan (jt)' }, defaultValue: 180, min: 0, step: 10 },
+      { key: 'spend', symbol: 'Spend', label: { en: 'Campaign Ad Spend (M)', id: 'Biaya Iklan (jt)' }, defaultValue: 30, min: 0.1, step: 5 },
+    ],
+    compute: ({ revenue = 0, spend = 1 }) => {
+      const roas = revenue / (spend || 1);
+      return {
+        value: roas,
+        formatted: `${roas.toFixed(2)}x`,
+        interpretation: {
+          en: `ROAS = ${roas.toFixed(2)}x (${(roas * 100).toFixed(0)}% gross return on campaign investment).`,
+          id: `ROAS = ${roas.toFixed(2)}x (menghasilkan Rp ${(roas).toFixed(2)} per Rp 1 biaya iklan).`,
+        },
+        steps: {
+          en: `ROAS = ${revenue} / ${spend} = ${roas.toFixed(2)}x`,
+          id: `ROAS = ${revenue} / ${spend} = ${roas.toFixed(2)}x`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: 'Attributed campaign revenue of 180 from 30 ad spend.', id: 'Pendapatan terukur Rp 180 juta dari belanja iklan Rp 30 juta.' },
+      inputs: { revenue: 180, spend: 30 },
+      expectedOutput: '6.00x',
+    },
+  },
+  {
+    id: 'excel-weighted-margin',
+    domain: 'finance',
+    name: { en: 'Weighted Portfolio Margin (Excel SUMPRODUCT / SQL)', id: 'Margin Portofolio Tertimbang (Excel SUMPRODUCT / SQL)' },
+    equation: 'Weighted Margin % = ((R1 × M1) + (R2 × M2)) / (R1 + R2)',
+    definition: {
+      en: 'Computes revenue-weighted blended gross margin without falling into the unweighted simple-average distortion trap.',
+      id: 'Menghitung margin gabungan tertimbang pendapatan agar analisis keuangan Excel/SQL bebas dari bias rata-rata sederhana.',
+    },
+    applicability: {
+      en: 'Spreadsheet variance modeling, SQL KPI aggregations, and multi-product margin reviews.',
+      id: 'Pemodelan varian Excel, agregasi KPI kueri SQL, dan evaluasi margin multi-lini produk.',
+    },
+    assumptions: {
+      en: 'Segment margins are expressed in percentages on net revenue.',
+      id: 'Margin tiap segmen dinyatakan dalam persentase terhadap pendapatan bersih.',
+    },
+    commonMistakes: {
+      en: 'Taking AVG(margin_pct) directly instead of SUM(revenue * margin_pct) / SUM(revenue).',
+      id: 'Memakai AVERAGE() atau AVG() langsung atas kolom persentase tanpa pembobotan nilai transaksi.',
+    },
+    variables: [
+      { key: 'revA', symbol: 'R1', label: { en: 'Segment A Revenue', id: 'Pendapatan Segmen A' }, defaultValue: 400, min: 0, step: 50 },
+      { key: 'mA', symbol: 'M1%', label: { en: 'Segment A Margin (%)', id: 'Margin Segmen A (%)' }, defaultValue: 25, min: 0, max: 100, step: 1 },
+      { key: 'revB', symbol: 'R2', label: { en: 'Segment B Revenue', id: 'Pendapatan Segmen B' }, defaultValue: 600, min: 0, step: 50 },
+      { key: 'mB', symbol: 'M2%', label: { en: 'Segment B Margin (%)', id: 'Margin Segmen B (%)' }, defaultValue: 40, min: 0, max: 100, step: 1 },
+    ],
+    compute: ({ revA = 0, mA = 0, revB = 0, mB = 0 }) => {
+      const totalRev = revA + revB || 1;
+      const weighted = (revA * mA + revB * mB) / totalRev;
+      return {
+        value: weighted,
+        formatted: `${weighted.toFixed(2)}%`,
+        interpretation: {
+          en: `Revenue-weighted blended margin is ${weighted.toFixed(2)}% across total revenue ${totalRev.toFixed(0)}.`,
+          id: `Margin gabungan tertimbang pendapatan sebesar ${weighted.toFixed(2)}% dari total pendapatan ${totalRev.toFixed(0)}.`,
+        },
+        steps: {
+          en: `((${revA}×${mA}%) + (${revB}×${mB}%)) / (${revA}+${revB}) = ${weighted.toFixed(2)}%`,
+          id: `((${revA}×${mA}%) + (${revB}×${mB}%)) / (${revA}+${revB}) = ${weighted.toFixed(2)}%`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: 'Segment A has 400 revenue at 25% margin; Segment B has 600 revenue at 40% margin.', id: 'Segmen A pendapatan 400 margin 25%; Segmen B pendapatan 600 margin 40%.' },
+      inputs: { revA: 400, mA: 25, revB: 600, mB: 40 },
+      expectedOutput: '34.00%',
+    },
+  },
 ];

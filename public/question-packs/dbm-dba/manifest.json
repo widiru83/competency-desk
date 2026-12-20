@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dbm-dba",
   "trackId": "DBM-DBA",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31865,
+  "compressedSizeBytes": 31866,
   "uncompressedSizeBytes": 391994,
-  "sha256": "316cbf226573b06a1f351cf9a9d77210d3161e86df006f178b445065baeede85",
-  "uncompressedSha256": "af7310ffc548c0cf21bc7e602c63218da0ad82f2e18246bc9a910a478c598aab",
+  "sha256": "70502968ee3e182ac29ff2619541bacef182ad7f6d540fc40a21994b48d1dbb0",
+  "uncompressedSha256": "306f530f5742182e52ac18c6ef7e6af5cbc55179b45cc81dabaa381ad232eebb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dbm-dba/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/dbm-dba/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

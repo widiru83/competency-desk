@@ -1,0 +1,55 @@
+{
+  "trackId": "PROMPT-AI-WORKPLACE",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "ai_prompt_design",
+      "label": {
+        "en": "Structured Prompt Architecture, Few-Shot & Schemas",
+        "id": "Struktur Prompt Terarah, Few-Shot & Keluaran JSON"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ai_rag_grounding",
+      "label": {
+        "en": "RAG Context Grounding, Citations & Hallucination Control",
+        "id": "Landasan RAG, Sitasi Bukti & Pengendalian Halusinasi"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ai_no_code_auto",
+      "label": {
+        "en": "Copilot Productivity & Human-in-the-Loop Automation",
+        "id": "Produktivitas Copilot & Otomatisasi Alur Kerja Manusia"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ai_safety_owasp",
+      "label": {
+        "en": "Prompt Injection Defense, PII Redaction & AI Policy",
+        "id": "Pertahanan Prompt Injection, Privasi PII & Kepatuhan"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "NIST AI RMF Playbook & OWASP Top 10 for LLM Applications",
+  "sourceUrl": "https://genai.owasp.org/",
+  "verificationStatus": "Officially Verified"
+}

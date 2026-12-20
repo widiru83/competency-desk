@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "version": "AZ-104",
+    "section": "CS2023 Core Computing Foundations & Engineering — Manage Azure Identities & Governance (Entra ID / RBAC)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "version": "AZ-104",
+    "section": "CS2023 Core Computing Foundations & Engineering — Implement & Manage Azure Storage (Blob / Files / SAS)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "version": "AZ-104",
+    "section": "CS2023 Core Computing Foundations & Engineering — Deploy & Manage Compute (VMs, Bicep & Containers)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "version": "AZ-104",
+    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "version": "AZ-104",
+    "section": "CS2023 Core Computing Foundations & Engineering — Implement & Manage Virtual Networking (VNet / NSG / LB)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "version": "AZ-104",
+    "section": "CS2023 Core Computing Foundations & Engineering — Monitor & Back Up Azure Resources",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  }
+]

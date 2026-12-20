@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-sbp",
   "trackId": "EXEC-SBP",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31808,
+  "compressedSizeBytes": 31809,
   "uncompressedSizeBytes": 393520,
-  "sha256": "74a2a38d8909de559f66a32507e8e41497bd0169d5dcb15d5e23ab0dc9751ef0",
-  "uncompressedSha256": "f950ea0324fb065ea77b4c543e7577dac83e1f9f810370a2a91c5a775cd43dd7",
+  "sha256": "1a83c36b48dca5a8b12bf13ab41139635abd13c0e5195a9f30072bc51a7451f9",
+  "uncompressedSha256": "e9ecf0871ddeecc9027bc093c09d4e41174768679e151c9ea1c2081222ae3f4a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-sbp/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/exec-sbp/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

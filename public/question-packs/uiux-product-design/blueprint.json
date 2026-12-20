@@ -1,0 +1,55 @@
+{
+  "trackId": "UIUX-PRODUCT-DESIGN",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "ux_research_ia",
+      "label": {
+        "en": "User Research, Information Architecture & User Flows",
+        "id": "Riset Pengguna, Arsitektur Informasi & Alur Tugas"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ui_design_sys",
+      "label": {
+        "en": "Design Systems, Tokens, Components & Responsive Grids",
+        "id": "Sistem Desain, Token, Komponen & Tata Letak Responsif"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ux_a11y_wcag",
+      "label": {
+        "en": "WCAG 2.2 AA Contrast, Focus Order & Assistive Semantics",
+        "id": "Standar Aksesibilitas WCAG 2.2 AA & Navigasi Papan Ketik"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "ux_validation",
+      "label": {
+        "en": "Usability Testing, Heuristic Evaluation & Handoff QA",
+        "id": "Uji Kebergunaan, Evaluasi Heuristik & Serah Terima Dev"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "W3C Web Content Accessibility Guidelines (WCAG) 2.2",
+  "sourceUrl": "https://www.w3.org/TR/WCAG22/",
+  "verificationStatus": "Officially Verified"
+}

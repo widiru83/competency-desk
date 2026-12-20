@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bit-cs",
   "trackId": "BIT-CS",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34536,
+  "compressedSizeBytes": 34537,
   "uncompressedSizeBytes": 402026,
-  "sha256": "e1cd2d0d1236961388dfce0c2a5286989166c38b49bf16f05667c65976bcf802",
-  "uncompressedSha256": "3664b10926e445bd7032a7fd7be8df3bebba4ec327d1dc4ccfaf7769e7385aa7",
+  "sha256": "fb736a8bf51ea9171b7bdcb12890ff33b628e17fb6132ee1af9ed94e19fe73b9",
+  "uncompressedSha256": "13a8f9347efb0e260a4e2a428fe268e0b8cda8bb47f0b18cc3713ecae00eefd7",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bit-cs/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/bit-cs/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

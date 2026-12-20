@@ -1,0 +1,55 @@
+{
+  "trackId": "DIGITAL-MKT-ANALYTICS",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "mkt_tech_seo",
+      "label": {
+        "en": "Technical SEO, Crawling, Structured Data & Core Web Vitals",
+        "id": "SEO Teknis, Indeks Pencarian, Schema & Core Web Vitals"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "mkt_funnel_roas",
+      "label": {
+        "en": "Performance Funnels, ROAS, CAC & Paid Attribution",
+        "id": "Corong Konversi, Perhitungan ROAS/CAC & Atribusi"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "mkt_cro_ab",
+      "label": {
+        "en": "Landing Page CRO, Experiment Design & Statistical Lift",
+        "id": "Optimasi Konversi CRO & Uji Eksperimen A/B"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "mkt_ga4_privacy",
+      "label": {
+        "en": "Event Analytics, Consent Governance & Data Privacy",
+        "id": "Pelacakan Event Analitik & Tata Kelola Persetujuan Privasi"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Google Search Central Documentation & Digital Analytics Metrics",
+  "sourceUrl": "https://developers.google.com/search/docs",
+  "verificationStatus": "Officially Verified"
+}

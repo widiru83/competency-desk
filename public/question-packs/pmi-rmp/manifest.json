@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmi-rmp",
   "trackId": "PMI-RMP",
-  "version": "1.0.2",
-  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -38,18 +38,18 @@
   },
   "compressedSizeBytes": 31101,
   "uncompressedSizeBytes": 370543,
-  "sha256": "51ae209761abfbfaa4e488b8e1d2edfbb51d398d88f76b05fc6893724680f284",
-  "uncompressedSha256": "3b36d21a75a24aa7f5d3c31b25ccbe78fc5eaeeaaa8f771beedccf8a729971a6",
+  "sha256": "570041a212ce4cee060f69b7bd021c708cb1cd12ab6e844cabc692ba2d70e108",
+  "uncompressedSha256": "8352c36bf3cb0f7c981a0d4eb1a435df579cc7ccaf69d806c1f3efdbf1fe58eb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmi-rmp/questions-v1.0.2.json.gz",
+  "downloadPath": "question-packs/pmi-rmp/questions-v1.0.3.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

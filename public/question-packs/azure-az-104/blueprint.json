@@ -1,0 +1,64 @@
+{
+  "trackId": "AZURE-AZ-104",
+  "blueprintVersion": "AZ-104-2025",
+  "effectiveDate": "2025-01-01",
+  "officialQuestionCount": 60,
+  "scoredQuestionCount": 60,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 120,
+  "officialPassNote": {
+    "en": "Derived from Microsoft Learn AZ-104 published ranges (20-25 / 15-20 / 20-25 / 15-20 / 10-15%). Scaled passing score 700/1000.",
+    "id": "Mengacu rentang bobot resmi Microsoft Learn AZ-104 (skor skala resmi 700/1000); simulasi latihan independen."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "az_identity_gov",
+      "label": {
+        "en": "Manage Azure Identities & Governance (Entra ID / RBAC)",
+        "id": "Kelola Identitas & Tata Kelola Azure (Entra ID / RBAC)"
+      },
+      "weightPct": 22,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "az_storage",
+      "label": {
+        "en": "Implement & Manage Azure Storage (Blob / Files / SAS)",
+        "id": "Implementasi & Kelola Penyimpanan Azure"
+      },
+      "weightPct": 18,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "az_compute",
+      "label": {
+        "en": "Deploy & Manage Compute (VMs, Bicep & Containers)",
+        "id": "Kelola Komputasi, Bicep/ARM & Kontainer"
+      },
+      "weightPct": 23,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "az_networking",
+      "label": {
+        "en": "Implement & Manage Virtual Networking (VNet / NSG / LB)",
+        "id": "Jaringan Virtual (VNet, NSG, Peering & Load Balancer)"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "az_monitoring",
+      "label": {
+        "en": "Monitor & Back Up Azure Resources",
+        "id": "Pemantauan Azure Monitor & Pemulihan Cadangan"
+      },
+      "weightPct": 17,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Microsoft Learn Study Guide for Exam AZ-104",
+  "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+  "verificationStatus": "Officially Verified"
+}

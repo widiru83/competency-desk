@@ -1,0 +1,42 @@
+[
+  {
+    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+    "version": "SAA-C03",
+    "section": "CS2023 Core Computing Foundations & Engineering — Domain 1: Design Secure Architectures",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+    "version": "SAA-C03",
+    "section": "CS2023 Core Computing Foundations & Engineering — Domain 2: Design Resilient Architectures",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+    "version": "SAA-C03",
+    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+    "version": "SAA-C03",
+    "section": "CS2023 Core Computing Foundations & Engineering — Domain 3: Design High-Performing Architectures",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
+    "version": "SAA-C03",
+    "section": "CS2023 Core Computing Foundations & Engineering — Domain 4: Design Cost-Optimized Architectures",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  }
+]

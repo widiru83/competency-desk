@@ -1,0 +1,64 @@
+{
+  "trackId": "K8S-TERRAFORM-DEVOPS",
+  "blueprintVersion": "CKA-TF-2025",
+  "effectiveDate": "2025-01-01",
+  "officialQuestionCount": 60,
+  "scoredQuestionCount": 60,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 120,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "k8s_arch_iac",
+      "label": {
+        "en": "Cluster Architecture, Installation & Terraform IaC State",
+        "id": "Arsitektur Klaster, Kubeadm & Manajemen State Terraform"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k8s_workloads",
+      "label": {
+        "en": "Workloads, Scheduling, HPA & Rolling Deployments",
+        "id": "Beban Kerja Pod, HPA & Strategi Rilis"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k8s_network",
+      "label": {
+        "en": "Services, Ingress, CoreDNS & NetworkPolicies",
+        "id": "Layanan Jaringan, Ingress & NetworkPolicy"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k8s_storage_tf",
+      "label": {
+        "en": "Persistent Storage (PV/PVC) & Remote State Locking",
+        "id": "Penyimpanan Persisten & Penguncian State IaC"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k8s_troubleshoot",
+      "label": {
+        "en": "Node/Pod Troubleshooting, Logging & Drift Remediation",
+        "id": "Troubleshooting Klaster, Log & Perbaikan Drift IaC"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Kubernetes CNCF CKA Curriculum & HashiCorp Terraform 003 Objectives",
+  "sourceUrl": "https://kubernetes.io/docs/home/",
+  "verificationStatus": "Officially Verified"
+}

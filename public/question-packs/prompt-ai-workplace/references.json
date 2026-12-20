@@ -1,0 +1,42 @@
+[
+  {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Structured Prompt Architecture, Few-Shot & Schemas",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROMPT-AI-WORKPLACE"
+  },
+  {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — RAG Context Grounding, Citations & Hallucination Control",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROMPT-AI-WORKPLACE"
+  },
+  {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROMPT-AI-WORKPLACE"
+  },
+  {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Copilot Productivity & Human-in-the-Loop Automation",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROMPT-AI-WORKPLACE"
+  },
+  {
+    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
+    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Prompt Injection Defense, PII Redaction & AI Policy",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROMPT-AI-WORKPLACE"
+  }
+]

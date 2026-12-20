@@ -123,27 +123,28 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByText(/Welcome back, Widi Raspito Utomo/i)).toBeVisible();
 
-    // 2. Verify Download Center pagination reaches #210/210, Study Guides show tech & Indonesian topics, and install PSM-II & PBJ-LKPP-L1 packs
+    // 2. Verify Download Center pagination reaches #218/218, Study Guides show Kanban Pro / Indonesian / tech topics, and install PSM-II & KANBAN-PRO-PK1 packs
     await page.goto('./#/knowledge-library?tab=guides');
     await expect(page.getByText(/Basic Chip, Semiconductors & Microprocessor Architecture/i).first()).toBeVisible();
     await expect(page.getByText(/Government Procurement Level-1/i).first()).toBeVisible();
+    await expect(page.getByText(/ProKanban\.org PK I/i).first()).toBeVisible();
 
     await page.goto('./#/downloads');
-    await expect(page.getByText(/Catalog Packages: 210 \/ 210/i)).toBeVisible();
-    await expect(page.getByText(/Showing 1–20 of 210 packages/i).first()).toBeVisible();
+    await expect(page.getByText(/Catalog Packages: 218 \/ 218/i)).toBeVisible();
+    await expect(page.getByText(/Showing 1–20 of 218 packages/i).first()).toBeVisible();
 
     await page.getByRole('button', { name: /Last page/i }).first().click();
-    await expect(page.getByText(/#210\/210/)).toBeVisible();
+    await expect(page.getByText(/#218\/218/)).toBeVisible();
     await page.getByRole('button', { name: /First page/i }).first().click();
 
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.2 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.3 installed/i);
 
-    await page.getByPlaceholder(/Search track ID/i).fill('PBJ-LKPP-L1');
-    const pbjRow = page.getByTestId('pack-row-PBJ-LKPP-L1');
-    await pbjRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PBJ-LKPP-L1 v1\.0\.2 installed/i);
+    await page.getByPlaceholder(/Search track ID/i).fill('KANBAN-PRO-PK1');
+    const kanbanRow = page.getByTestId('pack-row-KANBAN-PRO-PK1');
+    await kanbanRow.getByRole('button', { name: /Download/i }).click();
+    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.3 installed/i);
 
     // 3. Study Mode renders Complete 11-Field Learning Experience + Save to Reading List + Personal Note
     await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
@@ -195,7 +196,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.2 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.3 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

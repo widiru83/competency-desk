@@ -1,0 +1,57 @@
+{
+  "packageId": "pkg-k8s-terraform-devops",
+  "trackId": "K8S-TERRAFORM-DEVOPS",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "blueprintVersion": "CKA-TF-2025",
+  "effectiveDate": "2025-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "k8s_arch_iac": 13,
+    "k8s_workloads": 7,
+    "k8s_network": 10,
+    "k8s_storage_tf": 5,
+    "k8s_troubleshoot": 15
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 35443,
+  "uncompressedSizeBytes": 483973,
+  "sha256": "14d99c6c9ba3546c6d7df064a4cb9afe371f24e00b451867ec5f1c3e5b6cf604",
+  "uncompressedSha256": "a839680f137b1f6812fefcf256faf38d5399fc6f4499cbe8ad439db9983de08b",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/k8s-terraform-devops/questions-v1.0.3.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}
