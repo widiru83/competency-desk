@@ -5,8 +5,6 @@ import {
   Pause,
   Flag,
   Calculator as CalcIcon,
-  CheckCircle2,
-  XCircle,
   Award,
   Clock,
   ArrowLeft,
@@ -28,6 +26,13 @@ import {
   selectQuestionsForSession,
 } from '../features/exam-engine/engine';
 import { downloadAndInstallPackage, fetchAvailablePackageIndex } from '../services/packageManager';
+import {
+  evaluateLevelPoolEligibility,
+  evaluateOfficialBlueprintCompliance,
+  validateCertificateEligibilityAtSubmission,
+} from '../services/certificateEligibilityService';
+import { buildPostExamRecommendations } from '../services/recommendationService';
+import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
 import { evaluateArithmeticExpression } from '../security/safeArithmetic';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
@@ -55,8 +60,14 @@ export const ExamSimulatorPage: React.FC = () => {
 
   const [stage, setStage] = useState<Stage>('setup');
   const [trackId, setTrackId] = useState<string>(searchParams.get('track') || installedPackIds[0] || 'PMP');
-  const [mode, setMode] = useState<ExamMode>((searchParams.get('mode') as ExamMode) || 'level_assessment');
+  const [mode, setMode] = useState<ExamMode>(
+    (searchParams.get('mode') as ExamMode) ||
+      (searchParams.get('specific') ? 'custom_exam' : 'quick_practice')
+  );
   const [level, setLevel] = useState<CompetencyLevel>(1);
+  const [specificQuestionIds, setSpecificQuestionIds] = useState<string[]>(() =>
+    (searchParams.get('specific') || '').split(',').map((s) => s.trim()).filter(Boolean)
+  );
   const [timed, setTimed] = useState(true);
   const [questionCount, setQuestionCount] = useState(25);
   const [durationMinutes, setDurationMinutes] = useState(45);
@@ -70,6 +81,7 @@ export const ExamSimulatorPage: React.FC = () => {
   const [questionMap, setQuestionMap] = useState<Map<string, QuestionItem>>(new Map());
   const [result, setResult] = useState<ExamResultRecord | null>(null);
   const [issuedCert, setIssuedCert] = useState<CertificateRecord | null>(null);
+  const [certBlockReasons, setCertBlockReasons] = useState<string[]>([]);
   const [error, setError] = useState('');
   const [installing, setInstalling] = useState(false);
 
@@ -171,13 +183,31 @@ export const ExamSimulatorPage: React.FC = () => {
   }, [stage, activeSession?.sessionId, activeSession?.paused]);
 
   const track = MASTER_CATALOG_MAP.get(trackId);
+  const officialCompliance = useMemo(
+    () => evaluateOfficialBlueprintCompliance(trackId, bank),
+    [trackId, bank]
+  );
+  const levelEligibilityMap = useMemo(() => {
+    const rec: Partial<Record<CompetencyLevel, ReturnType<typeof evaluateLevelPoolEligibility>>> = {};
+    ([1, 2, 3, 4, 5] as CompetencyLevel[]).forEach((lvl) => {
+      rec[lvl] = evaluateLevelPoolEligibility(trackId, lvl, bank);
+    });
+    return rec as Record<CompetencyLevel, ReturnType<typeof evaluateLevelPoolEligibility>>;
+  }, [trackId, bank]);
+
   const filteredCandidateCount = useMemo(() => {
+    if (specificQuestionIds.length > 0) {
+      return bank.filter((q) => specificQuestionIds.includes(q.id)).length;
+    }
     let list = domainFilter === 'ALL' ? bank : bank.filter((q) => q.domainKey === domainFilter);
+    if (mode === 'level_assessment') {
+      list = list.filter((q) => q.level === level);
+    }
     if (mode === 'retake_incorrect') list = list.filter((q) => exposures.get(q.id)?.lastAttemptCorrect === false);
     if (mode === 'unseen_only') list = list.filter((q) => !exposures.has(q.id));
     if (mode === 'formula_practice') list = list.filter((q) => q.isMath || Boolean(q.formula));
     return list.length;
-  }, [bank, domainFilter, mode, exposures]);
+  }, [bank, domainFilter, mode, level, exposures, specificQuestionIds]);
 
   const domainPreview = useMemo(() => {
     if (!track) return [];
@@ -208,10 +238,16 @@ export const ExamSimulatorPage: React.FC = () => {
     }
   };
 
-  const handleStartExam = async () => {
+  const handleStartExam = async (overrideIds?: string[], overrideMode?: ExamMode) => {
     setError('');
     try {
-      const finalCount = mode === 'full_bank' ? filteredCandidateCount : questionCount;
+      const targetMode = overrideMode ?? mode;
+      const useIds = overrideIds ?? (specificQuestionIds.length > 0 ? specificQuestionIds : undefined);
+      const finalCount = useIds
+        ? useIds.length
+        : targetMode === 'full_bank'
+          ? filteredCandidateCount
+          : questionCount;
       if (finalCount <= 0) throw new Error('No matching questions available for this filter.');
       const seed = Math.floor(Date.now() % 1_000_000_000);
       const { picked, pretestMap, optionOrderMap } = selectQuestionsForSession(
@@ -219,31 +255,38 @@ export const ExamSimulatorPage: React.FC = () => {
         {
           trackId,
           packageVersion: track?.packageVersion ?? '1.0.0',
-          mode,
-          timed,
-          isStudyMode: mode === 'study_mode',
+          mode: targetMode,
+          timed: overrideMode === 'study_mode' ? false : timed,
+          isStudyMode: targetMode === 'study_mode',
           questionCount: finalCount,
           durationMinutes,
-          level: mode === 'level_assessment' ? level : undefined,
+          level: targetMode === 'level_assessment' ? level : undefined,
           domainFilter,
           includePretest,
+          specificQuestionIds: useIds,
           seed,
         },
         exposures
       );
 
       const nowIso = new Date().toISOString();
+      const lvlCheck = targetMode === 'level_assessment' ? levelEligibilityMap[level] : undefined;
       const session: ExamSessionRecord = {
         sessionId: `EXM-${generateUuid()}`,
         trackId,
         trackName: track?.name ?? { en: trackId, id: trackId },
         packageVersion: track?.packageVersion ?? '1.0.0',
-        mode,
-        timed,
-        level: mode === 'level_assessment' ? level : undefined,
-        certificateEligible:
-          mode === 'level_assessment' && domainFilter === 'ALL' && timed && finalCount >= 50,
-        isStudyMode: mode === 'study_mode',
+        mode: targetMode,
+        timed: overrideMode === 'study_mode' ? false : timed,
+        level: targetMode === 'level_assessment' ? level : undefined,
+        certificateEligible: Boolean(
+          targetMode === 'level_assessment' &&
+            domainFilter === 'ALL' &&
+            timed &&
+            lvlCheck?.compliant &&
+            !useIds
+        ),
+        isStudyMode: targetMode === 'study_mode',
         includePretest,
         domainFilter,
         questionIds: picked.map((q) => q.id),
@@ -255,8 +298,8 @@ export const ExamSimulatorPage: React.FC = () => {
         strikes: {},
         questionTimesMs: {},
         currentIndex: 0,
-        totalMs: timed ? durationMinutes * 60_000 : 0,
-        remainingMs: timed ? durationMinutes * 60_000 : 0,
+        totalMs: (overrideMode === 'study_mode' ? false : timed) ? durationMinutes * 60_000 : 0,
+        remainingMs: (overrideMode === 'study_mode' ? false : timed) ? durationMinutes * 60_000 : 0,
         startedAt: nowIso,
         updatedAt: nowIso,
         paused: false,
@@ -267,6 +310,7 @@ export const ExamSimulatorPage: React.FC = () => {
       setQuestionMap(new Map(picked.map((q) => [q.id, q])));
       setActiveSession(session);
       setSavedSession(session);
+      setSpecificQuestionIds([]);
       submittingRef.current = false;
       setStage('active');
     } catch (err) {
@@ -307,7 +351,17 @@ export const ExamSimulatorPage: React.FC = () => {
     setConfirmSubmitOpen(false);
     const recipient = profile?.displayName || 'Learner';
     const scored = scoreExamSession(sessionSnap, questionMap, recipient, timedOut);
+    const exactPct =
+      scored.scoredQuestions > 0 ? (scored.scoredCorrect / scored.scoredQuestions) * 100 : 0;
+    const gate = validateCertificateEligibilityAtSubmission({
+      session: sessionSnap,
+      result: scored,
+      questionMap,
+      profile,
+      exactUnroundedPct: exactPct,
+    });
     const cert = await persistExamCompletion(sessionSnap, scored, questionMap);
+    setCertBlockReasons(cert ? [] : gate.reasons);
     setResult(scored);
     setIssuedCert(cert);
     setSavedSession(null);
@@ -487,39 +541,84 @@ export const ExamSimulatorPage: React.FC = () => {
                   {/* Level Assessment Picker (L1..L5) */}
                   {mode === 'level_assessment' && (
                     <div className="space-y-2 rounded-xl border border-slate-200 p-4 dark:border-slate-800">
-                      <div className="flex items-center justify-between">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="text-xs font-bold text-slate-800 uppercase dark:text-slate-200">
-                          Competency Level (Certificate Eligible)
+                          Competency Level Tiers (Exclusive Cognitive Pools)
                         </span>
-                        <span className="text-[11px] text-slate-500">Available distinct bank: {bank.length} Qs</span>
+                        <span className="text-[11px] text-slate-500">Total installed pack: {bank.length} Qs</span>
                       </div>
                       <div className="grid gap-2 sm:grid-cols-5">
                         {([1, 2, 3, 4, 5] as CompetencyLevel[]).map((lvl) => {
                           const rule = COMPETENCY_LEVEL_RULES[lvl];
-                          const disabled = bank.length < rule.recommendedQuestions;
+                          const elig = levelEligibilityMap[lvl];
+                          const disabled = !elig.compliant;
                           return (
                             <button
                               key={lvl}
                               type="button"
-                              disabled={disabled}
                               onClick={() => setLevel(lvl)}
                               className={`rounded-xl border p-2.5 text-left text-xs transition ${
-                                disabled
-                                  ? 'cursor-not-allowed border-slate-200 bg-slate-100 text-slate-400 opacity-70 dark:border-slate-800 dark:bg-slate-900'
-                                  : level === lvl
-                                    ? 'border-blue-700 bg-blue-700 text-white'
-                                    : 'border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800'
+                                level === lvl
+                                  ? 'border-blue-700 bg-blue-700 text-white'
+                                  : disabled
+                                    ? 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400'
+                                    : 'border-emerald-300 bg-emerald-50 text-emerald-950 dark:border-emerald-700'
                               }`}
                             >
                               <div className="font-bold">Level {lvl}</div>
                               <div className="text-[11px]">{rule.recommendedQuestions} Qs · ≥{rule.passingThresholdPct}%</div>
+                              <div className="mt-0.5 text-[10px] opacity-85">
+                                {elig.authoredInTierTotal}/{rule.recommendedQuestions} authored · {elig.reviewedAndEligibleInTierTotal} reviewed
+                              </div>
                             </button>
                           );
                         })}
                       </div>
-                      <p className="text-[11px] text-slate-500">
-                        Levels exceeding currently authored bank items ({bank.length} Qs) are disabled cleanly rather than duplicated.
-                      </p>
+                      {!levelEligibilityMap[level].compliant && (
+                        <div className="rounded-lg border border-amber-300 bg-amber-50 p-3 text-[11px] text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+                          <div className="font-bold">
+                            Level {level} Certificate Assessment Locked (Strict Eligibility Gate)
+                          </div>
+                          <ul className="mt-1 list-disc pl-4">
+                            {levelEligibilityMap[level].blockers.map((b, i) => (
+                              <li key={i}>{b}</li>
+                            ))}
+                          </ul>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setMode('custom_exam');
+                              setQuestionCount(Math.min(25, bank.length));
+                            }}
+                            className="mt-2 rounded-lg bg-amber-700 px-3 py-1 font-semibold text-white hover:bg-amber-800"
+                          >
+                            Switch to Preview Practice Mode (Uncertified)
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {mode === 'official_simulation' && !officialCompliance.compliant && (
+                    <div className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+                      <div className="font-bold">
+                        Official Blueprint Simulation Unavailable (Domain Quotas Unmet Without Redistribution)
+                      </div>
+                      <ul className="mt-1 list-disc pl-4 text-[11px]">
+                        {officialCompliance.blockers.map((b, i) => (
+                          <li key={i}>{b}</li>
+                        ))}
+                      </ul>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setMode('custom_exam');
+                          setQuestionCount(Math.min(30, bank.length));
+                        }}
+                        className="mt-2 rounded-lg bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white"
+                      >
+                        Practice Proportionally in Custom Preview ({Math.min(30, bank.length)} Qs)
+                      </button>
                     </div>
                   )}
 
@@ -597,12 +696,17 @@ export const ExamSimulatorPage: React.FC = () => {
 
                   <button
                     type="button"
-                    disabled={filteredCandidateCount === 0 || questionCount > filteredCandidateCount}
+                    disabled={
+                      filteredCandidateCount === 0 ||
+                      (specificQuestionIds.length === 0 && questionCount > filteredCandidateCount) ||
+                      (mode === 'official_simulation' && !officialCompliance.compliant) ||
+                      (mode === 'level_assessment' && !levelEligibilityMap[level].compliant)
+                    }
                     onClick={() => void handleStartExam()}
                     className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-800 disabled:opacity-50"
                   >
                     <Play className="h-4 w-4" />
-                    {t.exam.startExam} ({mode === 'full_bank' ? filteredCandidateCount : questionCount} Qs)
+                    {t.exam.startExam} ({specificQuestionIds.length > 0 ? specificQuestionIds.length : mode === 'full_bank' ? filteredCandidateCount : questionCount} Qs)
                   </button>
                 </>
               )}
@@ -643,7 +747,6 @@ export const ExamSimulatorPage: React.FC = () => {
     const currentConfidence = activeSession.confidence[currentQ.id];
     const currentFlag = Boolean(activeSession.flags[currentQ.id]);
     const currentStrikes = activeSession.strikes[currentQ.id] ?? {};
-    const evalState = evaluateQuestionResponse(currentQ, chosenIds);
     const showStudyRationale = activeSession.isStudyMode && chosenIds.length > 0;
 
     const totalSec = Math.floor(activeSession.remainingMs / 1000);
@@ -919,24 +1022,12 @@ export const ExamSimulatorPage: React.FC = () => {
                   })}
                 </div>
 
-                {/* Study Mode Explanation Box */}
+                {/* Complete Learning Experience Panel in Study Mode */}
                 {showStudyRationale && (
-                  <div className="mt-5 rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs dark:border-slate-700 dark:bg-slate-800/70">
-                    <div className="mb-1 flex items-center gap-2 font-bold">
-                      {evalState.isFullyCorrect ? (
-                        <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                      ) : (
-                        <XCircle className="h-4 w-4 text-red-600" />
-                      )}
-                      {t.exam.rationaleTitle}
-                    </div>
-                    <p className="leading-relaxed text-slate-700 dark:text-slate-200">
-                      {currentQ.explanation[lang]}
-                    </p>
-                    <p className="mt-2 text-slate-500">
-                      Reference: {currentQ.referenceTitle} ({currentQ.referenceVersion}) — {currentQ.referenceSection}
-                    </p>
-                  </div>
+                  <QuestionLearningPanel
+                    question={currentQ}
+                    onPracticeRelated={(ids) => void handleStartExam(ids, 'study_mode')}
+                  />
                 )}
 
                 {/* Prev / Next Footer */}
@@ -1180,7 +1271,81 @@ export const ExamSimulatorPage: React.FC = () => {
               </div>
             ))}
           </div>
+
+          {!issuedCert && result.mode === 'level_assessment' && certBlockReasons.length > 0 && (
+            <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+              <div className="font-bold">Certificate Not Issued — Eligibility Verification Log</div>
+              <ul className="mt-1 list-disc pl-4">
+                {certBlockReasons.map((r, i) => (
+                  <li key={i}>{r}</li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
+
+        {/* Personalized Weak-Domain Study Recommendations (Rule-Based Offline Engine) */}
+        {buildPostExamRecommendations(result, questionMap).length > 0 && (
+          <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+            <h2 className="mb-3 text-base font-bold text-slate-900 dark:text-white">
+              {lang === 'id'
+                ? 'Rekomendasi Belajar Terarah Berdasarkan Kinerja Anda'
+                : 'Personalized Study Recommendations (Evidence-Based Rules)'}
+            </h2>
+            <div className="space-y-4">
+              {buildPostExamRecommendations(result, questionMap).map((rec) => (
+                <div
+                  key={rec.domainKey}
+                  className="rounded-xl border border-slate-200 p-4 text-xs dark:border-slate-800"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="font-bold text-slate-900 dark:text-white">
+                      {rec.domainLabel[lang]} — {rec.accuracyPct.toFixed(1)}% ({rec.incorrectCount} incorrect / {rec.scoredCount} scored)
+                    </div>
+                    {rec.smallSampleCaution && (
+                      <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-900 dark:bg-amber-950 dark:text-amber-200">
+                        Small Sample Caution (&lt;5 Qs)
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-1 text-slate-600 dark:text-slate-300">{rec.readinessCaveat[lang]}</p>
+                  <div className="mt-2 space-y-1 text-slate-700 dark:text-slate-200">
+                    {rec.studySequence.map((step, i) => (
+                      <div key={i}>{step[lang]}</div>
+                    ))}
+                  </div>
+                  {rec.weakLearningObjectives.length > 0 && (
+                    <div className="mt-2 text-[11px] text-slate-500">
+                      <strong>LOs to Strengthen:</strong> {rec.weakLearningObjectives.join(' · ')}
+                    </div>
+                  )}
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setDomainFilter(rec.domainKey);
+                        setMode('domain_focus');
+                        setStage('setup');
+                      }}
+                      className="rounded-lg bg-blue-700 px-3 py-1.5 font-semibold text-white"
+                    >
+                      {rec.reassessmentAction[lang]}
+                    </button>
+                    {rec.suggestedPracticeQuestionIds.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => void handleStartExam(rec.suggestedPracticeQuestionIds, 'study_mode')}
+                        className="rounded-lg border border-slate-300 px-3 py-1.5 font-semibold dark:border-slate-700"
+                      >
+                        Drill Related Items ({rec.suggestedPracticeQuestionIds.length} Qs)
+                      </button>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Detailed Question Review */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
@@ -1265,10 +1430,10 @@ export const ExamSimulatorPage: React.FC = () => {
                       );
                     })}
                   </div>
-                  <p className="mt-2 text-slate-700 dark:text-slate-300">{q.explanation[lang]}</p>
-                  <p className="mt-1 text-[11px] text-slate-400">
-                    {q.referenceTitle} · {q.referenceSection}
-                  </p>
+                  <QuestionLearningPanel
+                    question={q}
+                    onPracticeRelated={(ids) => void handleStartExam(ids, 'study_mode')}
+                  />
                 </div>
               );
             })}

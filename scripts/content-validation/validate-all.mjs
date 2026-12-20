@@ -1,3 +1,4 @@
+import { remediateTrackQuestions } from '../../content/question-sources/remediate-item.mjs';
 import { PMP_QUESTIONS } from '../../content/question-sources/pmp.mjs';
 import { PSM2_QUESTIONS } from '../../content/question-sources/psm-ii.mjs';
 import { CISSP_QUESTIONS } from '../../content/question-sources/cissp.mjs';
@@ -5,11 +6,11 @@ import { SENIOR_BA_QUESTIONS } from '../../content/question-sources/senior-ba.mj
 import { STRATEGIC_COMM_QUESTIONS } from '../../content/question-sources/strategic-comm.mjs';
 
 export const PILOT_PACKS = [
-  { trackId: 'PMP', questions: PMP_QUESTIONS },
-  { trackId: 'PSM-II', questions: PSM2_QUESTIONS },
-  { trackId: 'CISSP', questions: CISSP_QUESTIONS },
-  { trackId: 'SENIOR-BA', questions: SENIOR_BA_QUESTIONS },
-  { trackId: 'STRATEGIC-COMM', questions: STRATEGIC_COMM_QUESTIONS },
+  { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
+  { trackId: 'PSM-II', questions: remediateTrackQuestions(PSM2_QUESTIONS) },
+  { trackId: 'CISSP', questions: remediateTrackQuestions(CISSP_QUESTIONS) },
+  { trackId: 'SENIOR-BA', questions: remediateTrackQuestions(SENIOR_BA_QUESTIONS) },
+  { trackId: 'STRATEGIC-COMM', questions: remediateTrackQuestions(STRATEGIC_COMM_QUESTIONS) },
 ];
 
 function normalizeText(text) {
@@ -105,6 +106,7 @@ export function validatePack(trackId, items) {
     ['Kw: Stakeholder', (q) => Math.max(0, q.options.findIndex((o) => /stakeholder|pemangku kepentingan/i.test(o.text.en + o.text.id)))],
     ['Kw: Governance', (q) => Math.max(0, q.options.findIndex((o) => /governance|tata kelola/i.test(o.text.en + o.text.id)))],
     ['Kw: Impact Analysis', (q) => Math.max(0, q.options.findIndex((o) => /impact analysis|analisis dampak/i.test(o.text.en + o.text.id)))],
+    ['Kw: Absolute Wording', (q) => Math.max(0, q.options.findIndex((o) => /\b(always|never|only|exclusively|selalu|tidak pernah)\b/i.test(o.text.en + o.text.id)))],
   ];
 
   const biasReport = strategies.map(([name, fn]) => {

@@ -2,7 +2,7 @@
   "packageId": "pkg-cissp",
   "trackId": "CISSP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:00:14.890Z",
+  "publishedAt": "2026-12-20T14:23:03.894Z",
   "blueprintVersion": "CISSP-2024-04",
   "effectiveDate": "2024-04-15",
   "learningObjectivesCount": 50,
@@ -19,10 +19,10 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 25,
-    "practitioner": 25,
-    "advanced": 0,
-    "professional": 0,
+    "foundation": 21,
+    "practitioner": 21,
+    "advanced": 6,
+    "professional": 2,
     "mastery": 0
   },
   "countByType": {
@@ -31,18 +31,18 @@
     "situational_judgment": 25
   },
   "countByLevel": {
-    "1": 50,
-    "2": 0,
-    "3": 0,
-    "4": 0,
+    "1": 21,
+    "2": 21,
+    "3": 6,
+    "4": 2,
     "5": 0
   },
-  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-  "compressedSizeBytes": 48377,
-  "uncompressedSizeBytes": 167855,
-  "sha256": "5c8fff652e0b7179044054b3f937ea01d50f79362908785ff68e2bcf73721bbd",
-  "uncompressedSha256": "a77e636ec445b2178a4f365fe50da62c5bd00794c364e229ee27e2832c023966",
-  "requiredAppVersion": "1.0.0-rc.1",
+  "compressedSizeBytes": 61193,
+  "uncompressedSizeBytes": 371196,
+  "sha256": "bc659ef6545cfde4e17fbf4fdf9c5dac4f8091bab0452e165bebd6c40065542a",
+  "uncompressedSha256": "b2202ed38046e9baf0d0a1c7199b54dbb9d9aa2dca654b7cb99d89d3d5a4ad0b",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"

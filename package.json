@@ -1,6 +1,6 @@
 {
   "name": "competency-desk",
-  "version": "1.0.0-rc.1",
+  "version": "1.0.0-rc.2",
   "private": true,
   "type": "module",
   "description": "Competency Desk (Free Web Edition) — Offline-first PWA for professional certification simulation, academic assessment, and cross-domain competency development by Widiru Studio.",

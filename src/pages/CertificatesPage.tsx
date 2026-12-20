@@ -243,12 +243,23 @@ export const CertificatesPage: React.FC = () => {
                           className={`inline-flex items-center gap-1 font-semibold ${
                             integrityOk ? 'text-emerald-700 dark:text-emerald-400' : 'text-red-600'
                           }`}
+                          title="Verifies only local device snapshot hash integrity; not an external public verification registry."
                         >
                           <ShieldCheck className="h-3.5 w-3.5" />
                           {integrityOk ? 'Local Integrity SHA-256 Verified' : 'Integrity Hash Mismatch'}
                         </span>
                       )}
+                      {selectedCert.validationPolicyVersion && (
+                        <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[10px] dark:bg-slate-800">
+                          Policy: {selectedCert.validationPolicyVersion}
+                        </span>
+                      )}
                     </div>
+                    {selectedCert.legacyNote && (
+                      <p className="mt-1 text-[11px] text-amber-700 dark:text-amber-300">
+                        {selectedCert.legacyNote}
+                      </p>
+                    )}
                   </div>
 
                   <div className="flex flex-wrap items-center gap-2">

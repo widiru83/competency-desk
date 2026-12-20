@@ -2,7 +2,7 @@
   "packageId": "pkg-pmp",
   "trackId": "PMP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:00:14.890Z",
+  "publishedAt": "2026-12-20T14:23:03.894Z",
   "blueprintVersion": "ECO-2026-07",
   "effectiveDate": "2026-07-01",
   "learningObjectivesCount": 72,
@@ -14,11 +14,11 @@
   "availableQuestionCount": 72,
   "validatedQuestionCount": 72,
   "countByDifficulty": {
-    "foundation": 24,
-    "practitioner": 48,
-    "advanced": 0,
-    "professional": 0,
-    "mastery": 0
+    "foundation": 16,
+    "practitioner": 26,
+    "advanced": 18,
+    "professional": 9,
+    "mastery": 3
   },
   "countByType": {
     "situational_judgment": 39,
@@ -28,18 +28,18 @@
     "expert_judgment": 1
   },
   "countByLevel": {
-    "1": 72,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
+    "1": 16,
+    "2": 26,
+    "3": 18,
+    "4": 9,
+    "5": 3
   },
-  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-  "compressedSizeBytes": 70864,
-  "uncompressedSizeBytes": 247180,
-  "sha256": "4bac00cb7ffc92254f7700434b1ff93aa13b8dad3c592273ef62c507f52c040a",
-  "uncompressedSha256": "2bed5e4a9369032b9adbd70dbfba30b7f11f8bd384cd2291bec09ba238f3c376",
-  "requiredAppVersion": "1.0.0-rc.1",
+  "compressedSizeBytes": 92660,
+  "uncompressedSizeBytes": 583444,
+  "sha256": "368eb49acf71127447a590937394d580c877649147e615715b86db108517c2c2",
+  "uncompressedSha256": "5b779668a0a4ff108fd053e59d01c2aa93836b2310dbd7475e86a3acd185e78a",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"

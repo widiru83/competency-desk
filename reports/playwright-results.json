@@ -275,13 +275,13 @@
       "specs": [],
       "suites": [
         {
-          "title": "Competency Desk Free Web Edition — E2E & Offline Flow",
+          "title": "Competency Desk Free Web Edition — Remediated E2E & Offline Flow",
           "file": "app.spec.ts",
-          "line": 27,
+          "line": 103,
           "column": 6,
           "specs": [
             {
-              "title": "onboarding, language switch, package install, exam recovery, completion & offline persistence",
+              "title": "onboarding, Knowledge Library, Study Mode full learning panel, session recovery, recommendations & offline persistence",
               "ok": true,
               "tags": [],
               "tests": [
@@ -296,12 +296,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2356,
+                      "duration": 4314,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:58:51.547Z",
+                      "startTime": "2026-12-20T14:23:15.404Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -319,12 +319,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3884,
+                      "duration": 5535,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:59:03.144Z",
+                      "startTime": "2026-12-20T14:23:26.142Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -342,12 +342,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3683,
+                      "duration": 5680,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:59:20.232Z",
+                      "startTime": "2026-12-20T14:23:42.166Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -365,12 +365,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2601,
+                      "duration": 4419,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:59:33.965Z",
+                      "startTime": "2026-12-20T14:23:54.531Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -378,13 +378,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "c31ff144dc4fee3acd0a-c60fdf60b468f709b668",
+              "id": "c31ff144dc4fee3acd0a-87a925fd4fc9059a4929",
               "file": "app.spec.ts",
-              "line": 28,
+              "line": 104,
               "column": 3
             },
             {
-              "title": "passes Level 1 PSM-II assessment, issues certificate, exports PDF/PNG & social card, and verifies encrypted backup",
+              "title": "truthfully locks certificate on unreviewed pilot packs, permits L1 certification on reviewed pool, exports PDF/PNG/social & encrypted backup",
               "ok": true,
               "tags": [],
               "tests": [
@@ -399,12 +399,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8820,
+                      "duration": 6116,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:58:53.993Z",
+                      "startTime": "2026-12-20T14:23:19.812Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -422,12 +422,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 11816,
+                      "duration": 9659,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:59:07.951Z",
+                      "startTime": "2026-12-20T14:23:32.166Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -445,12 +445,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9042,
+                      "duration": 6253,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:59:24.683Z",
+                      "startTime": "2026-12-20T14:23:48.053Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -468,12 +468,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7695,
+                      "duration": 6189,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T13:59:36.792Z",
+                      "startTime": "2026-12-20T14:23:59.162Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -481,9 +481,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "c31ff144dc4fee3acd0a-b310147bac75c4a6ba84",
+              "id": "c31ff144dc4fee3acd0a-b7a377fe494874dc4528",
               "file": "app.spec.ts",
-              "line": 91,
+              "line": 167,
               "column": 3
             }
           ]
@@ -493,8 +493,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-20T13:58:50.853Z",
-    "duration": 53667.025,
+    "startTime": "2026-12-20T14:23:14.829Z",
+    "duration": 50548.631,
     "expected": 8,
     "skipped": 0,
     "unexpected": 0,

@@ -1,7 +1,1523 @@
 {
-  "registryVersion": "1.0.0-rc.1",
-  "generatedAt": "2026-12-20T14:00:14.890Z",
-  "references": [
+  "registryVersion": "1.0.0-rc.2",
+  "generatedAt": "2026-12-20T14:23:03.894Z",
+  "totalCatalogReferences": 38,
+  "catalog": [
+    {
+      "referenceId": "REF-PMI-PMP-ECO-2026",
+      "exactTitle": "Project Management Professional (PMP) Examination Content Outline — July 2026",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2026,
+      "frameworkEdition": "2026 ECO",
+      "version": "July 2026 Effective",
+      "officialUrl": "https://www.pmi.org/certifications/project-management-pmp",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "EXAM_BLUEPRINT",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official PDF outline from PMI. Establishes domain weights (People 33%, Process 41%, Business Environment 26%) and task coverage; does not serve as substantive body of knowledge.",
+        "id": "Dokumen kerangka ujian resmi gratis dari PMI. Menetapkan bobot domain (People 33%, Process 41%, Business Environment 26%) dan tugas; bukan sumber pembuktian materi tunggal."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2026-07-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute, Inc. Metadata referenced for exam blueprint alignment.",
+      "framework": "PMI PMP",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP"
+      ],
+      "competencies": [
+        "People",
+        "Process",
+        "Business Environment"
+      ],
+      "educationalSummary": {
+        "en": "Defines the three assessed domains and task statements tested on the PMP exam effective July 2026 across predictive, agile, and hybrid contexts.",
+        "id": "Mendefinisikan tiga domain dan pernyataan tugas yang diujikan pada ujian PMP efektif Juli 2026 lintas pendekatan prediktif, agile, dan hibrida."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-PMI-PMBOK-7ED-2021",
+        "REF-PMI-PROCESS-PG-2022",
+        "REF-PMI-AGILE-PG-2017"
+      ]
+    },
+    {
+      "referenceId": "REF-PMI-PMBOK-7ED-2021",
+      "exactTitle": "A Guide to the Project Management Body of Knowledge (PMBOK Guide) — Seventh Edition",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2021,
+      "frameworkEdition": "Seventh Edition (7th Ed.)",
+      "version": "7th Edition",
+      "officialUrl": "https://www.pmi.org/standards/pmbok",
+      "freeAlternativeUrl": "https://www.pmi.org/certifications/project-management-pmp",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "BODY_OF_KNOWLEDGE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Copyrighted PMI publication (free digital edition included with paid PMI membership or individual purchase). Clause/page-level verification requires authorized member copy.",
+        "id": "Publikasi berhak cipta PMI (tersedia gratis bagi anggota PMI berbayar atau melalui pembelian resmi). Verifikasi nomor halaman membutuhkan salinan resmi."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2021-08-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute, Inc. All rights reserved.",
+      "framework": "PMBOK 7th Edition",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "CAPM",
+        "PgMP",
+        "PfMP"
+      ],
+      "competencies": [
+        "Delivery Value",
+        "Stakeholder Engagement",
+        "Uncertainty",
+        "Measurement",
+        "Team Stewardship"
+      ],
+      "educationalSummary": {
+        "en": "Establishes the Standard for Project Management around 12 delivery principles and 8 interacting project performance domains focused on outcomes rather than prescriptive phases alone.",
+        "id": "Menetapkan 12 prinsip manajemen proyek dan 8 domain kinerja proyek yang berfokus pada pencapaian nilai dan outcome organisasi."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-PMI-PROCESS-PG-2022",
+        "REF-PMI-BRM-2019"
+      ]
+    },
+    {
+      "referenceId": "REF-PMI-PROCESS-PG-2022",
+      "exactTitle": "Process Groups: A Practice Guide",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2022,
+      "frameworkEdition": "First Edition",
+      "version": "2022 Release",
+      "officialUrl": "https://www.pmi.org/standards",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "PMI Practice Guide preserving predictive Initiating-Planning-Executing-Monitoring & Controlling-Closing processes, Earned Value formulas, Critical Path Method, and CCB governance separately from PMBOK 7th Ed.",
+        "id": "Panduan praktik PMI untuk kelompok proses prediktif, EVM, CPM, dan Integrated Change Control secara terpisah dari PMBOK Edisi ke-7."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2022-10-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute, Inc.",
+      "framework": "PMI Process Groups",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "CAPM",
+        "PMI-SP"
+      ],
+      "competencies": [
+        "EVM",
+        "Critical Path",
+        "Integrated Change Control",
+        "Procurement Closure"
+      ],
+      "educationalSummary": {
+        "en": "Maintains detailed predictive process inputs, tools, formulas (CPI, SPI, EAC, TCPI, PERT, CPM float), and change-control sequencing alongside principle-based guidance.",
+        "id": "Memelihara detail proses prediktif, formula kuantitatif (CPI, SPI, EAC, TCPI, PERT, float CPM), dan alur kendali perubahan terpadu."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-PMI-PMBOK-7ED-2021",
+        "REF-PMI-RISK-2009"
+      ]
+    },
+    {
+      "referenceId": "REF-PMI-AGILE-PG-2017",
+      "exactTitle": "Agile Practice Guide",
+      "authorOrOrg": "Project Management Institute & Agile Alliance",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2017,
+      "frameworkEdition": "First Edition",
+      "version": "2017",
+      "officialUrl": "https://www.pmi.org/standards/agile",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Copyrighted PMI / Agile Alliance practice guide covering lifecycle tailoring, hybrid models, servant leadership, and agile flow metrics.",
+        "id": "Panduan praktik berhak cipta PMI & Agile Alliance tentang pemilihan siklus hidup hibrida, servant leadership, dan metrik aliran agile."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2017-09-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute / Agile Alliance.",
+      "framework": "PMI Agile",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "PMI-ACP"
+      ],
+      "competencies": [
+        "Servant Leadership",
+        "Hybrid Lifecycles",
+        "Empirical Cadence",
+        "Risk-Adjusted Backlog"
+      ],
+      "educationalSummary": {
+        "en": "Guides lifecycle selection along requirements uncertainty and technical complexity criteria, team empowerment, psychological safety, and empirical flow metrics.",
+        "id": "Membimbing pemilihan pendekatan siklus hidup berdasarkan ketidakpastian kebutuhan, pemberdayaan tim, dan metrik empiris."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-SCRUM-GUIDE-2020"
+      ]
+    },
+    {
+      "referenceId": "REF-PMI-BRM-2019",
+      "exactTitle": "Benefits Realization Management: A Practice Guide",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2019,
+      "frameworkEdition": "First Edition",
+      "version": "2019",
+      "officialUrl": "https://www.pmi.org/standards",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Restricted PMI practice guide detailing benefits identification, transition planning, and sustainment ownership post-closure.",
+        "id": "Panduan praktik PMI mengenai identifikasi manfaat, rencana transisi, dan keberlanjutan nilai pasca-proyek."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2019-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute.",
+      "framework": "PMI BRM",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "PgMP",
+        "PfMP"
+      ],
+      "competencies": [
+        "Benefits Realization",
+        "Portfolio Value",
+        "Business Environment"
+      ],
+      "educationalSummary": {
+        "en": "Connects project deliverables to measurable operational outcomes and assigns operational benefit owners prior to project transition.",
+        "id": "Menghubungkan keluaran proyek dengan outcome operasional terukur serta menetapkan pemilik manfaat sejak fase transisi."
+      }
+    },
+    {
+      "referenceId": "REF-PMI-RISK-2009",
+      "exactTitle": "Practice Standard for Project Risk Management",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2009,
+      "frameworkEdition": "First Edition",
+      "version": "2009",
+      "officialUrl": "https://www.pmi.org/standards",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Restricted PMI practice standard for qualitative and quantitative risk modeling (EMV, decision trees, Monte Carlo simulation).",
+        "id": "Standar praktik manajemen risiko proyek PMI meliputi EMV, pohon keputusan, dan simulasi Monte Carlo."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2009-06-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute.",
+      "framework": "PMI Risk Management",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "PMI-RMP"
+      ],
+      "competencies": [
+        "Quantitative Risk",
+        "EMV",
+        "Risk Response Strategy"
+      ],
+      "educationalSummary": {
+        "en": "Provides mathematical rigor for Expected Monetary Value (EMV), sensitivity analysis, and threat/opportunity response selection.",
+        "id": "Memberikan landasan matematis untuk EMV, analisis sensitivitas, dan strategi respons ancaman maupun peluang."
+      }
+    },
+    {
+      "referenceId": "REF-PMI-WBS-3ED-2019",
+      "exactTitle": "Practice Standard for Work Breakdown Structures — Third Edition",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2019,
+      "frameworkEdition": "Third Edition",
+      "version": "3rd Edition",
+      "officialUrl": "https://www.pmi.org/standards",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Restricted PMI standard establishing the 100% decomposition rule and deliverable-oriented scope baseline.",
+        "id": "Standar PMI yang menetapkan aturan dekomposisi 100% berbasis hasil serah (deliverable)."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2019-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute.",
+      "framework": "PMI Scope / WBS",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "CAPM"
+      ],
+      "competencies": [
+        "Scope Decomposition",
+        "WBS 100% Rule"
+      ],
+      "educationalSummary": {
+        "en": "Enforces deliverable-based hierarchical decomposition where child levels capture 100% of parent scope and nothing outside approved boundaries.",
+        "id": "Memastikan dekomposisi hierarkis mencakup 100% lingkup disetujui tanpa item di luar batas kontrak."
+      }
+    },
+    {
+      "referenceId": "REF-PMI-ETHICS",
+      "exactTitle": "PMI Code of Ethics and Professional Conduct",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2006,
+      "frameworkEdition": "Current Standard",
+      "version": "Standing Code",
+      "officialUrl": "https://www.pmi.org/about/ethics/code",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "ETHICS_CODE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public code published by PMI covering Responsibility, Respect, Fairness, and Honesty.",
+        "id": "Kode etik publik gratis dari PMI yang mengatur Tanggung Jawab, Penghormatan, Keadilan, dan Kejujuran."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2006-10-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Publicly accessible PMI ethics standard.",
+      "framework": "PMI Ethics",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "CAPM",
+        "PgMP",
+        "PfMP"
+      ],
+      "competencies": [
+        "Responsibility",
+        "Fairness",
+        "Honesty",
+        "Respect"
+      ],
+      "educationalSummary": {
+        "en": "Sets non-negotiable aspirational and mandatory duties covering truthful reporting, conflict-of-interest disclosure, legal compliance, and bribery refusal.",
+        "id": "Menetapkan kewajiban integritas mengenai pelaporan jujur, keterbukaan benturan kepentingan, kepatuhan hukum, dan anti-suap."
+      }
+    },
+    {
+      "referenceId": "REF-SCRUM-GUIDE-2020",
+      "exactTitle": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
+      "authorOrOrg": "Ken Schwaber & Jeff Sutherland",
+      "publisher": "Scrum.org & Scrum Alliance",
+      "publicationYear": 2020,
+      "frameworkEdition": "2020 Edition",
+      "version": "November 2020",
+      "officialUrl": "https://scrumguides.org/scrum-guide.html",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "BODY_OF_KNOWLEDGE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Freely published authoritative Scrum specification licensed under Attribution Share-Alike (CC BY-SA 4.0).",
+        "id": "Spesifikasi Scrum otoritatif yang tersedia gratis di bawah lisensi CC BY-SA 4.0."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2020-11-18",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Creative Commons Attribution Share-Alike 4.0 International.",
+      "framework": "Scrum 2020",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PSM-II",
+        "PSM-I",
+        "PSPO-I",
+        "PMP"
+      ],
+      "competencies": [
+        "Empiricism",
+        "Scrum Accountabilities",
+        "Scrum Events",
+        "Artifact Commitments"
+      ],
+      "educationalSummary": {
+        "en": "Defines Scrum empiricism (transparency, inspection, adaptation), five Scrum Values, three accountabilities (Product Owner, Scrum Master, Developers), five events, and three artifacts with Product Goal, Sprint Goal, and Definition of Done commitments.",
+        "id": "Mendefinisikan empirisme Scrum (transparansi, inspeksi, adaptasi), lima Nilai Scrum, tiga akuntabilitas, lima acara, dan tiga komitmen artifak."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-SCRUM-EBM-2024",
+        "REF-SCRUM-KANBAN-2021",
+        "REF-SCRUM-NEXUS-2021"
+      ]
+    },
+    {
+      "referenceId": "REF-SCRUM-PSM2-COMP",
+      "exactTitle": "Scrum.org Professional Scrum Master II (PSM II) Subject Areas & Competencies",
+      "authorOrOrg": "Scrum.org",
+      "publisher": "Scrum.org",
+      "publicationYear": 2024,
+      "frameworkEdition": "PSM II Outline",
+      "version": "Current Official Page",
+      "officialUrl": "https://www.scrum.org/assessments/professional-scrum-master-ii-certification",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "EXAM_BLUEPRINT",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public Scrum.org assessment overview specifying 30 questions, 90 minutes, 85% passing score, and focus areas without published domain percentages.",
+        "id": "Halaman resmi gratis Scrum.org yang menetapkan 30 soal, 90 menit, ambang 85%, dan area kompetensi tanpa persentase bobot domain."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2024-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Scrum.org. Public assessment metadata.",
+      "framework": "Scrum.org PSM II",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PSM-II"
+      ],
+      "competencies": [
+        "Scrum Master Stance",
+        "Developing People",
+        "Managing Products with Agility",
+        "Evolving Organization"
+      ],
+      "educationalSummary": {
+        "en": "Tests advanced Scrum Master situational judgment, organizational impediment resolution, facilitation stances, and Evidence-Based Management.",
+        "id": "Menguji pertimbangan situasional Scrum Master tingkat lanjut dalam memfasilitasi tim, organisasi, dan EBM."
+      }
+    },
+    {
+      "referenceId": "REF-SCRUM-EBM-2024",
+      "exactTitle": "Evidence-Based Management (EBM) Guide",
+      "authorOrOrg": "Scrum.org",
+      "publisher": "Scrum.org",
+      "publicationYear": 2024,
+      "frameworkEdition": "EBM 2024 Edition",
+      "version": "June 2024",
+      "officialUrl": "https://www.scrum.org/resources/evidence-based-management-guide",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official guide published by Scrum.org defining Strategic Goals, Hypothesis Loops, and four Key Value Areas (CV, UV, T2M, A2I).",
+        "id": "Panduan resmi gratis Scrum.org mengenai Sasaran Strategis, Siklus Hipotesis, dan empat Key Value Areas (CV, UV, T2M, A2I)."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2024-06-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Scrum.org, CC BY-SA 4.0.",
+      "framework": "Evidence-Based Management",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PSM-II",
+        "PAL-EBM"
+      ],
+      "competencies": [
+        "Current Value",
+        "Unrealized Value",
+        "Time-to-Market",
+        "Ability to Innovate",
+        "Experiment Loop"
+      ],
+      "educationalSummary": {
+        "en": "Separates output delivery from customer outcomes across Current Value, Unrealized Value, Time-to-Market, and Ability to Innovate through hypothesis-driven experimentation.",
+        "id": "Memisahkan jumlah keluaran dari dampak nyata pelanggan melalui eksperimen berbasis bukti pada empat area nilai kunci."
+      }
+    },
+    {
+      "referenceId": "REF-SCRUM-KANBAN-2021",
+      "exactTitle": "The Kanban Guide for Scrum Teams",
+      "authorOrOrg": "Scrum.org & Daniel Vacanti",
+      "publisher": "Scrum.org",
+      "publicationYear": 2021,
+      "frameworkEdition": "January 2021",
+      "version": "January 2021",
+      "officialUrl": "https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-02/Kanban%20Guide%20for%20Scrum%20Teams.pdf",
+      "freeAlternativeUrl": "https://www.scrum.org/resources/kanban-guide-scrum-teams",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official guide published by Scrum.org defining WIP limits, Little’s Law assumptions, Work Item Age, Cycle Time, Throughput, and SLEs.",
+        "id": "Panduan resmi gratis Scrum.org tentang batas WIP, Hukum Little, Usia Item Kerja, Cycle Time, Throughput, dan SLE."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2021-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Creative Commons Attribution Share-Alike 4.0 International.",
+      "framework": "Kanban for Scrum",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PSM-II",
+        "PSK"
+      ],
+      "competencies": [
+        "WIP Limits",
+        "Flow Metrics",
+        "Little’s Law",
+        "Service Level Expectation"
+      ],
+      "educationalSummary": {
+        "en": "Enhances Scrum predictability by visualizing workflow states, actively capping Work in Progress, monitoring Work Item Age, and forecasting probabilistically with SLEs.",
+        "id": "Meningkatkan prediktabilitas Scrum dengan membatasi WIP, memantau Work Item Age, serta memakai SLE probabilistik."
+      }
+    },
+    {
+      "referenceId": "REF-SCRUM-NEXUS-2021",
+      "exactTitle": "The Nexus Guide: The Definitive Guide to Scaling Scrum with Nexus",
+      "authorOrOrg": "Ken Schwaber & Scrum.org",
+      "publisher": "Scrum.org",
+      "publicationYear": 2021,
+      "frameworkEdition": "January 2021",
+      "version": "January 2021",
+      "officialUrl": "https://www.scrum.org/resources/nexus-guide",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official guide governing multi-team Scrum integration on a single Product Backlog and single Integrated Increment.",
+        "id": "Panduan resmi gratis untuk penskalaan multi-tim Scrum dengan satu Product Backlog dan satu Integrated Increment."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2021-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Creative Commons Attribution Share-Alike 4.0 International.",
+      "framework": "Scrum.org Nexus",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PSM-II",
+        "SPS"
+      ],
+      "competencies": [
+        "Cross-Team Refinement",
+        "Nexus Integration Team",
+        "Integrated Increment"
+      ],
+      "educationalSummary": {
+        "en": "Addresses cross-team dependencies across 3–9 Scrum Teams via the Nexus Integration Team while enforcing one shared Definition of Done for the Integrated Increment.",
+        "id": "Mengatasi ketergantungan lintas 3–9 tim Scrum melalui Nexus Integration Team dan satu Definition of Done bersama."
+      }
+    },
+    {
+      "referenceId": "REF-ISC2-CISSP-OUTLINE-2024",
+      "exactTitle": "CISSP Examination Outline — Effective April 15, 2024",
+      "authorOrOrg": "ISC2",
+      "publisher": "International Information System Security Certification Consortium (ISC2)",
+      "publicationYear": 2024,
+      "frameworkEdition": "April 2024 Exam Refresh",
+      "version": "2024-04-15",
+      "officialUrl": "https://www.isc2.org/certifications/cissp/cissp-examination-outline",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "EXAM_BLUEPRINT",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public outline defining the 8 CISSP domains, weights (16/10/13/13/13/12/13/10), and CAT 100–150 question adaptive range.",
+        "id": "Kerangka ujian resmi gratis ISC2 berisi 8 domain CISSP, bobot (16/10/13/13/13/12/13/10), dan format CAT 100–150 soal."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2024-04-15",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© ISC2, Inc. Official exam outline metadata.",
+      "framework": "ISC2 CISSP",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "CISSP 8 Domains",
+        "CAT Blueprint"
+      ],
+      "educationalSummary": {
+        "en": "Sets topic coverage and domain weightings for the 2024 CISSP CAT examination.",
+        "id": "Menetapkan cakupan topik dan bobot 8 domain untuk ujian CISSP CAT 2024."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-ISC2-CISSP-CBK-6ED",
+        "REF-NIST-SP800-53R5",
+        "REF-NIST-SP800-61R2"
+      ]
+    },
+    {
+      "referenceId": "REF-ISC2-CISSP-CBK-6ED",
+      "exactTitle": "Official (ISC)² Guide to the CISSP CBK — Sixth Edition",
+      "authorOrOrg": "Arthur Deane & Aaron Kraus (ISC2)",
+      "publisher": "Wiley / ISC2 Press",
+      "publicationYear": 2021,
+      "frameworkEdition": "Sixth Edition (6th Ed.)",
+      "version": "6th Edition",
+      "officialUrl": "https://www.isc2.org/certifications/references",
+      "freeAlternativeUrl": "https://csrc.nist.gov/publications/sp800",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "BODY_OF_KNOWLEDGE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Commercial textbook. Free authoritative NIST Special Publications, OWASP guides, and IETF RFCs are paired across technical items.",
+        "id": "Buku referensi komersial berbayar. Standar gratis NIST, OWASP, dan RFC dipasangkan sebagai referensi substantif terbuka."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2021-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© John Wiley & Sons / ISC2.",
+      "framework": "CISSP CBK",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Asset Security",
+        "Security Architecture",
+        "IAM Lifecycle",
+        "Quantitative Risk"
+      ],
+      "educationalSummary": {
+        "en": "Comprehensive practitioner reference spanning governance, data classification, Bell-LaPadula/Biba security models, physical controls, cryptography, network defense, and software security.",
+        "id": "Referensi menyeluruh mencakup tata kelola, klasifikasi aset, model keamanan, kriptografi, jaringan, IAM, dan SDLC aman."
+      }
+    },
+    {
+      "referenceId": "REF-ISC2-ETHICS",
+      "exactTitle": "ISC2 Code of Ethics",
+      "authorOrOrg": "ISC2",
+      "publisher": "ISC2",
+      "publicationYear": 2024,
+      "frameworkEdition": "Standing Canons",
+      "version": "4 Canons",
+      "officialUrl": "https://www.isc2.org/Ethics",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "ETHICS_CODE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Publicly readable 4-canon professional ethics hierarchy prioritizing society, common good, and critical infrastructure above employer/personal gain.",
+        "id": "Empat kanon etika profesi keamanan siber yang memprioritaskan masyarakat dan infrastruktur kritis di atas kepentingan pribadi."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2020-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© ISC2, Inc.",
+      "framework": "ISC2 Ethics",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP",
+        "SSCP",
+        "CCSP"
+      ],
+      "competencies": [
+        "Ethical Governance"
+      ],
+      "educationalSummary": {
+        "en": "Establishes priority order: Protect society & infrastructure -> Act honorably/justly/legally -> Provide diligent & competent service -> Advance & protect the profession.",
+        "id": "Menetapkan prioritas kanon etika: lindungi masyarakat, bertindak jujur/adil/sah, berikan layanan kompeten, dan majukan profesi."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-30R1",
+      "exactTitle": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "authorOrOrg": "National Institute of Standards and Technology",
+      "publisher": "U.S. Department of Commerce / NIST",
+      "publicationYear": 2012,
+      "frameworkEdition": "Revision 1",
+      "version": "Rev. 1",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "doi": "10.6028/NIST.SP.800-30r1",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free U.S. federal public-domain standard.",
+        "id": "Standar domain publik NIST gratis."
+      },
+      "jurisdiction": "United States / International Adoption",
+      "effectiveDate": "2012-09-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain (U.S. Government Work).",
+      "framework": "NIST RMF",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP",
+        "CYBER-RISK-MGMT"
+      ],
+      "competencies": [
+        "Risk Assessment",
+        "Threat-Vulnerability Pairing"
+      ],
+      "educationalSummary": {
+        "en": "Standardizes threat-event identification, vulnerability/predisposing conditions analysis, likelihood/impact determination, and ALE/SLE risk prioritization.",
+        "id": "Menstandarkan analisis sumber ancaman, kerentanan, dampak, serta kalkulasi eksposur risiko kuantitatif dan kualitatif."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-37R2",
+      "exactTitle": "NIST SP 800-37 Rev. 2: Risk Management Framework for Information Systems and Organizations",
+      "authorOrOrg": "NIST Joint Task Force",
+      "publisher": "NIST",
+      "publicationYear": 2018,
+      "frameworkEdition": "Revision 2",
+      "version": "Rev. 2",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "doi": "10.6028/NIST.SP.800-37r2",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public-domain RMF lifecycle guide.",
+        "id": "Panduan siklus manajemen risiko RMF gratis dari NIST."
+      },
+      "jurisdiction": "United States / Global",
+      "effectiveDate": "2018-12-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain (U.S. Government Work).",
+      "framework": "NIST RMF",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Risk Authorization",
+        "Authorizing Official Accountability"
+      ],
+      "educationalSummary": {
+        "en": "Defines formal risk acceptance accountability resting with the Authorizing Official alongside continuous system authorization monitoring.",
+        "id": "Menetapkan akuntabilitas penerimaan risiko formal di tangan Authorizing Official beserta pemantauan berkelanjutan."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-53R5",
+      "exactTitle": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+      "authorOrOrg": "NIST Joint Task Force",
+      "publisher": "NIST",
+      "publicationYear": 2020,
+      "frameworkEdition": "Revision 5",
+      "version": "Rev. 5",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "doi": "10.6028/NIST.SP.800-53r5",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public-domain control catalog (AC-6 Least Privilege, SA/CM controls).",
+        "id": "Katalog kontrol keamanan dan privasi NIST gratis."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2020-09-23",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain (U.S. Government Work).",
+      "framework": "NIST SP 800-53",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Least Privilege",
+        "Environment Separation",
+        "Access Control"
+      ],
+      "educationalSummary": {
+        "en": "Comprehensive catalog organizing security and privacy controls into 20 families including Access Control (AC-6 Least Privilege) and System Acquisition/Development.",
+        "id": "Katalog komprehensif berisi kontrol akses (AC-6 Least Privilege), pemisahan lingkungan pengembangan-produksi, dan privasi."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-61R2",
+      "exactTitle": "NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide",
+      "authorOrOrg": "Paul Cichonski et al. (NIST)",
+      "publisher": "NIST",
+      "publicationYear": 2012,
+      "frameworkEdition": "Revision 2",
+      "version": "Rev. 2",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "doi": "10.6028/NIST.SP.800-61r2",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public-domain incident response standard.",
+        "id": "Panduan resmi penanganan insiden keamanan siber NIST gratis."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2012-08-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain (U.S. Government Work).",
+      "framework": "NIST Incident Response",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Incident Containment",
+        "Eradication & Recovery",
+        "Lessons Learned"
+      ],
+      "educationalSummary": {
+        "en": "Defines the 4-phase incident lifecycle (Preparation; Detection & Analysis; Containment, Eradication & Recovery; Post-Incident Activity) balancing containment urgency against forensic preservation.",
+        "id": "Mendefinisikan 4 fase penanganan insiden dari persiapan hingga pemulihan sambil menjaga bukti forensik tetap utuh."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-63B",
+      "exactTitle": "NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management",
+      "authorOrOrg": "Paul A. Grassi et al. (NIST)",
+      "publisher": "NIST",
+      "publicationYear": 2017,
+      "frameworkEdition": "SP 800-63-3",
+      "version": "800-63B",
+      "officialUrl": "https://pages.nist.gov/800-63-3/sp800-63b.html",
+      "doi": "10.6028/NIST.SP.800-63b",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public authentication & phishing-resistant MFA standard.",
+        "id": "Standar otentikasi digital dan MFA tahan phishing NIST gratis."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2017-06-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain.",
+      "framework": "NIST Digital Identity",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Phishing-Resistant MFA",
+        "Password Hashing",
+        "Authenticator Assurance"
+      ],
+      "educationalSummary": {
+        "en": "Establishes Authenticator Assurance Levels (AAL1–AAL3), requiring cryptographic WebAuthn/FIDO2 phishing-resistant authenticators for high assurance alongside salted memory-hard hashing.",
+        "id": "Menetapkan level keyakinan otentikasi AAL1–AAL3, otentikator FIDO2 anti-phishing, serta penyimpanan kata sandi aman."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-88R1",
+      "exactTitle": "NIST SP 800-88 Rev. 1: Guidelines for Media Sanitization",
+      "authorOrOrg": "Richard Kissel et al. (NIST)",
+      "publisher": "NIST",
+      "publicationYear": 2014,
+      "frameworkEdition": "Revision 1",
+      "version": "Rev. 1",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/88/r1/final",
+      "doi": "10.6028/NIST.SP.800-88r1",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free standard defining Clear, Purge (including Cryptographic Erase), and Destroy.",
+        "id": "Standar sanitasi media Clear, Purge (Cryptographic Erase), dan Destroy gratis."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2014-12-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain.",
+      "framework": "NIST Asset Security",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Media Sanitization",
+        "Cryptographic Erasure"
+      ],
+      "educationalSummary": {
+        "en": "Differentiates Clear, Purge, and Destroy across magnetic vs. solid-state/flash storage, highlighting why simple overwrites fail to reach SSD wear-leveled blocks.",
+        "id": "Membedakan metode Clear, Purge, dan Destroy termasuk mengapa overwrite biasa tidak cukup pada SSD wear-leveling."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SP800-207",
+      "exactTitle": "NIST SP 800-207: Zero Trust Architecture",
+      "authorOrOrg": "Scott Rose et al. (NIST)",
+      "publisher": "NIST",
+      "publicationYear": 2020,
+      "frameworkEdition": "Initial Release",
+      "version": "800-207",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "doi": "10.6028/NIST.SP.800-207",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public Zero Trust reference architecture (PDP/PEP, continuous per-request verification).",
+        "id": "Arsitektur Zero Trust NIST gratis (PDP/PEP, otorisasi per permintaan)."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2020-08-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain.",
+      "framework": "NIST Zero Trust",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Zero Trust Architecture",
+        "Microsegmentation",
+        "Policy Enforcement"
+      ],
+      "educationalSummary": {
+        "en": "Eliminates implicit network-location trust through explicit per-session Policy Decision/Enforcement Points evaluating identity, device posture, and resource sensitivity.",
+        "id": "Menghapus kepercayaan implisit berbasis lokasi jaringan dengan validasi dinamis identitas dan postur perangkat di tiap sesi."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-SSDF-218",
+      "exactTitle": "NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1",
+      "authorOrOrg": "Murugiah Souppaya et al. (NIST)",
+      "publisher": "NIST",
+      "publicationYear": 2022,
+      "frameworkEdition": "Version 1.1",
+      "version": "v1.1",
+      "officialUrl": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "doi": "10.6028/NIST.SP.800-218",
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public SDLC DevSecOps framework.",
+        "id": "Kerangka pengembangan perangkat lunak aman NIST gratis."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2022-02-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain.",
+      "framework": "NIST SSDF",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "SDLC Security",
+        "DevSecOps",
+        "Software Testing"
+      ],
+      "educationalSummary": {
+        "en": "Embeds security requirements, SAST/DAST/SCA verification, build pipeline hardening, and vulnerability remediation into software engineering lifecycles.",
+        "id": "Mengintegrasikan persyaratan keamanan, uji SAST/DAST/SCA, dan integritas build pipeline ke seluruh SDLC."
+      }
+    },
+    {
+      "referenceId": "REF-NIST-GENERAL-800",
+      "exactTitle": "NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162)",
+      "authorOrOrg": "NIST Computer Security Division",
+      "publisher": "NIST",
+      "publicationYear": 2023,
+      "frameworkEdition": "SP 800 Compendium Index",
+      "version": "Current Official Publications",
+      "officialUrl": "https://csrc.nist.gov/publications/sp800",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free NIST index covering Contingency Planning (800-34), AES-GCM (800-38D), Patch Mgmt (800-40), Firewalls (800-41), Logging (800-92), Pen Testing (800-115), Config Mgmt (800-128), Supply Chain (800-161), and ABAC (800-162).",
+        "id": "Indeks resmi publikasi gratis NIST SP 800 tentang BCP, AES-GCM, patching, firewall, log, pengujian penetrasi, rantai pasok, dan ABAC."
+      },
+      "jurisdiction": "Global Adoption",
+      "effectiveDate": "2022-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public Domain.",
+      "framework": "NIST SP 800 Compendium",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Contingency Planning",
+        "AEAD Cryptography",
+        "Penetration Testing",
+        "Supply Chain Security",
+        "ABAC"
+      ],
+      "educationalSummary": {
+        "en": "Direct open-access gateway to authoritative technical engineering guides for AES-GCM, ABAC, SCRM, log correlation, and authorization-scoped testing.",
+        "id": "Akses terbuka standar teknis keamanan untuk AES-GCM, ABAC, rantai pasok, korelasi log, dan aturan uji penetrasi."
+      }
+    },
+    {
+      "referenceId": "REF-OWASP-STANDARDS",
+      "exactTitle": "OWASP Application Security Verification Standard (ASVS), API Security Top 10 & Cheat Sheets",
+      "authorOrOrg": "OWASP Foundation",
+      "publisher": "OWASP Foundation",
+      "publicationYear": 2023,
+      "frameworkEdition": "ASVS v4 / API Top 10 (2023)",
+      "version": "2023-2024",
+      "officialUrl": "https://owasp.org/www-project-application-security-verification-standard/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free open-source CC BY-SA defense standards covering BOLA/IDOR, secrets management, and password hashing.",
+        "id": "Standar pertahanan aplikasi sumber terbuka gratis OWASP tentang BOLA/IDOR, secrets, dan hashing."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2023-07-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Creative Commons Attribution-ShareAlike.",
+      "framework": "OWASP",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "API Authorization",
+        "Password Storage",
+        "Pipeline Secrets"
+      ],
+      "educationalSummary": {
+        "en": "Prescribes object-level authorization checks, parameterized queries, Argon2id memory-hard hashing, and zero hardcoded secrets in CI/CD.",
+        "id": "Menetapkan validasi otorisasi tingkat objek (BOLA), kueri berparameter, Argon2id, dan larangan menanam rahasia pada repositori kode."
+      }
+    },
+    {
+      "referenceId": "REF-IETF-RFC-SEC",
+      "exactTitle": "IETF Security RFCs (RFC 3227 Evidence, RFC 4301 IPsec, RFC 6749 OAuth 2.0, RFC 7489 DMARC, RFC 8446 TLS 1.3)",
+      "authorOrOrg": "Internet Engineering Task Force (IETF)",
+      "publisher": "IETF Trust",
+      "publicationYear": 2023,
+      "frameworkEdition": "Standards Track",
+      "version": "Current RFCs",
+      "officialUrl": "https://www.rfc-editor.org/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free internet protocol engineering specifications.",
+        "id": "Spesifikasi protokol internet resmi gratis IETF."
+      },
+      "jurisdiction": "Global Internet Standard",
+      "effectiveDate": "2018-08-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "IETF Open Standards.",
+      "framework": "IETF RFC",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "CISSP"
+      ],
+      "competencies": [
+        "Order of Volatility",
+        "IPsec Transport/Tunnel",
+        "OAuth/OIDC",
+        "Email Authentication"
+      ],
+      "educationalSummary": {
+        "en": "Authoritative wire-level specifications for forensics order-of-volatility (RFC 3227), IPsec encapsulation (RFC 4301), OAuth 2.0 federation (RFC 6749), and DMARC email enforcement (RFC 7489).",
+        "id": "Spesifikasi protokol baku untuk forensik volatilitas (RFC 3227), IPsec (RFC 4301), federasi OAuth 2.0, dan DMARC."
+      }
+    },
+    {
+      "referenceId": "REF-IIBA-BABOK-V3",
+      "exactTitle": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "authorOrOrg": "International Institute of Business Analysis (IIBA)",
+      "publisher": "IIBA",
+      "publicationYear": 2015,
+      "frameworkEdition": "Version 3 (v3)",
+      "version": "3.0",
+      "officialUrl": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "BODY_OF_KNOWLEDGE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Restricted copyrighted publication (member download or purchase required). Covers 6 knowledge areas and 50 BA techniques.",
+        "id": "Publikasi berhak cipta IIBA (unduhan anggota atau pembelian resmi). Mencakup 6 area pengetahuan dan 50 teknik BA."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2015-04-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© International Institute of Business Analysis (IIBA).",
+      "framework": "IIBA BABOK v3",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "SENIOR-BA",
+        "IIBA-ECBA",
+        "IIBA-CCBA",
+        "IIBA-CBAP"
+      ],
+      "competencies": [
+        "Strategy Analysis",
+        "Requirements Architecture",
+        "Traceability",
+        "Solution Evaluation"
+      ],
+      "educationalSummary": {
+        "en": "Establishes the BACCM (Change, Need, Solution, Stakeholder, Value, Context) alongside planning, elicitation, requirements life-cycle management, strategy analysis, design definition, and solution evaluation.",
+        "id": "Menetapkan model konseptual BACCM bersama enam area pengetahuan BA dari perencanaan, elisitasi, keterlacakan, hingga evaluasi solusi."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-OMG-BPMN-20",
+        "REF-ISO-29148-2018",
+        "REF-IIBA-AGILE-EXT-V2"
+      ]
+    },
+    {
+      "referenceId": "REF-IIBA-AGILE-EXT-V2",
+      "exactTitle": "Agile Extension to the BABOK Guide — Version 2",
+      "authorOrOrg": "IIBA & Agile Alliance",
+      "publisher": "IIBA",
+      "publicationYear": 2017,
+      "frameworkEdition": "Version 2",
+      "version": "2.0",
+      "officialUrl": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Restricted IIBA member/purchase publication detailing Strategy, Initiative, and Delivery Horizons.",
+        "id": "Panduan anggota IIBA membahas Horizon Strategi, Inisiatif, dan Pengiriman Agile."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2017-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© IIBA / Agile Alliance.",
+      "framework": "IIBA Agile Extension",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "SENIOR-BA"
+      ],
+      "competencies": [
+        "Agile BA Horizons",
+        "Story Mapping",
+        "Backlog Refinement"
+      ],
+      "educationalSummary": {
+        "en": "Connects continuous value discovery and three rolling planning horizons (Strategy, Initiative, Delivery) to empirical feedback loops.",
+        "id": "Menghubungkan penemuan nilai berkelanjutan pada tiga horizon perencanaan dengan umpan balik empiris."
+      }
+    },
+    {
+      "referenceId": "REF-IIBA-CBAP-OUTLINE",
+      "exactTitle": "IIBA Certified Business Analysis Professional (CBAP) Exam Blueprint & Internal Senior BA Spec",
+      "authorOrOrg": "IIBA & Competency Desk Instructional Design",
+      "publisher": "IIBA / Widiru Studio",
+      "publicationYear": 2024,
+      "frameworkEdition": "CBAP Blueprint / CD-SBA-v1",
+      "version": "v3 Aligned",
+      "officialUrl": "https://www.iiba.org/business-analysis-certifications/cbap/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "EXAM_BLUEPRINT",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Public IIBA CBAP weightings referenced for taxonomy; Senior Business Analyst uses Competency Desk internal domain architecture (CD-SBA-v1).",
+        "id": "Referensi publik bobot CBAP; jalur Senior Business Analyst memakai distribusi internal CD-SBA-v1 yang tidak diklaim sebagai sertifikasi IIBA."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2024-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Academically Supported",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© IIBA (public metadata); internal blueprint by Widiru Studio.",
+      "framework": "Senior BA Assessment Blueprint",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "SENIOR-BA"
+      ],
+      "competencies": [
+        "Senior BA Blueprint"
+      ],
+      "educationalSummary": {
+        "en": "Maps senior enterprise analysis, requirements governance, BPMN/DMN decision modeling, and value realization weightings.",
+        "id": "Memetakan proporsi domain analisis strategi perusahaan, tata kelola kebutuhan, pemodelan keputusan, dan realisasi nilai."
+      }
+    },
+    {
+      "referenceId": "REF-OMG-BPMN-20",
+      "exactTitle": "Business Process Model and Notation (BPMN) — Version 2.0.2",
+      "authorOrOrg": "Object Management Group (OMG)",
+      "publisher": "Object Management Group",
+      "publicationYear": 2013,
+      "frameworkEdition": "Version 2.0.2",
+      "version": "2.0.2",
+      "officialUrl": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official OMG technical specification governing exclusive/inclusive/parallel gateways, pools, and lanes.",
+        "id": "Spesifikasi teknis resmi OMG gratis terkait gateway XOR/OR/AND, pool, dan lane."
+      },
+      "jurisdiction": "International Standard (ISO/IEC 19510)",
+      "effectiveDate": "2013-12-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public OMG Specification.",
+      "framework": "OMG BPMN 2.0",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "SENIOR-BA",
+        "PMI-PBA"
+      ],
+      "competencies": [
+        "Process Modeling",
+        "Gateway Semantics"
+      ],
+      "educationalSummary": {
+        "en": "Standardizes executable and descriptive process semantics including XOR, OR, AND gateways, message vs. sequence flows, and boundary events.",
+        "id": "Menstandarkan semantik proses termasuk gateway XOR/OR/AND, alur pesan vs. sekuens, dan peristiwa batas."
+      }
+    },
+    {
+      "referenceId": "REF-ISO-29148-2018",
+      "exactTitle": "ISO/IEC/IEEE 29148:2018 Systems and Software Engineering — Requirements Engineering",
+      "authorOrOrg": "ISO / IEC / IEEE Joint Technical Committee",
+      "publisher": "ISO / IEEE",
+      "publicationYear": 2018,
+      "frameworkEdition": "Second Edition",
+      "version": "2018",
+      "officialUrl": "https://www.iso.org/standard/72089.html",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "BODY_OF_KNOWLEDGE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Paid ISO/IEEE standard establishing verifiability, unambiguity, singularity, and feasibility characteristics for requirements.",
+        "id": "Standar berbayar ISO/IEEE tentang kriteria kebutuhan terukur, tunggal, tidak ambigu, dan layak uji."
+      },
+      "jurisdiction": "International",
+      "effectiveDate": "2018-11-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© ISO / IEC / IEEE.",
+      "framework": "ISO/IEC/IEEE 29148",
+      "academicLevel": "Graduate",
+      "relatedTrackIds": [
+        "SENIOR-BA"
+      ],
+      "competencies": [
+        "Non-Functional Requirements",
+        "Requirements Quality Criteria"
+      ],
+      "educationalSummary": {
+        "en": "Specifies measurable requirements quality criteria so functional and non-functional statements avoid vague adjectives and become objectively testable.",
+        "id": "Menetapkan kriteria kualitas persyaratan sehingga pernyataan fungsional maupun non-fungsional dapat diuji secara objektif."
+      }
+    },
+    {
+      "referenceId": "REF-AMEC-BARCELONA-30",
+      "exactTitle": "Barcelona Principles 3.0 — Measurement Principles for Public Relations and Communication",
+      "authorOrOrg": "AMEC, IPR, PRCA, ICCO & PRSA",
+      "publisher": "International Association for the Measurement and Evaluation of Communication (AMEC)",
+      "publicationYear": 2020,
+      "frameworkEdition": "Version 3.0",
+      "version": "2020",
+      "officialUrl": "https://amecorg.com/barcelona-principles-3-0-translations/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free open global principles establishing SMART goal-setting, outcome measurement, ethical transparency, and AVE rejection.",
+        "id": "Tujuh prinsip pengukuran komunikasi global gratis dari AMEC termasuk penolakan terhadap AVE."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2020-07-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Open AMEC Global Industry Standard.",
+      "framework": "AMEC Barcelona Principles",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "STRATEGIC-COMM"
+      ],
+      "competencies": [
+        "Communication Measurement",
+        "Outcome Evaluation",
+        "Ethical Analytics"
+      ],
+      "educationalSummary": {
+        "en": "Mandates measurable communication goals aligned with organizational objectives, balanced qualitative/quantitative indicators, and explicit rejection of Advertising Value Equivalency (AVE).",
+        "id": "Mewajibkan sasaran terukur selaras organisasi, metrik kualitatif-kuantitatif, dan menolak metrik AVE karena tidak merefleksikan nilai."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-AMEC-IEF"
+      ]
+    },
+    {
+      "referenceId": "REF-AMEC-IEF",
+      "exactTitle": "AMEC Integrated Evaluation Framework (IEF)",
+      "authorOrOrg": "AMEC",
+      "publisher": "AMEC",
+      "publicationYear": 2020,
+      "frameworkEdition": "Current Open Toolset",
+      "version": "IEF v2+",
+      "officialUrl": "https://amecorg.com/amecframework/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free interactive taxonomy separating Inputs, Activities, Outputs, Outtakes, Outcomes, and Organizational Impact across PESO channels.",
+        "id": "Kerangka evaluasi gratis yang membedakan Inputs, Activities, Outputs, Outtakes, Outcomes, dan Impact di kanal PESO."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2020-07-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Open AMEC Framework.",
+      "framework": "AMEC IEF",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "STRATEGIC-COMM"
+      ],
+      "competencies": [
+        "Outputs vs Outtakes vs Outcomes",
+        "PESO Attribution"
+      ],
+      "educationalSummary": {
+        "en": "Connects strategic objectives cleanly from campaign delivery outputs through audience awareness/engagement outtakes to measurable behavior change and business outcomes.",
+        "id": "Menghubungkan tujuan organisasi mulai dari keluaran materi kampanye, respons audiens (outtake), hingga dampak perubahan perilaku (outcome)."
+      }
+    },
+    {
+      "referenceId": "REF-IABC-GLOBAL-STD",
+      "exactTitle": "IABC Global Standard of the Communication Profession & Code of Ethics",
+      "authorOrOrg": "International Association of Business Communicators (IABC)",
+      "publisher": "IABC",
+      "publicationYear": 2024,
+      "frameworkEdition": "Standing Global Standard",
+      "version": "Current Official Standard",
+      "officialUrl": "https://www.iabc.com/About/Purpose-Standards/Global-Standard",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "ETHICS_CODE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free public IABC standard outlining Ethics, Consistency, Context, Analysis, Strategy, and Engagement plus the IABC Code of Ethics.",
+        "id": "Standar Global dan Kode Etik profesi komunikasi gratis dari IABC."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2016-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© IABC.",
+      "framework": "IABC Global Standard",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "STRATEGIC-COMM"
+      ],
+      "competencies": [
+        "Ethics & Transparency",
+        "Stakeholder Alignment",
+        "Consistency",
+        "Counseling Leaders"
+      ],
+      "educationalSummary": {
+        "en": "Anchors organizational communication across six core principles—Ethics, Consistency, Context, Analysis, Strategy, and Engagement—protecting credibility and transparency.",
+        "id": "Menempatkan integritas etis, konsistensi, pemahaman konteks, analisis audiens, strategi, dan pelibatan nyata sebagai pilar komunikasi bisnis."
+      }
+    },
+    {
+      "referenceId": "REF-GCCC-SCMP-HB",
+      "exactTitle": "GCCC Communication Management Professional (CMP) & SCMP Candidate Handbook",
+      "authorOrOrg": "Global Communication Certification Council (GCCC)",
+      "publisher": "GCCC / IABC",
+      "publicationYear": 2024,
+      "frameworkEdition": "2024 Handbook",
+      "version": "2024",
+      "officialUrl": "https://gcccouncil.org/get-certified/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "EXAM_BLUEPRINT",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official certification handbook specifying GCCC CMP and SCMP job domains and assessment expectations.",
+        "id": "Buku panduan kandidat resmi gratis dari GCCC untuk ruang lingkup domain CMP dan SCMP."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2024-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Global Communication Certification Council.",
+      "framework": "GCCC SCMP",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "STRATEGIC-COMM",
+        "GCCC-SCMP"
+      ],
+      "competencies": [
+        "Advising & Leading",
+        "Strategy Development",
+        "Reputation & Crisis",
+        "Comms Management"
+      ],
+      "educationalSummary": {
+        "en": "Defines four senior strategic communication competency pillars: Advising and Leading, Management, Reputation Management, and Strategy Development.",
+        "id": "Mendefinisikan empat pilar kompetensi komunikasi strategis tingkat lanjut: Penasihatan Eksekutif, Manajemen, Reputasi, dan Pengembangan Strategi."
+      }
+    },
+    {
+      "referenceId": "REF-CIPR-CRISIS",
+      "exactTitle": "CIPR / PRSA Crisis & Issues Communication Guidance and Ethics Standards",
+      "authorOrOrg": "Chartered Institute of Public Relations (CIPR) & PRSA",
+      "publisher": "CIPR / PRSA",
+      "publicationYear": 2024,
+      "frameworkEdition": "Current Practice Guidance",
+      "version": "2024 Guidance",
+      "officialUrl": "https://www.cipr.co.uk/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PRACTICE_GUIDE",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Publicly summarized crisis readiness, apology accountability, misinformation containment, and stakeholder trust frameworks.",
+        "id": "Panduan kesiapsiagaan krisis, tanggung jawab permintaan maaf, dan pengendalian misinformasi."
+      },
+      "jurisdiction": "Global / UK / US",
+      "effectiveDate": "2024-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Academically Supported",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Public professional guidance metadata.",
+      "framework": "CIPR / PRSA Crisis & Reputation",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "STRATEGIC-COMM"
+      ],
+      "competencies": [
+        "Crisis Communication",
+        "Misinformation Containment",
+        "Post-Crisis Review"
+      ],
+      "educationalSummary": {
+        "en": "Covers issues vs. crisis escalation thresholds, golden-hour holding statements, factual verification before attribution, and post-crisis learning.",
+        "id": "Mencakup pembedaan isu vs. krisis, pernyataan awal terverifikasi, pelibatan media faktual, serta pemulihan reputasi pasca-krisis."
+      }
+    },
+    {
+      "referenceId": "REF-W3C-WCAG22",
+      "exactTitle": "Web Content Accessibility Guidelines (WCAG) 2.2 — W3C Recommendation",
+      "authorOrOrg": "W3C Accessibility Guidelines Working Group",
+      "publisher": "World Wide Web Consortium (W3C)",
+      "publicationYear": 2023,
+      "frameworkEdition": "W3C Recommendation 2.2",
+      "version": "2.2",
+      "officialUrl": "https://www.w3.org/TR/WCAG22/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free open W3C web & digital communication accessibility standard.",
+        "id": "Standar aksesibilitas digital W3C WCAG 2.2 gratis."
+      },
+      "jurisdiction": "International",
+      "effectiveDate": "2023-10-05",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "W3C Software and Document Notice and License.",
+      "framework": "W3C WCAG 2.2",
+      "academicLevel": "Cross-Domain",
+      "relatedTrackIds": [
+        "STRATEGIC-COMM",
+        "SENIOR-BA"
+      ],
+      "competencies": [
+        "Accessible Communication",
+        "POUR Principles"
+      ],
+      "educationalSummary": {
+        "en": "Requires Perceivable, Operable, Understandable, and Robust digital interfaces/communications including non-color-only status indicators and contrast AA compliance.",
+        "id": "Mewajibkan materi digital yang mudah dipersepsi, dioperasikan keyboard, dipahami, dan tidak bergantung warna semata."
+      }
+    }
+  ],
+  "questionLinkedReferences": [
     {
       "title": "PMI PMP ECO & PMBOK Guide",
       "version": "2026 ECO / 7th-8th Ed.",
@@ -19,8 +1535,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Team Performance Domain — Psychological Safety",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -51,8 +1567,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Stakeholders Performance Domain",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -75,8 +1591,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "People Domain — Build Shared Understanding / Team Charter",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -99,8 +1615,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Team Performance Domain — Leadership & Motivation",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -115,8 +1631,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Uncertainty & Team Performance Domains — Knowledge Transfer",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -131,8 +1647,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "People Domain — Negotiate Project Agreements",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -147,32 +1663,32 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Measurement Performance Domain — Earned Value Analysis",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Planning Performance Domain — Estimating",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Uncertainty Performance Domain — Quantitative Risk Analysis",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Planning Performance Domain — Critical Path Method",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -180,31 +1696,31 @@
     },
     {
       "title": "PMBOK Guide / PMI Practice Standard for Procurement",
-      "version": "7th/8th Ed.",
+      "version": "2026 ECO / PMBOK 7th Ed. (2021)",
       "section": "FPIF Contract Economics",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Process Domain — Manage Project Changes",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Process Domain — Assess and Manage Risks / Manage Issues",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Process Domain — Plan and Manage Quality of Products/Deliverables",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -227,24 +1743,24 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Process Domain — Manage Communications",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Process Domain — Plan and Manage Procurements",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Process Domain — Plan and Manage Project/Phase Closure",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -259,8 +1775,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Planning Performance Domain — Schedule Compression",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -275,8 +1791,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Measurement Performance Domain — TCPI",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -291,24 +1807,24 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Process Domain — Ensure Knowledge Transfer",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Process Domain — Manage Project Artifacts",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Planning Performance Domain — Cost Baseline & Reserves",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -339,8 +1855,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Business Case & Financial Evaluation",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -372,7 +1888,7 @@
     },
     {
       "title": "PMBOK Guide / Corporate Finance Alignment",
-      "version": "7th/8th Ed.",
+      "version": "2026 ECO / PMBOK 7th Ed. (2021)",
       "section": "Business Environment — Project Selection & Benefits",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -387,8 +1903,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "People Domain — Conflict Management",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -411,8 +1927,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Team Performance Domain — Leadership Tailoring",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -427,8 +1943,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Process Domain — Procurement Contract Types",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -443,32 +1959,32 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Uncertainty Performance Domain — Risk Response Strategies",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Process Domain — Conduct Procurements",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Scope & Requirements Traceability",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Measurement Performance Domain — EVM",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -483,32 +1999,32 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Decision Tree Analysis",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Process Domain — Establish Project Governance Structure",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Schedule Sequencing — Leads and Lags",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Organizational Structures & PMO Models",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -523,8 +2039,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMBOK Guide",
-      "version": "7th/8th Ed.",
+      "title": "PMI PMBOK Guide — Seventh Edition",
+      "version": "7th Edition (2021)",
       "section": "Delivery Performance Domain — Outcomes & Value",
       "url": null,
       "verificationStatus": "Officially Verified",

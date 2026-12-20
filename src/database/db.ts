@@ -6,8 +6,12 @@ import type {
   ExamSessionRecord,
   InstalledPackageRecord,
   LearningHistoryEvent,
+  PersonalNoteRecord,
   QuestionExposureRecord,
   QuestionItem,
+  ReadingHistoryRecord,
+  ReadingListRecord,
+  ReferenceCatalogEntry,
   SpacedRepetitionRecord,
   UserProfile,
 } from '../types/domain';
@@ -73,6 +77,10 @@ export class CompetencyDeskDB extends Dexie {
   certificates!: Table<CertificateRecord, string>;
   studyPlans!: Table<StudyPlanRecord, string>;
   academicAudit!: Table<AcademicAuditRecord, string>;
+  referenceCatalog!: Table<ReferenceCatalogEntry, string>;
+  readingList!: Table<ReadingListRecord, string>;
+  readingHistory!: Table<ReadingHistoryRecord, string>;
+  personalNotes!: Table<PersonalNoteRecord, string>;
 
   constructor(dbName = 'competency_desk_db') {
     super(dbName);
@@ -93,6 +101,45 @@ export class CompetencyDeskDB extends Dexie {
       studyPlans: 'planId, targetRole, updatedAt',
       academicAudit: 'auditId, trackId, auditedAt',
     });
+
+    this.version(2)
+      .stores({
+        userProfile: 'profileId, updatedAt',
+        applicationSettings: 'key, updatedAt',
+        installedPackages: 'packageId, trackId, version, status',
+        packageVersions: 'id, packageId, trackId, version',
+        questionBank:
+          'id, trackId, domainKey, level, difficulty, questionType, scenarioFamily, publicationState, [trackId+domainKey], [trackId+level]',
+        examSessions: 'sessionId, trackId, status, updatedAt',
+        examResults: 'resultId, sessionId, trackId, mode, level, completedAt',
+        domainResults: 'id, resultId, trackId, domainKey',
+        questionExposure: 'questionId, trackId, lastSeenAt, incorrectConfidentCount',
+        spacedRepetition: 'questionId, trackId, nextReviewAt',
+        bookmarks: 'questionId, trackId, createdAt',
+        learningHistory: 'eventId, trackId, type, timestamp',
+        certificates: 'certificateId, resultId, trackId, level, achievementDate',
+        studyPlans: 'planId, targetRole, updatedAt',
+        academicAudit: 'auditId, trackId, auditedAt',
+        referenceCatalog:
+          'referenceId, framework, authorOrOrg, publicationYear, accessClassification, sourceClassification, academicLevel',
+        readingList: 'id, referenceId, trackId, status, savedAt',
+        readingHistory: 'eventId, referenceId, timestamp',
+        personalNotes: 'noteId, targetType, targetId, trackId, updatedAt',
+      })
+      .upgrade(async (tx) => {
+        // Non-destructive upgrade: label pre-remediation v1 certificates while keeping all snapshots immutable.
+        await tx
+          .table('certificates')
+          .toCollection()
+          .modify((cert: CertificateRecord) => {
+            if (!cert.validationPolicyVersion) {
+              cert.validationPolicyVersion = '1.0.0-rc.1-legacy';
+              cert.legacyNote =
+                cert.legacyNote ??
+                'Issued under v1.0.0-rc.1 baseline validation prior to rc.2 academic remediation.';
+            }
+          });
+      });
   }
 }
 

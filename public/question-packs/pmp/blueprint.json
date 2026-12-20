@@ -1,22 +1,46 @@
 {
+  "trackId": "PMP",
   "blueprintVersion": "ECO-2026-07",
   "effectiveDate": "2026-07-01",
   "officialQuestionCount": 180,
   "scoredQuestionCount": 170,
   "pretestQuestionCount": 10,
   "officialDurationMinutes": 240,
+  "officialPassNote": {
+    "en": "PMI uses psychometric scaled scoring (no fixed percentage published). Practice benchmark is separate from official pass/fail.",
+    "id": "PMI menggunakan skor skala psikometrik (tanpa persentase kelulusan resmi tetap). Tolok ukur latihan terpisah dari kelulusan resmi."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
   "domains": [
     {
       "key": "People",
-      "weightPct": 33
+      "label": {
+        "en": "People",
+        "id": "People (Kepemimpinan & Tim)"
+      },
+      "weightPct": 33,
+      "officialWeightPublished": true
     },
     {
       "key": "Process",
-      "weightPct": 41
+      "label": {
+        "en": "Process",
+        "id": "Process (Proses & Eksekusi)"
+      },
+      "weightPct": 41,
+      "officialWeightPublished": true
     },
     {
       "key": "Business Environment",
-      "weightPct": 26
+      "label": {
+        "en": "Business Environment",
+        "id": "Business Environment (Lingkungan Bisnis)"
+      },
+      "weightPct": 26,
+      "officialWeightPublished": true
     }
-  ]
+  ],
+  "sourceTitle": "PMI PMP Examination Content Outline (July 2026) & PMBOK Guide",
+  "sourceUrl": "https://www.pmi.org/certifications/project-management-pmp",
+  "verificationStatus": "Officially Verified"
 }

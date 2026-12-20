@@ -25,6 +25,9 @@ export interface PlainBackupPayload {
     certificates: unknown[];
     studyPlans: unknown[];
     academicAudit: unknown[];
+    readingList?: unknown[];
+    readingHistory?: unknown[];
+    personalNotes?: unknown[];
   };
 }
 
@@ -36,8 +39,8 @@ export async function exportLocalBackup(passphrase?: string): Promise<{
   const payload: PlainBackupPayload = {
     format: 'competency-desk-backup-v1',
     encrypted: false,
-    appVersion: '1.0.0-rc.1',
-    schemaVersion: 1,
+    appVersion: '1.0.0-rc.2',
+    schemaVersion: 2,
     exportedAt: new Date().toISOString(),
     data: {
       userProfile: await db.userProfile.toArray(),
@@ -52,6 +55,9 @@ export async function exportLocalBackup(passphrase?: string): Promise<{
       certificates: await db.certificates.toArray(),
       studyPlans: await db.studyPlans.toArray(),
       academicAudit: await db.academicAudit.toArray(),
+      readingList: await db.readingList.toArray(),
+      readingHistory: await db.readingHistory.toArray(),
+      personalNotes: await db.personalNotes.toArray(),
     },
   };
 
@@ -121,6 +127,9 @@ export async function importLocalBackup(
       db.certificates,
       db.studyPlans,
       db.academicAudit,
+      db.readingList,
+      db.readingHistory,
+      db.personalNotes,
     ],
     async () => {
       if (mode === 'replace') {
@@ -137,6 +146,9 @@ export async function importLocalBackup(
           db.certificates.clear(),
           db.studyPlans.clear(),
           db.academicAudit.clear(),
+          db.readingList.clear(),
+          db.readingHistory.clear(),
+          db.personalNotes.clear(),
         ]);
       }
 
@@ -175,6 +187,15 @@ export async function importLocalBackup(
       }
       if (Array.isArray(d.academicAudit)) {
         await db.academicAudit.bulkPut(d.academicAudit as never[]);
+      }
+      if (Array.isArray(d.readingList)) {
+        await db.readingList.bulkPut(d.readingList as never[]);
+      }
+      if (Array.isArray(d.readingHistory)) {
+        await db.readingHistory.bulkPut(d.readingHistory as never[]);
+      }
+      if (Array.isArray(d.personalNotes)) {
+        await db.personalNotes.bulkPut(d.personalNotes as never[]);
       }
     }
   );

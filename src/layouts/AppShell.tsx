@@ -109,6 +109,7 @@ export const AppShell: React.FC = () => {
       items: [
         { to: '/exam-simulator', label: t.nav.examSimulator, icon: ClipboardCheck },
         { to: '/question-bank', label: t.nav.questionBank, icon: Database },
+        { to: '/knowledge-library', label: t.nav.knowledgeLibrary, icon: BookMarked },
         { to: '/case-studies', label: t.nav.caseStudies, icon: FileSpreadsheet },
         { to: '/formula-lab', label: t.nav.formulaLab, icon: Calculator },
       ],

@@ -1,31 +1,37 @@
 {
   "product": "Competency Desk",
   "edition": "Free Web Edition",
-  "version": "1.0.0-rc.1",
-  "updatedAt": "2026-12-20T21:00:00+07:00",
+  "version": "1.0.0-rc.2",
+  "baselineCommit": "2c7d215",
+  "remediationBranch": "feat/academic-integrity-remediation",
+  "updatedAt": "2026-12-20T21:25:00+07:00",
   "mandatoryPublisherOpex": "IDR 0 / USD 0",
   "workstreams": {
     "softwareEngineering": {
-      "status": "RELEASE READY",
+      "status": "RELEASE READY (RC2 Candidate — Pending PO Approval)",
       "completionPct": 100
     },
     "curriculumResearch": {
       "status": "IMPLEMENTED",
       "catalogTracksStructured": 200,
+      "normalizedReferenceCatalogCount": 27,
       "pilotBlueprintsVerified": 5
     },
     "questionAuthoring": {
       "status": "IN PROGRESS",
       "authoredItems": 284,
+      "substantivelyUniqueStemsEn": 284,
+      "substantivelyUniqueStemsId": 284,
       "pilotTarget": 2500,
-      "pilotCompletionPct": 11.36,
-      "longTermTarget": 100000,
-      "longTermCompletionPct": 0.28
+      "longTermTarget": 100000
     },
     "academicContentReview": {
-      "status": "STRUCTURALLY VERIFIED",
-      "structurallyVerifiedItems": 284,
-      "smePeerReviewedItems": 0
+      "status": "PRACTICE PREVIEW (PENDING INDEPENDENT SME REVIEW)",
+      "structurallyAndRefVerifiedItems": 284,
+      "independentlyReviewedItems": 0,
+      "assessmentEligibleItems": 0,
+      "practicePreviewItems": 284,
+      "quarantinedItems": 0
     },
     "empiricalValidation": {
       "status": "EMPIRICAL VALIDATION PENDING",

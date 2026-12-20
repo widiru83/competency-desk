@@ -56,8 +56,11 @@ export const AcademicToolsPage: React.FC<{ view: 'references' | 'audit' }> = ({ 
           const cleanBase = base.endsWith('/') ? base : `${base}/`;
           const res = await fetch(`${cleanBase}catalog/reference-registry.json`);
           if (res.ok) {
-            const data = (await res.json()) as { references: ReferenceEntry[] };
-            setRefs(data.references ?? []);
+            const data = (await res.json()) as {
+              questionLinkedReferences?: ReferenceEntry[];
+              references?: ReferenceEntry[];
+            };
+            setRefs(data.questionLinkedReferences ?? data.references ?? []);
           }
         } catch {
           // Offline fallback

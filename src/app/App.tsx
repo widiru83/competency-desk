@@ -11,6 +11,9 @@ const ExamSimulatorPage = lazy(() =>
 const QuestionBankPage = lazy(() =>
   import('../pages/QuestionBankPage').then((m) => ({ default: m.QuestionBankPage }))
 );
+const KnowledgeLibraryPage = lazy(() =>
+  import('../pages/KnowledgeLibraryPage').then((m) => ({ default: m.KnowledgeLibraryPage }))
+);
 const CaseStudyLabPage = lazy(() =>
   import('../pages/CaseStudyLabPage').then((m) => ({ default: m.CaseStudyLabPage }))
 );
@@ -117,6 +120,7 @@ export const App: React.FC = () => {
               <Route path="executive" element={<CatalogPage scope="executive" />} />
               <Route path="exam-simulator" element={<ExamSimulatorPage />} />
               <Route path="question-bank" element={<QuestionBankPage />} />
+              <Route path="knowledge-library" element={<KnowledgeLibraryPage />} />
               <Route path="case-studies" element={<CaseStudyLabPage />} />
               <Route path="formula-lab" element={<FormulaLabPage />} />
               <Route path="learning-roadmap" element={<RoadmapMatrixPage view="roadmap" />} />

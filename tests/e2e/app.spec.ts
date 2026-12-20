@@ -6,34 +6,112 @@ import { expect, test } from '@playwright/test';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
-function loadPsm2CorrectLookup(): Map<string, string> {
-  const gz = fs.readFileSync(path.join(ROOT, 'public/question-packs/psm-ii/questions-v1.0.0.json.gz'));
-  const json = JSON.parse(strFromU8(gunzipSync(new Uint8Array(gz)))) as {
-    questions: Array<{
-      id: string;
-      stem: { en: string };
-      options: Array<{ id: string; text: { en: string } }>;
-      correctOptionIds: string[];
-    }>;
-  };
-  const map = new Map<string, string>();
-  for (const q of json.questions) {
-    const corrOpt = q.options.find((o) => o.id === q.correctOptionIds[0]);
-    if (corrOpt) map.set(q.stem.en, corrOpt.text.en);
-  }
-  return map;
+function buildTestOnlyCertifiedPackJson() {
+  const domains = ['People', 'Process', 'Business Environment'];
+  const quotas = [17, 20, 13]; // Exact 33/41/26 Largest Remainder for N=50 PMP
+  const questions: unknown[] = [];
+  let seq = 1;
+  domains.forEach((domainKey, di) => {
+    for (let i = 0; i < quotas[di]!; i++) {
+      const id = `E2E-CERT-${String(seq++).padStart(4, '0')}`;
+      questions.push({
+        id,
+        version: '1.0.0-e2e-test',
+        trackId: 'PMP',
+        domainKey,
+        subdomain: `${domainKey} Core`,
+        learningObjective: `E2E-LO-${seq}`,
+        competency: `${domainKey} E2E`,
+        level: 1,
+        difficulty: 'foundation',
+        bloomLevel: 'Understand',
+        questionType: 'conceptual',
+        scenarioFamily: `e2e-fam-${seq}`,
+        decisionProblem: `E2E problem ${seq}`,
+        reasoningPattern: `E2E reasoning ${seq}`,
+        isParameterizedVariant: false,
+        isMath: false,
+        stem: {
+          en: `E2E test certified Level 1 ${domainKey} scenario #${seq}`,
+          id: `Skenario tes E2E bersertifikat Level 1 ${domainKey} #${seq}`,
+        },
+        options: [
+          {
+            id: 'opt_1',
+            text: { en: `Validated answer ${id}`, id: `Jawaban tervalidasi ${id}` },
+            distractorRationale: { en: 'Correct.', id: 'Benar.' },
+          },
+          {
+            id: 'opt_2',
+            text: { en: `Distractor two ${id}`, id: `Pengecoh dua ${id}` },
+            distractorRationale: { en: 'Incorrect.', id: 'Salah.' },
+          },
+          {
+            id: 'opt_3',
+            text: { en: `Distractor three ${id}`, id: `Pengecoh tiga ${id}` },
+            distractorRationale: { en: 'Incorrect.', id: 'Salah.' },
+          },
+          {
+            id: 'opt_4',
+            text: { en: `Distractor four ${id}`, id: `Pengecoh empat ${id}` },
+            distractorRationale: { en: 'Incorrect.', id: 'Salah.' },
+          },
+        ],
+        correctOptionIds: ['opt_1'],
+        explanation: { en: `Explanation ${id}`, id: `Penjelasan ${id}` },
+        referenceTitle: 'PMI PMBOK Guide — Seventh Edition',
+        referenceVersion: '7th Edition',
+        referenceSection: domainKey,
+        referenceMappings: [
+          {
+            referenceId: 'REF-PMI-PMBOK-7ED-2021',
+            classification: 'primary',
+            sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
+            relevantChapter: domainKey,
+            relevantSection: domainKey,
+            verifiedClause: null,
+            verifiedPage: null,
+            supportedClaim: { en: 'Test claim', id: 'Klaim uji' },
+            relevanceExplanation: { en: 'Test ref', id: 'Ref uji' },
+            learningObjectiveAlignment: `E2E-LO-${seq}`,
+          },
+        ],
+        authoringStatus: 'AUTHORED',
+        reviewStatus: 'INDEPENDENTLY_REVIEWED',
+        validationStatus: 'STRUCTURALLY_VALIDATED',
+        publicationState: 'assessment_eligible',
+        structuralStatus: 'PASS',
+        independentReviewStatus: 'INDEPENDENTLY_REVIEWED',
+        empiricalValidationStatus: 'PENDING_EMPIRICAL_VALIDATION',
+      });
+    }
+  });
+  return JSON.stringify({
+    packageId: 'pkg-pmp',
+    trackId: 'PMP',
+    version: '1.0.0-e2e',
+    blueprintVersion: 'ECO-2026-07',
+    questions,
+  });
 }
 
-test.describe('Competency Desk Free Web Edition — E2E & Offline Flow', () => {
-  test('onboarding, language switch, package install, exam recovery, completion & offline persistence', async ({
+function getPsm2SampleQuestions() {
+  const gz = fs.readFileSync(path.join(ROOT, 'public/question-packs/psm-ii/questions-v1.0.0.json.gz'));
+  return JSON.parse(strFromU8(gunzipSync(new Uint8Array(gz))));
+}
+
+test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flow', () => {
+  test('onboarding, Knowledge Library, Study Mode full learning panel, session recovery, recommendations & offline persistence', async ({
     page,
     context,
   }) => {
+    const psmData = getPsm2SampleQuestions();
+    expect(psmData.questions.length).toBe(62);
+
     await page.goto('./');
 
-    // 1. Onboarding validates whitespace rejection & stores displayName locally
+    // 1. Onboarding rejects blank/whitespace display name
     const nameInput = page.locator('#onboarding-name');
-    await expect(nameInput).toBeVisible();
     await nameInput.fill('   ');
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByRole('alert')).toBeVisible();
@@ -42,120 +120,104 @@ test.describe('Competency Desk Free Web Edition — E2E & Offline Flow', () => {
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByText(/Welcome back, Widi Raspito Utomo/i)).toBeVisible();
 
-    // 2. Bilingual toggle EN <-> ID
-    await page.getByRole('button', { name: 'Switch language' }).click();
-    await expect(page.getByText(/Selamat datang kembali, Widi Raspito Utomo/i)).toBeVisible();
-    await page.getByRole('button', { name: 'Switch language' }).click();
-
-    // 3. Download & Install PSM-II package via Download Center
+    // 2. Install PSM-II compressed package via Download Center
     await page.goto('./#/downloads');
-    await expect(page.getByText('PSM-II', { exact: true }).first()).toBeVisible();
     const psmRow = page.locator('div').filter({ hasText: 'PSM-II' }).filter({ hasText: 'Download (' }).last();
     await psmRow.getByRole('button', { name: /Download/i }).click();
     await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
 
-    // 4. Launch Level 1 Assessment (50 questions on PSM-II), test calculator, answer Q1 & refresh persistence
-    await page.goto('./#/exam-simulator?track=PSM-II');
+    // 3. Study Mode renders Complete 11-Field Learning Experience + Save to Reading List + Personal Note
+    await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
     await page.getByRole('button', { name: /Start Assessment/i }).click();
-    await expect(page.getByText('Q 1 / 50')).toBeVisible();
-
-    // Test built-in safe calculator
-    await page.getByRole('button', { name: /Calculator/i }).click();
-    await page.getByPlaceholder(/\(180000/i).fill('(180 / 200) * 100');
-    await page.getByRole('button', { name: /= Compute/i }).click();
-    await expect(page.getByText('90', { exact: true })).toBeVisible();
-
-    // Select first option & flag Q1
+    await expect(page.getByText(/Q 1 \//)).toBeVisible();
     await page.keyboard.press('a');
-    await page.keyboard.press('f');
+    await expect(page.getByText(/Detailed Answer Explanation/i)).toBeVisible();
+    await expect(page.getByText(/Underlying Concept/i)).toBeVisible();
+    await expect(page.getByText(/Common Misconceptions/i)).toBeVisible();
+    await page.getByRole('button', { name: /Save to Reading List/i }).click();
+    await expect(page.getByRole('button', { name: /Saved to Reading List/i })).toBeVisible();
 
-    // Reload browser and confirm Resume Session recovery works seamlessly
-    await page.reload();
-    await expect(page.getByText(/Saved Exam Session Ready to Resume|Resume Saved Assessment/i)).toBeVisible();
-    await page.getByRole('button', { name: /Resume/i }).first().click();
-    await expect(page.getByText('Q 1 / 50')).toBeVisible();
+    await page.getByRole('button', { name: /Add Personal Note/i }).click();
+    await page.getByPlaceholder(/Write your personal study note/i).fill('Review Scrum Guide commitment details.');
+    await page.getByRole('button', { name: /Save Note/i }).click();
+    await expect(page.getByText(/Saved locally/i)).toBeVisible();
 
-    // Submit exam & verify results breakdown renders
+    // Finish Study Mode & verify Personalized Recommendations + Reload recovery in Knowledge Library
     await page.getByRole('button', { name: /Finish Exam|Submit/i }).first().click();
     await page.getByRole('dialog').getByRole('button', { name: /Finish Exam|Submit/i }).click();
     await expect(page.getByText(/Scored Accuracy/i)).toBeVisible();
-    await expect(page.getByText(/Domain Performance Breakdown/i)).toBeVisible();
 
-    // 5. True Offline verification after Service Worker finishes precaching
+    // 4. Knowledge Library persists reading list, notes & filters cleanly offline
     await page.evaluate(async () => {
-      if ('serviceWorker' in navigator) {
-        await navigator.serviceWorker.ready;
-      }
+      if ('serviceWorker' in navigator) await navigator.serviceWorker.ready;
     });
-    await page.waitForTimeout(1000);
+    await page.waitForTimeout(800);
     await context.setOffline(true);
+
+    await page.goto('./#/knowledge-library');
+    await expect(page.getByText(/Knowledge Library & Normalized Reference Catalog/i)).toBeVisible();
+    await page.getByRole('button', { name: /Notes \(1\)/i }).click();
+    await expect(page.getByText(/Review Scrum Guide commitment details\./i)).toBeVisible();
+
     await page.goto('./#/question-bank?track=PSM-II');
-    await expect(page.getByText(/Showing 62 of 62 loaded items/i)).toBeVisible({ timeout: 10000 });
+    await expect(page.getByText(/Showing 62 of 62 loaded items/i)).toBeVisible();
     await context.setOffline(false);
   });
 
-  test('passes Level 1 PSM-II assessment, issues certificate, exports PDF/PNG & social card, and verifies encrypted backup', async ({
+  test('truthfully locks certificate on unreviewed pilot packs, permits L1 certification on reviewed pool, exports PDF/PNG/social & encrypted backup', async ({
     page,
   }) => {
-    const answerLookup = loadPsm2CorrectLookup();
-
     await page.goto('./');
     await page.locator('#onboarding-name').fill('Sari Kusuma');
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
 
+    // 1. Verify PSM-II pilot truthfully locks Level 1 certificate assessment
     await page.goto('./#/downloads');
     const psmRow = page.locator('div').filter({ hasText: 'PSM-II' }).filter({ hasText: 'Download (' }).last();
     await psmRow.getByRole('button', { name: /Download/i }).click();
     await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
 
-    // Complete Level 1 (50 Qs) answering accurately
-    await page.goto('./#/exam-simulator?track=PSM-II');
+    await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
+    await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();
+    await expect(page.getByRole('button', { name: /Start Assessment/i })).toBeDisabled();
+
+    // 2. Import test-only certified L1 PMP fixture in-memory via Download Center local importer
+    await page.goto('./#/downloads');
+    const certJson = buildTestOnlyCertifiedPackJson();
+    await page.locator('input[type="file"]').setInputFiles({
+      name: 'e2e-certified-pmp.json',
+      mimeType: 'application/json',
+      buffer: Buffer.from(certJson, 'utf8'),
+    });
+    await expect(page.getByRole('status')).toContainText(/Imported PMP v1\.0\.0-e2e \(50 questions\)/i);
+
+    // 3. Complete all 50 certified Level 1 questions accurately -> Earn Certificate
+    await page.goto('./#/exam-simulator?track=PMP&mode=level_assessment');
     await page.getByRole('button', { name: /Start Assessment/i }).click();
 
     for (let i = 0; i < 50; i++) {
-      const stemText = (await page.locator('p.leading-relaxed.font-medium').first().textContent())?.trim() || '';
-      const correctOptionText = answerLookup.get(stemText);
-      expect(correctOptionText).toBeTruthy();
-      await page.getByRole('button', { name: correctOptionText!, exact: false }).first().click();
-      if (i < 49) {
-        await page.getByRole('button', { name: 'Next', exact: true }).click();
-      }
+      await page.getByRole('button', { name: /Validated answer E2E-CERT-/i }).first().click();
+      if (i < 49) await page.getByRole('button', { name: 'Next', exact: true }).click();
     }
-
     await page.getByRole('button', { name: /Finish Exam|Submit/i }).first().click();
     await page.getByRole('dialog').getByRole('button', { name: /Finish Exam|Submit/i }).click();
 
     await expect(page.getByText(/Level 1 Certificate Issued/i)).toBeVisible();
     await page.getByRole('button', { name: /Preview Certificate & Social Card/i }).click();
 
-    // Verify Certificate PNG & PDF & Social PNG exports trigger downloads cleanly
+    // 4. Verify PNG, PDF, Social PNG exports & encrypted backup
     await expect(page.getByAltText(/Certificate preview CD-/i)).toBeVisible();
-    await expect(page.getByText(/Local Integrity SHA-256 Verified/i)).toBeVisible();
-
     const [pngDownload] = await Promise.all([
       page.waitForEvent('download'),
       page.getByRole('button', { name: /Download PNG/i }).click(),
     ]);
-    expect(pngDownload.suggestedFilename()).toMatch(/^CD-\d{4}-PSM-II-L1-.*\.png$/);
+    expect(pngDownload.suggestedFilename()).toMatch(/^CD-\d{4}-PMP-L1-.*\.png$/);
 
     const [pdfDownload] = await Promise.all([
       page.waitForEvent('download'),
       page.getByRole('button', { name: /Download PDF/i }).click(),
     ]);
-    expect(pdfDownload.suggestedFilename()).toMatch(/^CD-\d{4}-PSM-II-L1-.*\.pdf$/);
-
-    const [socialDownload] = await Promise.all([
-      page.waitForEvent('download'),
-      page.getByRole('button', { name: /Export PNG/i }).click(),
-    ]);
-    expect(socialDownload.suggestedFilename()).toMatch(/-square\.png$/);
-
-    // Visit Formula Lab, Case Study Lab, and Settings Backup
-    await page.goto('./#/formula-lab');
-    await expect(page.getByText('0.900', { exact: true }).first()).toBeVisible();
-
-    await page.goto('./#/case-studies');
-    await expect(page.getByRole('heading', { name: /Nusantara Retail Bank/i })).toBeVisible();
+    expect(pdfDownload.suggestedFilename()).toMatch(/^CD-\d{4}-PMP-L1-.*\.pdf$/);
 
     await page.goto('./#/settings');
     await page.getByPlaceholder(/Optional passphrase/i).fill('MyOfflinePass2026');

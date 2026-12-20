@@ -1,30 +1,72 @@
 {
-  "blueprintVersion": "CD-SBA-v1",
+  "trackId": "SENIOR-BA",
+  "blueprintVersion": "BABOK-v3-Aligned",
   "effectiveDate": "2026-01-01",
   "officialQuestionCount": 120,
   "scoredQuestionCount": 120,
   "pretestQuestionCount": 0,
-  "officialDurationMinutes": 180,
+  "officialDurationMinutes": 210,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
   "domains": [
     {
-      "key": "Enterprise Strategy Analysis",
-      "weightPct": 20
+      "key": "BA Planning & Monitoring",
+      "label": {
+        "en": "Business Analysis Planning & Monitoring",
+        "id": "Perencanaan & Pemantauan Analisis Bisnis"
+      },
+      "weightPct": 14,
+      "officialWeightPublished": false
     },
     {
-      "key": "Elicitation, Stakeholder & Requirements Architecture",
-      "weightPct": 25
+      "key": "Elicitation & Collab",
+      "label": {
+        "en": "Elicitation & Collaboration",
+        "id": "Elisitas & Kolaborasi"
+      },
+      "weightPct": 12,
+      "officialWeightPublished": false
     },
     {
-      "key": "Requirements Life Cycle, Traceability & Governance",
-      "weightPct": 20
+      "key": "Req Lifecycle Mgmt",
+      "label": {
+        "en": "Requirements Life Cycle Management",
+        "id": "Manajemen Siklus Hidup Kebutuhan"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": false
     },
     {
-      "key": "Decision Modeling, BPMN & Data Analysis",
-      "weightPct": 20
+      "key": "Strategy Analysis",
+      "label": {
+        "en": "Strategy Analysis",
+        "id": "Analisis Strategi"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": false
     },
     {
-      "key": "Solution Evaluation & Business Value Realization",
-      "weightPct": 15
+      "key": "RADD",
+      "label": {
+        "en": "Requirements Analysis & Design Definition",
+        "id": "Analisis Kebutuhan & Definisi Desain"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "Solution Evaluation",
+      "label": {
+        "en": "Solution Evaluation",
+        "id": "Evaluasi Solusi"
+      },
+      "weightPct": 14,
+      "officialWeightPublished": false
     }
-  ]
+  ],
+  "sourceTitle": "IIBA BABOK Guide v3 & ISO/IEC/IEEE 29148",
+  "verificationStatus": "Academically Supported"
 }

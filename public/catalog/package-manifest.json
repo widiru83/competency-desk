@@ -1,12 +1,12 @@
 {
-  "catalogVersion": "1.0.0-rc.1",
-  "generatedAt": "2026-12-20T14:00:14.890Z",
+  "catalogVersion": "1.0.0-rc.2",
+  "generatedAt": "2026-12-20T14:23:03.894Z",
   "packages": [
     {
       "packageId": "pkg-pmp",
       "trackId": "PMP",
       "version": "1.0.0",
-      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "publishedAt": "2026-12-20T14:23:03.894Z",
       "blueprintVersion": "ECO-2026-07",
       "effectiveDate": "2026-07-01",
       "learningObjectivesCount": 72,
@@ -18,11 +18,11 @@
       "availableQuestionCount": 72,
       "validatedQuestionCount": 72,
       "countByDifficulty": {
-        "foundation": 24,
-        "practitioner": 48,
-        "advanced": 0,
-        "professional": 0,
-        "mastery": 0
+        "foundation": 16,
+        "practitioner": 26,
+        "advanced": 18,
+        "professional": 9,
+        "mastery": 3
       },
       "countByType": {
         "situational_judgment": 39,
@@ -32,18 +32,18 @@
         "expert_judgment": 1
       },
       "countByLevel": {
-        "1": 72,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 16,
+        "2": 26,
+        "3": 18,
+        "4": 9,
+        "5": 3
       },
-      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-      "compressedSizeBytes": 70864,
-      "uncompressedSizeBytes": 247180,
-      "sha256": "4bac00cb7ffc92254f7700434b1ff93aa13b8dad3c592273ef62c507f52c040a",
-      "uncompressedSha256": "2bed5e4a9369032b9adbd70dbfba30b7f11f8bd384cd2291bec09ba238f3c376",
-      "requiredAppVersion": "1.0.0-rc.1",
+      "compressedSizeBytes": 92660,
+      "uncompressedSizeBytes": 583444,
+      "sha256": "368eb49acf71127447a590937394d580c877649147e615715b86db108517c2c2",
+      "uncompressedSha256": "5b779668a0a4ff108fd053e59d01c2aa93836b2310dbd7475e86a3acd185e78a",
+      "requiredAppVersion": "1.0.0-rc.2",
+      "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
       "languages": [
         "en",
         "id"
@@ -61,9 +61,9 @@
       "packageId": "pkg-psm-ii",
       "trackId": "PSM-II",
       "version": "1.0.0",
-      "publishedAt": "2026-12-20T14:00:14.890Z",
-      "blueprintVersion": "PSM-II-2026",
-      "effectiveDate": "2024-01-01",
+      "publishedAt": "2026-12-20T14:23:03.894Z",
+      "blueprintVersion": "ScrumGuide-2020",
+      "effectiveDate": "2026-01-01",
       "learningObjectivesCount": 62,
       "domainDistribution": {
         "empiricism": 19,
@@ -73,10 +73,10 @@
       "availableQuestionCount": 62,
       "validatedQuestionCount": 62,
       "countByDifficulty": {
-        "foundation": 0,
-        "practitioner": 31,
-        "advanced": 31,
-        "professional": 0,
+        "foundation": 17,
+        "practitioner": 20,
+        "advanced": 18,
+        "professional": 7,
         "mastery": 0
       },
       "countByType": {
@@ -86,18 +86,18 @@
         "multiple_response": 1
       },
       "countByLevel": {
-        "1": 62,
-        "2": 0,
-        "3": 0,
-        "4": 0,
+        "1": 17,
+        "2": 20,
+        "3": 18,
+        "4": 7,
         "5": 0
       },
-      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-      "compressedSizeBytes": 57030,
-      "uncompressedSizeBytes": 209417,
-      "sha256": "8d6a3d0502aaa742c4fbbe28fc63046f0cd31b3d93834b0b6863209a3ca474b7",
-      "uncompressedSha256": "b9024e81a62942512a5a828ff4c289bb7d13391fa9d7c9f3171a86eee9154c83",
-      "requiredAppVersion": "1.0.0-rc.1",
+      "compressedSizeBytes": 73608,
+      "uncompressedSizeBytes": 468193,
+      "sha256": "8efe803819f9c5c0e9808b143e68aa4c56437ebd85710c85b3314451fb9350b3",
+      "uncompressedSha256": "3c20fe85af9eb58691ceb5b7b128ce7d836ffd53920feba86ea1014838f6e479",
+      "requiredAppVersion": "1.0.0-rc.2",
+      "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
       "languages": [
         "en",
         "id"
@@ -115,7 +115,7 @@
       "packageId": "pkg-cissp",
       "trackId": "CISSP",
       "version": "1.0.0",
-      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "publishedAt": "2026-12-20T14:23:03.894Z",
       "blueprintVersion": "CISSP-2024-04",
       "effectiveDate": "2024-04-15",
       "learningObjectivesCount": 50,
@@ -132,10 +132,10 @@
       "availableQuestionCount": 50,
       "validatedQuestionCount": 50,
       "countByDifficulty": {
-        "foundation": 25,
-        "practitioner": 25,
-        "advanced": 0,
-        "professional": 0,
+        "foundation": 21,
+        "practitioner": 21,
+        "advanced": 6,
+        "professional": 2,
         "mastery": 0
       },
       "countByType": {
@@ -144,18 +144,18 @@
         "situational_judgment": 25
       },
       "countByLevel": {
-        "1": 50,
-        "2": 0,
-        "3": 0,
-        "4": 0,
+        "1": 21,
+        "2": 21,
+        "3": 6,
+        "4": 2,
         "5": 0
       },
-      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-      "compressedSizeBytes": 48377,
-      "uncompressedSizeBytes": 167855,
-      "sha256": "5c8fff652e0b7179044054b3f937ea01d50f79362908785ff68e2bcf73721bbd",
-      "uncompressedSha256": "a77e636ec445b2178a4f365fe50da62c5bd00794c364e229ee27e2832c023966",
-      "requiredAppVersion": "1.0.0-rc.1",
+      "compressedSizeBytes": 61193,
+      "uncompressedSizeBytes": 371196,
+      "sha256": "bc659ef6545cfde4e17fbf4fdf9c5dac4f8091bab0452e165bebd6c40065542a",
+      "uncompressedSha256": "b2202ed38046e9baf0d0a1c7199b54dbb9d9aa2dca654b7cb99d89d3d5a4ad0b",
+      "requiredAppVersion": "1.0.0-rc.2",
+      "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
       "languages": [
         "en",
         "id"
@@ -173,8 +173,8 @@
       "packageId": "pkg-senior-ba",
       "trackId": "SENIOR-BA",
       "version": "1.0.0",
-      "publishedAt": "2026-12-20T14:00:14.890Z",
-      "blueprintVersion": "CD-SBA-v1",
+      "publishedAt": "2026-12-20T14:23:03.894Z",
+      "blueprintVersion": "BABOK-v3-Aligned",
       "effectiveDate": "2026-01-01",
       "learningObjectivesCount": 50,
       "domainDistribution": {
@@ -188,10 +188,10 @@
       "availableQuestionCount": 50,
       "validatedQuestionCount": 50,
       "countByDifficulty": {
-        "foundation": 0,
-        "practitioner": 25,
-        "advanced": 25,
-        "professional": 0,
+        "foundation": 13,
+        "practitioner": 23,
+        "advanced": 11,
+        "professional": 3,
         "mastery": 0
       },
       "countByType": {
@@ -200,18 +200,18 @@
         "analytical": 4
       },
       "countByLevel": {
-        "1": 50,
-        "2": 0,
-        "3": 0,
-        "4": 0,
+        "1": 13,
+        "2": 23,
+        "3": 11,
+        "4": 3,
         "5": 0
       },
-      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-      "compressedSizeBytes": 47199,
-      "uncompressedSizeBytes": 162042,
-      "sha256": "7d12c3672646cbd5f018367b3a77b90cd43b5a0642b4a809b4a545aaec147777",
-      "uncompressedSha256": "a5b22cf9fe6c1b1027e874ede673c6d9c69887e764af3a63261c0689cada32c7",
-      "requiredAppVersion": "1.0.0-rc.1",
+      "compressedSizeBytes": 60802,
+      "uncompressedSizeBytes": 369137,
+      "sha256": "af84dc095b2db28b70c0d95ba0a9701280dab25071627d2d6d9c2785aa3dfaff",
+      "uncompressedSha256": "0f12b3766f45a1566abb6f549a8597a3391e425e5934d4de5ad8e72f3eb8d70d",
+      "requiredAppVersion": "1.0.0-rc.2",
+      "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
       "languages": [
         "en",
         "id"
@@ -229,8 +229,8 @@
       "packageId": "pkg-strategic-comm",
       "trackId": "STRATEGIC-COMM",
       "version": "1.0.0",
-      "publishedAt": "2026-12-20T14:00:14.890Z",
-      "blueprintVersion": "CD-STRATCOMM-v1",
+      "publishedAt": "2026-12-20T14:23:03.894Z",
+      "blueprintVersion": "IABC-GCCC-Aligned",
       "effectiveDate": "2026-01-01",
       "learningObjectivesCount": 50,
       "domainDistribution": {
@@ -244,11 +244,11 @@
       "availableQuestionCount": 50,
       "validatedQuestionCount": 50,
       "countByDifficulty": {
-        "foundation": 0,
-        "practitioner": 25,
-        "advanced": 25,
-        "professional": 0,
-        "mastery": 0
+        "foundation": 15,
+        "practitioner": 23,
+        "advanced": 8,
+        "professional": 3,
+        "mastery": 1
       },
       "countByType": {
         "situational_judgment": 28,
@@ -257,18 +257,18 @@
         "expert_judgment": 1
       },
       "countByLevel": {
-        "1": 50,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 15,
+        "2": 23,
+        "3": 8,
+        "4": 3,
+        "5": 1
       },
-      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-      "compressedSizeBytes": 47677,
-      "uncompressedSizeBytes": 162061,
-      "sha256": "04e08b753b7224045f833bbfe99ec979064ecb635c80bc4c33cc8c797ab6326f",
-      "uncompressedSha256": "d049c17d29ffae36f062574ae9e3f9a9f21b1e84fd19fc83030cc2596eb1a71d",
-      "requiredAppVersion": "1.0.0-rc.1",
+      "compressedSizeBytes": 60850,
+      "uncompressedSizeBytes": 375030,
+      "sha256": "d70378f4e5cf42c08fa85c745dac4048ff6c3695ff567ec222bb1c3aac10517f",
+      "uncompressedSha256": "7a24cff1f1da614fdf077d575c33b60279a3ca2e455dec58a0e3249b0a681ed7",
+      "requiredAppVersion": "1.0.0-rc.2",
+      "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
       "languages": [
         "en",
         "id"

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search, Bookmark } from 'lucide-react';
 import { db } from '../database/db';
+import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
 import { useAppStore } from '../stores/appStore';
 import type { QuestionItem } from '../types/domain';
 
@@ -161,28 +162,7 @@ export const QuestionBankPage: React.FC = () => {
                 </div>
 
                 {open && (
-                  <div className="mt-3 space-y-2 border-t border-slate-100 pt-3 text-xs dark:border-slate-800">
-                    {q.options.map((opt) => {
-                      const ok = q.correctOptionIds.includes(opt.id);
-                      return (
-                        <div
-                          key={opt.id}
-                          className={`rounded-lg px-3 py-2 ${
-                            ok
-                              ? 'bg-emerald-50 font-semibold text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200'
-                              : 'bg-slate-50 text-slate-700 dark:bg-slate-800/60 dark:text-slate-300'
-                          }`}
-                        >
-                          <div>{ok ? '✓ ' : '• '}{opt.text[lang]}</div>
-                          <div className="mt-0.5 text-[11px] opacity-80">{opt.distractorRationale[lang]}</div>
-                        </div>
-                      );
-                    })}
-                    <p className="pt-1 text-slate-700 dark:text-slate-200">{q.explanation[lang]}</p>
-                    <p className="text-[11px] text-slate-400">
-                      Source: {q.referenceTitle} ({q.referenceVersion}) — {q.referenceSection}
-                    </p>
-                  </div>
+                  <QuestionLearningPanel question={q} />
                 )}
               </div>
             );

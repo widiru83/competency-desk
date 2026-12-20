@@ -1,6 +1,12 @@
 import { getCatalogTrack } from '../../data/masterCatalog';
 import { db } from '../../database/db';
 import { generateSecureId, generateUuid, sha256Hex } from '../../security/crypto';
+import { normalizeQuestionText } from '../../validation/questionValidator';
+import {
+  allocateByLargestRemainder,
+  isAcademicallyEligibleForCertification,
+  validateCertificateEligibilityAtSubmission,
+} from '../../services/certificateEligibilityService';
 import type {
   CertificateRecord,
   CertificateTheme,
@@ -172,13 +178,19 @@ export function selectQuestionsForSession(
     const uniqueIds = Array.from(new Set(cfg.specificQuestionIds));
     candidates = uniqueIds.map((id) => byId.get(id)).filter((q): q is QuestionItem => Boolean(q));
   } else {
+    candidates = candidates.filter(
+      (q) => q.publicationState !== 'quarantined' && q.publicationState !== 'superseded'
+    );
     if (cfg.domainFilter && cfg.domainFilter !== 'ALL') {
       candidates = candidates.filter((q) => q.domainKey === cfg.domainFilter);
     }
     if (cfg.learningObjectiveFilter && cfg.learningObjectiveFilter !== 'ALL') {
       candidates = candidates.filter((q) => q.learningObjective === cfg.learningObjectiveFilter);
     }
-    if (cfg.mode === 'formula_practice') {
+    if (cfg.mode === 'level_assessment' && cfg.level) {
+      // Strictly draw ONLY from exclusive cognitive tier matching selected Competency Level
+      candidates = candidates.filter((q) => q.level === cfg.level);
+    } else if (cfg.mode === 'formula_practice') {
       candidates = candidates.filter((q) => q.isMath);
     } else if (cfg.mode === 'expert_challenge') {
       const hard = candidates.filter((q) => q.level >= 4 || q.questionType === 'expert_judgment');
@@ -199,10 +211,44 @@ export function selectQuestionsForSession(
   if (
     !cfg.specificQuestionIds &&
     (!cfg.domainFilter || cfg.domainFilter === 'ALL') &&
-    (cfg.mode === 'official_simulation' || cfg.mode === 'level_assessment' || cfg.mode === 'custom_exam')
+    (cfg.mode === 'official_simulation' || cfg.mode === 'level_assessment')
   ) {
     const domains = track.blueprint.domains;
-    const quotas = largestRemainderAllocate(
+    const quotas = allocateByLargestRemainder(
+      cfg.questionCount,
+      domains.map((d) => (d.officialWeightPublished ? d.weightPct : d.weightPct || 1))
+    );
+    const used = new Set<string>();
+    const missingDomains: string[] = [];
+
+    domains.forEach((d, idx) => {
+      const req = quotas[idx]!;
+      const pool = shuffleWithRng(
+        candidates.filter((q) => q.domainKey === d.key && !used.has(q.id)),
+        rng
+      );
+      if (pool.length < req) {
+        missingDomains.push(`${d.key} (${pool.length}/${req})`);
+      }
+      const take = pool.slice(0, req);
+      take.forEach((q) => used.add(q.id));
+      picked.push(...take);
+    });
+
+    if (missingDomains.length > 0) {
+      throw new Error(
+        `Strict blueprint domain quota unmet without silent cross-domain substitution: ${missingDomains.join(', ')}.`
+      );
+    }
+    picked = shuffleWithRng(picked, rng);
+  } else if (
+    !cfg.specificQuestionIds &&
+    (!cfg.domainFilter || cfg.domainFilter === 'ALL') &&
+    cfg.mode === 'custom_exam'
+  ) {
+    // Non-certified flexible practice draws proportional where possible
+    const domains = track.blueprint.domains;
+    const quotas = allocateByLargestRemainder(
       cfg.questionCount,
       domains.map((d) => (d.officialWeightPublished ? d.weightPct : d.weightPct || 1))
     );
@@ -216,7 +262,6 @@ export function selectQuestionsForSession(
       take.forEach((q) => used.add(q.id));
       picked.push(...take);
     });
-    // Top up strictly from remaining unused items if a single domain pool was short
     if (picked.length < cfg.questionCount) {
       const remPool = shuffleWithRng(
         candidates.filter((q) => !used.has(q.id)),
@@ -229,10 +274,11 @@ export function selectQuestionsForSession(
     picked = shuffleWithRng(candidates, rng).slice(0, cfg.questionCount);
   }
 
-  // Verify zero duplicates
+  // Verify zero duplicate IDs and zero duplicate normalized stems
   const uniqCheck = new Set(picked.map((q) => q.id));
-  if (uniqCheck.size !== picked.length) {
-    throw new Error('Duplicate question detected during session allocation.');
+  const stemCheck = new Set(picked.map((q) => normalizeQuestionText(q.stem.en)));
+  if (uniqCheck.size !== picked.length || stemCheck.size !== picked.length) {
+    throw new Error('Duplicate or substantively equivalent question detected during session allocation.');
   }
 
   const pretestMap: Record<string, boolean> = {};
@@ -385,10 +431,20 @@ export function scoreExamSession(
 
   let passingThresholdPct: number | undefined;
   let passed: boolean | undefined;
+  const sessionQuestionsAllEligible =
+    session.questionIds.length > 0 &&
+    session.questionIds.every((qid) => {
+      const q = questionMap.get(qid);
+      return Boolean(q && isAcademicallyEligibleForCertification(q));
+    });
+
   if (session.mode === 'level_assessment' && session.level) {
     passingThresholdPct = COMPETENCY_LEVEL_RULES[session.level].passingThresholdPct;
-    // Unrounded evaluation against passing threshold
-    passed = scoredPct >= passingThresholdPct;
+    // Unrounded evaluation against passing threshold AND full answer completion
+    passed =
+      scoredPct >= passingThresholdPct &&
+      unansweredAll === 0 &&
+      totalQuestions === COMPETENCY_LEVEL_RULES[session.level].recommendedQuestions;
   } else if (
     session.mode === 'official_simulation' &&
     track.blueprint.passingRuleType === 'OFFICIAL_THRESHOLD' &&
@@ -407,6 +463,16 @@ export function scoreExamSession(
         )
       );
 
+  const structuralCertEligible =
+    session.certificateEligible &&
+    !session.isStudyMode &&
+    session.timed &&
+    session.mode === 'level_assessment' &&
+    Boolean(session.level) &&
+    unansweredAll === 0 &&
+    sessionQuestionsAllEligible &&
+    new Set(session.questionIds).size === totalQuestions;
+
   return {
     resultId,
     sessionId: session.sessionId,
@@ -417,12 +483,7 @@ export function scoreExamSession(
     blueprintVersion: track.blueprint.blueprintVersion,
     mode: session.mode,
     level: session.level,
-    certificateEligible:
-      session.certificateEligible &&
-      !session.isStudyMode &&
-      session.mode === 'level_assessment' &&
-      Boolean(session.level) &&
-      new Set(session.questionIds).size === totalQuestions,
+    certificateEligible: structuralCertEligible,
     passed,
     passingThresholdPct,
     totalQuestions,
@@ -453,9 +514,22 @@ export async function persistExamCompletion(
 ): Promise<CertificateRecord | null> {
   const now = new Date().toISOString();
   const track = getCatalogTrack(session.trackId);
+  const profiles = await db.userProfile.toArray();
+  const activeProfile = profiles[0] ?? null;
+
+  const exactUnroundedPct =
+    result.scoredQuestions > 0 ? (result.scoredCorrect / result.scoredQuestions) * 100 : 0;
+
+  const decision = validateCertificateEligibilityAtSubmission({
+    session,
+    result,
+    questionMap,
+    profile: activeProfile,
+    exactUnroundedPct,
+  });
 
   let issuedCert: CertificateRecord | null = null;
-  if (result.certificateEligible && result.passed && result.level) {
+  if (decision.eligible && result.passed && result.level) {
     const year = new Date(result.completedAt).getUTCFullYear();
     const certId = `CD-${year}-${session.trackId}-L${result.level}-${generateSecureId(12)}`;
     const snapshotPayload = JSON.stringify({
@@ -499,6 +573,8 @@ export async function persistExamCompletion(
       productName: 'Competency Desk',
       localIntegrityHash,
       theme: defaultCertTheme,
+      assessmentModeVersion: '1.0.0-rc.2',
+      validationPolicyVersion: '1.0.0-rc.2-strict',
       createdAt: now,
     };
   }

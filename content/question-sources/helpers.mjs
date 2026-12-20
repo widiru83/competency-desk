@@ -1,3 +1,5 @@
+import { remediateSingleQuestion } from './remediate-item.mjs';
+
 /**
  * Builds a structured QuestionItem from authored bilingual data,
  * rotating option placement deterministically without changing answer semantics
@@ -50,7 +52,7 @@ export function buildQuestion(spec) {
     .map((c, idx) => (c.isCorrect ? `opt_${idx}` : null))
     .filter(Boolean);
 
-  return {
+  return remediateSingleQuestion({
     id,
     version: '1.0.0',
     trackId,
@@ -83,5 +85,5 @@ export function buildQuestion(spec) {
     authoringStatus: 'AUTHORED',
     reviewStatus: 'PENDING_REVIEW',
     validationStatus: 'STRUCTURALLY_VALIDATED',
-  };
+  });
 }

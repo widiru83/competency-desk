@@ -2,8 +2,8 @@
   "packageId": "pkg-strategic-comm",
   "trackId": "STRATEGIC-COMM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:00:14.890Z",
-  "blueprintVersion": "CD-STRATCOMM-v1",
+  "publishedAt": "2026-12-20T14:23:03.894Z",
+  "blueprintVersion": "IABC-GCCC-Aligned",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
   "domainDistribution": {
@@ -17,11 +17,11 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 0,
-    "practitioner": 25,
-    "advanced": 25,
-    "professional": 0,
-    "mastery": 0
+    "foundation": 15,
+    "practitioner": 23,
+    "advanced": 8,
+    "professional": 3,
+    "mastery": 1
   },
   "countByType": {
     "situational_judgment": 28,
@@ -30,18 +30,18 @@
     "expert_judgment": 1
   },
   "countByLevel": {
-    "1": 50,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
+    "1": 15,
+    "2": 23,
+    "3": 8,
+    "4": 3,
+    "5": 1
   },
-  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-  "compressedSizeBytes": 47677,
-  "uncompressedSizeBytes": 162061,
-  "sha256": "04e08b753b7224045f833bbfe99ec979064ecb635c80bc4c33cc8c797ab6326f",
-  "uncompressedSha256": "d049c17d29ffae36f062574ae9e3f9a9f21b1e84fd19fc83030cc2596eb1a71d",
-  "requiredAppVersion": "1.0.0-rc.1",
+  "compressedSizeBytes": 60850,
+  "uncompressedSizeBytes": 375030,
+  "sha256": "d70378f4e5cf42c08fa85c745dac4048ff6c3695ff567ec222bb1c3aac10517f",
+  "uncompressedSha256": "7a24cff1f1da614fdf077d575c33b60279a3ca2e455dec58a0e3249b0a681ed7",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"

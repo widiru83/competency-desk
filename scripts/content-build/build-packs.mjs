@@ -3,6 +3,8 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { REFERENCE_CATALOG } from '../../src/data/referenceCatalog.ts';
+import { MASTER_CATALOG_MAP } from '../../src/data/masterCatalog.ts';
 import { PILOT_PACKS, validatePack } from '../content-validation/validate-all.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -10,85 +12,9 @@ const ROOT = path.resolve(__dirname, '../..');
 const PACKS_DIR = path.join(ROOT, 'public/question-packs');
 const CATALOG_DIR = path.join(ROOT, 'public/catalog');
 
-const BLUEPRINT_META = {
-  PMP: {
-    blueprintVersion: 'ECO-2026-07',
-    effectiveDate: '2026-07-01',
-    officialQuestionCount: 180,
-    scoredQuestionCount: 170,
-    pretestQuestionCount: 10,
-    officialDurationMinutes: 240,
-    domains: [
-      { key: 'People', weightPct: 33 },
-      { key: 'Process', weightPct: 41 },
-      { key: 'Business Environment', weightPct: 26 },
-    ],
-  },
-  'PSM-II': {
-    blueprintVersion: 'PSM-II-2026',
-    effectiveDate: '2024-01-01',
-    officialQuestionCount: 30,
-    scoredQuestionCount: 30,
-    pretestQuestionCount: 0,
-    officialDurationMinutes: 90,
-    officialPassPct: 85,
-    domains: [
-      { key: 'Understanding and Applying the Scrum Framework', weightPct: 0 },
-      { key: 'Developing People and Teams', weightPct: 0 },
-      { key: 'Managing Products with Agility', weightPct: 0 },
-      { key: 'Developing and Delivering Products Professionally', weightPct: 0 },
-      { key: 'Evolving the Agile Organization', weightPct: 0 },
-    ],
-  },
-  CISSP: {
-    blueprintVersion: 'CISSP-2024-04',
-    effectiveDate: '2024-04-15',
-    officialQuestionCount: 100,
-    scoredQuestionCount: 75,
-    pretestQuestionCount: 25,
-    officialDurationMinutes: 180,
-    domains: [
-      { key: 'Security and Risk Management', weightPct: 16 },
-      { key: 'Asset Security', weightPct: 10 },
-      { key: 'Security Architecture and Engineering', weightPct: 13 },
-      { key: 'Communication and Network Security', weightPct: 13 },
-      { key: 'Identity and Access Management', weightPct: 13 },
-      { key: 'Security Assessment and Testing', weightPct: 12 },
-      { key: 'Security Operations', weightPct: 13 },
-      { key: 'Software Development Security', weightPct: 10 },
-    ],
-  },
-  'SENIOR-BA': {
-    blueprintVersion: 'CD-SBA-v1',
-    effectiveDate: '2026-01-01',
-    officialQuestionCount: 120,
-    scoredQuestionCount: 120,
-    pretestQuestionCount: 0,
-    officialDurationMinutes: 180,
-    domains: [
-      { key: 'Enterprise Strategy Analysis', weightPct: 20 },
-      { key: 'Elicitation, Stakeholder & Requirements Architecture', weightPct: 25 },
-      { key: 'Requirements Life Cycle, Traceability & Governance', weightPct: 20 },
-      { key: 'Decision Modeling, BPMN & Data Analysis', weightPct: 20 },
-      { key: 'Solution Evaluation & Business Value Realization', weightPct: 15 },
-    ],
-  },
-  'STRATEGIC-COMM': {
-    blueprintVersion: 'CD-STRATCOMM-v1',
-    effectiveDate: '2026-01-01',
-    officialQuestionCount: 100,
-    scoredQuestionCount: 100,
-    pretestQuestionCount: 0,
-    officialDurationMinutes: 150,
-    domains: [
-      { key: 'Research, Measurement & AMEC Evaluation', weightPct: 20 },
-      { key: 'Strategic Narrative & Corporate Positioning', weightPct: 20 },
-      { key: 'Executive, Board & Investor Advisement', weightPct: 18 },
-      { key: 'Crisis, Reputation & Issues Management', weightPct: 22 },
-      { key: 'Stakeholder, Regulatory & Ethics Strategy', weightPct: 20 },
-    ],
-  },
-};
+const BLUEPRINT_META = Object.fromEntries(
+  PILOT_PACKS.map((p) => [p.trackId, MASTER_CATALOG_MAP.get(p.trackId)?.blueprint])
+);
 
 fs.mkdirSync(PACKS_DIR, { recursive: true });
 fs.mkdirSync(CATALOG_DIR, { recursive: true });
@@ -181,12 +107,12 @@ for (const pack of PILOT_PACKS) {
     countByDifficulty,
     countByType,
     countByLevel,
-    contentReviewStatus: 'STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION',
     compressedSizeBytes: compressedBytes.byteLength,
     uncompressedSizeBytes: uncompressedBytes,
     sha256,
     uncompressedSha256,
-    requiredAppVersion: '1.0.0-rc.1',
+    requiredAppVersion: '1.0.0-rc.2',
+    contentReviewStatus: 'PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION',
     languages: ['en', 'id'],
     downloadPath,
     updateHistory: [
@@ -212,7 +138,7 @@ fs.writeFileSync(
   path.join(CATALOG_DIR, 'package-manifest.json'),
   JSON.stringify(
     {
-      catalogVersion: '1.0.0-rc.1',
+      catalogVersion: '1.0.0-rc.2',
       generatedAt: nowIso,
       packages: manifests,
     },
@@ -225,7 +151,7 @@ fs.writeFileSync(
   path.join(CATALOG_DIR, 'master-catalog.json'),
   JSON.stringify(
     {
-      catalogVersion: '1.0.0-rc.1',
+      catalogVersion: '1.0.0-rc.2',
       generatedAt: nowIso,
       plannedTrackTotal: 200,
       longTermQuestionTargetPerTrack: 500,
@@ -249,9 +175,11 @@ fs.writeFileSync(
   path.join(CATALOG_DIR, 'reference-registry.json'),
   JSON.stringify(
     {
-      registryVersion: '1.0.0-rc.1',
+      registryVersion: '1.0.0-rc.2',
       generatedAt: nowIso,
-      references: [...allRefsMap.values()],
+      totalCatalogReferences: REFERENCE_CATALOG.length,
+      catalog: REFERENCE_CATALOG,
+      questionLinkedReferences: [...allRefsMap.values()],
     },
     null,
     2

@@ -23,6 +23,83 @@ export type VerificationStatus =
   | 'Superseded'
   | 'Retired';
 
+export type AccessClassification = 'PUBLIC_FREE' | 'MEMBER_ACCESS' | 'RESTRICTED_PURCHASE';
+
+export type SourceClassification =
+  | 'EXAM_BLUEPRINT'
+  | 'BODY_OF_KNOWLEDGE'
+  | 'PUBLIC_STANDARD'
+  | 'PRACTICE_GUIDE'
+  | 'ETHICS_CODE'
+  | 'ACADEMIC_TEXT';
+
+export type PublicationWorkflowState =
+  | 'draft'
+  | 'structurally_validated'
+  | 'reference_verified'
+  | 'content_alignment_reviewed'
+  | 'independently_reviewed'
+  | 'practice_preview'
+  | 'assessment_eligible'
+  | 'requires_revision'
+  | 'quarantined'
+  | 'superseded';
+
+export interface ReferenceCatalogEntry {
+  referenceId: string;
+  exactTitle: string;
+  authorOrOrg: string;
+  publisher: string;
+  publicationYear: number;
+  frameworkEdition: string;
+  version: string;
+  officialUrl?: string;
+  freeAlternativeUrl?: string;
+  doi?: string | null;
+  isbn?: string | null;
+  sourceClassification: SourceClassification;
+  accessClassification: AccessClassification;
+  accessNote: BilingualText;
+  jurisdiction?: string;
+  effectiveDate: string;
+  verificationDate: string;
+  verificationStatus: VerificationStatus;
+  supersessionStatus: 'CURRENT' | 'SUPERSEDED' | 'HISTORICAL';
+  licenseInfo: string;
+  framework: string;
+  academicLevel: 'Professional' | 'Undergraduate' | 'Graduate' | 'Doctoral' | 'Cross-Domain';
+  relatedTrackIds: string[];
+  competencies: string[];
+  educationalSummary: BilingualText;
+  recommendedNextReferenceIds?: string[];
+}
+
+export interface QuestionReferenceMapping {
+  referenceId: string;
+  classification: 'primary' | 'supplementary';
+  sourceRole: 'BLUEPRINT_COVERAGE' | 'SUBSTANTIVE_JUSTIFICATION' | 'METHODOLOGY_STANDARD';
+  relevantChapter: string;
+  relevantSection: string;
+  verifiedClause: string | null;
+  verifiedPage: string | null;
+  supportedClaim: BilingualText;
+  relevanceExplanation: BilingualText;
+  learningObjectiveAlignment: string;
+}
+
+export interface MathBreakdown {
+  knownVariables: BilingualText;
+  requiredResult: BilingualText;
+  formula: string;
+  variableDefinitions: BilingualText;
+  calculationSteps: BilingualText;
+  unitConversions: BilingualText;
+  assumptions: BilingualText;
+  finalResult: BilingualText;
+  interpretation: BilingualText;
+  formulaReferenceId: string;
+}
+
 export type CompetencyLevel = 1 | 2 | 3 | 4 | 5;
 
 export interface BilingualText {
@@ -127,9 +204,24 @@ export interface QuestionItem {
   referenceVersion: string;
   referenceSection: string;
   referenceUrl?: string;
+  referenceMappings?: QuestionReferenceMapping[];
+  furtherReadingIds?: string[];
+  relatedLearningObjectives?: string[];
+  relatedQuestionIds?: string[];
+  underlyingConcept?: BilingualText;
+  professionalPrinciple?: BilingualText;
+  realWorldApplication?: BilingualText;
+  commonMisconceptions?: BilingualText;
+  mathBreakdown?: MathBreakdown;
   authoringStatus: 'DRAFT' | 'AUTHORED';
-  reviewStatus: 'PENDING_REVIEW' | 'ACADEMICALLY_REVIEWED';
+  reviewStatus: 'PENDING_REVIEW' | 'INDEPENDENTLY_REVIEWED' | 'ACADEMICALLY_REVIEWED';
   validationStatus: 'STRUCTURALLY_VALIDATED' | 'EMPIRICALLY_VALIDATED';
+  publicationState?: PublicationWorkflowState;
+  structuralStatus?: 'PASS' | 'FAIL';
+  referenceVerificationStatus?: 'VERIFIED_METADATA' | 'MISSING' | 'UNVERIFIED';
+  contentAlignmentStatus?: 'REVIEWED_INTERNAL' | 'NEEDS_REVISION' | 'PENDING';
+  independentReviewStatus?: 'PENDING_INDEPENDENT_REVIEW' | 'INDEPENDENTLY_REVIEWED';
+  empiricalValidationStatus?: 'PENDING_EMPIRICAL_VALIDATION' | 'EMPIRICALLY_VALIDATED';
 }
 
 export type PackageStatus =
@@ -304,7 +396,36 @@ export interface CertificateRecord {
   productName: string;
   localIntegrityHash: string;
   theme: CertificateTheme;
+  assessmentModeVersion?: string;
+  validationPolicyVersion?: string;
+  legacyNote?: string;
   createdAt: string;
+}
+
+export interface ReadingListRecord {
+  id: string; // `${referenceId}` or `question:${questionId}`
+  referenceId: string;
+  trackId?: string;
+  sourceQuestionId?: string;
+  status: 'unread' | 'reading' | 'read';
+  savedAt: string;
+  readAt?: string;
+}
+
+export interface ReadingHistoryRecord {
+  eventId: string;
+  referenceId: string;
+  action: 'VIEWED' | 'MARKED_READ' | 'SAVED';
+  timestamp: string;
+}
+
+export interface PersonalNoteRecord {
+  noteId: string; // `ref:${referenceId}` or `q:${questionId}`
+  targetType: 'reference' | 'question';
+  targetId: string;
+  trackId?: string;
+  content: string;
+  updatedAt: string;
 }
 
 export type CertificateTheme =

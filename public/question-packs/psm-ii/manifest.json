@@ -2,9 +2,9 @@
   "packageId": "pkg-psm-ii",
   "trackId": "PSM-II",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:00:14.890Z",
-  "blueprintVersion": "PSM-II-2026",
-  "effectiveDate": "2024-01-01",
+  "publishedAt": "2026-12-20T14:23:03.894Z",
+  "blueprintVersion": "ScrumGuide-2020",
+  "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 62,
   "domainDistribution": {
     "empiricism": 19,
@@ -14,10 +14,10 @@
   "availableQuestionCount": 62,
   "validatedQuestionCount": 62,
   "countByDifficulty": {
-    "foundation": 0,
-    "practitioner": 31,
-    "advanced": 31,
-    "professional": 0,
+    "foundation": 17,
+    "practitioner": 20,
+    "advanced": 18,
+    "professional": 7,
     "mastery": 0
   },
   "countByType": {
@@ -27,18 +27,18 @@
     "multiple_response": 1
   },
   "countByLevel": {
-    "1": 62,
-    "2": 0,
-    "3": 0,
-    "4": 0,
+    "1": 17,
+    "2": 20,
+    "3": 18,
+    "4": 7,
     "5": 0
   },
-  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
-  "compressedSizeBytes": 57030,
-  "uncompressedSizeBytes": 209417,
-  "sha256": "8d6a3d0502aaa742c4fbbe28fc63046f0cd31b3d93834b0b6863209a3ca474b7",
-  "uncompressedSha256": "b9024e81a62942512a5a828ff4c289bb7d13391fa9d7c9f3171a86eee9154c83",
-  "requiredAppVersion": "1.0.0-rc.1",
+  "compressedSizeBytes": 73608,
+  "uncompressedSizeBytes": 468193,
+  "sha256": "8efe803819f9c5c0e9808b143e68aa4c56437ebd85710c85b3314451fb9350b3",
+  "uncompressedSha256": "3c20fe85af9eb58691ceb5b7b128ce7d836ffd53920feba86ea1014838f6e479",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"

@@ -42,6 +42,7 @@ export const CommandPalette: React.FC = () => {
       { id: 'r-exec', label: lang === 'id' ? 'Akademi Eksekutif' : 'Executive Academy', sublabel: '/executive', route: '/executive', kind: 'route' },
       { id: 'r-exam', label: lang === 'id' ? 'Simulator Ujian' : 'Exam Simulator', sublabel: '/exam-simulator', route: '/exam-simulator', kind: 'route' },
       { id: 'r-qb', label: lang === 'id' ? 'Bank Soal' : 'Question Bank', sublabel: '/question-bank', route: '/question-bank', kind: 'route' },
+      { id: 'r-kl', label: lang === 'id' ? 'Perpustakaan Pengetahuan' : 'Knowledge Library', sublabel: '/knowledge-library', route: '/knowledge-library', kind: 'route' },
       { id: 'r-case', label: 'Case Study Lab', sublabel: '/case-studies', route: '/case-studies', kind: 'route' },
       { id: 'r-form', label: 'Formula Lab', sublabel: '/formula-lab', route: '/formula-lab', kind: 'route' },
       { id: 'r-road', label: lang === 'id' ? 'Peta Belajar' : 'Learning Roadmap', sublabel: '/learning-roadmap', route: '/learning-roadmap', kind: 'route' },

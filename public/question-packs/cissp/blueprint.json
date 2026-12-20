@@ -1,42 +1,91 @@
 {
+  "trackId": "CISSP",
   "blueprintVersion": "CISSP-2024-04",
   "effectiveDate": "2024-04-15",
-  "officialQuestionCount": 100,
-  "scoredQuestionCount": 75,
+  "officialQuestionCount": 125,
+  "scoredQuestionCount": 100,
   "pretestQuestionCount": 25,
   "officialDurationMinutes": 180,
+  "officialPassNote": {
+    "en": "ISC2 CISSP uses Computerized Adaptive Testing (100–150 items, 180 min, 700/1000 scaled passing score).",
+    "id": "ISC2 CISSP menggunakan CAT (100–150 soal, 180 menit, skor skala kelulusan 700/1000)."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
   "domains": [
     {
-      "key": "Security and Risk Management",
-      "weightPct": 16
+      "key": "Security & Risk Mgmt",
+      "label": {
+        "en": "1. Security and Risk Management",
+        "id": "1. Manajemen Keamanan & Risiko"
+      },
+      "weightPct": 16,
+      "officialWeightPublished": true
     },
     {
       "key": "Asset Security",
-      "weightPct": 10
+      "label": {
+        "en": "2. Asset Security",
+        "id": "2. Keamanan Aset"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": true
     },
     {
-      "key": "Security Architecture and Engineering",
-      "weightPct": 13
+      "key": "Security Arch & Eng",
+      "label": {
+        "en": "3. Security Architecture and Engineering",
+        "id": "3. Arsitektur & Rekayasa Keamanan"
+      },
+      "weightPct": 13,
+      "officialWeightPublished": true
     },
     {
-      "key": "Communication and Network Security",
-      "weightPct": 13
+      "key": "Comm & Network Sec",
+      "label": {
+        "en": "4. Communication and Network Security",
+        "id": "4. Keamanan Komunikasi & Jaringan"
+      },
+      "weightPct": 13,
+      "officialWeightPublished": true
     },
     {
-      "key": "Identity and Access Management",
-      "weightPct": 13
+      "key": "IAM",
+      "label": {
+        "en": "5. Identity and Access Management (IAM)",
+        "id": "5. Manajemen Identitas & Akses (IAM)"
+      },
+      "weightPct": 13,
+      "officialWeightPublished": true
     },
     {
-      "key": "Security Assessment and Testing",
-      "weightPct": 12
+      "key": "Security Assessment",
+      "label": {
+        "en": "6. Security Assessment and Testing",
+        "id": "6. Penilaian & Pengujian Keamanan"
+      },
+      "weightPct": 12,
+      "officialWeightPublished": true
     },
     {
       "key": "Security Operations",
-      "weightPct": 13
+      "label": {
+        "en": "7. Security Operations",
+        "id": "7. Operasi Keamanan"
+      },
+      "weightPct": 13,
+      "officialWeightPublished": true
     },
     {
-      "key": "Software Development Security",
-      "weightPct": 10
+      "key": "Software Dev Sec",
+      "label": {
+        "en": "8. Software Development Security",
+        "id": "8. Keamanan Pengembangan Perangkat Lunak"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": true
     }
-  ]
+  ],
+  "sourceTitle": "ISC2 CISSP Exam Outline (April 15, 2024)",
+  "sourceUrl": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+  "verificationStatus": "Officially Verified"
 }

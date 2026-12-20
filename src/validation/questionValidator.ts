@@ -1,4 +1,5 @@
 import { getCatalogTrack } from '../data/masterCatalog';
+import { REFERENCE_CATALOG_MAP } from '../data/referenceCatalog';
 import type { QuestionItem } from '../types/domain';
 
 export interface StructuralError {
@@ -34,6 +35,8 @@ export interface QuestionBankAuditReport {
   maxBiasPct: number;
   passed: boolean;
   empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION';
+  independentlyReviewedCount?: number;
+  substantiveRefMappedCount?: number;
 }
 
 export function normalizeQuestionText(text: string): string {
@@ -124,6 +127,26 @@ export function validateQuestionStructure(q: QuestionItem): StructuralError[] {
     } else {
       for (const cid of q.correctOptionIds) {
         if (!optIds.has(cid)) push('correctOptionIds', `Key "${cid}" not in options`);
+      }
+    }
+  }
+
+  // Bilingual length parity sanity check (detect severely untranslated/truncated text)
+  const enLen = (q.stem?.en ?? '').trim().length;
+  const idLen = (q.stem?.id ?? '').trim().length;
+  if (enLen > 20 && idLen > 0 && (idLen / enLen > 2.8 || enLen / idLen > 2.8)) {
+    push('stem', 'Severe EN/ID stem length mismatch (>2.8x)');
+  }
+
+  // Verify normalized referenceMappings when present
+  if (q.referenceMappings && q.referenceMappings.length > 0) {
+    const hasSubstantive = q.referenceMappings.some((m) => m.sourceRole !== 'BLUEPRINT_COVERAGE');
+    if (!hasSubstantive) {
+      push('referenceMappings', 'Cannot rely solely on EXAM_BLUEPRINT without substantive reference');
+    }
+    for (const rm of q.referenceMappings) {
+      if (!REFERENCE_CATALOG_MAP.has(rm.referenceId)) {
+        push('referenceMappings', `Unknown referenceId "${rm.referenceId}"`);
       }
     }
   }
@@ -273,6 +296,15 @@ export function auditQuestionBank(
         return idx >= 0 ? idx : 0;
       },
     },
+    {
+      name: 'Keyword: Absolute Wording (Always/Never)',
+      pick: (q) => {
+        const idx = q.options.findIndex((o) =>
+          /\b(always|never|only|exclusively|selalu|tidak pernah)\b/i.test(o.text.en + ' ' + o.text.id)
+        );
+        return idx >= 0 ? idx : 0;
+      },
+    },
   ];
 
   const biasResults: BiasStrategyResult[] = strategies.map((st) => {
@@ -313,5 +345,9 @@ export function auditQuestionBank(
     maxBiasPct,
     passed,
     empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION',
+    independentlyReviewedCount: items.filter((q) => q.independentReviewStatus === 'INDEPENDENTLY_REVIEWED').length,
+    substantiveRefMappedCount: items.filter((q) =>
+      Boolean(q.referenceMappings?.some((m) => m.sourceRole !== 'BLUEPRINT_COVERAGE'))
+    ).length,
   };
 }

@@ -1,0 +1,27 @@
+track_id,blueprint_version,official_question_count,available_questions,domain_key,official_weight_pct,required_domain_quota,available_domain_count,missing_domain_count,passing_rule
+PMP,ECO-2026-07,180,72,People,33,59,25,34,Scaled / Internal
+PMP,ECO-2026-07,180,72,Process,41,74,33,41,Scaled / Internal
+PMP,ECO-2026-07,180,72,Business Environment,26,47,14,33,Scaled / Internal
+PSM-II,ScrumGuide-2020,30,62,empiricism,0,10,19,0,Official Practice Threshold 85%
+PSM-II,ScrumGuide-2020,30,62,accountabilities,0,10,22,0,Official Practice Threshold 85%
+PSM-II,ScrumGuide-2020,30,62,value_delivery,0,10,21,0,Official Practice Threshold 85%
+CISSP,CISSP-2024-04,125,50,Security & Risk Mgmt,16,20,8,12,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,Asset Security,10,13,5,8,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,Security Arch & Eng,13,16,7,9,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,Comm & Network Sec,13,16,6,10,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,IAM,13,16,7,9,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,Security Assessment,12,15,6,9,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,Security Operations,13,16,6,10,Scaled / Internal
+CISSP,CISSP-2024-04,125,50,Software Dev Sec,10,13,5,8,Scaled / Internal
+SENIOR-BA,BABOK-v3-Aligned,120,50,BA Planning & Monitoring,14,17,7,10,Scaled / Internal
+SENIOR-BA,BABOK-v3-Aligned,120,50,Elicitation & Collab,12,14,6,8,Scaled / Internal
+SENIOR-BA,BABOK-v3-Aligned,120,50,Req Lifecycle Mgmt,15,18,8,10,Scaled / Internal
+SENIOR-BA,BABOK-v3-Aligned,120,50,Strategy Analysis,15,18,7,11,Scaled / Internal
+SENIOR-BA,BABOK-v3-Aligned,120,50,RADD,30,36,15,21,Scaled / Internal
+SENIOR-BA,BABOK-v3-Aligned,120,50,Solution Evaluation,14,17,7,10,Scaled / Internal
+STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Advising & Leading,23,23,12,11,Scaled / Internal
+STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Comm Management,20,20,10,10,Scaled / Internal
+STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Strategy Dev,19,19,9,10,Scaled / Internal
+STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Reputation & Crisis,18,18,9,9,Scaled / Internal
+STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Innovation & Measurement,10,10,5,5,Scaled / Internal
+STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Comm Ethics,10,10,5,5,Scaled / Internal

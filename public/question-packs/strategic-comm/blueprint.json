@@ -1,30 +1,72 @@
 {
-  "blueprintVersion": "CD-STRATCOMM-v1",
+  "trackId": "STRATEGIC-COMM",
+  "blueprintVersion": "IABC-GCCC-Aligned",
   "effectiveDate": "2026-01-01",
   "officialQuestionCount": 100,
   "scoredQuestionCount": 100,
   "pretestQuestionCount": 0,
   "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
   "domains": [
     {
-      "key": "Research, Measurement & AMEC Evaluation",
-      "weightPct": 20
+      "key": "Advising & Leading",
+      "label": {
+        "en": "Advising, Leading & Change Communication",
+        "id": "Penasihatan, Kepemimpinan & Komunikasi Perubahan"
+      },
+      "weightPct": 23,
+      "officialWeightPublished": false
     },
     {
-      "key": "Strategic Narrative & Corporate Positioning",
-      "weightPct": 20
+      "key": "Comm Management",
+      "label": {
+        "en": "Communication Function Management",
+        "id": "Manajemen Fungsi Komunikasi"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
     },
     {
-      "key": "Executive, Board & Investor Advisement",
-      "weightPct": 18
+      "key": "Strategy Dev",
+      "label": {
+        "en": "Strategic Communication Development",
+        "id": "Pengembangan Strategi Komunikasi"
+      },
+      "weightPct": 19,
+      "officialWeightPublished": false
     },
     {
-      "key": "Crisis, Reputation & Issues Management",
-      "weightPct": 22
+      "key": "Reputation & Crisis",
+      "label": {
+        "en": "Reputation & Crisis Management",
+        "id": "Manajemen Reputasi & Krisis"
+      },
+      "weightPct": 18,
+      "officialWeightPublished": false
     },
     {
-      "key": "Stakeholder, Regulatory & Ethics Strategy",
-      "weightPct": 20
+      "key": "Innovation & Measurement",
+      "label": {
+        "en": "Innovation, Research & AMEC Measurement",
+        "id": "Inovasi, Riset & Pengukuran AMEC"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "Comm Ethics",
+      "label": {
+        "en": "Communication Ethics & Governance",
+        "id": "Etika & Tata Kelola Komunikasi"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": false
     }
-  ]
+  ],
+  "sourceTitle": "IABC Global Standard, GCCC SCMP/CMP Specification & AMEC Barcelona Principles",
+  "verificationStatus": "Academically Supported"
 }
