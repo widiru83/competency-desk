@@ -1,0 +1,57 @@
+{
+  "packageId": "pkg-strategic-comm",
+  "trackId": "STRATEGIC-COMM",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:00:14.890Z",
+  "blueprintVersion": "CD-STRATCOMM-v1",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 50,
+  "domainDistribution": {
+    "Advising & Leading": 12,
+    "Comm Management": 10,
+    "Strategy Dev": 9,
+    "Reputation & Crisis": 9,
+    "Innovation & Measurement": 5,
+    "Comm Ethics": 5
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 0,
+    "practitioner": 25,
+    "advanced": 25,
+    "professional": 0,
+    "mastery": 0
+  },
+  "countByType": {
+    "situational_judgment": 28,
+    "conceptual": 19,
+    "analytical": 2,
+    "expert_judgment": 1
+  },
+  "countByLevel": {
+    "1": 50,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+  "compressedSizeBytes": 47677,
+  "uncompressedSizeBytes": 162061,
+  "sha256": "04e08b753b7224045f833bbfe99ec979064ecb635c80bc4c33cc8c797ab6326f",
+  "uncompressedSha256": "d049c17d29ffae36f062574ae9e3f9a9f21b1e84fd19fc83030cc2596eb1a71d",
+  "requiredAppVersion": "1.0.0-rc.1",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/strategic-comm/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

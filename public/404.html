@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Competency Desk — Redirecting...</title>
+    <script>
+      (function () {
+        var base = '/competency-desk/';
+        var l = window.location;
+        var rest = l.pathname.indexOf(base) === 0 ? l.pathname.slice(base.length) : l.pathname.replace(/^\/+/, '');
+        l.replace(base + '#/' + rest + (l.search || '') + (l.hash || ''));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

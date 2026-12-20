@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self';"
+    />
+    <title>Competency Desk — Learn. Practice. Master. | Widiru Studio</title>
+    <meta
+      name="description"
+      content="Free, offline-first PWA for professional certification simulation, academic assessment, and cross-domain competency development by Widiru Studio. Zero login, zero tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Competency Desk — Learn. Practice. Master." />
+    <meta
+      property="og:description"
+      content="Free, privacy-first offline PWA for professional certifications, academic curriculum assessment, certificates, and competency analytics by Widiru Studio."
+    />
+    <meta property="og:url" content="https://widiru83.github.io/competency-desk/" />
+    <meta property="og:image" content="https://widiru83.github.io/competency-desk/icons/pwa-512x512.png" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/pwa-192x192.png" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('cd_theme') || 'system';
+          var isDark =
+            theme === 'dark' ||
+            (theme === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,434 @@
+[
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Commitment: Definition of Done",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Review",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow Metrics & Little’s Law",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — The Sprint",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint & Sprint Backlog",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Developers Accountability",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Product Owner",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & Nexus Guide",
+    "version": "2020 / 2021",
+    "section": "Multi-Team Scrum & Shared Definition of Done",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & EBM Guide",
+    "version": "2020 / 2024",
+    "section": "Scrum Master Service to the Organization",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Ability to Innovate",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Artifact Commitments — Product Goal",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & Scrum.org PSM II Competencies",
+    "version": "2020",
+    "section": "Definition of Done & Delivering Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Integration Team",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Daily Scrum",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Retrospective",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum Guide & Kanban Guide for Scrum Teams",
+    "version": "2020 / 2021",
+    "section": "Empiricism & Probabilistic Forecasting",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Values",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Limiting Work in Progress (WIP)",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Increment",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Theory — Empiricism",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Planning",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Professional Scrum Competencies",
+    "version": "2020+",
+    "section": "Product Backlog Refinement",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & EBM Guide",
+    "version": "2020",
+    "section": "Sprint Review & Empiricism",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Cross-Functionality",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & Scrum.org PSM II",
+    "version": "2020",
+    "section": "Scrum Master Accountability",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Developers & Scrum Master",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSM II Competencies",
+    "version": "2020+",
+    "section": "Scrum Accountabilities & Healthy Tension",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Sprint Backlog",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSM II & EBM Guide",
+    "version": "2020+",
+    "section": "Team Accountability & Organizational Incentives",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Master Accountability",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Professional Scrum Competencies & EBM Guide",
+    "version": "2020 / 2024",
+    "section": "Maximizing Value & Product Backlog Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Experiment Loop",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Time-to-Market",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Output vs Outcome & Current Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSM II Competencies",
+    "version": "2020+",
+    "section": "Delivering Done Increments & Slicing",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Service Level Expectation (SLE)",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Work Item Age & Flow Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSPO / PSM II & EBM",
+    "version": "2020+",
+    "section": "Ordering the Product Backlog",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Current Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Nexus Guide",
+    "version": "2021",
+    "section": "Cross-Team Refinement",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & Professional Scrum Developer Practices",
+    "version": "2020",
+    "section": "Definition of Done & Increment",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide & Agile Manifesto Principles",
+    "version": "2020",
+    "section": "Working Software & Increment Transparency",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Theory — Adaptation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSM II Competencies",
+    "version": "2020+",
+    "section": "Scrum Master as Coach & Impediment Remover",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Sprint Planning — Topic Two",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSM II Competencies",
+    "version": "2020+",
+    "section": "Scrum Master Coaching Stance",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org EBM Guide & PSM II",
+    "version": "2024",
+    "section": "Time-to-Market & Releasability",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org PSPO / PSM II",
+    "version": "2020+",
+    "section": "Product Backlog Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Sprint Planning",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  },
+  {
+    "title": "Scrum.org Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Unrealized Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-II"
+  }
+]

@@ -1,0 +1,148 @@
+import { PMP_QUESTIONS } from '../../content/question-sources/pmp.mjs';
+import { PSM2_QUESTIONS } from '../../content/question-sources/psm-ii.mjs';
+import { CISSP_QUESTIONS } from '../../content/question-sources/cissp.mjs';
+import { SENIOR_BA_QUESTIONS } from '../../content/question-sources/senior-ba.mjs';
+import { STRATEGIC_COMM_QUESTIONS } from '../../content/question-sources/strategic-comm.mjs';
+
+export const PILOT_PACKS = [
+  { trackId: 'PMP', questions: PMP_QUESTIONS },
+  { trackId: 'PSM-II', questions: PSM2_QUESTIONS },
+  { trackId: 'CISSP', questions: CISSP_QUESTIONS },
+  { trackId: 'SENIOR-BA', questions: SENIOR_BA_QUESTIONS },
+  { trackId: 'STRATEGIC-COMM', questions: STRATEGIC_COMM_QUESTIONS },
+];
+
+function normalizeText(text) {
+  return String(text || '')
+    .replace(/^\[[A-Z0-9-]+\]\s*/i, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function ngrams(norm, n = 3) {
+  const words = norm.split(' ').filter(Boolean);
+  const set = new Set();
+  if (words.length < n) {
+    set.add(norm);
+    return set;
+  }
+  for (let i = 0; i <= words.length - n; i++) {
+    set.add(words.slice(i, i + n).join(' '));
+  }
+  return set;
+}
+
+function jaccard(a, b) {
+  let inter = 0;
+  for (const x of a) if (b.has(x)) inter++;
+  const union = a.size + b.size - inter;
+  return union === 0 ? 0 : inter / union;
+}
+
+export function validatePack(trackId, items) {
+  const errors = [];
+  const ids = new Set();
+  const enStems = new Map();
+  const idStems = new Map();
+  const enGramList = [];
+  const idGramList = [];
+
+  for (const q of items) {
+    if (!q.id || ids.has(q.id)) errors.push(`${trackId}: duplicate/missing id ${q.id}`);
+    ids.add(q.id);
+    if (!q.stem?.en?.trim() || !q.stem?.id?.trim()) errors.push(`${q.id}: missing bilingual stem`);
+    if (!q.explanation?.en?.trim() || !q.explanation?.id?.trim()) errors.push(`${q.id}: missing bilingual explanation`);
+    if (!q.referenceTitle?.trim() || !q.referenceSection?.trim()) errors.push(`${q.id}: missing reference`);
+    if (!Array.isArray(q.options) || q.options.length < 4) {
+      errors.push(`${q.id}: < 4 options`);
+      continue;
+    }
+    const optIds = new Set(q.options.map((o) => o.id));
+    for (const cid of q.correctOptionIds || []) {
+      if (!optIds.has(cid)) errors.push(`${q.id}: missing correct option ${cid}`);
+    }
+    for (const o of q.options) {
+      if (!o.text?.en?.trim() || !o.text?.id?.trim()) errors.push(`${q.id}/${o.id}: incomplete option text`);
+      if (!o.distractorRationale?.en?.trim() || !o.distractorRationale?.id?.trim()) {
+        errors.push(`${q.id}/${o.id}: missing distractorRationale`);
+      }
+    }
+
+    const nEn = normalizeText(q.stem.en);
+    const nId = normalizeText(q.stem.id);
+    if (enStems.has(nEn)) errors.push(`${q.id}: duplicate EN stem with ${enStems.get(nEn)}`);
+    else enStems.set(nEn, q.id);
+    if (idStems.has(nId)) errors.push(`${q.id}: duplicate ID stem with ${idStems.get(nId)}`);
+    else idStems.set(nId, q.id);
+
+    enGramList.push({ id: q.id, g: ngrams(nEn) });
+    idGramList.push({ id: q.id, g: ngrams(nId) });
+  }
+
+  const nearDuplicates = [];
+  for (let i = 0; i < enGramList.length; i++) {
+    for (let j = i + 1; j < enGramList.length; j++) {
+      const simEn = jaccard(enGramList[i].g, enGramList[j].g);
+      if (simEn >= 0.78) nearDuplicates.push(`${enGramList[i].id} ~ ${enGramList[j].id} (EN ${simEn.toFixed(2)})`);
+      const simId = jaccard(idGramList[i].g, idGramList[j].g);
+      if (simId >= 0.78) nearDuplicates.push(`${idGramList[i].id} ~ ${idGramList[j].id} (ID ${simId.toFixed(2)})`);
+    }
+  }
+
+  // Answer bias suite on 4-option single choice
+  const single4 = items.filter((q) => q.options.length === 4 && q.correctOptionIds.length === 1);
+  const strategies = [
+    ['Always A', () => 0],
+    ['Always B', () => 1],
+    ['Always C', () => 2],
+    ['Always D', () => 3],
+    ['Longest EN', (q) => q.options.reduce((b, o, idx, a) => (o.text.en.length > a[b].text.en.length ? idx : b), 0)],
+    ['Longest ID', (q) => q.options.reduce((b, o, idx, a) => (o.text.id.length > a[b].text.id.length ? idx : b), 0)],
+    ['Shortest EN', (q) => q.options.reduce((b, o, idx, a) => (o.text.en.length < a[b].text.en.length ? idx : b), 0)],
+    ['Kw: Escalate', (q) => Math.max(0, q.options.findIndex((o) => /escalat|eskalasi/i.test(o.text.en + o.text.id)))],
+    ['Kw: Stakeholder', (q) => Math.max(0, q.options.findIndex((o) => /stakeholder|pemangku kepentingan/i.test(o.text.en + o.text.id)))],
+    ['Kw: Governance', (q) => Math.max(0, q.options.findIndex((o) => /governance|tata kelola/i.test(o.text.en + o.text.id)))],
+    ['Kw: Impact Analysis', (q) => Math.max(0, q.options.findIndex((o) => /impact analysis|analisis dampak/i.test(o.text.en + o.text.id)))],
+  ];
+
+  const biasReport = strategies.map(([name, fn]) => {
+    let hits = 0;
+    for (const q of single4) {
+      const idx = fn(q);
+      if (q.options[idx]?.id === q.correctOptionIds[0]) hits++;
+    }
+    const pct = single4.length > 0 ? Number(((hits / single4.length) * 100).toFixed(2)) : 0;
+    return { name, hits, total: single4.length, pct, warn: single4.length >= 20 && pct > 35 };
+  });
+
+  return { trackId, count: items.length, errors, nearDuplicates, biasReport };
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  let failed = false;
+  for (const pack of PILOT_PACKS) {
+    const res = validatePack(pack.trackId, pack.questions);
+    const maxBias = Math.max(...res.biasReport.map((b) => b.pct));
+    console.log(
+      `[${pack.trackId}] items=${res.count} | errors=${res.errors.length} | nearDups=${res.nearDuplicates.length} | maxBias=${maxBias}%`
+    );
+    for (const b of res.biasReport) {
+      if (b.warn) {
+        console.warn(`  WARN BIAS: ${b.name} = ${b.pct}% (${b.hits}/${b.total})`);
+        failed = true;
+      }
+    }
+    if (res.errors.length > 0) {
+      console.error('  STRUCTURAL ERRORS:', res.errors.slice(0, 10));
+      failed = true;
+    }
+    if (res.nearDuplicates.length > 0) {
+      console.error('  NEAR DUPLICATES:', res.nearDuplicates);
+      failed = true;
+    }
+  }
+  if (failed) process.exit(1);
+  console.log('ALL PILOT PACKS PASSED STRUCTURAL, DUPLICATE & BIAS GATES.');
+}

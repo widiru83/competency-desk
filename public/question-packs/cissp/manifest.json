@@ -1,0 +1,58 @@
+{
+  "packageId": "pkg-cissp",
+  "trackId": "CISSP",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:00:14.890Z",
+  "blueprintVersion": "CISSP-2024-04",
+  "effectiveDate": "2024-04-15",
+  "learningObjectivesCount": 50,
+  "domainDistribution": {
+    "Security & Risk Mgmt": 8,
+    "Asset Security": 5,
+    "Security Arch & Eng": 7,
+    "Comm & Network Sec": 6,
+    "IAM": 7,
+    "Security Assessment": 6,
+    "Security Operations": 6,
+    "Software Dev Sec": 5
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 25,
+    "practitioner": 25,
+    "advanced": 0,
+    "professional": 0,
+    "mastery": 0
+  },
+  "countByType": {
+    "analytical": 2,
+    "conceptual": 23,
+    "situational_judgment": 25
+  },
+  "countByLevel": {
+    "1": 50,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+  "compressedSizeBytes": 48377,
+  "uncompressedSizeBytes": 167855,
+  "sha256": "5c8fff652e0b7179044054b3f937ea01d50f79362908785ff68e2bcf73721bbd",
+  "uncompressedSha256": "a77e636ec445b2178a4f365fe50da62c5bd00794c364e229ee27e2832c023966",
+  "requiredAppVersion": "1.0.0-rc.1",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/cissp/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

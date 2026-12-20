@@ -1,0 +1,554 @@
+[
+  {
+    "title": "PMI PMP ECO & PMBOK Guide",
+    "version": "2026 ECO / 7th-8th Ed.",
+    "section": "People Domain — Manage Conflict",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide & PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Lead a Team / Remove Impediments",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Team Performance Domain — Psychological Safety",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Engage and Support Virtual Teams",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Ensure Team Members/Stakeholders Are Adequately Trained",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide & PMI ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Promote Team Performance Through Emotional Intelligence",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Stakeholders Performance Domain",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 / PMP ECO 2026",
+    "section": "People Domain — Empower Team Members",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Negotiate Project Agreements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "People Domain — Build Shared Understanding / Team Charter",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Mentor Relevant Stakeholders",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Build Shared Understanding",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Team Performance Domain — Leadership & Motivation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Empower Team Members and Stakeholders",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Uncertainty & Team Performance Domains — Knowledge Transfer",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Lead a Team / Cultural Intelligence",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "People Domain — Negotiate Project Agreements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide & PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Address and Remove Impediments",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Measurement Performance Domain — Earned Value Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Planning Performance Domain — Estimating",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Uncertainty Performance Domain — Quantitative Risk Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Planning Performance Domain — Critical Path Method",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide / PMI Practice Standard for Procurement",
+    "version": "7th/8th Ed.",
+    "section": "FPIF Contract Economics",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Manage Project Changes",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Assess and Manage Risks / Manage Issues",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Plan and Manage Quality of Products/Deliverables",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide & PMP ECO",
+    "version": "2026 ECO",
+    "section": "Process Domain — Determine Appropriate Project Methodology",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 / PMBOK",
+    "section": "Measurement Performance Domain — Flow Metrics",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Manage Communications",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Plan and Manage Procurements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Plan and Manage Project/Phase Closure",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Practice Standard for Work Breakdown Structures",
+    "version": "3rd Ed.",
+    "section": "WBS Principles — The 100% Rule",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Planning Performance Domain — Schedule Compression",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "Process Domain — Execute Project With Urgency to Deliver Business Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Measurement Performance Domain — TCPI",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Iterative Scheduling & Velocity",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Ensure Knowledge Transfer",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Manage Project Artifacts",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Planning Performance Domain — Cost Baseline & Reserves",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 / PMBOK",
+    "section": "Quantitative Risk Analysis — Simulation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — Plan and Manage Project Compliance",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO & PMBOK Guide",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — Evaluate and Deliver Project Benefits and Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Business Case & Financial Evaluation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Managing Change in Organizations & PMP ECO 2026",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — Support Organizational Change",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO (July 2026) & PMBOK 8th Ed. Concepts",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — External Environment, Ethics & Sustainability",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — Evaluate External Business Environment Changes",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide / Corporate Finance Alignment",
+    "version": "7th/8th Ed.",
+    "section": "Business Environment — Project Selection & Benefits",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Collaborate With Stakeholders",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "People Domain — Conflict Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "People Domain — Lead a Team / Diversity & Inclusion",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Troubleshooting Agile Metrics",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Team Performance Domain — Leadership Tailoring",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Code of Ethics and Professional Conduct",
+    "version": "Current",
+    "section": "Honesty & Responsibility",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Procurement Contract Types",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide & PMI-ACP Concepts",
+    "version": "2017",
+    "section": "Risk-Adjusted Backlog",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Uncertainty Performance Domain — Risk Response Strategies",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Conduct Procurements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Scope & Requirements Traceability",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Measurement Performance Domain — EVM",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Agile Events & Empirical Cadence",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Decision Tree Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Process Domain — Establish Project Governance Structure",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Schedule Sequencing — Leads and Lags",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Organizational Structures & PMO Models",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — Support Organizational Change",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMBOK Guide",
+    "version": "7th/8th Ed.",
+    "section": "Delivery Performance Domain — Outcomes & Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI PMP ECO",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — External Environment Changes",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Agile Practice Guide & PMP ECO 2026",
+    "version": "2026 ECO",
+    "section": "Business Environment Domain — Support Organizational Change",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management Practice Guide",
+    "version": "2019 / PMBOK",
+    "section": "Benefits Sustainment & Ownership",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMP"
+  }
+]

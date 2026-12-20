@@ -1,0 +1,386 @@
+[
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 3 — Plan Business Analysis Approach",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 3 — Plan Stakeholder Engagement",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 3 — Plan Business Analysis Information Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 3 — Plan Business Analysis Governance",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 3 — Identify BA Performance Improvements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 4 — Prepare for Elicitation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Observation Technique",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Prototyping",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 4 — Confirm Elicitation Results",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Survey or Questionnaire",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Document Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 4 & Ch. 10 — Workshops",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 — Trace Requirements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA Agile Extension to BABOK & SAFe WSJF",
+    "version": "v2",
+    "section": "Prioritization — WSJF",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 — Maintain Requirements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 — Assess Requirements Changes",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 — Approve Requirements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Prioritization (MoSCoW)",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Verify & Validate Requirements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 — Trace Requirements: Relationships",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 — Analyze Current State",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 — Define Future State",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 — Assess Risks",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 — Define Change Strategy",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Financial Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 & Ch. 10 — Capability Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 — Define Change Strategy: Solution Scope",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 2 — Requirements Classification Schema",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK v3 & ISO/IEC/IEEE 29148",
+    "version": "v3 / 2018",
+    "section": "Ch. 7 — Verify Requirements / NFRs",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "OMG BPMN 2.0 Specification & BABOK v3",
+    "version": "BPMN 2.0",
+    "section": "Process Modeling & Gateways",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Data Modeling",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Decision Modeling",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA Agile Extension to BABOK & BABOK v3",
+    "version": "v3 / Agile Ext v2",
+    "section": "Ch. 10 — User Stories & Acceptance Criteria",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3 & OMG UML",
+    "version": "v3",
+    "section": "Ch. 10 — State Modeling",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Use Cases and Scenarios",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Specify and Model Requirements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Define Requirements Architecture",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Define Design Options",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Analyze Potential Value and Recommend Solution",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Verify Requirements",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3 & OMG UML",
+    "version": "v3",
+    "section": "Ch. 10 — Sequence Diagrams & Interface Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Business Rules Analysis",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Measure & Analyze Solution Performance",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Assess Solution vs. Enterprise Limitations",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Recommend Actions to Increase Solution Value",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Measure Solution Performance: Accuracy & Bias",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Solution Evaluation Across Pilots",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Analyze Performance Measures & Assess Limitations",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "SENIOR-BA"
+  }
+]

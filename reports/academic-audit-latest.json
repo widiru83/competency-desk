@@ -1,0 +1,459 @@
+{
+  "generatedAt": "2026-12-20T14:00:15.015Z",
+  "totalPilotTracks": 5,
+  "totalPilotQuestions": 284,
+  "totalErrors": 0,
+  "totalNearDuplicates": 0,
+  "tracks": [
+    {
+      "trackId": "PMP",
+      "authoredCount": 72,
+      "distinctLearningObjectives": 72,
+      "distinctScenarioFamilies": 72,
+      "structuralErrorCount": 0,
+      "nearDuplicateCount": 0,
+      "maxBiasPct": 27.78,
+      "biasReport": [
+        {
+          "name": "Always A",
+          "hits": 18,
+          "total": 72,
+          "pct": 25,
+          "warn": false
+        },
+        {
+          "name": "Always B",
+          "hits": 18,
+          "total": 72,
+          "pct": 25,
+          "warn": false
+        },
+        {
+          "name": "Always C",
+          "hits": 18,
+          "total": 72,
+          "pct": 25,
+          "warn": false
+        },
+        {
+          "name": "Always D",
+          "hits": 18,
+          "total": 72,
+          "pct": 25,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 19,
+          "total": 72,
+          "pct": 26.39,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 20,
+          "total": 72,
+          "pct": 27.78,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 16,
+          "total": 72,
+          "pct": 22.22,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
+          "hits": 18,
+          "total": 72,
+          "pct": 25,
+          "warn": false
+        },
+        {
+          "name": "Kw: Stakeholder",
+          "hits": 17,
+          "total": 72,
+          "pct": 23.61,
+          "warn": false
+        },
+        {
+          "name": "Kw: Governance",
+          "hits": 20,
+          "total": 72,
+          "pct": 27.78,
+          "warn": false
+        },
+        {
+          "name": "Kw: Impact Analysis",
+          "hits": 18,
+          "total": 72,
+          "pct": 25,
+          "warn": false
+        }
+      ],
+      "reviewStatus": "STRUCTURALLY_VERIFIED",
+      "empiricalStatus": "PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "PSM-II",
+      "authoredCount": 62,
+      "distinctLearningObjectives": 62,
+      "distinctScenarioFamilies": 62,
+      "structuralErrorCount": 0,
+      "nearDuplicateCount": 0,
+      "maxBiasPct": 31.15,
+      "biasReport": [
+        {
+          "name": "Always A",
+          "hits": 14,
+          "total": 61,
+          "pct": 22.95,
+          "warn": false
+        },
+        {
+          "name": "Always B",
+          "hits": 16,
+          "total": 61,
+          "pct": 26.23,
+          "warn": false
+        },
+        {
+          "name": "Always C",
+          "hits": 16,
+          "total": 61,
+          "pct": 26.23,
+          "warn": false
+        },
+        {
+          "name": "Always D",
+          "hits": 15,
+          "total": 61,
+          "pct": 24.59,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 15,
+          "total": 61,
+          "pct": 24.59,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 14,
+          "total": 61,
+          "pct": 22.95,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 19,
+          "total": 61,
+          "pct": 31.15,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
+          "hits": 14,
+          "total": 61,
+          "pct": 22.95,
+          "warn": false
+        },
+        {
+          "name": "Kw: Stakeholder",
+          "hits": 14,
+          "total": 61,
+          "pct": 22.95,
+          "warn": false
+        },
+        {
+          "name": "Kw: Governance",
+          "hits": 14,
+          "total": 61,
+          "pct": 22.95,
+          "warn": false
+        },
+        {
+          "name": "Kw: Impact Analysis",
+          "hits": 14,
+          "total": 61,
+          "pct": 22.95,
+          "warn": false
+        }
+      ],
+      "reviewStatus": "STRUCTURALLY_VERIFIED",
+      "empiricalStatus": "PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "CISSP",
+      "authoredCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "structuralErrorCount": 0,
+      "nearDuplicateCount": 0,
+      "maxBiasPct": 32,
+      "biasReport": [
+        {
+          "name": "Always A",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Always B",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Always C",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Always D",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 10,
+          "total": 50,
+          "pct": 20,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 9,
+          "total": 50,
+          "pct": 18,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 16,
+          "total": 50,
+          "pct": 32,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Kw: Stakeholder",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Kw: Governance",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Kw: Impact Analysis",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        }
+      ],
+      "reviewStatus": "STRUCTURALLY_VERIFIED",
+      "empiricalStatus": "PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "SENIOR-BA",
+      "authoredCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "structuralErrorCount": 0,
+      "nearDuplicateCount": 0,
+      "maxBiasPct": 34,
+      "biasReport": [
+        {
+          "name": "Always A",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Always B",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Always C",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Always D",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 17,
+          "total": 50,
+          "pct": 34,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 9,
+          "total": 50,
+          "pct": 18,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
+          "hits": 14,
+          "total": 50,
+          "pct": 28,
+          "warn": false
+        },
+        {
+          "name": "Kw: Stakeholder",
+          "hits": 11,
+          "total": 50,
+          "pct": 22,
+          "warn": false
+        },
+        {
+          "name": "Kw: Governance",
+          "hits": 14,
+          "total": 50,
+          "pct": 28,
+          "warn": false
+        },
+        {
+          "name": "Kw: Impact Analysis",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        }
+      ],
+      "reviewStatus": "STRUCTURALLY_VERIFIED",
+      "empiricalStatus": "PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "STRATEGIC-COMM",
+      "authoredCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "structuralErrorCount": 0,
+      "nearDuplicateCount": 0,
+      "maxBiasPct": 32,
+      "biasReport": [
+        {
+          "name": "Always A",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Always B",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Always C",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Always D",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 15,
+          "total": 50,
+          "pct": 30,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 16,
+          "total": 50,
+          "pct": 32,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 5,
+          "total": 50,
+          "pct": 10,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Kw: Stakeholder",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Kw: Governance",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        },
+        {
+          "name": "Kw: Impact Analysis",
+          "hits": 12,
+          "total": 50,
+          "pct": 24,
+          "warn": false
+        }
+      ],
+      "reviewStatus": "STRUCTURALLY_VERIFIED",
+      "empiricalStatus": "PENDING_EMPIRICAL_VALIDATION"
+    }
+  ]
+}

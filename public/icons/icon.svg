@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="120" y1="110" x2="392" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="6" />
+  <!-- Shield / Competency Crest -->
+  <path d="M256 88L392 142V256C392 342 332 406 256 428C180 406 120 342 120 256V142L256 88Z" fill="#0f172a" fill-opacity="0.72" stroke="url(#goldGrad)" stroke-width="14" stroke-linejoin="round" />
+  <!-- Inner Precision Check + Prism -->
+  <path d="M188 260L234 306L328 202" stroke="#34d399" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="256" cy="154" r="14" fill="#fbbf24" />
+</svg>

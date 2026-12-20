@@ -1,0 +1,42 @@
+{
+  "blueprintVersion": "CISSP-2024-04",
+  "effectiveDate": "2024-04-15",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 75,
+  "pretestQuestionCount": 25,
+  "officialDurationMinutes": 180,
+  "domains": [
+    {
+      "key": "Security and Risk Management",
+      "weightPct": 16
+    },
+    {
+      "key": "Asset Security",
+      "weightPct": 10
+    },
+    {
+      "key": "Security Architecture and Engineering",
+      "weightPct": 13
+    },
+    {
+      "key": "Communication and Network Security",
+      "weightPct": 13
+    },
+    {
+      "key": "Identity and Access Management",
+      "weightPct": 13
+    },
+    {
+      "key": "Security Assessment and Testing",
+      "weightPct": 12
+    },
+    {
+      "key": "Security Operations",
+      "weightPct": 13
+    },
+    {
+      "key": "Software Development Security",
+      "weightPct": 10
+    }
+  ]
+}

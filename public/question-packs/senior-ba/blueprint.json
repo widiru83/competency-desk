@@ -1,0 +1,30 @@
+{
+  "blueprintVersion": "CD-SBA-v1",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 120,
+  "scoredQuestionCount": 120,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 180,
+  "domains": [
+    {
+      "key": "Enterprise Strategy Analysis",
+      "weightPct": 20
+    },
+    {
+      "key": "Elicitation, Stakeholder & Requirements Architecture",
+      "weightPct": 25
+    },
+    {
+      "key": "Requirements Life Cycle, Traceability & Governance",
+      "weightPct": 20
+    },
+    {
+      "key": "Decision Modeling, BPMN & Data Analysis",
+      "weightPct": 20
+    },
+    {
+      "key": "Solution Evaluation & Business Value Realization",
+      "weightPct": 15
+    }
+  ]
+}

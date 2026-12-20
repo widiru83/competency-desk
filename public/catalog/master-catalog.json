@@ -1,0 +1,46 @@
+{
+  "catalogVersion": "1.0.0-rc.1",
+  "generatedAt": "2026-12-20T14:00:14.890Z",
+  "plannedTrackTotal": 200,
+  "longTermQuestionTargetPerTrack": 500,
+  "longTermQuestionTargetTotal": 100000,
+  "availablePilotTracks": 5,
+  "availablePilotQuestions": 284,
+  "pilots": [
+    {
+      "trackId": "PMP",
+      "packageId": "pkg-pmp",
+      "version": "1.0.0",
+      "questionCount": 72,
+      "reviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "PSM-II",
+      "packageId": "pkg-psm-ii",
+      "version": "1.0.0",
+      "questionCount": 62,
+      "reviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "CISSP",
+      "packageId": "pkg-cissp",
+      "version": "1.0.0",
+      "questionCount": 50,
+      "reviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "SENIOR-BA",
+      "packageId": "pkg-senior-ba",
+      "version": "1.0.0",
+      "questionCount": 50,
+      "reviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION"
+    },
+    {
+      "trackId": "STRATEGIC-COMM",
+      "packageId": "pkg-strategic-comm",
+      "version": "1.0.0",
+      "questionCount": 50,
+      "reviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION"
+    }
+  ]
+}

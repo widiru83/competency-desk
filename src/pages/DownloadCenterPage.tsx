@@ -1,0 +1,289 @@
+import React, { useEffect, useState } from 'react';
+import {
+  Download,
+  Trash2,
+  ShieldCheck,
+  Upload,
+  CheckCircle2,
+  AlertCircle,
+  HardDrive,
+} from 'lucide-react';
+import { db, getStorageStats } from '../database/db';
+import {
+  downloadAndInstallPackage,
+  fetchAvailablePackageIndex,
+  importLocalPackageBytes,
+  removeInstalledPackage,
+  verifyInstalledPackageIntegrity,
+} from '../services/packageManager';
+import { useAppStore } from '../stores/appStore';
+import type { InstalledPackageRecord, QuestionPackageManifest } from '../types/domain';
+
+export const DownloadCenterPage: React.FC = () => {
+  const { settings, refreshInstalledPackages } = useAppStore();
+  const lang = settings.language;
+
+  const [manifests, setManifests] = useState<QuestionPackageManifest[]>([]);
+  const [installedMap, setInstalledMap] = useState<Record<string, InstalledPackageRecord>>({});
+  const [storage, setStorage] = useState<{ usageBytes: number; quotaBytes: number; persisted: boolean } | null>(null);
+  const [busyId, setBusyId] = useState<string | null>(null);
+  const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [statusMessage, setStatusMessage] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
+
+  const reload = async () => {
+    const [installedRows, st] = await Promise.all([
+      db.installedPackages.toArray(),
+      getStorageStats(),
+    ]);
+    const map: Record<string, InstalledPackageRecord> = {};
+    installedRows.forEach((r) => {
+      map[r.trackId] = r;
+    });
+    setInstalledMap(map);
+    setStorage(st);
+    await refreshInstalledPackages();
+  };
+
+  useEffect(() => {
+    void (async () => {
+      await reload();
+      try {
+        const idx = await fetchAvailablePackageIndex();
+        setManifests(idx.packages);
+      } catch (err) {
+        setStatusMessage({
+          kind: 'err',
+          text: err instanceof Error ? err.message : 'Unable to fetch remote catalog index (check offline cache).',
+        });
+      }
+    })();
+  }, []);
+
+  const installOne = async (manifest: QuestionPackageManifest) => {
+    setBusyId(manifest.trackId);
+    setStatusMessage(null);
+    try {
+      const rec = await downloadAndInstallPackage(manifest);
+      await reload();
+      setStatusMessage({
+        kind: 'ok',
+        text: `${manifest.trackId} v${rec.version} installed (${rec.questionCount} validated questions, SHA-256 verified).`,
+      });
+    } catch (err) {
+      setStatusMessage({ kind: 'err', text: err instanceof Error ? err.message : String(err) });
+    } finally {
+      setBusyId(null);
+    }
+  };
+
+  const installSelected = async () => {
+    const targets = manifests.filter((m) => selectedIds.includes(m.trackId));
+    for (const m of targets) {
+      await installOne(m);
+    }
+    setSelectedIds([]);
+  };
+
+  const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setBusyId('IMPORT');
+    setStatusMessage(null);
+    try {
+      const buf = new Uint8Array(await file.arrayBuffer());
+      const rec = await importLocalPackageBytes(file.name, buf);
+      await reload();
+      setStatusMessage({
+        kind: 'ok',
+        text: `Imported ${rec.trackId} v${rec.version} (${rec.questionCount} questions).`,
+      });
+    } catch (err) {
+      setStatusMessage({ kind: 'err', text: err instanceof Error ? err.message : String(err) });
+    } finally {
+      setBusyId(null);
+      e.target.value = '';
+    }
+  };
+
+  const handleVerify = async (trackId: string) => {
+    const check = await verifyInstalledPackageIntegrity(trackId);
+    setStatusMessage({
+      kind: check.ok ? 'ok' : 'err',
+      text: `${trackId}: ${check.ok ? `Verified (${check.storedCount}/${check.expectedCount} items, 0 structural errors)` : `Check failed (${check.storedCount}/${check.expectedCount} items, ${check.structuralErrors} errors)`}`,
+    });
+  };
+
+  const handleRemove = async (trackId: string) => {
+    setBusyId(trackId);
+    await removeInstalledPackage(trackId);
+    await reload();
+    setStatusMessage({
+      kind: 'ok',
+      text: `${trackId} package removed cleanly. Exam history and issued certificates remain preserved.`,
+    });
+    setBusyId(null);
+  };
+
+  return (
+    <div className="space-y-6">
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
+              {lang === 'id' ? 'Pusat Unduhan & Manajer Paket' : 'Download Center & Package Manager'}
+            </h1>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              {lang === 'id'
+                ? 'Paket soal terkompresi (.json.gz) diverifikasi SHA-256 dan disimpan transaksional di IndexedDB untuk pemakaian offline penuh.'
+                : 'Compressed learning packages (.json.gz) are SHA-256 verified and transactionally committed to IndexedDB for offline assessments.'}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            {selectedIds.length > 0 && (
+              <button
+                type="button"
+                disabled={Boolean(busyId)}
+                onClick={() => void installSelected()}
+                className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800"
+              >
+                <Download className="h-4 w-4" />
+                Install Selected ({selectedIds.length})
+              </button>
+            )}
+
+            <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              <Upload className="h-4 w-4" />
+              {lang === 'id' ? 'Impor Paket Lokal (.json/.gz)' : 'Import Local Package (.json/.gz)'}
+              <input
+                type="file"
+                accept=".json,.gz,.json.gz"
+                onChange={(e) => void handleImportFile(e)}
+                className="hidden"
+              />
+            </label>
+          </div>
+        </div>
+
+        {storage && (
+          <div className="mt-4 flex flex-wrap items-center gap-4 rounded-xl bg-slate-50 px-4 py-2.5 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
+            <span className="inline-flex items-center gap-1.5 font-semibold">
+              <HardDrive className="h-4 w-4 text-blue-600" />
+              Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
+            </span>
+            <span>Quota: {storage.quotaBytes ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB` : 'Auto'}</span>
+            <span>Installed Packs: {Object.keys(installedMap).length}</span>
+          </div>
+        )}
+
+        {statusMessage && (
+          <div
+            role="status"
+            className={`mt-4 flex items-center gap-2 rounded-xl px-4 py-3 text-xs font-medium ${
+              statusMessage.kind === 'ok'
+                ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200'
+                : 'bg-red-50 text-red-800 dark:bg-red-950/60 dark:text-red-200'
+            }`}
+          >
+            {statusMessage.kind === 'ok' ? (
+              <CheckCircle2 className="h-4 w-4 shrink-0" />
+            ) : (
+              <AlertCircle className="h-4 w-4 shrink-0" />
+            )}
+            <span>{statusMessage.text}</span>
+          </div>
+        )}
+      </section>
+
+      <div className="space-y-3">
+        {manifests.map((m) => {
+          const inst = installedMap[m.trackId];
+          const isBusy = busyId === m.trackId;
+          const isChecked = selectedIds.includes(m.trackId);
+
+          return (
+            <div
+              key={m.packageId}
+              className="flex flex-col justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-5 sm:flex-row sm:items-center dark:border-slate-800 dark:bg-slate-900"
+            >
+              <div className="flex items-start gap-3">
+                <input
+                  type="checkbox"
+                  checked={isChecked}
+                  onChange={() =>
+                    setSelectedIds((prev) =>
+                      prev.includes(m.trackId) ? prev.filter((x) => x !== m.trackId) : [...prev, m.trackId]
+                    )
+                  }
+                  aria-label={`Select ${m.trackId}`}
+                  className="mt-1 h-4 w-4 rounded border-slate-300"
+                />
+                <div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="font-bold text-slate-900 dark:text-white">{m.trackId}</span>
+                    <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[11px] dark:bg-slate-800">
+                      v{m.version} · {m.blueprintVersion}
+                    </span>
+                    {inst && (
+                      <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                        Installed
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
+                    {m.availableQuestionCount} bilingual questions · {(m.compressedSizeBytes / 1024).toFixed(1)} KB gzipped ({(m.uncompressedSizeBytes / 1024).toFixed(1)} KB raw) · {m.learningObjectivesCount} learning objectives
+                  </p>
+                  <p className="mt-0.5 font-mono text-[11px] text-slate-400">
+                    SHA-256: {m.sha256.slice(0, 20)}... · {m.contentReviewStatus}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {inst ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => void handleVerify(m.trackId)}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                    >
+                      <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
+                      Verify
+                    </button>
+                    <button
+                      type="button"
+                      disabled={isBusy}
+                      onClick={() => void installOne(m)}
+                      className="rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                    >
+                      Reinstall
+                    </button>
+                    <button
+                      type="button"
+                      disabled={isBusy}
+                      onClick={() => void handleRemove(m.trackId)}
+                      className="inline-flex items-center gap-1 rounded-xl border border-red-200 px-3 py-1.5 text-xs font-semibold text-red-700 hover:bg-red-50 dark:border-red-900 dark:text-red-400 dark:hover:bg-red-950/50"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                      Remove
+                    </button>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    disabled={isBusy}
+                    onClick={() => void installOne(m)}
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800 disabled:opacity-60"
+                  >
+                    <Download className="h-3.5 w-3.5" />
+                    {isBusy ? 'Installing...' : `Download (${(m.compressedSizeBytes / 1024).toFixed(0)} KB)`}
+                  </button>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

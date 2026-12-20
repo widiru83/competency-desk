@@ -1,0 +1,2174 @@
+{
+  "registryVersion": "1.0.0-rc.1",
+  "generatedAt": "2026-12-20T14:00:14.890Z",
+  "references": [
+    {
+      "title": "PMI PMP ECO & PMBOK Guide",
+      "version": "2026 ECO / 7th-8th Ed.",
+      "section": "People Domain — Manage Conflict",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide & PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Lead a Team / Remove Impediments",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Team Performance Domain — Psychological Safety",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Engage and Support Virtual Teams",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Ensure Team Members/Stakeholders Are Adequately Trained",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide & PMI ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Promote Team Performance Through Emotional Intelligence",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Stakeholders Performance Domain",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 / PMP ECO 2026",
+      "section": "People Domain — Empower Team Members",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Negotiate Project Agreements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "People Domain — Build Shared Understanding / Team Charter",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Mentor Relevant Stakeholders",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Build Shared Understanding",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Team Performance Domain — Leadership & Motivation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Empower Team Members and Stakeholders",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Uncertainty & Team Performance Domains — Knowledge Transfer",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Lead a Team / Cultural Intelligence",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "People Domain — Negotiate Project Agreements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide & PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Address and Remove Impediments",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Measurement Performance Domain — Earned Value Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Planning Performance Domain — Estimating",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Uncertainty Performance Domain — Quantitative Risk Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Planning Performance Domain — Critical Path Method",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide / PMI Practice Standard for Procurement",
+      "version": "7th/8th Ed.",
+      "section": "FPIF Contract Economics",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Manage Project Changes",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Assess and Manage Risks / Manage Issues",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Plan and Manage Quality of Products/Deliverables",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide & PMP ECO",
+      "version": "2026 ECO",
+      "section": "Process Domain — Determine Appropriate Project Methodology",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 / PMBOK",
+      "section": "Measurement Performance Domain — Flow Metrics",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Manage Communications",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Plan and Manage Procurements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Plan and Manage Project/Phase Closure",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Practice Standard for Work Breakdown Structures",
+      "version": "3rd Ed.",
+      "section": "WBS Principles — The 100% Rule",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Planning Performance Domain — Schedule Compression",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "Process Domain — Execute Project With Urgency to Deliver Business Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Measurement Performance Domain — TCPI",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Iterative Scheduling & Velocity",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Ensure Knowledge Transfer",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Manage Project Artifacts",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Planning Performance Domain — Cost Baseline & Reserves",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 / PMBOK",
+      "section": "Quantitative Risk Analysis — Simulation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — Plan and Manage Project Compliance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO & PMBOK Guide",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — Evaluate and Deliver Project Benefits and Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Business Case & Financial Evaluation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Managing Change in Organizations & PMP ECO 2026",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — Support Organizational Change",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO (July 2026) & PMBOK 8th Ed. Concepts",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — External Environment, Ethics & Sustainability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — Evaluate External Business Environment Changes",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide / Corporate Finance Alignment",
+      "version": "7th/8th Ed.",
+      "section": "Business Environment — Project Selection & Benefits",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Collaborate With Stakeholders",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "People Domain — Conflict Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "People Domain — Lead a Team / Diversity & Inclusion",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Troubleshooting Agile Metrics",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Team Performance Domain — Leadership Tailoring",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Code of Ethics and Professional Conduct",
+      "version": "Current",
+      "section": "Honesty & Responsibility",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Procurement Contract Types",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide & PMI-ACP Concepts",
+      "version": "2017",
+      "section": "Risk-Adjusted Backlog",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Uncertainty Performance Domain — Risk Response Strategies",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Conduct Procurements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Scope & Requirements Traceability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Measurement Performance Domain — EVM",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Agile Events & Empirical Cadence",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Decision Tree Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Process Domain — Establish Project Governance Structure",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Schedule Sequencing — Leads and Lags",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Organizational Structures & PMO Models",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — Support Organizational Change",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMBOK Guide",
+      "version": "7th/8th Ed.",
+      "section": "Delivery Performance Domain — Outcomes & Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI PMP ECO",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — External Environment Changes",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Agile Practice Guide & PMP ECO 2026",
+      "version": "2026 ECO",
+      "section": "Business Environment Domain — Support Organizational Change",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management Practice Guide",
+      "version": "2019 / PMBOK",
+      "section": "Benefits Sustainment & Ownership",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMP"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Commitment: Definition of Done",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events — Sprint Review",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Kanban Guide for Scrum Teams",
+      "version": "2021",
+      "section": "Flow Metrics & Little’s Law",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events — The Sprint",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events — Sprint & Sprint Backlog",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Team — Developers Accountability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Team — Product Owner",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & Nexus Guide",
+      "version": "2020 / 2021",
+      "section": "Multi-Team Scrum & Shared Definition of Done",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & EBM Guide",
+      "version": "2020 / 2024",
+      "section": "Scrum Master Service to the Organization",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Evidence-Based Management Guide",
+      "version": "2024",
+      "section": "Key Value Areas — Ability to Innovate",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Artifact Commitments — Product Goal",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & Scrum.org PSM II Competencies",
+      "version": "2020",
+      "section": "Definition of Done & Delivering Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Nexus Guide",
+      "version": "2021",
+      "section": "Nexus Integration Team",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events — Daily Scrum",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events — Sprint Retrospective",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum Guide & Kanban Guide for Scrum Teams",
+      "version": "2020 / 2021",
+      "section": "Empiricism & Probabilistic Forecasting",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Values",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Artifacts",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Kanban Guide for Scrum Teams",
+      "version": "2021",
+      "section": "Limiting Work in Progress (WIP)",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Artifacts — Increment",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Theory — Empiricism",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events — Sprint Planning",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Professional Scrum Competencies",
+      "version": "2020+",
+      "section": "Product Backlog Refinement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & EBM Guide",
+      "version": "2020",
+      "section": "Sprint Review & Empiricism",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Team — Cross-Functionality",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & Scrum.org PSM II",
+      "version": "2020",
+      "section": "Scrum Master Accountability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Team — Developers & Scrum Master",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Team",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSM II Competencies",
+      "version": "2020+",
+      "section": "Scrum Accountabilities & Healthy Tension",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Artifacts — Sprint Backlog",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSM II & EBM Guide",
+      "version": "2020+",
+      "section": "Team Accountability & Organizational Incentives",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Master Accountability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Professional Scrum Competencies & EBM Guide",
+      "version": "2020 / 2024",
+      "section": "Maximizing Value & Product Backlog Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Evidence-Based Management Guide",
+      "version": "2024",
+      "section": "Experiment Loop",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Evidence-Based Management Guide",
+      "version": "2024",
+      "section": "Key Value Areas — Time-to-Market",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Evidence-Based Management Guide",
+      "version": "2024",
+      "section": "Output vs Outcome & Current Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSM II Competencies",
+      "version": "2020+",
+      "section": "Delivering Done Increments & Slicing",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Kanban Guide for Scrum Teams",
+      "version": "2021",
+      "section": "Service Level Expectation (SLE)",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Kanban Guide for Scrum Teams",
+      "version": "2021",
+      "section": "Work Item Age & Flow Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSPO / PSM II & EBM",
+      "version": "2020+",
+      "section": "Ordering the Product Backlog",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Evidence-Based Management Guide",
+      "version": "2024",
+      "section": "Key Value Areas — Current Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Nexus Guide",
+      "version": "2021",
+      "section": "Cross-Team Refinement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & Professional Scrum Developer Practices",
+      "version": "2020",
+      "section": "Definition of Done & Increment",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide & Agile Manifesto Principles",
+      "version": "2020",
+      "section": "Working Software & Increment Transparency",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Artifacts — Product Backlog",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Events",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Scrum Theory — Adaptation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSM II Competencies",
+      "version": "2020+",
+      "section": "Scrum Master as Coach & Impediment Remover",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Sprint Planning — Topic Two",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSM II Competencies",
+      "version": "2020+",
+      "section": "Scrum Master Coaching Stance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org EBM Guide & PSM II",
+      "version": "2024",
+      "section": "Time-to-Market & Releasability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org PSPO / PSM II",
+      "version": "2020+",
+      "section": "Product Backlog Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "The Scrum Guide",
+      "version": "2020",
+      "section": "Sprint Planning",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "Scrum.org Evidence-Based Management Guide",
+      "version": "2024",
+      "section": "Key Value Areas — Unrealized Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "PSM-II"
+    },
+    {
+      "title": "ISC2 CISSP Official Study Guide / NIST SP 800-30",
+      "version": "2024 Outline",
+      "section": "Domain 1 — Security and Risk Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024 Outline",
+      "section": "Domain 1 — Legal, Regulatory, and Governance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-161 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 1 — Supply Chain Risk Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-34 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 1 — Business Continuity & BIA",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-37 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 1 — Risk Management Roles & Risk Acceptance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 1 — Security Policies, Standards, Procedures, and Guidelines",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 Code of Ethics",
+      "version": "2024",
+      "section": "Domain 1 — Professional Ethics",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISO/IEC 27701 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 1 — Privacy & Data Protection",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 2 — Asset Security: Information Ownership",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-88 Rev. 1 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 2 — Media Sanitization",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 2 — Protecting Data States",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "PCI SSC Tokenization Guidelines & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 2 — Data Security Controls",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 2 — Data Retention and Destruction",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-38D & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 3 — Cryptography",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 3 — Security Architecture Models",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-207 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 3 — Zero Trust Architecture",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "OWASP Password Storage Cheat Sheet & NIST SP 800-63B",
+      "version": "2024",
+      "section": "Domain 3 — Password Hashing & KDFs",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 3 — Physical & Environmental Security",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "CSA Security Guidance & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 3 — Cloud Security Architecture",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "RFC 6066 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 3 — PKI and Certificate Lifecycle",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-41 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 4 — Secure Network Architecture",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "RFC 7489 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 4 — Secure Communications",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "RFC 4301 / 4303 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 4 — Secure Network Channels",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "IEEE 802.1X & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 4 — Wireless Security",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-189 / CISSP CBK",
+      "version": "2024",
+      "section": "Domain 4 — Availability & DDoS Defense",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-207 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 4 — Network Segmentation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-63B & FIDO Alliance / CISSP",
+      "version": "2024",
+      "section": "Domain 5 — Multifactor Authentication",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "RFC 6749 / OpenID Connect Core & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 5 — Identity Federation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-162 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 5 — Access Control Models",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-53 (AC-6) & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 5 — Privileged Access Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 5 — Identity and Access Provisioning Lifecycle",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 5 — Biometric Access Controls",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "COSO & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 5 — Separation of Duties",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-115 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 6 — Security Assessment and Testing",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-115 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 6 — Penetration Testing Rules of Engagement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "AICPA SOC 2 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 6 — Independent Audits & Attestations",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-218 (SSDF) & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 6 — Security Testing Techniques",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-92 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 6 — Log Management & Audit Trails",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 6 — Software & Interface Testing",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 7 — Incident Response",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "RFC 3227 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 7 — Digital Forensics & Evidence Collection",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 7 — Backup and Recovery Operations",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-40 & CISA KEV / CISSP",
+      "version": "2024",
+      "section": "Domain 7 — Patch and Vulnerability Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "ISC2 CISSP CBK",
+      "version": "2024",
+      "section": "Domain 7 — Logging, Monitoring & SOC Operations",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-128 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 7 — Change & Configuration Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "OWASP ASVS & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 8 — Secure Coding Controls",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "Microsoft Threat Modeling / ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 8 — Threat Modeling in SDLC",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "OWASP Secrets Management & NIST SSDF",
+      "version": "2024",
+      "section": "Domain 8 — Secure DevSecOps Pipelines",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "OWASP API Security Top 10 & ISC2 CISSP",
+      "version": "2023 / 2024",
+      "section": "Domain 8 — API Authorization Controls",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "NIST SP 800-53 & ISC2 CISSP",
+      "version": "2024",
+      "section": "Domain 8 — Separation of Environments & Test Data",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "CISSP"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 3 — Plan Business Analysis Approach",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 3 — Plan Stakeholder Engagement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 3 — Plan Business Analysis Information Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 3 — Plan Business Analysis Governance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 3 — Identify BA Performance Improvements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 4 — Prepare for Elicitation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Observation Technique",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Prototyping",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 4 — Confirm Elicitation Results",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Survey or Questionnaire",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Document Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 4 & Ch. 10 — Workshops",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 5 — Trace Requirements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA Agile Extension to BABOK & SAFe WSJF",
+      "version": "v2",
+      "section": "Prioritization — WSJF",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 5 — Maintain Requirements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 5 — Assess Requirements Changes",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 5 — Approve Requirements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Prioritization (MoSCoW)",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 7 — Verify & Validate Requirements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 5 — Trace Requirements: Relationships",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 6 — Analyze Current State",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 6 — Define Future State",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 6 — Assess Risks",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 6 — Define Change Strategy",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Financial Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 6 & Ch. 10 — Capability Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 6 — Define Change Strategy: Solution Scope",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 2 — Requirements Classification Schema",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK v3 & ISO/IEC/IEEE 29148",
+      "version": "v3 / 2018",
+      "section": "Ch. 7 — Verify Requirements / NFRs",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "OMG BPMN 2.0 Specification & BABOK v3",
+      "version": "BPMN 2.0",
+      "section": "Process Modeling & Gateways",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Data Modeling",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Decision Modeling",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA Agile Extension to BABOK & BABOK v3",
+      "version": "v3 / Agile Ext v2",
+      "section": "Ch. 10 — User Stories & Acceptance Criteria",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3 & OMG UML",
+      "version": "v3",
+      "section": "Ch. 10 — State Modeling",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Use Cases and Scenarios",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 7 — Specify and Model Requirements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 7 — Define Requirements Architecture",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 7 — Define Design Options",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 7 — Analyze Potential Value and Recommend Solution",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 7 — Verify Requirements",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3 & OMG UML",
+      "version": "v3",
+      "section": "Ch. 10 — Sequence Diagrams & Interface Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 10 — Business Rules Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 8 — Measure & Analyze Solution Performance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 8 — Assess Solution vs. Enterprise Limitations",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 8 — Recommend Actions to Increase Solution Value",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 8 — Measure Solution Performance: Accuracy & Bias",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 8 — Solution Evaluation Across Pilots",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IIBA BABOK Guide v3",
+      "version": "v3",
+      "section": "Ch. 8 — Analyze Performance Measures & Assess Limitations",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "SENIOR-BA"
+    },
+    {
+      "title": "IABC Global Standard & GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Advising and Leading",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Guide for Practical Business Communication",
+      "version": "Current",
+      "section": "Change Communication & Leadership Alignment",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard",
+      "version": "Current",
+      "section": "Counseling Leaders & Employee Engagement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Advising and Leading — Cross-Functional Counsel",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard",
+      "version": "Current",
+      "section": "Context & Cultural Alignment",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Guide for Practical Business Communication",
+      "version": "Current",
+      "section": "Executive & Board Communication",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard",
+      "version": "Current",
+      "section": "Internal & Employee Engagement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Advising and Leading — Organizational Change & M&A",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "PRSA / CIPR & IABC Media Relations",
+      "version": "Current",
+      "section": "Spokesperson Preparation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard & Public Affairs Standards",
+      "version": "Current",
+      "section": "Public Affairs & Stakeholder Advocacy",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Ethics & OECD AI Transparency Principles",
+      "version": "2024",
+      "section": "Advising on Ethical & AI Communication",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard",
+      "version": "Current",
+      "section": "Channel Strategy & Inclusion",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC CMP / SCMP Specification",
+      "version": "2024",
+      "section": "Management — Channel & Editorial Governance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Barcelona Principles 3.0 & GCCC SCMP",
+      "version": "2020 / 2024",
+      "section": "Management — Budget & Agency Oversight",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Management — Developing Communication Talent",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC CMP / SCMP Specification",
+      "version": "2024",
+      "section": "Consistency and Implementation",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Management — Workflow & Governance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP / Corporate Governance Standards",
+      "version": "2024",
+      "section": "Management — Governance & Compliance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC CMP / SCMP & Privacy Standards",
+      "version": "2024",
+      "section": "Management — Systems & Data Governance",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Management — Prioritizing Communication Work",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "CIPR / PRSA & GCCC SCMP",
+      "version": "2024",
+      "section": "Crisis Preparedness & Operations",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Barcelona Principles 3.0",
+      "version": "2020",
+      "section": "Principles 1 & 2 — Goal Setting & Outcome Measurement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook & IABC Global Standard",
+      "version": "2024",
+      "section": "Strategy Development — Research & Objectives",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP & IABC Global Standard",
+      "version": "2024",
+      "section": "Strategy Development — Audience Analysis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC & IABC Integrated Communication Frameworks",
+      "version": "Current",
+      "section": "PESO Media Integration",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Barcelona Principles 3.0",
+      "version": "2020",
+      "section": "Principle 1 — Setting Measurable Goals",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Guide for Practical Business Communication",
+      "version": "Current",
+      "section": "Strategic Messaging & Proof Points",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Strategy Development — Environmental Scanning",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "Grunig Excellence Theory & IABC Standards",
+      "version": "Classic / 2024",
+      "section": "Strategic Public Relations Theory",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard",
+      "version": "Current",
+      "section": "Internal Engagement & Advocacy",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard & AMEC Barcelona Principles",
+      "version": "2020 / 2024",
+      "section": "Strategic Alignment",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP & CIPR Crisis Management",
+      "version": "2024",
+      "section": "Reputation & Crisis Management",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "CIPR / IABC Issues Management",
+      "version": "2024",
+      "section": "Misinformation & Reputation Protection",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Reputation Management — Issues vs. Crisis",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "PRSA & GCCC SCMP",
+      "version": "2024",
+      "section": "Reputation Recovery & Apology Ethics",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "GCCC SCMP Handbook",
+      "version": "2024",
+      "section": "Crisis Communication — Internal/External Alignment",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "CIPR Crisis Communication & GCCC SCMP",
+      "version": "2024",
+      "section": "Post-Crisis Phase",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "NIST SP 800-61 & GCCC SCMP",
+      "version": "2024",
+      "section": "Cybersecurity Incident Communication",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard & Reputation Literature",
+      "version": "Current",
+      "section": "Reputation Stewardship",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Sustainability Comms & Global Anti-Greenwashing Guidance",
+      "version": "2024",
+      "section": "Reputation & ESG Transparency",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Barcelona Principles 3.0",
+      "version": "2020",
+      "section": "Principle 5 — AVEs Are Not the Value of Communication",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Integrated Evaluation Framework",
+      "version": "2020",
+      "section": "Outputs, Outtakes, and Outcomes Metrics",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Barcelona Principles 3.0",
+      "version": "2020",
+      "section": "Principle 4 — Qualitative & Quantitative Measurement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Digital Communication & AMEC Analytics",
+      "version": "Current",
+      "section": "Data-Driven Optimization",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard & AMEC",
+      "version": "Current",
+      "section": "Continuous Listening & Measurement",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Code of Ethics for Professional Communicators",
+      "version": "Current",
+      "section": "Honesty, Accuracy & Accountability",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Code of Ethics & FTC/Global Endorsement Guidelines",
+      "version": "Current",
+      "section": "Transparency of Paid Advocacy",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Global Standard & W3C WCAG 2.2 AA",
+      "version": "2023 / 2024",
+      "section": "Inclusive & Accessible Communication",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "IABC Code of Ethics",
+      "version": "Current",
+      "section": "Confidentiality & Responsible AI Use",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    },
+    {
+      "title": "AMEC Barcelona Principles & IABC Code of Ethics",
+      "version": "2020 / 2024",
+      "section": "Ethical Measurement & Research Integrity",
+      "url": null,
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRATEGIC-COMM"
+    }
+  ]
+}

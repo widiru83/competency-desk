@@ -1,0 +1,54 @@
+{
+  "packageId": "pkg-psm-ii",
+  "trackId": "PSM-II",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:00:14.890Z",
+  "blueprintVersion": "PSM-II-2026",
+  "effectiveDate": "2024-01-01",
+  "learningObjectivesCount": 62,
+  "domainDistribution": {
+    "empiricism": 19,
+    "accountabilities": 22,
+    "value_delivery": 21
+  },
+  "availableQuestionCount": 62,
+  "validatedQuestionCount": 62,
+  "countByDifficulty": {
+    "foundation": 0,
+    "practitioner": 31,
+    "advanced": 31,
+    "professional": 0,
+    "mastery": 0
+  },
+  "countByType": {
+    "situational_judgment": 42,
+    "analytical": 1,
+    "conceptual": 18,
+    "multiple_response": 1
+  },
+  "countByLevel": {
+    "1": 62,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+  "compressedSizeBytes": 57030,
+  "uncompressedSizeBytes": 209417,
+  "sha256": "8d6a3d0502aaa742c4fbbe28fc63046f0cd31b3d93834b0b6863209a3ca474b7",
+  "uncompressedSha256": "b9024e81a62942512a5a828ff4c289bb7d13391fa9d7c9f3171a86eee9154c83",
+  "requiredAppVersion": "1.0.0-rc.1",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/psm-ii/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (62 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

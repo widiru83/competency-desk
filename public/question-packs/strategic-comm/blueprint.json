@@ -1,0 +1,30 @@
+{
+  "blueprintVersion": "CD-STRATCOMM-v1",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "domains": [
+    {
+      "key": "Research, Measurement & AMEC Evaluation",
+      "weightPct": 20
+    },
+    {
+      "key": "Strategic Narrative & Corporate Positioning",
+      "weightPct": 20
+    },
+    {
+      "key": "Executive, Board & Investor Advisement",
+      "weightPct": 18
+    },
+    {
+      "key": "Crisis, Reputation & Issues Management",
+      "weightPct": 22
+    },
+    {
+      "key": "Stakeholder, Regulatory & Ethics Strategy",
+      "weightPct": 20
+    }
+  ]
+}

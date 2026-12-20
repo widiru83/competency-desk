@@ -1,0 +1,286 @@
+{
+  "catalogVersion": "1.0.0-rc.1",
+  "generatedAt": "2026-12-20T14:00:14.890Z",
+  "packages": [
+    {
+      "packageId": "pkg-pmp",
+      "trackId": "PMP",
+      "version": "1.0.0",
+      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "blueprintVersion": "ECO-2026-07",
+      "effectiveDate": "2026-07-01",
+      "learningObjectivesCount": 72,
+      "domainDistribution": {
+        "People": 25,
+        "Process": 33,
+        "Business Environment": 14
+      },
+      "availableQuestionCount": 72,
+      "validatedQuestionCount": 72,
+      "countByDifficulty": {
+        "foundation": 24,
+        "practitioner": 48,
+        "advanced": 0,
+        "professional": 0,
+        "mastery": 0
+      },
+      "countByType": {
+        "situational_judgment": 39,
+        "conceptual": 17,
+        "complex_case": 2,
+        "analytical": 13,
+        "expert_judgment": 1
+      },
+      "countByLevel": {
+        "1": 72,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+      "compressedSizeBytes": 70864,
+      "uncompressedSizeBytes": 247180,
+      "sha256": "4bac00cb7ffc92254f7700434b1ff93aa13b8dad3c592273ef62c507f52c040a",
+      "uncompressedSha256": "2bed5e4a9369032b9adbd70dbfba30b7f11f8bd384cd2291bec09ba238f3c376",
+      "requiredAppVersion": "1.0.0-rc.1",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "downloadPath": "question-packs/pmp/questions-v1.0.0.json.gz",
+      "updateHistory": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "summary": "Initial pilot release (72 independent bilingual items, SHA-256 verified)."
+        }
+      ]
+    },
+    {
+      "packageId": "pkg-psm-ii",
+      "trackId": "PSM-II",
+      "version": "1.0.0",
+      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "blueprintVersion": "PSM-II-2026",
+      "effectiveDate": "2024-01-01",
+      "learningObjectivesCount": 62,
+      "domainDistribution": {
+        "empiricism": 19,
+        "accountabilities": 22,
+        "value_delivery": 21
+      },
+      "availableQuestionCount": 62,
+      "validatedQuestionCount": 62,
+      "countByDifficulty": {
+        "foundation": 0,
+        "practitioner": 31,
+        "advanced": 31,
+        "professional": 0,
+        "mastery": 0
+      },
+      "countByType": {
+        "situational_judgment": 42,
+        "analytical": 1,
+        "conceptual": 18,
+        "multiple_response": 1
+      },
+      "countByLevel": {
+        "1": 62,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+      "compressedSizeBytes": 57030,
+      "uncompressedSizeBytes": 209417,
+      "sha256": "8d6a3d0502aaa742c4fbbe28fc63046f0cd31b3d93834b0b6863209a3ca474b7",
+      "uncompressedSha256": "b9024e81a62942512a5a828ff4c289bb7d13391fa9d7c9f3171a86eee9154c83",
+      "requiredAppVersion": "1.0.0-rc.1",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "downloadPath": "question-packs/psm-ii/questions-v1.0.0.json.gz",
+      "updateHistory": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "summary": "Initial pilot release (62 independent bilingual items, SHA-256 verified)."
+        }
+      ]
+    },
+    {
+      "packageId": "pkg-cissp",
+      "trackId": "CISSP",
+      "version": "1.0.0",
+      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "blueprintVersion": "CISSP-2024-04",
+      "effectiveDate": "2024-04-15",
+      "learningObjectivesCount": 50,
+      "domainDistribution": {
+        "Security & Risk Mgmt": 8,
+        "Asset Security": 5,
+        "Security Arch & Eng": 7,
+        "Comm & Network Sec": 6,
+        "IAM": 7,
+        "Security Assessment": 6,
+        "Security Operations": 6,
+        "Software Dev Sec": 5
+      },
+      "availableQuestionCount": 50,
+      "validatedQuestionCount": 50,
+      "countByDifficulty": {
+        "foundation": 25,
+        "practitioner": 25,
+        "advanced": 0,
+        "professional": 0,
+        "mastery": 0
+      },
+      "countByType": {
+        "analytical": 2,
+        "conceptual": 23,
+        "situational_judgment": 25
+      },
+      "countByLevel": {
+        "1": 50,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+      "compressedSizeBytes": 48377,
+      "uncompressedSizeBytes": 167855,
+      "sha256": "5c8fff652e0b7179044054b3f937ea01d50f79362908785ff68e2bcf73721bbd",
+      "uncompressedSha256": "a77e636ec445b2178a4f365fe50da62c5bd00794c364e229ee27e2832c023966",
+      "requiredAppVersion": "1.0.0-rc.1",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "downloadPath": "question-packs/cissp/questions-v1.0.0.json.gz",
+      "updateHistory": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+        }
+      ]
+    },
+    {
+      "packageId": "pkg-senior-ba",
+      "trackId": "SENIOR-BA",
+      "version": "1.0.0",
+      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "blueprintVersion": "CD-SBA-v1",
+      "effectiveDate": "2026-01-01",
+      "learningObjectivesCount": 50,
+      "domainDistribution": {
+        "BA Planning & Monitoring": 7,
+        "Elicitation & Collab": 6,
+        "Req Lifecycle Mgmt": 8,
+        "Strategy Analysis": 7,
+        "RADD": 15,
+        "Solution Evaluation": 7
+      },
+      "availableQuestionCount": 50,
+      "validatedQuestionCount": 50,
+      "countByDifficulty": {
+        "foundation": 0,
+        "practitioner": 25,
+        "advanced": 25,
+        "professional": 0,
+        "mastery": 0
+      },
+      "countByType": {
+        "situational_judgment": 26,
+        "conceptual": 20,
+        "analytical": 4
+      },
+      "countByLevel": {
+        "1": 50,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+      "compressedSizeBytes": 47199,
+      "uncompressedSizeBytes": 162042,
+      "sha256": "7d12c3672646cbd5f018367b3a77b90cd43b5a0642b4a809b4a545aaec147777",
+      "uncompressedSha256": "a5b22cf9fe6c1b1027e874ede673c6d9c69887e764af3a63261c0689cada32c7",
+      "requiredAppVersion": "1.0.0-rc.1",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "downloadPath": "question-packs/senior-ba/questions-v1.0.0.json.gz",
+      "updateHistory": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+        }
+      ]
+    },
+    {
+      "packageId": "pkg-strategic-comm",
+      "trackId": "STRATEGIC-COMM",
+      "version": "1.0.0",
+      "publishedAt": "2026-12-20T14:00:14.890Z",
+      "blueprintVersion": "CD-STRATCOMM-v1",
+      "effectiveDate": "2026-01-01",
+      "learningObjectivesCount": 50,
+      "domainDistribution": {
+        "Advising & Leading": 12,
+        "Comm Management": 10,
+        "Strategy Dev": 9,
+        "Reputation & Crisis": 9,
+        "Innovation & Measurement": 5,
+        "Comm Ethics": 5
+      },
+      "availableQuestionCount": 50,
+      "validatedQuestionCount": 50,
+      "countByDifficulty": {
+        "foundation": 0,
+        "practitioner": 25,
+        "advanced": 25,
+        "professional": 0,
+        "mastery": 0
+      },
+      "countByType": {
+        "situational_judgment": 28,
+        "conceptual": 19,
+        "analytical": 2,
+        "expert_judgment": 1
+      },
+      "countByLevel": {
+        "1": 50,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+      "compressedSizeBytes": 47677,
+      "uncompressedSizeBytes": 162061,
+      "sha256": "04e08b753b7224045f833bbfe99ec979064ecb635c80bc4c33cc8c797ab6326f",
+      "uncompressedSha256": "d049c17d29ffae36f062574ae9e3f9a9f21b1e84fd19fc83030cc2596eb1a71d",
+      "requiredAppVersion": "1.0.0-rc.1",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "downloadPath": "question-packs/strategic-comm/questions-v1.0.0.json.gz",
+      "updateHistory": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+        }
+      ]
+    }
+  ]
+}

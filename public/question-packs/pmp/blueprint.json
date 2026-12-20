@@ -1,0 +1,22 @@
+{
+  "blueprintVersion": "ECO-2026-07",
+  "effectiveDate": "2026-07-01",
+  "officialQuestionCount": 180,
+  "scoredQuestionCount": 170,
+  "pretestQuestionCount": 10,
+  "officialDurationMinutes": 240,
+  "domains": [
+    {
+      "key": "People",
+      "weightPct": 33
+    },
+    {
+      "key": "Process",
+      "weightPct": 41
+    },
+    {
+      "key": "Business Environment",
+      "weightPct": 26
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "title": "ISC2 CISSP Official Study Guide / NIST SP 800-30",
+    "version": "2024 Outline",
+    "section": "Domain 1 — Security and Risk Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024 Outline",
+    "section": "Domain 1 — Legal, Regulatory, and Governance",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-161 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 1 — Supply Chain Risk Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-34 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 1 — Business Continuity & BIA",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-37 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 1 — Risk Management Roles & Risk Acceptance",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 1 — Security Policies, Standards, Procedures, and Guidelines",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 Code of Ethics",
+    "version": "2024",
+    "section": "Domain 1 — Professional Ethics",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISO/IEC 27701 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 1 — Privacy & Data Protection",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 2 — Asset Security: Information Ownership",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-88 Rev. 1 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 2 — Media Sanitization",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 2 — Protecting Data States",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "PCI SSC Tokenization Guidelines & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 2 — Data Security Controls",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 2 — Data Retention and Destruction",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-38D & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 3 — Cryptography",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 3 — Security Architecture Models",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-207 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 3 — Zero Trust Architecture",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "OWASP Password Storage Cheat Sheet & NIST SP 800-63B",
+    "version": "2024",
+    "section": "Domain 3 — Password Hashing & KDFs",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 3 — Physical & Environmental Security",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "CSA Security Guidance & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 3 — Cloud Security Architecture",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "RFC 6066 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 3 — PKI and Certificate Lifecycle",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-41 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 4 — Secure Network Architecture",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "RFC 7489 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 4 — Secure Communications",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "RFC 4301 / 4303 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 4 — Secure Network Channels",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "IEEE 802.1X & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 4 — Wireless Security",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-189 / CISSP CBK",
+    "version": "2024",
+    "section": "Domain 4 — Availability & DDoS Defense",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-207 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 4 — Network Segmentation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-63B & FIDO Alliance / CISSP",
+    "version": "2024",
+    "section": "Domain 5 — Multifactor Authentication",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "RFC 6749 / OpenID Connect Core & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 5 — Identity Federation",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-162 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 5 — Access Control Models",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-53 (AC-6) & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 5 — Privileged Access Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 5 — Identity and Access Provisioning Lifecycle",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 5 — Biometric Access Controls",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "COSO & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 5 — Separation of Duties",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-115 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 6 — Security Assessment and Testing",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-115 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 6 — Penetration Testing Rules of Engagement",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "AICPA SOC 2 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 6 — Independent Audits & Attestations",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-218 (SSDF) & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 6 — Security Testing Techniques",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-92 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 6 — Log Management & Audit Trails",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 6 — Software & Interface Testing",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 7 — Incident Response",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "RFC 3227 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 7 — Digital Forensics & Evidence Collection",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 7 — Backup and Recovery Operations",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-40 & CISA KEV / CISSP",
+    "version": "2024",
+    "section": "Domain 7 — Patch and Vulnerability Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "ISC2 CISSP CBK",
+    "version": "2024",
+    "section": "Domain 7 — Logging, Monitoring & SOC Operations",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-128 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 7 — Change & Configuration Management",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "OWASP ASVS & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 8 — Secure Coding Controls",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "Microsoft Threat Modeling / ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 8 — Threat Modeling in SDLC",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "OWASP Secrets Management & NIST SSDF",
+    "version": "2024",
+    "section": "Domain 8 — Secure DevSecOps Pipelines",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "OWASP API Security Top 10 & ISC2 CISSP",
+    "version": "2023 / 2024",
+    "section": "Domain 8 — API Authorization Controls",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  },
+  {
+    "title": "NIST SP 800-53 & ISC2 CISSP",
+    "version": "2024",
+    "section": "Domain 8 — Separation of Environments & Test Data",
+    "url": null,
+    "verificationStatus": "Officially Verified",
+    "trackId": "CISSP"
+  }
+]

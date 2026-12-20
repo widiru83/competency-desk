@@ -1,0 +1,31 @@
+{
+  "blueprintVersion": "PSM-II-2026",
+  "effectiveDate": "2024-01-01",
+  "officialQuestionCount": 30,
+  "scoredQuestionCount": 30,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 90,
+  "officialPassPct": 85,
+  "domains": [
+    {
+      "key": "Understanding and Applying the Scrum Framework",
+      "weightPct": 0
+    },
+    {
+      "key": "Developing People and Teams",
+      "weightPct": 0
+    },
+    {
+      "key": "Managing Products with Agility",
+      "weightPct": 0
+    },
+    {
+      "key": "Developing and Delivering Products Professionally",
+      "weightPct": 0
+    },
+    {
+      "key": "Evolving the Agile Organization",
+      "weightPct": 0
+    }
+  ]
+}

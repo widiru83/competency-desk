@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-senior-ba",
+  "trackId": "SENIOR-BA",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:00:14.890Z",
+  "blueprintVersion": "CD-SBA-v1",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 50,
+  "domainDistribution": {
+    "BA Planning & Monitoring": 7,
+    "Elicitation & Collab": 6,
+    "Req Lifecycle Mgmt": 8,
+    "Strategy Analysis": 7,
+    "RADD": 15,
+    "Solution Evaluation": 7
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 0,
+    "practitioner": 25,
+    "advanced": 25,
+    "professional": 0,
+    "mastery": 0
+  },
+  "countByType": {
+    "situational_judgment": 26,
+    "conceptual": 20,
+    "analytical": 4
+  },
+  "countByLevel": {
+    "1": 50,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "contentReviewStatus": "STRUCTURALLY_VERIFIED · PENDING_EMPIRICAL_VALIDATION",
+  "compressedSizeBytes": 47199,
+  "uncompressedSizeBytes": 162042,
+  "sha256": "7d12c3672646cbd5f018367b3a77b90cd43b5a0642b4a809b4a545aaec147777",
+  "uncompressedSha256": "a5b22cf9fe6c1b1027e874ede673c6d9c69887e764af3a63261c0689cada32c7",
+  "requiredAppVersion": "1.0.0-rc.1",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/senior-ba/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

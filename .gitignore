@@ -7,4 +7,6 @@ playwright-report
 test-results
 *.local
 .DS_Store
+*.tsbuildinfo
+blob-report
 reports/tmp-*
