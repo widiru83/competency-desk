@@ -1,0 +1,31 @@
+{
+  "product": "Competency Desk",
+  "edition": "Free Web Edition",
+  "version": "1.0.0-rc.1",
+  "updatedAt": "2026-12-20T19:30:00+07:00",
+  "mandatoryPublisherOpex": "IDR 0 / USD 0",
+  "workstreams": {
+    "softwareEngineering": {
+      "status": "IN PROGRESS",
+      "completionPct": 5
+    },
+    "curriculumResearch": {
+      "status": "IN PROGRESS",
+      "completionPct": 15
+    },
+    "questionAuthoring": {
+      "status": "NOT STARTED",
+      "authoredItems": 0,
+      "pilotTarget": 2500,
+      "longTermTarget": 100000
+    },
+    "academicContentReview": {
+      "status": "NOT STARTED",
+      "reviewedItems": 0
+    },
+    "empiricalValidation": {
+      "status": "EMPIRICAL VALIDATION PENDING",
+      "validatedItems": 0
+    }
+  }
+}
