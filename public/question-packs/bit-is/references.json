@@ -48,7 +48,7 @@
     "trackId": "BIT-IS"
   },
   {
-    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
     "version": "2023 Release",
     "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
     "url": "https://csed.acm.org/",
@@ -75,6 +75,14 @@
     "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
     "version": "2023 Release",
     "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
+    "url": "https://csed.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BIT-IS"
+  },
+  {
+    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+    "version": "2023 Release",
+    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
     "url": "https://csed.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BIT-IS"

@@ -1,0 +1,55 @@
+{
+  "trackId": "BSMR-BANK-RISK",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "bank_credit_market",
+      "label": {
+        "en": "Credit Risk (NPL), Market Risk (VaR) & Treasury",
+        "id": "Risiko Kredit (NPL), Risiko Pasar (VaR) & Treasuri"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bank_liq_capital",
+      "label": {
+        "en": "Capital Adequacy (CAR/ATMR), LCR & NSFR Liquidity",
+        "id": "Kecukupan Modal (CAR/ATMR) & Likuiditas LCR/NSFR"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bank_ops_gov",
+      "label": {
+        "en": "Operational Risk, Fraud & 4 Risk Governance Pillars",
+        "id": "Risiko Operasional, Fraud & 4 Pilar Tata Kelola"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bank_comp_rep",
+      "label": {
+        "en": "Legal, Reputational, Strategic & OJK Compliance Risk",
+        "id": "Risiko Hukum, Reputasi, Stratejik & Kepatuhan OJK"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "POJK No. 18/POJK.03/2016 tentang Manajemen Risiko Bank Umum",
+  "sourceUrl": "https://www.ojk.go.id/",
+  "verificationStatus": "Officially Verified"
+}

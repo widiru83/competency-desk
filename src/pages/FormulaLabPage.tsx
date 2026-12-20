@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Calculator, AlertTriangle } from 'lucide-react';
+import { Calculator, AlertTriangle, Search } from 'lucide-react';
 import {
   FORMULA_DOMAIN_LABELS,
   FORMULA_LAB_ITEMS,
@@ -17,6 +17,7 @@ export const FormulaLabPage: React.FC = () => {
   const initialItem = FORMULA_LAB_ITEMS.find((f) => f.id === initialId) ?? FORMULA_LAB_ITEMS[0]!;
 
   const [domain, setDomain] = useState<FormulaDomain | 'ALL'>('ALL');
+  const [query, setQuery] = useState('');
   const [selectedId, setSelectedId] = useState<string>(initialItem.id);
   const [inputs, setInputs] = useState<Record<string, number>>(() => {
     const init: Record<string, number> = {};
@@ -28,10 +29,19 @@ export const FormulaLabPage: React.FC = () => {
     return init;
   });
 
-  const visibleFormulas = useMemo(
-    () => (domain === 'ALL' ? FORMULA_LAB_ITEMS : FORMULA_LAB_ITEMS.filter((f) => f.domain === domain)),
-    [domain]
-  );
+  const visibleFormulas = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return FORMULA_LAB_ITEMS.filter((f) => {
+      if (domain !== 'ALL' && f.domain !== domain) return false;
+      if (!q) return true;
+      return (
+        f.name.en.toLowerCase().includes(q) ||
+        f.name.id.toLowerCase().includes(q) ||
+        f.equation.toLowerCase().includes(q) ||
+        f.definition[lang].toLowerCase().includes(q)
+      );
+    });
+  }, [domain, query, lang]);
 
   const active = FORMULA_LAB_ITEMS.find((f) => f.id === selectedId) ?? FORMULA_LAB_ITEMS[0]!;
 
@@ -58,7 +68,20 @@ export const FormulaLabPage: React.FC = () => {
             : 'Verified interactive calculators, variable assumptions, step-by-step solutions, and common exam pitfalls.'}
         </p>
 
-        <div className="mt-4 flex flex-wrap gap-1.5">
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <div className="relative min-w-[220px] flex-1">
+            <Search className="absolute top-2.5 left-3 h-4 w-4 text-slate-400" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={lang === 'id' ? 'Cari rumus (CPI, CAR, PPN, PPh, K3, PBJ, NPV, F1)...' : 'Search formula (CPI, CAR, PPN, K3, PBJ, NPV, F1)...'}
+              className="w-full rounded-xl border border-slate-300 bg-white py-2 pr-3 pl-9 text-xs dark:border-slate-700 dark:bg-slate-950"
+            />
+          </div>
+        </div>
+
+        <div className="mt-3 flex flex-wrap gap-1.5">
           <button
             type="button"
             onClick={() => setDomain('ALL')}
@@ -127,12 +150,15 @@ export const FormulaLabPage: React.FC = () => {
                   min={v.min}
                   max={v.max}
                   value={currentVarMap[v.key] ?? v.defaultValue}
-                  onChange={(e) =>
+                  onChange={(e) => {
+                    const raw = e.target.value;
+                    const parsed = raw === '' ? 0 : Number(raw);
+                    if (!Number.isFinite(parsed)) return;
                     setInputs((prev) => ({
                       ...prev,
-                      [`${active.id}:${v.key}`]: Number(e.target.value),
-                    }))
-                  }
+                      [`${active.id}:${v.key}`]: parsed,
+                    }));
+                  }}
                   className="tnum w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold dark:border-slate-700 dark:bg-slate-950"
                 />
               </div>

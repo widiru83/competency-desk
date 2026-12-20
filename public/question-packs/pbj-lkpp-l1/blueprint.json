@@ -1,0 +1,55 @@
+{
+  "trackId": "PBJ-LKPP-L1",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "pbj_planning",
+      "label": {
+        "en": "Procurement Planning, RUP & HPS Estimation",
+        "id": "Perencanaan Pengadaan, RUP & Penyusunan HPS"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pbj_selection",
+      "label": {
+        "en": "Supplier Selection, Tender, SPSE & e-Katalog",
+        "id": "Pemilihan Penyedia, Tender, SPSE & e-Katalog"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pbj_contracts",
+      "label": {
+        "en": "Contract Execution, Bonds & Delay Penalties",
+        "id": "Pengendalian Kontrak, Jaminan 5% & Denda 1‰"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pbj_gov",
+      "label": {
+        "en": "PA/KPA/PPK/Pokja Ethics, TKDN & Protests",
+        "id": "Etika PA/KPA/PPK/Pokja, TKDN & Sanggah"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Perpres No. 16/2018 jo. Perpres No. 12/2021 (JDIH LKPP)",
+  "sourceUrl": "https://jdih.lkpp.go.id/",
+  "verificationStatus": "Officially Verified"
+}

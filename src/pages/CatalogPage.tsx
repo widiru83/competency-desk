@@ -88,13 +88,19 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
       if (statusFilter === 'PILOT' && !tr.isPilot) return false;
       if (statusFilter === 'INSTALLED' && !installedPackIds.includes(tr.trackId)) return false;
       if (!q) return true;
-      return (
-        tr.trackId.toLowerCase().includes(q) ||
-        tr.name.en.toLowerCase().includes(q) ||
-        tr.name.id.toLowerCase().includes(q) ||
-        tr.provider.toLowerCase().includes(q) ||
-        tr.groupName.en.toLowerCase().includes(q)
-      );
+      const hay = [
+        tr.trackId,
+        tr.name.en,
+        tr.name.id,
+        tr.provider,
+        tr.groupName.en,
+        tr.groupName.id,
+        tr.blueprint.sourceTitle,
+        ...tr.blueprint.domains.map((d) => `${d.label.en} ${d.label.id}`),
+      ]
+        .join(' ')
+        .toLowerCase();
+      return q.split(/\s+/).every((term) => hay.includes(term));
     });
   }, [allowedGroups, statusFilter, installedPackIds, query]);
 

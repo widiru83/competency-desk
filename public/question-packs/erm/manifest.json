@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-erm",
   "trackId": "ERM",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31601,
-  "uncompressedSizeBytes": 375835,
-  "sha256": "89d0930ce9bf91292c9e15be8f802347e8734b5e0b4f676e30a348d8c34eff5b",
-  "uncompressedSha256": "854955f8aab1c73c117db270c501425dc3e6fd47bccc69b01aa988c06642256c",
+  "compressedSizeBytes": 31241,
+  "uncompressedSizeBytes": 379349,
+  "sha256": "575fb56e1379548d5ad57659341ee891424882b3994ce5c317f1dbd588d7ddaf",
+  "uncompressedSha256": "bca8dd639fc12419e7d15ce7ea8f9b8eabeeb7913c1ac6498cc3895304a38ab0",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/erm/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/erm/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-cdsm",
   "trackId": "EXEC-CDSM",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32138,
-  "uncompressedSizeBytes": 393095,
-  "sha256": "a0c9167c2299b0983c921dfe34f733f0e890e6e84759b0a52bc300e32fc63ba2",
-  "uncompressedSha256": "aa9ae395d86c9e00b01fa47ca365f09a1ad5a5f9a77b8a4a4e2ef2ace11dc69a",
+  "compressedSizeBytes": 31765,
+  "uncompressedSizeBytes": 396649,
+  "sha256": "2bff05ef68ea54b11cdcd7176191f6b58ae9f95f41a1729766ff6d55f639d9fb",
+  "uncompressedSha256": "fcb232d94ff3393b17842d46ea5307c42dda10669e6c2347a6c61bf28d1a1bd4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-cdsm/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/exec-cdsm/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

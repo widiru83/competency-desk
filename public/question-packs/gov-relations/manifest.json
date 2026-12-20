@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-gov-relations",
   "trackId": "GOV-RELATIONS",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31579,
-  "uncompressedSizeBytes": 382332,
-  "sha256": "e5bcda14b671829ec5538aee0c476365714f9b519cb655f328b2c14734bc260c",
-  "uncompressedSha256": "5f7656b61bcb2df08ac86140d00a8357e57a4d8a84d8dd7e3f4454975d4ee13e",
+  "compressedSizeBytes": 31189,
+  "uncompressedSizeBytes": 385925,
+  "sha256": "b76b92c8e8b7d204254e34ddc799458f5392d6997a4b2b2bb71a7d7615f66289",
+  "uncompressedSha256": "50d3369a702f6906a6517efa43f4e35e432cb802d5232bb5454c985b65240209",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/gov-relations/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/gov-relations/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

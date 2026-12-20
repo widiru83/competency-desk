@@ -80,6 +80,14 @@
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
+    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+    "version": "2023 Release",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://csed.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
     "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
     "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",

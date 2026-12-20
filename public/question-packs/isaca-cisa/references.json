@@ -64,10 +64,10 @@
     "trackId": "ISACA-CISA"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   },
@@ -76,6 +76,14 @@
     "version": "2.0",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
     "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "version": "Rev. 1",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   },

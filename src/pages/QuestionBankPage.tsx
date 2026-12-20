@@ -46,12 +46,18 @@ export const QuestionBankPage: React.FC = () => {
       if (domainFilter !== 'ALL' && it.domainKey !== domainFilter) return false;
       if (onlyBookmarked && !bookmarked.has(it.id)) return false;
       if (!q) return true;
-      return (
-        it.id.toLowerCase().includes(q) ||
-        it.stem[lang].toLowerCase().includes(q) ||
-        it.competency.toLowerCase().includes(q) ||
-        it.referenceTitle.toLowerCase().includes(q)
-      );
+      const hay = [
+        it.id,
+        it.stem.en,
+        it.stem.id,
+        it.competency,
+        it.subdomain,
+        it.referenceTitle,
+        it.explanation[lang],
+      ]
+        .join(' ')
+        .toLowerCase();
+      return q.split(/\s+/).every((term) => hay.includes(term));
     });
   }, [items, domainFilter, onlyBookmarked, bookmarked, query, lang]);
 

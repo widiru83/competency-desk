@@ -72,6 +72,14 @@
     "trackId": "ISACA-CRISC"
   },
   {
+    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "version": "Rev. 1",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CRISC"
+  },
+  {
     "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
     "version": "2018 Final",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",

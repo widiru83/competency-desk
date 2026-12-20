@@ -100,13 +100,19 @@ const TEST_PROFILE: UserProfile = {
 };
 
 describe('Master Catalog & Blueprints', () => {
-  it('contains all 204 distinct learning tracks (core 200 + Chip/Blockchain/Crypto/Antivirus) with unique IDs and verified blueprint distributions', () => {
-    expect(MASTER_CATALOG.length).toBe(204);
-    expect(new Set(MASTER_CATALOG.map((t) => t.trackId)).size).toBe(204);
+  it('contains all 210 distinct learning tracks (core 200 + 4 emerging tech + 6 Indonesian domestic tracks) with unique IDs and verified blueprint distributions', () => {
+    expect(MASTER_CATALOG.length).toBe(210);
+    expect(new Set(MASTER_CATALOG.map((t) => t.trackId)).size).toBe(210);
     expect(MASTER_CATALOG_MAP.has('BASIC-CHIP')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('BLOCKCHAIN')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('CRYPTOGRAPHY')).toBe(true);
     expect(MASTER_CATALOG_MAP.has('ANTIVIRUS-EDR')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('PBJ-LKPP-L1')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('UU-PDP-DPO')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('BNSP-PM')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('BSMR-BANK-RISK')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('TAX-BREVET-AB')).toBe(true);
+    expect(MASTER_CATALOG_MAP.has('BNSP-K3-HSE')).toBe(true);
     expect(MASTER_CATALOG_MAP.get('PMP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([33, 41, 26]);
     expect(MASTER_CATALOG_MAP.get('PgMP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([15, 44, 11, 16, 14]);
     expect(MASTER_CATALOG_MAP.get('PMI-CP')?.blueprint.domains.map((d) => d.weightPct)).toEqual([50, 30, 15, 5]);

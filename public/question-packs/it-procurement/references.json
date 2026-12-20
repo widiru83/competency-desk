@@ -8,6 +8,14 @@
     "trackId": "IT-PROCUREMENT"
   },
   {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+    "version": "2021 Konsolidasi",
+    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IT-PROCUREMENT"
+  },
+  {
     "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
     "version": "2024 Aligned",
     "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
@@ -24,10 +32,26 @@
     "trackId": "IT-PROCUREMENT"
   },
   {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+    "version": "2021 Konsolidasi",
+    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IT-PROCUREMENT"
+  },
+  {
     "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
     "version": "2024 Aligned",
     "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IT-PROCUREMENT"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+    "version": "2021 Konsolidasi",
+    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+    "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "IT-PROCUREMENT"
   },

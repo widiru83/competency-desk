@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-strat-negot",
   "trackId": "STRAT-NEGOT",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31401,
-  "uncompressedSizeBytes": 371704,
-  "sha256": "f84606ac3057ce754e06019bda6d23a024fa60d320984f5787d538de73f6436f",
-  "uncompressedSha256": "01adc0c268c6bce9cd0feea5e3d0b02d7899b759664ebd2442058ec0dc6b2b25",
+  "compressedSizeBytes": 31033,
+  "uncompressedSizeBytes": 375309,
+  "sha256": "a86f14bb40154bed6c896d960d170ca842fa1a0351d2a949107b8870a3dffc48",
+  "uncompressedSha256": "c24ad4f0e6197c082a4ca1fe7467446432746759509513ecdd7a2749a6845245",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/strat-negot/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/strat-negot/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

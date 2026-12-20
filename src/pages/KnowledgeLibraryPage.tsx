@@ -42,6 +42,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
   const [selectedGuideId, setSelectedGuideId] = useState(
     searchParams.get('topic') || STUDY_MATERIALS[0]!.id
   );
+  const [guideQuery, setGuideQuery] = useState('');
   const [query, setQuery] = useState(searchParams.get('ref') || '');
   const [trackFilter, setTrackFilter] = useState(searchParams.get('track') || 'ALL');
   const [accessFilter, setAccessFilter] = useState<'ALL' | AccessClassification>('ALL');
@@ -325,9 +326,25 @@ export const KnowledgeLibraryPage: React.FC = () => {
       </div>
 
       {tab === 'guides' && (
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="space-y-4">
+          <div className="relative max-w-md">
+            <Search className="absolute top-2.5 left-3 h-4 w-4 text-slate-400" />
+            <input
+              type="search"
+              value={guideQuery}
+              onChange={(e) => setGuideQuery(e.target.value)}
+              placeholder={lang === 'id' ? 'Cari materi (chip, blockchain, kripto, antivirus, bnsp, lkpp, uu pdp, pajak, k3)...' : 'Search study guides (chip, blockchain, crypto, antivirus, bnsp, lkpp, tax)...'}
+              className="w-full rounded-xl border border-slate-300 bg-white py-2 pr-3 pl-9 text-xs dark:border-slate-700 dark:bg-slate-950"
+            />
+          </div>
+          <div className="grid gap-6 lg:grid-cols-3">
           <div className="space-y-3">
-            {STUDY_MATERIALS.map((mod) => {
+            {STUDY_MATERIALS.filter((mod) => {
+              const gq = guideQuery.trim().toLowerCase();
+              if (!gq) return true;
+              const blob = `${mod.id} ${mod.trackId} ${mod.categoryBadge.en} ${mod.categoryBadge.id} ${mod.title.en} ${mod.title.id} ${mod.subtitle.en} ${mod.subtitle.id} ${mod.overview.en} ${mod.overview.id}`.toLowerCase();
+              return gq.split(/\s+/).every((t) => blob.includes(t));
+            }).map((mod) => {
               const active = selectedGuideId === mod.id;
               return (
                 <button
@@ -432,6 +449,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
               );
             })()}
           </div>
+        </div>
         </div>
       )}
 

@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-pbj-lkpp-l1",
+  "trackId": "PBJ-LKPP-L1",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "pbj_planning": 13,
+    "pbj_selection": 15,
+    "pbj_contracts": 12,
+    "pbj_gov": 10
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 33708,
+  "uncompressedSizeBytes": 460470,
+  "sha256": "31b346f3281466fc92976ced05105ae13f588b874206d939d0e1f932e3579af7",
+  "uncompressedSha256": "f716dfae6a872bd2e6f6c469e9ebcac6d7ddccd9f108463018dd2b2466e45985",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/pbj-lkpp-l1/questions-v1.0.2.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

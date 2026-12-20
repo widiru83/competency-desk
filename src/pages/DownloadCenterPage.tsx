@@ -97,12 +97,19 @@ export const DownloadCenterPage: React.FC = () => {
       if (scopeFilter === 'academic' && tr && !['O', 'P', 'Q', 'R', 'S', 'T'].includes(tr.groupCode)) return false;
       if (scopeFilter === 'executive' && tr && tr.groupCode !== 'U') return false;
       if (!q) return true;
-      return (
-        m.trackId.toLowerCase().includes(q) ||
-        (tr?.name.en.toLowerCase().includes(q) ?? false) ||
-        (tr?.name.id.toLowerCase().includes(q) ?? false) ||
-        (tr?.provider.toLowerCase().includes(q) ?? false)
-      );
+      const hay = [
+        m.trackId,
+        tr?.name.en ?? '',
+        tr?.name.id ?? '',
+        tr?.provider ?? '',
+        tr?.groupName.en ?? '',
+        tr?.groupName.id ?? '',
+        tr?.blueprint.sourceTitle ?? '',
+        ...(tr?.blueprint.domains.map((d) => `${d.label.en} ${d.label.id}`) ?? []),
+      ]
+        .join(' ')
+        .toLowerCase();
+      return q.split(/\s+/).every((term) => hay.includes(term));
     });
   }, [manifests, query, scopeFilter, installedMap]);
 

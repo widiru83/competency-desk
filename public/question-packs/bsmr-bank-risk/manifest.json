@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-bsmr-bank-risk",
+  "trackId": "BSMR-BANK-RISK",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "bank_credit_market": 15,
+    "bank_liq_capital": 15,
+    "bank_ops_gov": 10,
+    "bank_comp_rep": 10
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 33929,
+  "uncompressedSizeBytes": 464448,
+  "sha256": "1b388313bf05b6d38b996c4082dd8babb1c3715c58cff391fa8a012b956be61f",
+  "uncompressedSha256": "888146ec999e05b8e30d0ab69b2f67272713ff6ddb7a44e430315ec5f24305e8",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/bsmr-bank-risk/questions-v1.0.2.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

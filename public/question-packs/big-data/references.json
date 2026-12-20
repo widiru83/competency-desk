@@ -16,6 +16,14 @@
     "trackId": "BIG-DATA"
   },
   {
+    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+    "version": "UU 27/2022",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BIG-DATA"
+  },
+  {
     "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
     "version": "2nd Revised Edition",
     "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
@@ -40,6 +48,14 @@
     "trackId": "BIG-DATA"
   },
   {
+    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+    "version": "UU 27/2022",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BIG-DATA"
+  },
+  {
     "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
     "version": "2nd Revised Edition",
     "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
@@ -60,6 +76,14 @@
     "version": "2nd Revised Edition",
     "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BIG-DATA"
+  },
+  {
+    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+    "version": "UU 27/2022",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
     "verificationStatus": "Officially Verified",
     "trackId": "BIG-DATA"
   }

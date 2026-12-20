@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-proj-prog-comm",
   "trackId": "PROJ-PROG-COMM",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31931,
-  "uncompressedSizeBytes": 386023,
-  "sha256": "8d4ff47fb7a0115a86e90a712f01981e3fc65e3e373ccb7f15e36b8e19514b04",
-  "uncompressedSha256": "72dfa5ebe716d86aeba6aaae0080e152d71b4e64738ca7b233fb256a832b68d9",
+  "compressedSizeBytes": 31572,
+  "uncompressedSizeBytes": 389698,
+  "sha256": "f434ddaf1318b7c2fdb87a974a8926885b9b05d0f371214cfe2d18443045f95a",
+  "uncompressedSha256": "8840faf03b6abad8cca7c4b06e502fdb6d6dc4914a38041920238e37b183c2ca",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/proj-prog-comm/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/proj-prog-comm/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

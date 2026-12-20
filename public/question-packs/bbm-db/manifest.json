@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bbm-db",
   "trackId": "BBM-DB",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33364,
-  "uncompressedSizeBytes": 398823,
-  "sha256": "25192f9a3961aa79b46316341a2ed7e7aee628c61a76b3440d9fb49a67ce47e6",
-  "uncompressedSha256": "a7f91883e4451414c7d0d014a0747c8f94f527709a0675c945b12d550872aae1",
+  "compressedSizeBytes": 33231,
+  "uncompressedSizeBytes": 402367,
+  "sha256": "6a6031d5678cfc8cddd0ef8f8cdd8ee128ffe24a5557485267520f0ae1e556ff",
+  "uncompressedSha256": "87f0d8c8af59b9f5c2c02a823faf8cc12e745e2f845e8a4935aea88915c32ee6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bbm-db/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/bbm-db/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -296,4 +296,267 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     referenceIds: ['REF-NIST-SP800-83-MALWARE', 'REF-NIST-CSF-20'],
     estimatedMinutes: 12,
   },
+  // ================= INDONESIAN NATIONAL & DOMESTIC REGULATORY STUDY GUIDES =================
+  {
+    id: 'MAT-PBJ-LKPP',
+    trackId: 'PBJ-LKPP-L1',
+    categoryBadge: { en: 'Indonesia Public Procurement (LKPP)', id: 'Pengadaan Pemerintah (PBJ LKPP RI)' },
+    title: {
+      en: 'Government Procurement Level-1 (Perpres 16/2018 & Perpres 12/2021)',
+      id: 'Pengadaan Barang/Jasa Pemerintah Level-1 (PBJ LKPP RI)',
+    },
+    subtitle: {
+      en: 'PA/KPA/PPK/Pokja roles, Owner Estimate (HPS), e-Katalog, 5% Performance Bond, and 1‰ daily delay penalty.',
+      id: 'Peran PA/KPA/PPK/Pokja, penyusunan HPS, e-Purchasing/e-Katalog, Jaminan Pelaksanaan 5%, dan denda 1 permil/hari.',
+    },
+    overview: {
+      en: 'Governs Indonesian central/regional government and ministry procurement transparency from RUP planning, HPS verification, and SPSE electronic bidding to contract execution and handover.',
+      id: 'Mengatur tata kelola pengadaan pemerintah RI mulai dari perencanaan RUP, penetapan HPS berbasis bukti, pemilihan via SPSE/e-Katalog, hingga pengendalian kontrak serta serah terima.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Pelaku Pengadaan & Penyusunan HPS', id: '1. Peran PPK/Pokja & Ketentuan Harga Perkiraan Sendiri (HPS)' },
+        summary: {
+          en: 'PPK establishes HPS transparently max 28 working days prior to bid closing based on verifiable market/e-Catalogue data; Pokja runs independent selection.',
+          id: 'PPK menyusun HPS paling lambat 28 hari kerja sebelum batas akhir penawaran berbasis survei pasar sah, sedangkan Pokja Pemilihan menilai penawaran secara independen.',
+        },
+        keyPoints: {
+          en: [
+            'HPS serves as ceiling verification for Goods/Construction/Other Services (except exceptional e-Catalogue/Direct rules) and is openly announced, while unit-price breakdown stays confidential.',
+            'HPS value already incorporates indirect overhead, profit allowance, and statutory VAT (PPN).',
+          ],
+          id: [
+            'Nilai total HPS bersifat terbuka sebagai batas tertinggi penawaran (Barang/Konstruksi/Jasa Lainnya), sementara rincian harga satuan tetap dijaga kerahasiaannya.',
+            'Penyusunan HPS wajib memasukkan biaya tak langsung, keuntungan wajar, serta komponen PPN.',
+          ],
+        },
+      },
+      {
+        heading: { en: '2. Jaminan Pelaksanaan 5% & Denda Keterlambatan 1‰', id: '2. Jaminan Pelaksanaan 5% & Denda Keterlambatan 1‰/Hari' },
+        summary: {
+          en: 'Performance bonds protect public execution under strict Perpres ratios, including below-80%-HPS safeguards and daily delay fines.',
+          id: 'Ketentuan jaminan pelaksanaan dan denda keterlambatan kontrak melindungi keuangan negara dari wanprestasi penyedia.',
+        },
+        keyPoints: {
+          en: [
+            'Standard Performance Bond = 5% of contract value; if winning bid is < 80% of HPS, bond rises to 5% of total HPS.',
+            'Delay penalty = 1 per-mille (1‰ = 0.001) per day of the delayed contract part or total contract value.',
+          ],
+          id: [
+            'Bila harga penawaran terkoreksi < 80% dari HPS, Jaminan Pelaksanaan dinaikkan menjadi 5% dari nilai total HPS.',
+            'Denda keterlambatan dikenakan 1‰ (0,001) per hari dari nilai bagian kontrak atau nilai kontrak keseluruhan sesuai kontrak.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-LKPP-PBJ-ID', 'REF-CIPS-ISO20400'],
+    estimatedMinutes: 15,
+  },
+  {
+    id: 'MAT-UU-PDP',
+    trackId: 'UU-PDP-DPO',
+    categoryBadge: { en: 'Indonesia Data Privacy Law', id: 'Hukum Data Pribadi RI' },
+    title: {
+      en: 'Indonesia Personal Data Protection Law (UU PDP No. 27/2022) & DPO',
+      id: 'Pelindungan Data Pribadi (UU PDP No. 27/2022) & Peran DPO',
+    },
+    subtitle: {
+      en: 'Specific vs. general personal data, 6 lawful bases, 3×24h breach notice, cross-border adequacy, and 2% administrative fines.',
+      id: 'Data pribadi umum vs spesifik, 6 dasar pemrosesan sah, notifikasi kebocoran 3×24 jam, transfer lintas batas, dan sanksi.',
+    },
+    overview: {
+      en: 'Enacted as Indonesia comprehensive privacy statute (fully enforced from October 2024), UU No. 27/2022 binds electronic and non-electronic Controllers and Processors handling resident data.',
+      id: 'UU No. 27 Tahun 2022 mewajibkan Pengendali maupun Prosesor Data Pribadi baik publik maupun swasta menerapkan kepatuhan pemrosesan, DPIA, dan pelaporan insiden.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Klasifikasi Data Spesifik & 6 Dasar Pemrosesan Sah', id: '1. Data Spesifik & 6 Dasar Pemrosesan Sah UU PDP' },
+        summary: {
+          en: 'Biometric, health, financial, genetics, child, and criminal records carry elevated sensitivity and DPIA requirements alongside strict consent/contract bases.',
+          id: 'Data kesehatan, biometrik, genetika, keuangan pribadi, anak, serta catatan kejahatan masuk kategori spesifik yang membutuhkan pengamanan ekstra dan DPIA.',
+        },
+        keyPoints: {
+          en: [
+            '6 lawful bases: explicit consent, contract performance, legal obligation, vital interest, public service mandate, or balanced legitimate interest.',
+            'Organizations processing high-risk large-scale or systematic monitoring must designate an independent Data Protection Officer (PPDP/DPO).',
+          ],
+          id: [
+            'Wajib memiliki salah satu dari 6 dasar pemrosesan sah (persetujuan eksplisit, perjanjian, kewajiban hukum, kepentingan vital, tugas publik, atau kepentingan sah terukur).',
+            'Penunjukan PPDP/DPO wajib bagi pengendali skala besar, pemantauan sistematis rutin, atau pemrosesan data spesifik masif.',
+          ],
+        },
+      },
+      {
+        heading: { en: '2. Notifikasi Kebocoran Data 3×24 Jam & Sanksi Maksimal 2%', id: '2. Notifikasi Insiden 3×24 Jam & Sanksi Administratif' },
+        summary: {
+          en: 'Upon discovering a personal data breach, Controllers must deliver written notification within 3 × 24 hours (72 hours) to both subjects and authorities.',
+          id: 'Saat terjadi kegagalan pelindungan data pribadi, Pengendali wajib menyampaikan pemberitahuan tertulis paling lambat 3 × 24 jam (72 jam).',
+        },
+        keyPoints: {
+          en: [
+            'Written breach notices must explain disclosed data categories, time/cause, and remediation containment steps.',
+            'Administrative fines can reach up to 2% of annual revenue against violating variables under UU PDP Article 57.',
+          ],
+          id: [
+            'Pemberitahuan tertulis memuat jenis data terungkap, kronologi penyebab, dan langkah pemulihan mitigasi.',
+            'Pelanggaran ketentuan dapat dikenai denda administratif paling tinggi 2% dari pendapatan tahunan.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-UU-PDP-27-2022', 'REF-DAMA-DMBOK2'],
+    estimatedMinutes: 14,
+  },
+  {
+    id: 'MAT-BNSP-PM',
+    trackId: 'BNSP-PM',
+    categoryBadge: { en: 'BNSP & SKKNI Nasional', id: 'Sertifikasi Profesi BNSP' },
+    title: {
+      en: 'SKKNI National Project Management & BNSP Competency Certification',
+      id: 'Manajemen Proyek Berbasis SKKNI Kemnaker & Uji Kompetensi BNSP',
+    },
+    subtitle: {
+      en: 'Competency units (SKKNI), LSP assessment portfolios (APL-01/02), schedule/cost EVM control, and domestic K3 compliance.',
+      id: 'Unit kompetensi SKKNI, portofolio bukti LSP (APL-01/02), pengendalian jadwal & EVM, serta kepatuhan pengadaan & K3 nasional.',
+    },
+    overview: {
+      en: 'Unlike purely multiple-choice international exams, BNSP competency certification assesses real occupational capability (KUK — Kriteria Unjuk Kerja) through documented project portfolios, observation, and assessor interviews.',
+      id: 'Berbeda dari ujian pilihan ganda luar negeri semata, sertifikasi BNSP melalui LSP menilai Kompetensi Kerja Nyata (KUK SKKNI) lewat bukti portofolio proyek, observasi praktik, dan wawancara asesor.',
+    },
+    sections: [
+      {
+        heading: { en: '1. Skema SKKNI, Unit Kompetensi & Asesmen LSP BNSP', id: '1. Struktur Unit Kompetensi SKKNI & Bukti Asesmen LSP' },
+        summary: {
+          en: 'Every candidate maps work evidence (Project Charter, WBS, S-Curve, Risk Log, BAST handover) against Kriteria Unjuk Kerja (KUK) criteria for Valid-Authentic-Current-Sufficient (VATM) verification.',
+          id: 'Peserta memetakan bukti kerja nyata (Charter, WBS, Kurva-S, Register Risiko, BAST) ke Kriteria Unjuk Kerja agar memenuhi syarat bukti VATM (Valid, Asli, Terkini, Memadai).',
+        },
+        keyPoints: {
+          en: [
+            'LSP Assessors verify knowledge, skills, and work attitude (Pengetahuan, Keterampilan, Sikap Kerja) without bias.',
+            'Combine S-Curve progress tracking, EVM (CPI/SPI), and formal BAST acceptance documentation cleanly.',
+          ],
+          id: [
+            'Asesor LSP menilai kecakapan Pengetahuan, Keterampilan, dan Sikap Kerja secara objektif menuju keputusan Kompeten (K) / Belum Kompeten (BK).',
+            'Integrasikan pemantauan Kurva-S, rasio EVM (CPI/SPI), serta Berita Acara Serah Terima (BAST) proyek.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-BNSP-SKKNI-PM-K3', 'REF-PMI-PROCESS-PG-2022'],
+    estimatedMinutes: 12,
+  },
+  {
+    id: 'MAT-BSMR-RISK',
+    trackId: 'BSMR-BANK-RISK',
+    categoryBadge: { en: 'Indonesia Banking Risk (OJK/BSMR)', id: 'Risiko Perbankan (POJK/BSMR)' },
+    title: {
+      en: 'Indonesia Banking Risk Management (POJK 18/2016 & BSMR/LSPP)',
+      id: 'Manajemen Risiko Perbankan Indonesia (POJK 18/POJK.03/2016)',
+    },
+    subtitle: {
+      en: '4 Governance Pillars, 8 OJK Banking Risk Categories, Capital Adequacy (CAR/ATMR), LCR/NSFR, and NPL Asset Quality.',
+      id: '4 Pilar Manajemen Risiko, 8 Jenis Risiko Perbankan OJK, Rasio Modal CAR/ATMR, Likuiditas LCR, serta NPL Kredit.',
+    },
+    overview: {
+      en: 'Under OJK Regulation No. 18/POJK.03/2016, every Indonesian commercial bank board, risk unit, and business line must manage 8 standardized risk categories backed by quantitative capital and liquidity buffers.',
+      id: 'Sesuai POJK No. 18/POJK.03/2016, seluruh bank umum di Indonesia wajib menerapkan 4 pilar pengawasan atas 8 profil risiko bank secara terintegrasi dengan kecukupan modal KPMM/CAR.',
+    },
+    sections: [
+      {
+        heading: { en: '1. 8 Jenis Risiko Perbankan OJK & 4 Pilar Tata Kelola', id: '1. 8 Jenis Risiko Bank (POJK 18/2016) & 4 Pilar Pengawasan' },
+        summary: {
+          en: 'Covers Credit, Market, Liquidity, Operational, Legal, Reputation, Strategic, and Compliance risks governed via Active Board Oversight, Policies/Limits, Measurement/MIS, and Internal Control.',
+          id: 'Mencakup Risiko Kredit, Pasar, Likuiditas, Operasional, Hukum, Reputasi, Stratejik, dan Kepatuhan melalui pengawasan aktif Direksi/Dewan Komisaris.',
+        },
+        keyPoints: {
+          en: [
+            'CAR = (Regulatory Capital / Risk-Weighted Assets ATMR) × 100% measures shock-absorption capacity.',
+            'LCR (Liquidity Coverage Ratio) requires High-Quality Liquid Assets >= 100% of 30-day stressed net cash outflows.',
+          ],
+          id: [
+            'CAR = (Modal Bank / ATMR) × 100% mengukur kemampuan modal menyerap kerugian tak terduga.',
+            'LCR memastikan aset likuid berkualitas tinggi (HQLA) mencukupi arus kas keluar bersih 30 hari kondisi stres.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-OJK-POJK18-RISK', 'REF-ISO-31000-2018'],
+    estimatedMinutes: 14,
+  },
+  {
+    id: 'MAT-TAX-BREVET',
+    trackId: 'TAX-BREVET-AB',
+    categoryBadge: { en: 'Indonesian Tax & PSAK', id: 'Perpajakan Indonesia & PSAK' },
+    title: {
+      en: 'Indonesian Taxation (Brevet A & B: KUP, PPh, PPN) & Fiscal Reconciliation',
+      id: 'Perpajakan Indonesia (Brevet A & B: KUP, PPh, PPN) & PSAK',
+    },
+    subtitle: {
+      en: 'Self-assessment KUP, PPh 21 TER / PPh 23 (2%), PPN Output-Input crediting (UU HPP), and Permanent/Temporary Differences.',
+      id: 'Sistem self-assessment KUP, PPh 21 TER & PPh 23 (2%), pengkreditan PPN Keluaran-Masukan, dan Koreksi Fiskal PSAK.',
+    },
+    overview: {
+      en: 'Structured around Indonesian Tax Law Harmonization (UU No. 7/2021 — HPP) for finance staff, tax practitioners, and accounting students preparing for Brevet A/B competence.',
+      id: 'Disusun merujuk UU Ketentuan Umum Perpajakan (KUP), PPh, PPN, serta UU HPP No. 7 Tahun 2021 bagi staf keuangan, akuntan, dan peserta Brevet A/B.',
+    },
+    sections: [
+      {
+        heading: { en: '1. PPN Keluaran vs PPN Masukan & Pemotongan PPh Pasal 23', id: '1. Mekanisme PPN PK-PM & Pemotongan PPh 23 (2%)' },
+        summary: {
+          en: 'PKP sellers charge Output VAT (Pajak Keluaran), credit valid Input VAT (Pajak Masukan) to remit the net difference monthly, while withholding 2% PPh 23 on domestic corporate service fees.',
+          id: 'PKP memungut PPN Keluaran dan mengkreditkan PPN Masukan yang memenuhi syarat formal/material untuk menghitung kurang bayar bulanan, serta memotong PPh 23 sebesar 2% dari DPP jasa.',
+        },
+        keyPoints: {
+          en: [
+            'Always compute PPh 23 (2%) against the DPP service base BEFORE adding VAT (never include PPN inside DPP PPh 23).',
+            'Commercial accounting profit (PSAK) requires Positive and Negative Fiscal Corrections (Beda Tetap & Beda Waktu) for Corporate Income Tax.',
+          ],
+          id: [
+            'Dasar pemotongan PPh Pasal 23 (2%) adalah jumlah bruto/DPP jasa tanpa memperhitungkan PPN.',
+            'Laba akuntansi komersial PSAK harus melewati rekonsiliasi fiskal (koreksi positif/negatif beda tetap dan beda waktu) untuk menentukan Penghasilan Kena Pajak.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-DJP-TAX-HPP-ID', 'REF-AACSB-EXEC-CORP'],
+    estimatedMinutes: 14,
+  },
+  {
+    id: 'MAT-BNSP-K3',
+    trackId: 'BNSP-K3-HSE',
+    categoryBadge: { en: 'Kemnaker & BNSP Safety (K3)', id: 'Keselamatan Kerja SMK3 / BNSP' },
+    title: {
+      en: 'Indonesia Workplace Safety (UU 1/1970, SMK3 PP 50/2012 & BNSP K3)',
+      id: 'Ahli K3 Umum, SMK3 (PP No. 50/2012) & Sertifikasi K3 BNSP',
+    },
+    subtitle: {
+      en: 'P2K3 governance, HIRADC hazard hierarchy, LOTO isolation, and Accident Frequency/Severity Rate calculations (per 1M hours).',
+      id: 'Struktur P2K3, hierarki pengendalian HIRADC, isolasi energi LOTO, serta perhitungan statistik kecelakaan FR & SR.',
+    },
+    overview: {
+      en: 'Mandatory across Indonesian manufacturing, construction, energy, and high-risk operations employing 100+ workers or hazardous processes under UU No. 1/1970 and PP No. 50/2012.',
+      id: 'Kewajiban hukum nasional di sektor industri, konstruksi, pertambangan, dan fasilitas berisiko tinggi (UU No. 1/1970 & PP No. 50/2012 tentang SMK3).',
+    },
+    sections: [
+      {
+        heading: { en: '1. Hierarki Pengendalian HIRADC, LOTO & Statistik FR/SR', id: '1. HIRADC, LOTO & Rumus Statistik FR / SR Kemnaker' },
+        summary: {
+          en: 'Always prioritize Elimination -> Substitution -> Engineering Controls -> Administrative Controls before relying on PPE (APD), while tracking FR and SR normalized to 1,000,000 exposure hours.',
+          id: 'Terapkan urutan Eliminasi → Substitusi → Rekayasa Teknik → Pengendalian Administratif sebelum mengandalkan APD, dan hitung FR/SR per 1.000.000 jam kerja orang.',
+        },
+        keyPoints: {
+          en: [
+            'Frequency Rate (FR) = (Number of Accidents × 1,000,000) / Total Man-Hours Exposed.',
+            'Lockout/Tagout (LOTO) isolates electrical, hydraulic, or thermal energy prior to machine maintenance entry.',
+          ],
+          id: [
+            'Frequency Rate (FR) = (Jumlah Kecelakaan × 1.000.000) / Total Jam Kerja Orang.',
+            'Prosedur LOTO memutus seluruh sumber energi mekanik/listrik berbahaya sebelum teknisi melakukan pemeliharaan mesin.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-BNSP-SKKNI-PM-K3', 'REF-ISO-31000-2018'],
+    estimatedMinutes: 12,
+  },
 ];

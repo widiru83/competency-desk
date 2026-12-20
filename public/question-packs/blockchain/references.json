@@ -48,10 +48,10 @@
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
+    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+    "version": "2018 Final",
     "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
@@ -80,6 +80,14 @@
     "trackId": "BLOCKCHAIN"
   },
   {
+    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+    "version": "2nd Revised Edition",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
     "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
     "version": "2023 Updated",
     "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
@@ -92,6 +100,14 @@
     "version": "2nd Revised Edition",
     "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },

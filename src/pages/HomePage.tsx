@@ -278,6 +278,29 @@ export const HomePage: React.FC = () => {
             );
           })}
         </div>
+
+        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-blue-200/70 pt-3 text-[11px] dark:border-blue-800/60">
+          <span className="font-bold text-slate-700 dark:text-slate-200">
+            {lang === 'id' ? 'Regulasi & Standar Nasional RI:' : 'Indonesian National Tracks:'}
+          </span>
+          {[
+            ['PBJ-LKPP-L1', 'PBJ LKPP L1', 'MAT-PBJ-LKPP'],
+            ['UU-PDP-DPO', 'UU PDP / DPO', 'MAT-UU-PDP'],
+            ['BNSP-PM', 'BNSP Proyek (SKKNI)', 'MAT-BNSP-PM'],
+            ['BSMR-BANK-RISK', 'Risiko Bank (POJK)', 'MAT-BSMR-RISK'],
+            ['TAX-BREVET-AB', 'Pajak Brevet A/B', 'MAT-TAX-BREVET'],
+            ['BNSP-K3-HSE', 'Ahli K3 / SMK3', 'MAT-BNSP-K3'],
+          ].map(([tid, label, mat]) => (
+            <button
+              key={tid}
+              type="button"
+              onClick={() => navigate(`/knowledge-library?tab=guides&topic=${mat}`)}
+              className="rounded-full border border-blue-300 bg-white px-2.5 py-1 font-semibold text-blue-800 hover:bg-blue-100 dark:border-blue-700 dark:bg-slate-900 dark:text-blue-200 dark:hover:bg-slate-800"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </section>
 
       {/* Pilot Packages Quick Launcher */}
@@ -289,8 +312,8 @@ export const HomePage: React.FC = () => {
             </h2>
             <p className="text-xs text-slate-600 dark:text-slate-400">
               {lang === 'id'
-                ? `284 soal bilingual pilot + 199 paket domain lengkap tersedia pada katalog ${MASTER_CATALOG.length} jalur.`
-                : `284 pilot bilingual items plus full packs ready across all ${MASTER_CATALOG.length} tracks.`}
+                ? `284 soal bilingual pilot + ${MASTER_CATALOG.length - 5} paket domain siap unduh tersedia pada katalog ${MASTER_CATALOG.length} jalur.`
+                : `284 pilot bilingual items plus ${MASTER_CATALOG.length - 5} downloadable packs ready across all ${MASTER_CATALOG.length} tracks.`}
             </p>
           </div>
           <button

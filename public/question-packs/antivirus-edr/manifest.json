@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-antivirus-edr",
   "trackId": "ANTIVIRUS-EDR",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 36052,
-  "uncompressedSizeBytes": 428434,
-  "sha256": "5f66a4d9c714aba29e7305fddba44350a53e130e36262f4f28a807b14f3d1701",
-  "uncompressedSha256": "3b212cf655fbcd9d92ba2a0e37177b11ce76874ce179823bce4d26a468cf3457",
+  "compressedSizeBytes": 36212,
+  "uncompressedSizeBytes": 435258,
+  "sha256": "b76a96c54c279ac740d1fb3d58b39fa146607f7fd135dc7c68834eb2a2c927eb",
+  "uncompressedSha256": "7a6e0c3a7f3ce90e6ba28ab5b575cece6fa1e8dabde5eb15207969f239c4c7ba",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/antivirus-edr/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/antivirus-edr/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

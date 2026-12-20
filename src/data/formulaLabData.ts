@@ -704,4 +704,195 @@ export const FORMULA_LAB_ITEMS: FormulaItem[] = [
       expectedOutput: 'ER 5.00% | SoV 32.0%',
     },
   },
+  {
+    id: 'pbj-lkpp-bond-fine',
+    domain: 'operations',
+    name: { en: 'PBJ LKPP Performance Bond (5%) & Delay Fine (1‰/day)', id: 'Jaminan Pelaksanaan (5%) & Denda Keterlambatan PBJ (1‰/hari)' },
+    equation: 'Jaminan = 5% × Nilai Dasar ; Denda = 1‰ × Nilai Kontrak/Bagian × Hari Keterlambatan',
+    definition: {
+      en: 'Computes mandatory Indonesian government procurement performance guarantee and daily delay penalty under Perpres 16/2018.',
+      id: 'Menghitung Jaminan Pelaksanaan 5% dan denda keterlambatan harian 1 permil sesuai Perpres 16/2018 jo. Perpres 12/2021 (LKPP).',
+    },
+    applicability: {
+      en: 'PPK contract administration, bid-below-80% HPS verification, and vendor delay settlement in Indonesia.',
+      id: 'Pengendalian kontrak oleh PPK pada PBJ LKPP (catatan: bila penawaran < 80% HPS, Jaminan Pelaksanaan dihitung 5% dari nilai total HPS).',
+    },
+    assumptions: {
+      en: 'Uses base value >= 80% HPS where contract price serves as the guarantee base and single-part delay applies.',
+      id: 'Mengasumsikan penawaran >= 80% HPS sehingga dasar jaminan adalah nilai kontrak, dan keterlambatan dikenakan dari total kontrak.',
+    },
+    commonMistakes: {
+      en: 'Applying 1% (0.01) per day instead of 1 per-mille (0.001 = 1/1000) per day, or forgetting 5% of HPS when bid < 80% HPS.',
+      id: 'Salah menghitung 1% (0,01) per hari padahal aturan resmi adalah 1 permil (1/1000 = 0,001) per hari.',
+    },
+    variables: [
+      { key: 'contractValue', symbol: 'Nilai', label: { en: 'Contract Value (Rp Millions)', id: 'Nilai Kontrak (Rp Juta)' }, defaultValue: 1000, min: 1, step: 50 },
+      { key: 'lateDays', symbol: 'Hari', label: { en: 'Late Delivery Days', id: 'Hari Keterlambatan' }, defaultValue: 10, min: 0, step: 1 },
+    ],
+    compute: ({ contractValue = 0, lateDays = 0 }) => {
+      const bond = contractValue * 0.05;
+      const fine = contractValue * 0.001 * lateDays;
+      return {
+        value: fine,
+        formatted: `Bond Rp ${bond.toFixed(1)}M | Fine Rp ${fine.toFixed(1)}M`,
+        interpretation: {
+          en: `5% performance bond = Rp ${bond.toFixed(1)}M; ${lateDays}-day delay at 1‰/day = Rp ${fine.toFixed(1)}M penalty.`,
+          id: `Jaminan 5% = Rp ${bond.toFixed(1)} Juta; denda ${lateDays} hari (1‰/hari) = Rp ${fine.toFixed(1)} Juta.`,
+        },
+        steps: {
+          en: `Bond = 0.05 × ${contractValue} = ${bond.toFixed(2)}M; Fine = 0.001 × ${contractValue} × ${lateDays} = ${fine.toFixed(2)}M`,
+          id: `Jaminan = 5% × ${contractValue} = ${bond.toFixed(2)} Juta; Denda = 0,001 × ${contractValue} × ${lateDays} = ${fine.toFixed(2)} Juta`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: 'Contract Rp 1,000M delayed by 10 calendar days.', id: 'Kontrak Rp 1.000 Juta terlambat 10 hari kalender.' },
+      inputs: { contractValue: 1000, lateDays: 10 },
+      expectedOutput: 'Bond Rp 50.0M | Fine Rp 10.0M',
+    },
+  },
+  {
+    id: 'bank-car-ojk',
+    domain: 'risk',
+    name: { en: 'Banking Capital Adequacy Ratio (CAR / KPMM OJK)', id: 'Rasio Kecukupan Modal Perbankan (CAR / KPMM OJK)' },
+    equation: 'CAR = (Total Modal / ATMR) × 100%',
+    definition: {
+      en: 'Measures commercial bank capital buffer against Risk-Weighted Assets (ATMR) across credit, market, and operational exposures.',
+      id: 'Mengukur kecukupan modal bank umum (KPMM) terhadap Aset Tertimbang Menurut Risiko (ATMR) kredit, pasar, dan operasional sesuai POJK.',
+    },
+    applicability: {
+      en: 'Indonesian Banking Risk Management (BSMR/LSPP) & Basel III capital adequacy assessment.',
+      id: 'Sertifikasi Manajemen Risiko Perbankan Indonesia (BSMR/OJK) dan pemantauan ketahanan permodalan bank.',
+    },
+    assumptions: {
+      en: 'Uses verified Tier 1 + Tier 2 regulatory capital and total ATMR over the reporting period.',
+      id: 'Menggunakan modal inti + modal pelengkap bersih sesuai standar akuntansi & ketentuan OJK.',
+    },
+    commonMistakes: {
+      en: 'Dividing capital by unweighted total assets instead of risk-weighted assets (ATMR).',
+      id: 'Membagi modal dengan total aset mentah tanpa pembobotan risiko (ATMR).',
+    },
+    variables: [
+      { key: 'modal', symbol: 'Modal', label: { en: 'Regulatory Capital (Rp Billions)', id: 'Modal Bank (Rp Miliar)' }, defaultValue: 360, min: 0, step: 10 },
+      { key: 'atmr', symbol: 'ATMR', label: { en: 'Risk-Weighted Assets ATMR (Rp Billions)', id: 'Total ATMR (Rp Miliar)' }, defaultValue: 2000, min: 1, step: 50 },
+    ],
+    compute: ({ modal = 0, atmr = 1 }) => {
+      const car = (modal / (atmr || 1)) * 100;
+      return {
+        value: car,
+        formatted: `CAR ${car.toFixed(2)}%`,
+        interpretation: {
+          en: car >= 8 ? `CAR ${car.toFixed(2)}% satisfies minimum 8% base regulatory floor.` : `CAR ${car.toFixed(2)}% sits below 8% floor — urgent capital injection required.`,
+          id: car >= 8 ? `CAR ${car.toFixed(2)}% memenuhi ambang minimum dasar 8% (sesuai profil risiko OJK).` : `CAR ${car.toFixed(2)}% di bawah ambang dasar 8% — butuh penguatan modal segera.`,
+        },
+        steps: {
+          en: `CAR = (${modal} / ${atmr}) × 100% = ${car.toFixed(2)}%`,
+          id: `CAR = (${modal} / ${atmr}) × 100% = ${car.toFixed(2)}%`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: 'Bank capital Rp 360B vs ATMR Rp 2,000B.', id: 'Modal Rp 360 Miliar dengan ATMR Rp 2.000 Miliar.' },
+      inputs: { modal: 360, atmr: 2000 },
+      expectedOutput: 'CAR 18.00%',
+    },
+  },
+  {
+    id: 'tax-ppn-pph23',
+    domain: 'finance',
+    name: { en: 'Indonesian VAT Net Payable (PPN) & PPh Pasal 23 Withholding', id: 'PPN Kurang/Lebih Bayar & PPh Pasal 23 (2%) Indonesia' },
+    equation: 'PPN Net = (DPP × Tarif PPN) - PPN Masukan ; PPh23 = DPP Jasa × 2%',
+    definition: {
+      en: 'Calculates net monthly VAT payable (Pajak Keluaran minus creditable Pajak Masukan) and 2% corporate service withholding tax.',
+      id: 'Menghitung PPN kurang/lebih bayar bulanan (Pajak Keluaran dikurangi Pajak Masukan dapat dikreditkan) dan pemotongan PPh Pasal 23 sebesar 2%.',
+    },
+    applicability: {
+      en: 'Indonesian Brevet A & B tax compliance, PKP monthly SPT Masa PPN, and corporate vendor invoice settlement.',
+      id: 'Kepatuhan SPT Masa PPN Pengusaha Kena Pajak (PKP) dan pemotongan PPh Pasal 23 jasa teknik/manajemen/konsultasi.',
+    },
+    assumptions: {
+      en: 'Assumes supplier/taxpayer holds valid NPWP (normal 2% PPh 23 rate) and creditable e-Faktur invoices.',
+      id: 'Mengasumsikan vendor ber-NPWP (tarif normal PPh 23 = 2%) dan Faktur Pajak Masukan sah untuk dikreditkan.',
+    },
+    commonMistakes: {
+      en: 'Deducting PPh 23 from VAT-inclusive total invoice instead of DPP (Tax Base) excluding VAT.',
+      id: 'Memotong PPh 23 dari total tagihan yang sudah termasuk PPN, padahal seharusnya dari DPP sebelum PPN.',
+    },
+    variables: [
+      { key: 'dpp', symbol: 'DPP', label: { en: 'Tax Base Sales DPP (Rp Millions)', id: 'DPP Penyerahan (Rp Juta)' }, defaultValue: 100, min: 0, step: 10 },
+      { key: 'ppnRatePct', symbol: 'Tarif%', label: { en: 'VAT Rate (%)', id: 'Tarif PPN (%)' }, defaultValue: 11, min: 0, step: 1 },
+      { key: 'ppnMasukan', symbol: 'PM', label: { en: 'Creditable Input VAT (Rp Millions)', id: 'PPN Masukan (Rp Juta)' }, defaultValue: 4, min: 0, step: 1 },
+      { key: 'jasaDpp', symbol: 'DPP-Jasa', label: { en: 'Service DPP for PPh 23 (Rp Millions)', id: 'DPP Jasa PPh 23 (Rp Juta)' }, defaultValue: 50, min: 0, step: 5 },
+    ],
+    compute: ({ dpp = 0, ppnRatePct = 11, ppnMasukan = 0, jasaDpp = 0 }) => {
+      const pk = dpp * (ppnRatePct / 100);
+      const netVat = pk - ppnMasukan;
+      const pph23 = jasaDpp * 0.02;
+      return {
+        value: netVat,
+        formatted: `PPN Net Rp ${netVat.toFixed(2)}M | PPh23 Rp ${pph23.toFixed(2)}M`,
+        interpretation: {
+          en: `${netVat >= 0 ? 'PPN Kurang Bayar' : 'PPN Lebih Bayar'} = Rp ${Math.abs(netVat).toFixed(2)}M; PPh 23 (2% of DPP) = Rp ${pph23.toFixed(2)}M.`,
+          id: `${netVat >= 0 ? 'PPN Kurang Bayar' : 'PPN Lebih Bayar'} = Rp ${Math.abs(netVat).toFixed(2)} Juta; PPh 23 (2%) = Rp ${pph23.toFixed(2)} Juta.`,
+        },
+        steps: {
+          en: `PK = ${dpp}×${ppnRatePct}% = ${pk.toFixed(2)}; PPN Net = ${pk.toFixed(2)} - ${ppnMasukan} = ${netVat.toFixed(2)}; PPh23 = ${jasaDpp}×2% = ${pph23.toFixed(2)}`,
+          id: `PK = ${dpp}×${ppnRatePct}% = ${pk.toFixed(2)}; PPN Net = ${pk.toFixed(2)} - ${ppnMasukan} = ${netVat.toFixed(2)}; PPh23 = ${jasaDpp}×2% = ${pph23.toFixed(2)}`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: 'Sales DPP Rp 100M at 11% VAT, Input VAT Rp 4M, Service DPP Rp 50M.', id: 'DPP Rp 100 Juta (PPN 11%), PM Rp 4 Juta, DPP Jasa Rp 50 Juta.' },
+      inputs: { dpp: 100, ppnRatePct: 11, ppnMasukan: 4, jasaDpp: 50 },
+      expectedOutput: 'PPN Net Rp 7.00M | PPh23 Rp 1.00M',
+    },
+  },
+  {
+    id: 'k3-fr-sr-rate',
+    domain: 'operations',
+    name: { en: 'K3 / HSE Accident Frequency (FR) & Severity Rate (SR)', id: 'Frequency Rate (FR) & Severity Rate (SR) K3 Kemnaker' },
+    equation: 'FR = (Recordable Cases × 1,000,000) / Work Hours ; SR = (Lost Days × 1,000,000) / Work Hours',
+    definition: {
+      en: 'Standardizes workplace injury incidence and severity normalized per 1,000,000 exposure man-hours (SMK3 PP 50/2012).',
+      id: 'Menstandardisasi frekuensi kejadian dan tingkat keparahan hari hilang akibat kecelakaan kerja per 1.000.000 jam kerja orang (SMK3 Kemnaker).',
+    },
+    applicability: {
+      en: 'P2K3 quarterly reporting, BNSP Ahli K3 safety performance audits, and industrial contractor HSE scorecards.',
+      id: 'Pelaporan triwulanan P2K3 dan audit kinerja keselamatan kerja sesuai PP No. 50/2012 SMK3.',
+    },
+    assumptions: {
+      en: 'Uses cumulative verified man-hours exposed across the facility reporting period.',
+      id: 'Menggunakan akumulasi jam kerja efektif nyata seluruh pekerja pada periode laporan.',
+    },
+    commonMistakes: {
+      en: 'Using 200,000 hours (US OSHA factor) interchangeably without labeling versus 1,000,000 hours (Kemnaker/ANSI standard).',
+      id: 'Mencampur faktor pengali 200.000 (OSHA) dan 1.000.000 (standar pelaporan K3 Kemnaker/ISO) tanpa konversi.',
+    },
+    variables: [
+      { key: 'accidents', symbol: 'Kasus', label: { en: 'Lost-Time / Recordable Accidents', id: 'Jumlah Kasus Kecelakaan' }, defaultValue: 3, min: 0, step: 1 },
+      { key: 'lostDays', symbol: 'Hari Hilang', label: { en: 'Total Lost Workdays', id: 'Total Hari Kerja Hilang' }, defaultValue: 45, min: 0, step: 1 },
+      { key: 'workHours', symbol: 'Jam Kerja', label: { en: 'Cumulative Exposure Man-Hours', id: 'Total Jam Kerja Orang' }, defaultValue: 500000, min: 1, step: 10000 },
+    ],
+    compute: ({ accidents = 0, lostDays = 0, workHours = 1 }) => {
+      const fr = (accidents * 1_000_000) / (workHours || 1);
+      const sr = (lostDays * 1_000_000) / (workHours || 1);
+      return {
+        value: fr,
+        formatted: `FR ${fr.toFixed(2)} | SR ${sr.toFixed(1)}`,
+        interpretation: {
+          en: `Frequency Rate = ${fr.toFixed(2)} cases per million man-hours; Severity Rate = ${sr.toFixed(1)} lost days per million man-hours.`,
+          id: `FR = ${fr.toFixed(2)} kasus per 1 juta jam kerja; SR = ${sr.toFixed(1)} hari hilang per 1 juta jam kerja.`,
+        },
+        steps: {
+          en: `FR = (${accidents}×1,000,000)/${workHours} = ${fr.toFixed(2)}; SR = (${lostDays}×1,000,000)/${workHours} = ${sr.toFixed(1)}`,
+          id: `FR = (${accidents}×1.000.000)/${workHours} = ${fr.toFixed(2)}; SR = (${lostDays}×1.000.000)/${workHours} = ${sr.toFixed(1)}`,
+        },
+      };
+    },
+    workedExample: {
+      scenario: { en: '3 recordable accidents causing 45 lost days across 500,000 man-hours.', id: '3 kecelakaan dengan 45 hari kerja hilang selama 500.000 jam kerja.' },
+      inputs: { accidents: 3, lostDays: 45, workHours: 500000 },
+      expectedOutput: 'FR 6.00 | SR 90.0',
+    },
+  },
 ];

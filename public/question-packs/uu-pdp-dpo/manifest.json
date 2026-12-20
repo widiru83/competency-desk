@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-uu-pdp-dpo",
+  "trackId": "UU-PDP-DPO",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "pdp_principles": 13,
+    "pdp_rights": 13,
+    "pdp_breach": 12,
+    "pdp_dpo": 12
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 34569,
+  "uncompressedSizeBytes": 459707,
+  "sha256": "bec02108fdb94cee03664a2f98a283f00cfe5e631cfa645712db1bc0b9d54893",
+  "uncompressedSha256": "6f054e8545aed711de37f4b6c7fce329d83e97bdcd2cb2b7a6abb3e3f37e9e8d",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/uu-pdp-dpo/questions-v1.0.2.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

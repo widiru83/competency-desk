@@ -1,0 +1,55 @@
+{
+  "trackId": "BNSP-K3-HSE",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "k3_law",
+      "label": {
+        "en": "UU No. 1/1970, PP 50/2012 SMK3 & P2K3 Structure",
+        "id": "UU No. 1/1970, SMK3 PP 50/2012 & Organisasi P2K3"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k3_hazard",
+      "label": {
+        "en": "HIRADC Hazard Control Hierarchy & JSA Analysis",
+        "id": "Hierarki Pengendalian HIRADC & Job Safety Analysis"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k3_ops",
+      "label": {
+        "en": "LOTO Isolation, Confined Space, PPE & Fire Safety",
+        "id": "Isolasi LOTO, Ruang Terbatas, APD & Proteksi Kebakaran"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "k3_metrics",
+      "label": {
+        "en": "Accident Statistics (FR, SR), Investigation & Audit",
+        "id": "Statistik Kecelakaan Kerja (FR, SR), Investigasi & Audit"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "UU No. 1/1970 & PP No. 50/2012 tentang SMK3 (Kemnaker/BNSP)",
+  "sourceUrl": "https://skkni.kemnaker.go.id/",
+  "verificationStatus": "Officially Verified"
+}

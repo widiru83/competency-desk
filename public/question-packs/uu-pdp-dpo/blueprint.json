@@ -1,0 +1,55 @@
+{
+  "trackId": "UU-PDP-DPO",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "pdp_principles",
+      "label": {
+        "en": "General vs Specific Data & 6 Lawful Bases",
+        "id": "Data Umum vs Spesifik & 6 Dasar Pemrosesan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pdp_rights",
+      "label": {
+        "en": "Data Subject Rights, Consent & RoPA Registry",
+        "id": "Hak Subjek Data, Persetujuan & Catatan Pemrosesan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pdp_breach",
+      "label": {
+        "en": "Security Safeguards, DPIA & 3x24h Breach Notice",
+        "id": "Pengamanan, DPIA & Notifikasi Kebocoran 3x24 Jam"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "pdp_dpo",
+      "label": {
+        "en": "DPO (PPDP) Role, Cross-Border Transfer & Sanctions",
+        "id": "Peran DPO, Transfer Lintas Batas & Sanksi UU PDP"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 (UU PDP)",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+  "verificationStatus": "Officially Verified"
+}

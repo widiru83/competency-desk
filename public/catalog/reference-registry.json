@@ -1,7 +1,7 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-20T15:18:00.489Z",
-  "totalCatalogReferences": 52,
+  "generatedAt": "2026-12-20T15:44:10.128Z",
+  "totalCatalogReferences": 57,
   "catalog": [
     {
       "referenceId": "REF-PMI-PMP-ECO-2026",
@@ -2243,6 +2243,216 @@
       "educationalSummary": {
         "en": "Details defense-in-depth malware mitigation combining endpoint antivirus/EDR engines, script-host inspection, automated isolation playbooks, and known-good recovery.",
         "id": "Merinci pertahanan berlapis terhadap malware melalui integrasi mesin antivirus, pemantauan perilaku proses EDR, karantina otomatis, serta pemulihan bersih."
+      }
+    },
+    {
+      "referenceId": "REF-LKPP-PBJ-ID",
+      "exactTitle": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "authorOrOrg": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "publisher": "Pemerintah Republik Indonesia / JDIH LKPP",
+      "publicationYear": 2021,
+      "frameworkEdition": "Perpres 16/2018 jo. Perpres 12/2021 & Pedoman PBJ Level-1",
+      "version": "2021 Konsolidasi",
+      "officialUrl": "https://jdih.lkpp.go.id/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official Indonesian public procurement statutory text governing PPK, Pokja, HPS, e-Katalog, performance bonds, and contract penalties.",
+        "id": "Naskah hukum resmi gratis dari JDIH LKPP mengenai pelaku pengadaan (PA/KPA/PPK/Pokja), HPS, e-Purchasing, jaminan pelaksanaan, dan sanksi keterlambatan."
+      },
+      "jurisdiction": "Indonesia",
+      "effectiveDate": "2021-02-02",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Peraturan Perundang-undangan Republik Indonesia (Public Domain).",
+      "framework": "PBJ Pemerintah LKPP RI",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PBJ-LKPP-L1",
+        "PUBLIC-PROC",
+        "PROC-FUND",
+        "CONTRACT-MGMT"
+      ],
+      "competencies": [
+        "Perencanaan Pengadaan & HPS",
+        "Pemilihan Penyedia & Tender",
+        "Pengendalian Kontrak & Jaminan",
+        "e-Katalog & TKDN"
+      ],
+      "educationalSummary": {
+        "en": "Regulates Indonesian national government procurement principles, Owner Estimate (HPS), electronic procurement (SPSE), 5% performance guarantees, and 1 per-mille daily delay fines.",
+        "id": "Mengatur prinsip PBJ Pemerintah RI, penyusunan HPS, tata cara pemilihan lewat SPSE/e-Katalog, ketentuan Jaminan Pelaksanaan 5%, serta denda keterlambatan 1 permil per hari."
+      }
+    },
+    {
+      "referenceId": "REF-UU-PDP-27-2022",
+      "exactTitle": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "authorOrOrg": "Pemerintah & DPR Republik Indonesia",
+      "publisher": "Lembaran Negara Republik Indonesia / BPK JDIH",
+      "publicationYear": 2022,
+      "frameworkEdition": "UU No. 27 Tahun 2022 (Efektif Penuh Oktober 2024)",
+      "version": "UU 27/2022",
+      "officialUrl": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official Indonesian statutory law defining general vs. specific personal data, 6 lawful bases, Data Protection Officer (PPDP), 3x24h breach notice, and 2% administrative fines.",
+        "id": "Undang-undang resmi gratis yang mengatur data pribadi umum/spesifik, dasar pemrosesan sah, Pejabat Pelindungan Data (DPO/PPDP), notifikasi kebocoran 3x24 jam, dan sanksi."
+      },
+      "jurisdiction": "Indonesia",
+      "effectiveDate": "2024-10-17",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Undang-Undang Republik Indonesia (Public Domain).",
+      "framework": "UU PDP No. 27/2022",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "UU-PDP-DPO",
+        "DATA-PRIVACY",
+        "CISSP",
+        "GRC"
+      ],
+      "competencies": [
+        "Hak Subjek Data Pribadi",
+        "Dasar Pemrosesan & Persetujuan",
+        "Notifikasi Kebocoran 3x24 Jam",
+        "Transfer Data Lintas Batas & DPO"
+      ],
+      "educationalSummary": {
+        "en": "Establishes binding personal data governance in Indonesia covering data subject rights, controller/processor duties, mandatory DPO triggers, 72-hour breach notification, and administrative sanctions up to 2% annual revenue.",
+        "id": "Menetapkan kewajiban Pengendali & Prosesor Data Pribadi di Indonesia meliputi hak subjek data, kewajiban penunjukan DPO, notifikasi pelanggaran paling lambat 3×24 jam, dan denda administratif maks 2% pendapatan tahunan."
+      }
+    },
+    {
+      "referenceId": "REF-BNSP-SKKNI-PM-K3",
+      "exactTitle": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "authorOrOrg": "BNSP & Kementerian Ketenagakerjaan (Kemnaker) RI",
+      "publisher": "Badan Nasional Sertifikasi Profesi / JDIH Kemnaker",
+      "publicationYear": 2024,
+      "frameworkEdition": "Pedoman BNSP, UU No. 1/1970, PP No. 50/2012 SMK3 & SKKNI Kemnaker",
+      "version": "SKKNI / SMK3 Aktif",
+      "officialUrl": "https://bnsp.go.id/",
+      "freeAlternativeUrl": "https://skkni.kemnaker.go.id/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official Indonesian national competency standards directory (SKKNI Kemnaker) and BNSP assessment framework for occupational competence portfolios and SMK3 workplace safety.",
+        "id": "Direktori resmi gratis SKKNI Kemnaker dan pedoman sertifikasi kompetensi BNSP (asesmen berbasis bukti portofolio/observasi LSP) serta regulasi K3 (UU 1/1970 & PP 50/2012)."
+      },
+      "jurisdiction": "Indonesia",
+      "effectiveDate": "2024-01-01",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Regulasi Publik Nasional Republik Indonesia.",
+      "framework": "BNSP / SKKNI / SMK3 Kemnaker",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "BNSP-PM",
+        "BNSP-K3-HSE",
+        "PMP",
+        "ORM"
+      ],
+      "competencies": [
+        "Unit Kompetensi SKKNI & MUK",
+        "Asesmen Kompetensi LSP/BNSP",
+        "HIRADC & Pengendalian Risiko K3",
+        "Statistik Kecelakaan FR & SR"
+      ],
+      "educationalSummary": {
+        "en": "Explains Indonesian national competency certification via LSP/BNSP unit verification alongside mandatory occupational safety management (UU 1/1970, PP 50/2012, HIRADC, LOTO, Frequency/Severity Rates).",
+        "id": "Menjelaskan sertifikasi profesi nasional BNSP berbasis unit kompetensi SKKNI serta sistem manajemen K3 Indonesia (UU 1/1970, PP 50/2012, HIRADC, JSA, LOTO, dan metrik FR/SR)."
+      }
+    },
+    {
+      "referenceId": "REF-OJK-POJK18-RISK",
+      "exactTitle": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum & POJK KPMM / Likuiditas Basel III",
+      "authorOrOrg": "Otoritas Jasa Keuangan (OJK) Republik Indonesia",
+      "publisher": "Otoritas Jasa Keuangan (OJK)",
+      "publicationYear": 2016,
+      "frameworkEdition": "POJK 18/POJK.03/2016 & Kerangka KPMM / BSMR Perbankan",
+      "version": "POJK 18/2016",
+      "officialUrl": "https://www.ojk.go.id/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official OJK banking regulation governing the 4 risk-management pillars, 8 Indonesian bank risk categories, CAR capital adequacy, LCR liquidity, and NPL asset quality.",
+        "id": "Peraturan OJK resmi gratis mengenai 4 pilar manajemen risiko bank umum, 8 profil risiko perbankan Indonesia, rasio CAR/KPMM, LCR, dan pengendalian NPL."
+      },
+      "jurisdiction": "Indonesia",
+      "effectiveDate": "2016-03-22",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Peraturan Otoritas Jasa Keuangan (Public Domain).",
+      "framework": "POJK OJK & BSMR Perbankan",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "BSMR-BANK-RISK",
+        "FRM-GEN",
+        "ORM",
+        "ERM"
+      ],
+      "competencies": [
+        "8 Jenis Risiko Bank (POJK 18)",
+        "Rasio Kecukupan Modal (CAR/ATMR)",
+        "Likuiditas LCR & NSFR",
+        "Tata Kelola Kepatuhan Bank"
+      ],
+      "educationalSummary": {
+        "en": "Mandates Indonesian commercial bank governance over Credit, Market, Liquidity, Operational, Legal, Reputation, Strategic, and Compliance risks using CAR and LCR quantitative thresholds.",
+        "id": "Mengatur kewajiban bank umum di Indonesia mengelola Risiko Kredit, Pasar, Likuiditas, Operasional, Hukum, Reputasi, Stratejik, dan Kepatuhan beserta metrik kuantitatif CAR dan LCR."
+      }
+    },
+    {
+      "referenceId": "REF-DJP-TAX-HPP-ID",
+      "exactTitle": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "authorOrOrg": "Direktorat Jenderal Pajak (DJP) — Kementerian Keuangan RI",
+      "publisher": "Kementerian Keuangan Republik Indonesia / Pajak.go.id",
+      "publicationYear": 2021,
+      "frameworkEdition": "UU No. 7 Tahun 2021 (HPP) & Peraturan Pelaksana PPh/PPN",
+      "version": "UU HPP / Brevet A-B",
+      "officialUrl": "https://www.pajak.go.id/",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "PUBLIC_STANDARD",
+      "accessClassification": "PUBLIC_FREE",
+      "accessNote": {
+        "en": "Free official DJP Indonesian tax portals covering KUP self-assessment, PPh 21/22/23/25/29, PPN input/output crediting, e-Faktur, and fiscal reconciliation.",
+        "id": "Portal resmi gratis DJP Kemenkeu mengenai KUP self-assessment, pemotongan PPh 21/23, pengkreditan Pajak Masukan & Keluaran PPN, serta koreksi fiskal akuntansi."
+      },
+      "jurisdiction": "Indonesia",
+      "effectiveDate": "2021-10-29",
+      "verificationDate": "2026-12-20",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "Peraturan Perpajakan Republik Indonesia (Public Domain).",
+      "framework": "Perpajakan Indonesia (UU HPP / Brevet A-B)",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "TAX-BREVET-AB",
+        "BBA-ACC",
+        "BBA-FIN"
+      ],
+      "competencies": [
+        "KUP, NPWP, PKP & Sanksi SPT",
+        "PPh Pasal 21/23/25 & Rekonsiliasi Fiskal",
+        "PPN Pajak Keluaran vs Masukan",
+        "Kepatuhan Akuntansi Pajak PSAK"
+      ],
+      "educationalSummary": {
+        "en": "Covers Indonesian self-assessment tax compliance, withholding obligations (PPh 21/23), VAT crediting mechanics (PPN Keluaran minus Masukan), and commercial-to-fiscal profit adjustments.",
+        "id": "Mencakup sistem self-assessment perpajakan RI, kewajiban potong-pungut PPh 21 dan PPh 23 (2%), mekanisme pengkreditan PPN Keluaran vs Masukan, serta rekonsiliasi fiskal beda tetap/waktu."
       }
     }
   ],
@@ -5448,116 +5658,28 @@
       "trackId": "ISACA-CISA"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CISA"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CISA"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CISA"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CISA"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CISA"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CISA"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
+      "trackId": "ISACA-CISA"
     },
     {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CISA"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
+      "trackId": "ISACA-CISA"
     },
     {
       "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
@@ -5565,7 +5687,7 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
+      "trackId": "ISACA-CISA"
     },
     {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
@@ -5573,39 +5695,23 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
+      "trackId": "ISACA-CISA"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CISA"
     },
     {
       "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
       "url": "https://csed.acm.org/",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
+      "trackId": "ISACA-CISA"
     },
     {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
@@ -5613,7 +5719,7 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
+      "trackId": "ISACA-CRISC"
     },
     {
       "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
@@ -5621,23 +5727,23 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
     },
     {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
       "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
+      "trackId": "ISACA-CRISC"
     },
     {
       "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
@@ -5645,7 +5751,7 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
       "url": "https://csed.acm.org/",
       "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
+      "trackId": "ISACA-CRISC"
     },
     {
       "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
@@ -5653,7 +5759,7 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
+      "trackId": "ISACA-CRISC"
     },
     {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
@@ -5661,6 +5767,126 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
@@ -5684,6 +5910,14 @@
       "version": "Rev. 1",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
@@ -5796,6 +6030,14 @@
       "version": "2018 Final",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://csed.acm.org/",
       "verificationStatus": "Officially Verified",
       "trackId": "GOOGLE-CYBERSEC"
     },
@@ -8568,6 +8810,14 @@
       "trackId": "PROC-FUND"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
@@ -8584,6 +8834,14 @@
       "trackId": "PROC-FUND"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
@@ -8600,6 +8858,14 @@
       "trackId": "PROC-FUND"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
@@ -8608,10 +8874,26 @@
       "trackId": "STRAT-PROC"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
@@ -8628,6 +8910,14 @@
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
@@ -8648,6 +8938,14 @@
       "trackId": "CONTRACT-MGMT"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
@@ -8660,6 +8958,14 @@
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },
@@ -8680,6 +8986,14 @@
       "trackId": "CONTRACT-MGMT"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
@@ -8688,9 +9002,33 @@
       "trackId": "COMMERCIAL-MGMT"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMMERCIAL-MGMT"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMMERCIAL-MGMT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMMERCIAL-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "version": "2024 Aligned",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "COMMERCIAL-MGMT"
@@ -8704,10 +9042,10 @@
       "trackId": "COMMERCIAL-MGMT"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "COMMERCIAL-MGMT"
     },
@@ -8736,6 +9074,14 @@
       "trackId": "VENDOR-SUPPLIER"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "VENDOR-SUPPLIER"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
@@ -8752,10 +9098,26 @@
       "trackId": "VENDOR-SUPPLIER"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "VENDOR-SUPPLIER"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "VENDOR-SUPPLIER"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "VENDOR-SUPPLIER"
     },
@@ -8768,6 +9130,14 @@
       "trackId": "IT-PROCUREMENT"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IT-PROCUREMENT"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
@@ -8784,10 +9154,26 @@
       "trackId": "IT-PROCUREMENT"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IT-PROCUREMENT"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IT-PROCUREMENT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "IT-PROCUREMENT"
     },
@@ -8800,6 +9186,14 @@
       "trackId": "IT-PROCUREMENT"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
@@ -8812,6 +9206,14 @@
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
@@ -8832,10 +9234,26 @@
       "trackId": "SCM"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
@@ -8848,6 +9266,14 @@
       "trackId": "PUBLIC-PROC"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PUBLIC-PROC"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
@@ -8860,6 +9286,14 @@
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PUBLIC-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PUBLIC-PROC"
     },
@@ -8880,6 +9314,14 @@
       "trackId": "PUBLIC-PROC"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PUBLIC-PROC"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
@@ -8888,10 +9330,26 @@
       "trackId": "PROC-RISK-COMP"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-RISK-COMP"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-RISK-COMP"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROC-RISK-COMP"
     },
@@ -8912,6 +9370,14 @@
       "trackId": "PROC-RISK-COMP"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-RISK-COMP"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
@@ -8928,6 +9394,14 @@
       "trackId": "PROC-MGR"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-MGR"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
@@ -8940,6 +9414,14 @@
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-MGR"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROC-MGR"
     },
@@ -8960,6 +9442,14 @@
       "trackId": "PROC-MGR"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-MGR"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
@@ -8968,10 +9458,26 @@
       "trackId": "CIPS-PREP"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CIPS-PREP"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CIPS-PREP"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CIPS-PREP"
     },
@@ -8992,6 +9498,14 @@
       "trackId": "CIPS-PREP"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CIPS-PREP"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
@@ -9004,6 +9518,14 @@
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CPO"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CPO"
     },
@@ -9032,10 +9554,26 @@
       "trackId": "CPO"
     },
     {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CPO"
+    },
+    {
       "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
       "version": "2024 Aligned",
       "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CPO"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CPO"
     },
@@ -9376,6 +9914,14 @@
       "trackId": "DATA-LITERACY"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-LITERACY"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
@@ -9400,6 +9946,14 @@
       "trackId": "DATA-LITERACY"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-LITERACY"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
@@ -9416,6 +9970,14 @@
       "trackId": "DATA-LITERACY"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-LITERACY"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -9432,6 +9994,14 @@
       "trackId": "DATA-MGMT-PRO"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-MGMT-PRO"
+    },
+    {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
@@ -9444,6 +10014,14 @@
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-MGMT-PRO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-MGMT-PRO"
     },
@@ -9468,6 +10046,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-MGMT-PRO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-MGMT-PRO"
     },
@@ -9504,6 +10090,14 @@
       "trackId": "DAMA-CDMP"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DAMA-CDMP"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
@@ -9536,10 +10130,34 @@
       "trackId": "DAMA-CDMP"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DAMA-CDMP"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DAMA-CDMP"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DAMA-CDMP"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DAMA-CDMP"
     },
@@ -9560,6 +10178,14 @@
       "trackId": "DATA-GOV"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-GOV"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
@@ -9584,6 +10210,14 @@
       "trackId": "DATA-GOV"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-GOV"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
@@ -9608,10 +10242,26 @@
       "trackId": "DATA-GOV"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-GOV"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ARCH"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ARCH"
     },
@@ -9628,6 +10278,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ARCH"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ARCH"
     },
@@ -9648,6 +10306,22 @@
       "trackId": "DATA-ARCH"
     },
     {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ARCH"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ARCH"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -9688,6 +10362,14 @@
       "trackId": "DATA-ENG"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
@@ -9712,6 +10394,14 @@
       "trackId": "DATA-ENG"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -9724,6 +10414,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
@@ -9740,6 +10438,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ANALYTICS"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ANALYTICS"
     },
@@ -9752,10 +10458,10 @@
       "trackId": "DATA-ANALYTICS"
     },
     {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ANALYTICS"
     },
@@ -9763,6 +10469,22 @@
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ANALYTICS"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ANALYTICS"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ANALYTICS"
@@ -9784,10 +10506,26 @@
       "trackId": "DATA-ANALYTICS"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ANALYTICS"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BUS-INTEL"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "BUS-INTEL"
     },
@@ -9816,6 +10554,14 @@
       "trackId": "BUS-INTEL"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BUS-INTEL"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
@@ -9832,6 +10578,14 @@
       "trackId": "BUS-INTEL"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BUS-INTEL"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -9840,6 +10594,14 @@
       "trackId": "BUS-INTEL"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-SCIENCE-PRO"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
@@ -9860,6 +10622,14 @@
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-SCIENCE-PRO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-SCIENCE-PRO"
     },
@@ -9888,6 +10658,14 @@
       "trackId": "DATA-SCIENCE-PRO"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-SCIENCE-PRO"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -9920,6 +10698,14 @@
       "trackId": "DB-MGMT"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DB-MGMT"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
@@ -9952,6 +10738,14 @@
       "trackId": "DB-MGMT"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DB-MGMT"
+    },
+    {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -9968,6 +10762,14 @@
       "trackId": "DB-MGMT"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DB-MGMT"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
@@ -9980,6 +10782,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIG-DATA"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "BIG-DATA"
     },
@@ -10008,6 +10818,14 @@
       "trackId": "BIG-DATA"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIG-DATA"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
@@ -10032,10 +10850,26 @@
       "trackId": "BIG-DATA"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIG-DATA"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-PRIVACY"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-PRIVACY"
     },
@@ -10052,6 +10886,14 @@
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-PRIVACY"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-PRIVACY"
     },
@@ -10080,6 +10922,14 @@
       "trackId": "DATA-PRIVACY"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-PRIVACY"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -10120,6 +10970,14 @@
       "trackId": "CDO"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CDO"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
@@ -10144,6 +11002,14 @@
       "trackId": "CDO"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CDO"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
@@ -10156,6 +11022,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CDO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "CDO"
     },
@@ -10172,6 +11046,14 @@
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-DATA-STRAT"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-DATA-STRAT"
     },
@@ -10208,6 +11090,14 @@
       "trackId": "ENT-DATA-STRAT"
     },
     {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-DATA-STRAT"
+    },
+    {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
       "version": "2018 Final",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
@@ -10220,6 +11110,14 @@
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-DATA-STRAT"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-DATA-STRAT"
     },
@@ -11128,7 +12026,7 @@
       "trackId": "BIT-IT"
     },
     {
-      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
       "url": "https://csed.acm.org/",
@@ -11144,6 +12042,14 @@
       "trackId": "BIT-IT"
     },
     {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-IT"
+    },
+    {
       "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
@@ -11240,7 +12146,7 @@
       "trackId": "BIT-IS"
     },
     {
-      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
       "url": "https://csed.acm.org/",
@@ -11272,6 +12178,14 @@
       "trackId": "BIT-IS"
     },
     {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-IS"
+    },
+    {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
       "version": "2018 Final",
       "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
@@ -11368,6 +12282,30 @@
       "trackId": "BIT-SE"
     },
     {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-SE"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-SE"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-SE"
+    },
+    {
       "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
@@ -11376,22 +12314,6 @@
       "trackId": "BIT-SE"
     },
     {
-      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-      "version": "2023 Release",
-      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BIT-SE"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BIT-SE"
-    },
-    {
       "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
       "version": "Rev. 1",
       "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
@@ -11476,6 +12398,38 @@
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Systems, Architecture & Engineering",
       "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-CE"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-CE"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CS2023 Core Computing Foundations & Engineering — Systems, Architecture & Engineering",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-CE"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-CE"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "BIT-CE"
     },
@@ -11488,30 +12442,6 @@
       "trackId": "BIT-CE"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CS2023 Core Computing Foundations & Engineering — Systems, Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BIT-CE"
-    },
-    {
-      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-      "version": "2023 Release",
-      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BIT-CE"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BIT-CE"
-    },
-    {
       "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
@@ -11524,6 +12454,14 @@
       "version": "Rev. 1",
       "section": "CS2023 Core Computing Foundations & Engineering — Research Methodology & IT Governance",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-CE"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "BIT-CE"
     },
@@ -11875,6 +12813,14 @@
       "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Data, Security & Intelligent Systems",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BIT-AI"
+    },
+    {
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
       "url": "https://csed.acm.org/",
       "verificationStatus": "Officially Verified",
       "trackId": "BIT-AI"
@@ -12312,10 +13258,10 @@
       "trackId": "MIT-AI"
     },
     {
-      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-      "version": "2023 Release",
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
       "section": "Graduate Computing Architecture & Systems Research — Quantitative Analysis",
-      "url": "https://csed.acm.org/",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MIT-AI"
     },
@@ -12323,6 +13269,14 @@
       "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
       "version": "2023 Release",
       "section": "Graduate Computing Architecture & Systems Research — Data, Security & Intelligent Systems",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MIT-AI"
+    },
+    {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "Graduate Computing Architecture & Systems Research — Quantitative Analysis",
       "url": "https://csed.acm.org/",
       "verificationStatus": "Officially Verified",
       "trackId": "MIT-AI"
@@ -12600,6 +13554,14 @@
       "trackId": "DIT-IS"
     },
     {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "Doctoral Epistemology, Empirical Validity & Novelty — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DIT-IS"
+    },
+    {
       "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
       "version": "2023 Release",
       "section": "Doctoral Epistemology, Empirical Validity & Novelty — Foundations & Formal Methods",
@@ -12784,6 +13746,14 @@
       "trackId": "BBM-MGMT"
     },
     {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BBM-MGMT"
+    },
+    {
       "title": "AACSB Business Curriculum Standards, Strategic Management & G20/OECD Corporate Governance Principles",
       "version": "Current",
       "section": "Undergraduate Business Core & Quantitative Operations — Economics, Accounting & Finance",
@@ -12884,6 +13854,14 @@
       "version": "Current",
       "section": "Undergraduate Business Core & Quantitative Operations — Organization, Marketing & Human Capital",
       "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BBM-ACC"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "BBM-ACC"
     },
@@ -12992,10 +13970,10 @@
       "trackId": "BBM-MKT"
     },
     {
-      "title": "AACSB Business Curriculum Standards, Strategic Management & G20/OECD Corporate Governance Principles",
-      "version": "Current",
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
       "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
-      "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "BBM-MKT"
     },
@@ -13003,6 +13981,14 @@
       "title": "AACSB Business Curriculum Standards, Strategic Management & G20/OECD Corporate Governance Principles",
       "version": "Current",
       "section": "Undergraduate Business Core & Quantitative Operations — Organization, Marketing & Human Capital",
+      "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BBM-MKT"
+    },
+    {
+      "title": "AACSB Business Curriculum Standards, Strategic Management & G20/OECD Corporate Governance Principles",
+      "version": "Current",
+      "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
       "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
       "verificationStatus": "Officially Verified",
       "trackId": "BBM-MKT"
@@ -13836,6 +14822,14 @@
       "version": "Current",
       "section": "MBA Strategic, Financial & Organizational Management — Governance, Ethics & Research Methods",
       "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MBM-RISK"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "MBA Strategic, Financial & Organizational Management — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MBM-RISK"
     },
@@ -13940,6 +14934,14 @@
       "version": "Current",
       "section": "MBA Strategic, Financial & Organizational Management — Organization, Marketing & Human Capital",
       "url": "https://www.oecd.org/corporate/principles-corporate-governance/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MBM-EMBA"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "MBA Strategic, Financial & Organizational Management — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MBM-EMBA"
     },
@@ -15072,7 +16074,7 @@
       "trackId": "BASIC-CHIP"
     },
     {
-      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
       "url": "https://csed.acm.org/",
@@ -15096,6 +16098,14 @@
       "trackId": "BASIC-CHIP"
     },
     {
+      "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
+      "version": "2023 Release",
+      "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+      "url": "https://csed.acm.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BASIC-CHIP"
+    },
+    {
       "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
       "version": "2023 Release",
       "section": "CS2023 Core Computing Foundations & Engineering — SoC Interfaces, Power TDP & Hardware TPM",
@@ -15160,6 +16170,38 @@
       "trackId": "BLOCKCHAIN"
     },
     {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+      "version": "2nd Revised Edition",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
+      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+      "version": "2018 Final",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BLOCKCHAIN"
+    },
+    {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
@@ -15170,7 +16212,7 @@
     {
       "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
       "version": "2023 Updated",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "BLOCKCHAIN"
@@ -15178,32 +16220,16 @@
     {
       "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
       "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
       "url": "https://www.dama.org/cpages/body-of-knowledge",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BLOCKCHAIN"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
       "trackId": "BLOCKCHAIN"
     },
     {
       "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
       "version": "2023 Updated",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "BLOCKCHAIN"
-    },
-    {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
       "verificationStatus": "Officially Verified",
       "trackId": "BLOCKCHAIN"
     },
@@ -15232,6 +16258,14 @@
       "trackId": "CRYPTOGRAPHY"
     },
     {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
@@ -15244,6 +16278,14 @@
       "version": "2023 Updated",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CRYPTOGRAPHY"
     },
@@ -15264,6 +16306,14 @@
       "trackId": "CRYPTOGRAPHY"
     },
     {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
@@ -15274,8 +16324,24 @@
     {
       "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
       "version": "2023 Updated",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "version": "2023 Updated",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRYPTOGRAPHY"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CRYPTOGRAPHY"
     },
@@ -15304,6 +16370,14 @@
       "trackId": "ANTIVIRUS-EDR"
     },
     {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
@@ -15320,10 +16394,18 @@
       "trackId": "ANTIVIRUS-EDR"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "version": "Rev. 1",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ANTIVIRUS-EDR"
     },
@@ -15344,6 +16426,14 @@
       "trackId": "ANTIVIRUS-EDR"
     },
     {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
@@ -15358,6 +16448,254 @@
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ANTIVIRUS-EDR"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Planning, RUP & HPS Estimation",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Selection, Tender, SPSE & e-Katalog",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contract Execution, Bonds & Delay Penalties",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 & Perpres No. 12 Tahun 2021 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "version": "2021 Konsolidasi",
+      "section": "CIPS Procurement Cycle, TCO & Contract Management — PA/KPA/PPK/Pokja Ethics, TKDN & Protests",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — General vs Specific Data & 6 Lawful Bases",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Data Subject Rights, Consent & RoPA Registry",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — Security Safeguards, DPIA & 3x24h Breach Notice",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "version": "UU 27/2022",
+      "section": "DAMA Knowledge Areas & Data Quality Management — DPO (PPDP) Role, Cross-Border Transfer & Sanctions",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "Predictive & Adaptive Delivery Governance — SKKNI Scope, Charter & Stakeholder Governance",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-PM"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "Predictive & Adaptive Delivery Governance — WBS, Network Schedule, EVM Cost & Quality",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-PM"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-PM"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "Predictive & Adaptive Delivery Governance — Project Risk, Domestic Procurement & K3 HSE",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-PM"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "Predictive & Adaptive Delivery Governance — LSP Evidence Portfolio, MUK & Competency Closure",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-PM"
+    },
+    {
+      "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum & POJK KPMM / Likuiditas Basel III",
+      "version": "POJK 18/2016",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Credit Risk (NPL), Market Risk (VaR) & Treasury",
+      "url": "https://www.ojk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BSMR-BANK-RISK"
+    },
+    {
+      "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum & POJK KPMM / Likuiditas Basel III",
+      "version": "POJK 18/2016",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Capital Adequacy (CAR/ATMR), LCR & NSFR Liquidity",
+      "url": "https://www.ojk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BSMR-BANK-RISK"
+    },
+    {
+      "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum & POJK KPMM / Likuiditas Basel III",
+      "version": "POJK 18/2016",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Quantitative Analysis",
+      "url": "https://www.ojk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BSMR-BANK-RISK"
+    },
+    {
+      "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum & POJK KPMM / Likuiditas Basel III",
+      "version": "POJK 18/2016",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Operational Risk, Fraud & 4 Risk Governance Pillars",
+      "url": "https://www.ojk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BSMR-BANK-RISK"
+    },
+    {
+      "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum & POJK KPMM / Likuiditas Basel III",
+      "version": "POJK 18/2016",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Legal, Reputational, Strategic & OJK Compliance Risk",
+      "url": "https://www.ojk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BSMR-BANK-RISK"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "Undergraduate Business Core & Quantitative Operations — General Tax Provisions (KUP), NPWP, SPT & Sanctions",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "Undergraduate Business Core & Quantitative Operations — Withholding Income Tax (PPh 21 TER, PPh 23 & PPh 25)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "Undergraduate Business Core & Quantitative Operations — VAT (PPN Keluaran vs Masukan) & e-Faktur Governance",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+      "version": "UU HPP / Brevet A-B",
+      "section": "Undergraduate Business Core & Quantitative Operations — PSAK Commercial Profit vs Fiscal Reconciliation",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "ISO 31000 Risk Principles, Framework & Process — UU No. 1/1970, PP 50/2012 SMK3 & P2K3 Structure",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-K3-HSE"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "ISO 31000 Risk Principles, Framework & Process — HIRADC Hazard Control Hierarchy & JSA Analysis",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-K3-HSE"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Quantitative Analysis",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-K3-HSE"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "ISO 31000 Risk Principles, Framework & Process — LOTO Isolation, Confined Space, PPE & Fire Safety",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-K3-HSE"
+    },
+    {
+      "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
+      "version": "SKKNI / SMK3 Aktif",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Accident Statistics (FR, SR), Investigation & Audit",
+      "url": "https://bnsp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "BNSP-K3-HSE"
     }
   ]
 }

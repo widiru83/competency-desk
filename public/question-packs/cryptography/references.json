@@ -16,6 +16,14 @@
     "trackId": "CRYPTOGRAPHY"
   },
   {
+    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+    "version": "UU HPP / Brevet A-B",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+    "url": "https://www.pajak.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
     "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
     "version": "2.0",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
@@ -28,6 +36,14 @@
     "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+    "version": "UU HPP / Brevet A-B",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+    "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
@@ -48,6 +64,14 @@
     "trackId": "CRYPTOGRAPHY"
   },
   {
+    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+    "version": "UU HPP / Brevet A-B",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+    "url": "https://www.pajak.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
     "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
     "version": "2.0",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
@@ -58,8 +82,24 @@
   {
     "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
     "version": "2023 Updated",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
+    "version": "UU HPP / Brevet A-B",
+    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },

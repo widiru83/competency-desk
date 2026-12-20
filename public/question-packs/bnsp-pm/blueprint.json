@@ -1,0 +1,55 @@
+{
+  "trackId": "BNSP-PM",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "bnsp_initiation",
+      "label": {
+        "en": "SKKNI Scope, Charter & Stakeholder Governance",
+        "id": "Unit Kompetensi Inisiasi, Ruang Lingkup & Pemangku Kepentingan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bnsp_schedule_cost",
+      "label": {
+        "en": "WBS, Network Schedule, EVM Cost & Quality",
+        "id": "WBS, Jadwal Jaringan, Biaya EVM & Pengendalian Mutu"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bnsp_risk_proc",
+      "label": {
+        "en": "Project Risk, Domestic Procurement & K3 HSE",
+        "id": "Risiko Proyek, Pengadaan Domestik & Keselamatan Kerja"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "bnsp_assessment",
+      "label": {
+        "en": "LSP Evidence Portfolio, MUK & Competency Closure",
+        "id": "Portofolio Bukti LSP, MUK & Penutupan Proyek Nasional"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "SKKNI Kemnaker RI & Pedoman Uji Kompetensi BNSP",
+  "sourceUrl": "https://bnsp.go.id/",
+  "verificationStatus": "Officially Verified"
+}

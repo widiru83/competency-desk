@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bit-cyber",
   "trackId": "BIT-CYBER",
-  "version": "1.0.1",
-  "publishedAt": "2026-12-20T15:18:00.489Z",
+  "version": "1.0.2",
+  "publishedAt": "2026-12-20T15:44:10.128Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34747,
-  "uncompressedSizeBytes": 399180,
-  "sha256": "d47587e2bbd2911811ce0ef7dd7a0acccb64f479d007d4e85905ea6c37f8c1dd",
-  "uncompressedSha256": "62e8eb2c5430f41db1d2ba210729f170c2aa48aeed1f537e08741bce25d97f5c",
+  "compressedSizeBytes": 34688,
+  "uncompressedSizeBytes": 402820,
+  "sha256": "0c26cf6f151f2c8f036b5cac6190fe2fa48d34e77fe9f774b653304e3459228c",
+  "uncompressedSha256": "cdb00f056bd07a402c61821df2775616269b663af06dbc399d733c7132d15438",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bit-cyber/questions-v1.0.1.json.gz",
+  "downloadPath": "question-packs/bit-cyber/questions-v1.0.2.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -339,36 +339,36 @@ function buildBalancedOptions(conceptEn, conceptId, actionEn, actionId, trackNam
   // Deliberately span realistic shorter (~75-95 chars), medium (~115 chars), and longer (~145 chars) distractors
   const wrongPool = [
     {
-      en: `Skip ${conceptEn} checks verbally to compress weekly delivery schedules.`,
+      en: `Skip ${conceptEn} reviews verbally to accelerate weekly delivery schedules.`,
       id: `Lewati uji ${conceptId} secara lisan demi memadatkan jadwal mingguan.`,
       ratEn: `Skipping documented checkpoints violates ${trackNameEn} traceability and exposes downstream execution to avoidable failures.`,
       ratId: `Melewati titik pemeriksaan terdokumentasi merusak ketertelusuran ${trackNameId} dan memicu kegagalan implementasi lanjutan.`,
     },
     {
-      en: `Wait passively until quarter-end closure before recording metrics tied to ${conceptEn}.`,
-      id: `Tunda pencatatan metrik varians dan evaluasi ${conceptId} hingga penutupan kuartal akhir.`,
+      en: `Wait passively until quarter-end closure before recording metrics for ${conceptEn}.`,
+      id: `Tunda pencatatan metrik varians ${conceptId} hingga penutupan kuartal akhir.`,
       ratEn: `Waiting until period close erases early feedback loops required by ${trackNameEn} practice.`,
       ratId: `Menunda pelaporan hingga tutup periode menghilangkan koreksi dini yang dibutuhkan dalam ${trackNameId}.`,
     },
     {
-      en: `Transfer final accountability for ${conceptEn} decisions outside established oversight roles without adjusting baseline records or authority logs.`,
-      id: `Alihkan akuntabilitas penuh keputusan ${conceptId} ke pihak luar peran resmi tanpa memutakhirkan log wewenang ataupun catatan baseline.`,
+      en: `Transfer full accountability for ${conceptEn} decisions outside established oversight committees without modifying authorized baseline registers, audit trails, or accountability matrices.`,
+      id: `Alihkan akuntabilitas penuh keputusan ${conceptId} ke luar komite pengawasan resmi tanpa memutakhirkan log wewenang, jejak audit resmi, ataupun catatan baseline.`,
       ratEn: `Reassigning decision ownership outside approved roles creates baseline drift and blurs organizational responsibility.`,
       ratId: `Memindahkan wewenang ke luar peran resmi memicu penyimpangan baseline dan mengaburkan tanggung jawab organisasi.`,
     },
     {
-      en: `Maximize isolated unit output metrics tied to ${conceptEn} locally even when cross-team system constraints show rising operational instability.`,
-      id: `Kejar peningkatan satu indikator kinerja lokal pada ${conceptId} secara terpisah meskipun batas sistem lintas tim mulai memicu instabilitas operasional.`,
+      en: `Maximize isolated department output metrics tied solely to ${conceptEn} locally even when cross-unit system constraints and compliance reviews indicate rising operational instability.`,
+      id: `Kejar peningkatan satu indikator kinerja departemen lokal pada ${conceptId} secara terpisah meskipun batas sistem lintas divisi serta tinjauan kepatuhan menunjukkan instabilitas.`,
       ratEn: `Optimizing one isolated local metric degrades end-to-end delivery flow across ${shortTrackEn}.`,
       ratId: `Mengoptimalkan satu metrik lokal secara terpisah menurunkan kualitas aliran kerja menyeluruh pada ${shortTrackId}.`,
     },
   ];
 
-  // Rotate subsets of 3 wrongs so every question mixes 1 shorter + 1/2 longer distractors around a medium-length correct answer
+  // Rotate subsets of 3 wrongs so every question mixes 1 shorter + 2 longer distractors around a medium-length correct answer
   const selectedWrongs = [wrongPool[idx % 2], wrongPool[2], wrongPool[3]];
   const correctObj = {
-    en: `Apply ${conceptEn} to ${cleanActionEn} cleanly across phases.`,
-    id: `Terapkan ${conceptId} untuk ${cleanActionId} secara konsisten.`,
+    en: `${conceptEn}: ${cleanActionEn}.`,
+    id: `${conceptId}: ${cleanActionId}.`,
     ratEn: `Correct: Aligning decisions directly with ${conceptEn} establishes verifiable control, traceability, and defensible outcomes for ${trackNameEn}.`,
     ratId: `Benar: Menyelaraskan keputusan dengan ${conceptId} memastikan kendali terukur, ketertelusuran, dan hasil sah pada ${trackNameId}.`,
     isCorrect: true,
@@ -591,7 +591,17 @@ const TIER_SPEC = [
 
 function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom) {
   let primaryId = safeRefId;
-  if (/chip|semiconductor|cmos|cpu pipelin|sram|silicon|tpm/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-IEEE-SEMICONDUCTOR-CHIP')) {
+  if (track.trackId === 'PBJ-LKPP-L1' || /lkpp|perpres|hps|jaminan pelaksanaan|e-katalog|pokja/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-LKPP-PBJ-ID')) primaryId = 'REF-LKPP-PBJ-ID';
+  } else if (track.trackId === 'UU-PDP-DPO' || /uu pdp|ppdp|3x24 jam|data pribadi|subjek data/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-UU-PDP-27-2022')) primaryId = 'REF-UU-PDP-27-2022';
+  } else if (track.trackId === 'BNSP-PM' || track.trackId === 'BNSP-K3-HSE' || /bnsp|skkni|smk3|pp 50|hiradc|loto|p2k3/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-BNSP-SKKNI-PM-K3')) primaryId = 'REF-BNSP-SKKNI-PM-K3';
+  } else if (track.trackId === 'BSMR-BANK-RISK' || /pojk|atmr|car |lcr|bsmr|bank umum/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-OJK-POJK18-RISK')) primaryId = 'REF-OJK-POJK18-RISK';
+  } else if (track.trackId === 'TAX-BREVET-AB' || /pph|ppn|kup|fiskal|brevet|faktur pajak/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-DJP-TAX-HPP-ID')) primaryId = 'REF-DJP-TAX-HPP-ID';
+  } else if (/chip|semiconductor|cmos|cpu pipelin|sram|silicon|tpm/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-IEEE-SEMICONDUCTOR-CHIP')) {
     primaryId = 'REF-IEEE-SEMICONDUCTOR-CHIP';
   } else if (/blockchain|merkle|ledger|smart contract|consensus/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-8202-BLOCKCHAIN')) {
     primaryId = 'REF-NIST-8202-BLOCKCHAIN';
@@ -708,6 +718,70 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['Kernel Driver & Bootkit Rootkit Integrity', 'Integritas Driver Kernel & Pencegahan Rootkit', 'enforce Secure Boot and ELAM driver launch ordering prior to third-party kernel driver initialization', 'mewajibkan Secure Boot serta urutan muat ELAM sebelum inisialisasi driver pihak ketiga'],
     ['Immutable Offline Backups Against Malware', 'Cadangan Tak Terubah Terhadap Malware', 'test air-gapped or immutable snapshot restores regularly so wiper and ransomware recovery holds cleanly', 'menguji pemulihan cadangan terisolasi dan tak terubah guna menjamin kebangkitan sistem pasca-serangan'],
   ],
+  'PBJ-LKPP-L1': [
+    ['Owner Estimate (HPS) Integrity & Open Ceiling', 'Penyusunan HPS & Batas Kewajaran Harga LKPP', 'verify verifiable market quotes, overhead, profit, and VAT inside HPS max 28 working days pre-bid', 'memastikan HPS disusun berdasar data pasar sah termasuk overhead, profit, dan PPN maks 28 hari kerja'],
+    ['Performance Bond <80% HPS Safeguard', 'Jaminan Pelaksanaan 5% HPS Penawaran Rendah', 'require 5% of total HPS value rather than contract price when the winning bid sits below 80% HPS', 'mewajibkan Jaminan Pelaksanaan sebesar 5% dari total nilai HPS bila penawaran pemenang di bawah 80% HPS'],
+    ['e-Purchasing / e-Katalog & TKDN Priority', 'e-Purchasing, e-Katalog & Preferensi TKDN', 'prioritize verified domestic TKDN products meeting functional specs before importing foreign goods', 'memprioritaskan produk ber-TKDN yang memenuhi spesifikasi teknis sesuai regulasi PBJ pemerintah'],
+    ['Segregation of PA/KPA, PPK & Pokja Pemilihan', 'Pemisahan Peran PA/KPA, PPK & Pokja Pemilihan', 'keep selection evaluation cleanly within Pokja Pemilihan while PPK manages HPS and contract execution', 'menjaga kewenangan evaluasi tender pada Pokja Pemilihan dan pengendalian kontrak pada PPK'],
+    ['Contract Delay Penalty (1 Per-Mille Daily)', 'Denda Keterlambatan PBJ 1 Permil Per Hari', 'calculate 1‰ (0.001) daily delay fines against delayed deliverables and document formal cure notices', 'menghitung denda keterlambatan sebesar 1‰ (0,001) per hari dari nilai bagian/kontrak terlambat'],
+    ['General RUP & Consolidation Planning', 'Rencana Umum Pengadaan (RUP) & Konsolidasi', 'publish validated RUP packages across SiRUP transparently prior to initiating supplier selection', 'mengumumkan RUP secara transparan melalui SiRUP sebelum memulai proses pemilihan penyedia'],
+    ['Technical Specification Brand Neutrality', 'Netralitas Merek pada Spesifikasi Teknis', 'write performance-based functional specs rather than naming proprietary single brands without LKPP exemption', 'menyusun spesifikasi teknis berbasis fungsi/kinerja tanpa menunjuk merek tunggal kecuali kondisi khusus e-Katalog'],
+    ['Bid Evaluation & Post-Qualification Verification', 'Evaluasi Penawaran & Pembuktian Kualifikasi', 'check arithmetic corrections, technical responsiveness, and authentic legal/tax credentials before award', 'memverifikasi koreksi aritmetika, kesesuaian teknis, serta keabsahan legalitas dalam pembuktian kualifikasi'],
+    ['Sanggah & Sanggah Banding Dispute Rights', 'Mekanisme Sanggah & Sanggah Banding PBJ', 'answer documented tender protests within Perpres timelines prior to issuing SPPBJ contract award letters', 'menjawab sanggahan peserta berdasar fakta evaluasi sebelum menerbitkan surat penunjukan penyedia (SPPBJ)'],
+    ['BAST Handover & Retention Maintenance Holdback', 'Serah Terima Pekerjaan (BAST) & Masa Pemeliharaan', 'reconcile inspection tests via PHO/FHO reports and hold 5% retention guarantee until defects clear', 'memeriksa kesesuaian keluaran pada PHO/FHO serta menahan jaminan pemeliharaan 5% selama masa garansi'],
+  ],
+  'UU-PDP-DPO': [
+    ['Specific vs General Personal Data Tiers', 'Data Pribadi Spesifik vs Umum (UU PDP)', 'classify health, biometric, genetic, finance, child, and criminal records for strict DPIA safeguards', 'mengklasifikasikan data kesehatan, biometrik, genetik, keuangan, dan anak sebagai data spesifik wajib pengamanan ekstra'],
+    ['6 Lawful Bases for Data Processing', '6 Dasar Pemrosesan Sah UU PDP No. 27/2022', 'anchor every data collection flow to explicit consent, contract, statute, vital interest, or public duty', 'mengikat setiap pemrosesan data pada dasar sah (persetujuan, kontrak, kewajiban hukum, atau tugas publik)'],
+    ['72-Hour (3x24h) Data Breach Notification', 'Notifikasi Kebocoran Data Maksimal 3x24 Jam', 'submit written breach reports detailing compromised categories and remediation within 3x24 hours cleanly', 'menyampaikan pemberitahuan tertulis insiden kebocoran data beserta mitigasi paling lambat 3×24 jam'],
+    ['Mandatory DPO (PPDP) Appointment Criteria', 'Kriteria Wajib Penunjukan DPO (PPDP) Indonesia', 'appoint an independent qualified DPO whenever core activities process large-scale or specific personal data', 'menunjuk PPDP independen bila kegiatan inti melakukan pemantauan sistematis atau mengolah data spesifik skala besar'],
+    ['Data Subject Rights (Access, Correction & Erasure)', 'Hak Subjek Data (Akses, Perbaikan & Penghapusan)', 'fulfill verified deletion, withdrawal, and portability requests within statutory 3x24h response timelines', 'memenuhi permintaan koreksi, penarikan persetujuan, atau penghapusan data pribadi dalam tenggat undang-undang'],
+    ['Cross-Border Personal Data Transfers', 'Transfer Data Pribadi Lintas Batas RI', 'verify equivalent foreign protection adequacy, binding safeguards, or explicit consent prior to overseas transfer', 'memastikan kesetaraan standar pelindungan negara tujuan atau perjanjian perlindungan mengikat sebelum transfer'],
+    ['Data Protection Impact Assessment (DPIA)', 'Penilaian Dampak Pelindungan Data (DPIA)', 'run formal DPIA evaluations prior to launching high-risk automated profiling or biometric systems', 'melaksanakan DPIA sebelum meluncurkan sistem pemrofilan otomatis atau pengolahan biometrik berisiko tinggi'],
+    ['Controller vs Processor Joint Accountability', 'Tanggung Jawab Pengendali & Prosesor Data', 'bind cloud vendors and subprocessors via written processing contracts limiting scope and breach duties', 'mengikat vendor prosesor data lewat kontrak tertulis yang membatasi tujuan olah serta kewajiban lapor insiden'],
+    ['Record of Processing Activities (RoPA)', 'Pencatatan Aktivitas Pemrosesan Data Pribadi', 'maintain structured inventories linking every personal data field to retention schedules and deletion rules', 'memelihara daftar aktivitas pemrosesan berisi tujuan, kategori subjek, masa retensi, dan penghapusan'],
+    ['Administrative Fines (Max 2% Revenue) & Criminal Liability', 'Sanksi Administratif Maks 2% & Ketentuan Pidana', 'audit lawful consent logs and encryption controls to mitigate regulatory fines up to 2% annual revenue', 'mengaudit log persetujuan dan enkripsi guna mencegah sanksi administratif hingga 2% pendapatan tahunan'],
+  ],
+  'BNSP-PM': [
+    ['SKKNI Competency Unit & KUK Mapping', 'Pemetaan Unit Kompetensi SKKNI & KUK BNSP', 'align project deliverables cleanly against Kriteria Unjuk Kerja (KUK) criteria prior to LSP assessment', 'memetakan keluaran proyek secara rinci terhadap Kriteria Unjuk Kerja (KUK) sebelum uji kompetensi LSP'],
+    ['Portfolio Evidence VATM Verification (APL-02)', 'Verifikasi Bukti Portofolio VATM (Formulir APL-02)', 'ensure submitted charters, S-Curves, and logs prove Valid, Authentic, Current, and Sufficient (VATM) skill', 'memastikan charter, Kurva-S, dan laporan proyek memenuhi prinsip bukti Valid, Asli, Terkini, dan Memadai'],
+    ['Project Charter & Stakeholder Authorization', 'Piagam Proyek & Penetapan Wewenang Pemangku Kepentingan', 'confirm formal sponsor mandate, scope boundaries, and escalation authorities at project initiation', 'mengesahkan mandat sponsor, batasan ruang lingkup, serta jalur eskalasi wewenang pada fase inisiasi'],
+    ['S-Curve Schedule & EVM Variance Tracking', 'Pemantauan Kurva-S & Varians Biaya EVM', 'reconcile planned S-Curve weightings against earned physical progress and CPI/SPI indices weekly', 'membandingkan rencana bobot Kurva-S dengan progres fisik EV serta indeks CPI/SPI secara berkala'],
+    ['Work Breakdown Structure & Activity Network', 'Pembuatan WBS & Jaringan Kerja Kritis Proyek', 'decompose project deliverables hierarchically down to controllable work packages with logical dependencies', 'memecah keluaran proyek secara hierarkis ke paket kerja terukur beserta logika ketergantungan jadwal'],
+    ['Domestic Quality & BAST Inspection Acceptance', 'Pengendalian Mutu & Serah Terima Resmi (BAST)', 'execute documented quality checklists and obtain formal written BAST handover from project owners', 'menjalankan daftar periksa mutu terdokumentasi dan memperoleh BAST tertulis dari pemilik proyek'],
+    ['Integrated Risk Register & Domestic Compliance', 'Register Risiko & Kepatuhan Regulasi Proyek Domestik', 'incorporate domestic permitting, local supply lead times, and HSE safety controls inside risk responses', 'memasukkan risiko perizinan nasional, waktu tunggu rantai pasok, serta pengendalian K3 ke dalam rencana mitigasi'],
+    ['BNSP Competency Knowledge-Skill-Attitude Triad', 'Aspek Pengetahuan, Keterampilan & Sikap Kerja', 'demonstrate factual methodology, analytical execution, and ethical leadership integrity during LSP interviews', 'menunjukkan keselarasan pengetahuan metode, keterampilan eksekusi, dan integritas sikap kerja di hadapan asesor'],
+  ],
+  'BSMR-BANK-RISK': [
+    ['8 Banking Risk Categories (POJK 18/2016)', '8 Jenis Risiko Bank Umum (POJK 18/POJK.03/2016)', 'classify exposures systematically across Credit, Market, Liquidity, Operational, Legal, Reputation, Strategic, and Compliance', 'mengklasifikasikan paparan pada Risiko Kredit, Pasar, Likuiditas, Operasional, Hukum, Reputasi, Stratejik, dan Kepatuhan'],
+    ['4 Risk Governance Pillars in Indonesian Banks', '4 Pilar Tata Kelola Risiko Perbankan OJK', 'balance Active Board/BOC Oversight, Policies & Limits, Risk Measurement/MIS, and Internal Controls', 'menjaga Pengawasan Aktif Direksi/Komisaris, Kebijakan & Limit, Sistem Pengukuran/MIS, serta Pengendalian Internal'],
+    ['Capital Adequacy Ratio (CAR / KPMM vs ATMR)', 'Rasio Kecukupan Modal KPMM (CAR = Modal / ATMR)', 'calculate Tier 1 + Tier 2 capital divided by Risk-Weighted Assets (ATMR) against OJK risk-profile floors', 'menghitung perbandingan Modal Inti + Pelengkap terhadap ATMR kredit, pasar, dan operasional sesuai batas OJK'],
+    ['Liquidity Coverage Ratio (LCR) & NSFR Buffers', 'Rasio Likuiditas LCR & NSFR Perbankan', 'maintain sufficient High-Quality Liquid Assets (HQLA) exceeding 100% of 30-day stressed cash outflows', 'menjaga kecukupan aset likuid HQLA di atas 100% proyeksi arus kas keluar bersih 30 hari kondisi stres'],
+    ['Credit Risk Mitigation, 5C & NPL Controls', 'Pengendalian Risiko Kredit, Prinsip 5C & NPL', 'monitor debtor cashflow coverage early via Restructured/Special Mention indicators before loans turn NPL', 'memantau kapasitas arus kas debitur sejak status dalam perhatian khusus sebelum kredit menjadi bermasalah (NPL)'],
+    ['Market Risk VaR, FX Net Open Position & IRRBB', 'Risiko Pasar (VaR), PDN Valas & Risiko Suku Bunga', 'cap Net Open Position currency volatility and mark-to-market interest-rate duration mismatches cleanly', 'membatasi Posisi Devisa Neto (PDN) valas serta ketimpangan durasi suku bunga pada portofolio bank'],
+    ['Operational Risk Loss Databases & KRI Triggers', 'Basis Data Kejadian Risiko Operasional & KRI', 'log system outages, internal fraud, and settlement errors systematically to calibrate capital buffers', 'mencatat gangguan TI, fraud internal, dan kesalahan transaksi guna memvalidasi indikator peringatan dini KRI'],
+    ['ICAAP & Stress Testing Under Macro Shocks', 'ICAAP & Uji Ketahanan Modal (Stress Testing)', 'simulate combined NPL spikes, deposit runs, and rate shocks to confirm capital stays solvent', 'mensimulasikan lonjakan NPL, penarikan dana, serta gejolak suku bunga untuk menguji ketahanan permodalan'],
+  ],
+  'TAX-BREVET-AB': [
+    ['KUP Self-Assessment, NPWP & Tax Reporting', 'Sistem Self-Assessment KUP, NPWP & Pelaporan SPT', 'verify accurate tax return calculation, SSP payment dates, and timely SPT Masa/Tahunan filing', 'memastikan ketepatan penghitungan pajak terutang, penyetoran SSP, serta ketepatan waktu pelaporan SPT'],
+    ['PPh Pasal 21 TER & Employee Tax Withholding', 'Pemotongan PPh Pasal 21 Tarif Efektif (TER)', 'apply monthly TER withholding tables cleanly while reconciling full annual Article 17 tiers in December', 'menerapkan tarif efektif bulanan PPh 21 dengan benar serta menghitung rekonsiliasi tarif Pasal 17 pada akhir tahun'],
+    ['PPh Pasal 23 (2%) Corporate Service Withholding', 'Pemotongan PPh Pasal 23 (2%) atas Jasa Korporasi', 'withhold 2% income tax directly from gross service DPP excluding VAT and issue verified Bukti Potong', 'memotong PPh 23 sebesar 2% dari DPP jasa di luar PPN serta menerbitkan bukti potong resmi bagi rekanan'],
+    ['VAT (PPN Keluaran minus Masukan) & e-Faktur', 'Pengkreditan PPN Keluaran vs Masukan & e-Faktur', 'credit eligible Input VAT invoices cleanly against monthly Output VAT to pay net PPN Kurang Bayar', 'mengkreditkan Faktur Pajak Masukan sah terhadap PPN Keluaran untuk menyetor PPN Kurang Bayar tepat waktu'],
+    ['PSAK Commercial Profit vs Fiscal Reconciliation', 'Rekonsiliasi Fiskal Laba Komersial PSAK (Beda Tetap/Waktu)', 'adjust non-deductible expenses via Positive Fiscal Corrections and reconcile deferred tax differences cleanly', 'melakukan koreksi fiskal positif atas biaya non-deductible (beda tetap) serta menata beda waktu sesuai UU PPh'],
+    ['Article 25 Monthly Installments & Article 29 Settlement', 'Angsuran PPh Pasal 25 & Kurang Bayar PPh Pasal 29', 'compute recurring Article 25 monthly installments transparently and settle final Article 29 prior to SPT filing', 'menghitung angsuran bulanan PPh 25 dan melunasi kekurangan pajak tahunan PPh 29 sebelum penyampaian SPT'],
+    ['Taxable Entrepreneurs (PKP) Thresholds & Obligations', 'Kewajiban Pengusaha Kena Pajak (PKP) & Omzet', 'register PKP cleanly upon exceeding statutory gross turnover thresholds and issue sequential e-Faktur', 'mengukuhkan status PKP saat omzet melewati batas ketentuan dan menerbitkan e-Faktur pada setiap penyerahan kena pajak'],
+    ['Tax Dispute Objections (Keberatan & Banding)', 'Upaya Hukum Keberatan & Banding Pajak', 'respect statutory payment rules and documented audit evidence deadlines when disputing SKP assessments', 'mematuhi batas waktu penyampaian bukti pembukuan serta ketentuan pembayaran dalam mengajukan keberatan SKP'],
+  ],
+  'BNSP-K3-HSE': [
+    ['UU No. 1/1970 & PP No. 50/2012 Mandatory SMK3', 'Kewajiban Hukum UU 1/1970 & SMK3 (PP 50/2012)', 'implement structured SMK3 auditing whenever workplaces employ >=100 workers or high-hazard operations', 'menerapkan sistem manajemen K3 PP 50/2012 pada tempat kerja berisiko tinggi atau mempekerjakan minimal 100 orang'],
+    ['P2K3 Joint Safety Committee Governance', 'Peran Panitia Pembina K3 (P2K3) Tempat Kerja', 'convene management and worker representatives regularly to investigate hazards and enforce corrective plans', 'melibatkan wakil manajemen dan pekerja dalam forum P2K3 guna menindaklanjuti temuan bahaya secara berkala'],
+    ['HIRADC Hierarchy of Hazard Controls', 'Hierarki Pengendalian Risiko K3 (HIRADC)', 'prioritize Elimination, Substitution, Engineering, and Administrative controls ahead of personal protective PPE', 'mendahulukan Eliminasi, Substitusi, Rekayasa Teknik, dan Administratif sebelum bergantung pada alat pelindung diri'],
+    ['Job Safety Analysis (JSA) Pre-Task Briefing', 'Job Safety Analysis (JSA) Sebelum Pekerjaan Berisiko', 'break non-routine maintenance into sequential steps identifying exact hazards and safe barriers upfront', 'mengurai pekerjaan non-rutin menjadi tahapan berurutan disertai identifikasi bahaya dan kontrol pencegahannya'],
+    ['Lockout / Tagout (LOTO) Energy Isolation', 'Prosedur Isolasi Energi Berbahaya Lockout/Tagout', 'verify zero-energy state and apply personal locks cleanly prior to repairing electrical or pressurized equipment', 'memastikan kondisi nol energi serta memasang gembok/label pribadi sebelum merawat mesin listrik atau bertekanan'],
+    ['Confined Space Entry & Gas Testing Permits', 'Izin Kerja Ruang Terbatas & Uji Gas Atmosfer', 'measure oxygen levels, flammable LEL, and toxic H2S/CO continuously with standby rescue outside', 'mengukur kadar oksigen, gas mudah terbakar, dan gas beracun sebelum serta selama memasuki ruang terbatas'],
+    ['Fire Triangle & APAR Extinguisher Classes', 'Segitiga Api & Klasifikasi Alat Pemadam (APAR)', 'match Class A, B, C, or D extinguishing agents accurately to solid, liquid fuel, electrical, or metal fires', 'memilih media APAR sesuai kelas kebakaran bahan padat, cairan mudah terbakar, instalasi listrik, atau logam'],
+    ['Accident Frequency Rate (FR) & Severity Rate (SR)', 'Statistik Kecelakaan FR & SR per 1 Juta Jam Kerja', 'track normalized FR and SR injury rates per million exposure hours alongside near-miss root causes', 'menghitung rasio FR dan SR per 1.000.000 jam kerja orang beserta analisis akar masalah nyaris celaka'],
+  ],
 };
 
 function getConceptsForTrack(track) {
@@ -715,6 +789,422 @@ function getConceptsForTrack(track) {
     return TRACK_CONCEPT_OVERRIDES[track.trackId];
   }
   return getGroupConcepts(track.groupCode);
+}
+
+function buildIndonesianMath(trackId, domainKey, refId, itemIndex) {
+  const slot = itemIndex === 21 ? 0 : itemIndex === 31 ? 1 : 2;
+  if (trackId === 'PBJ-LKPP-L1') {
+    if (slot === 0) {
+      const hps = 1200;
+      const bid = 900; // 75% < 80% HPS
+      const bond = 60; // 5% * 1200
+      const vals = [60, 45, 24, 90];
+      const rotated = [vals[0], vals[1], vals[2], vals[3]];
+      return {
+        isMath: true,
+        formula: 'Jaminan (<80% HPS) = 5% × Nilai Total HPS',
+        stemEn: `[${trackId}] A vendor wins a tender with a corrected bid of Rp ${bid}M while HPS is Rp ${hps}M (below 80% of HPS). What is the mandatory Performance Bond under Perpres 16/2018?`,
+        stemId: `[${trackId}] Penyedia menang tender dengan penawaran terkoreksi Rp ${bid} juta pada HPS Rp ${hps} juta (< 80% HPS). Berapa besaran Jaminan Pelaksanaan wajib sesuai Perpres 16/2018?`,
+        options: rotated.map((v, sIdx) => ({
+          id: `opt_${sIdx + 1}`,
+          text: { en: `Rp ${v} million guarantee`, id: `Jaminan sebesar Rp ${v} juta` },
+          distractorRationale: {
+            en: sIdx === 0 ? `Correct: Because bid < 80% HPS, bond = 5% × Total HPS (${hps}M) = Rp ${bond}M.` : `Incorrect basis: When bid < 80% HPS, Perpres 16/2018 mandates 5% × Total HPS = Rp ${bond}M.`,
+            id: sIdx === 0 ? `Benar: Karena penawaran < 80% HPS, jaminan = 5% × Total HPS (${hps} jt) = Rp ${bond} juta.` : `Dasar keliru: Penawaran < 80% HPS mewajibkan 5% × Total HPS = Rp ${bond} juta.`,
+          },
+        })),
+        correctOptionIds: ['opt_1'],
+        explanation: {
+          en: `Since Rp ${bid}M < 80% of Rp ${hps}M (Rp 960M), Jaminan Pelaksanaan = 5% × Rp ${hps}M = Rp ${bond}M.`,
+          id: `Karena Rp ${bid} juta < 80% HPS (Rp 960 juta), Jaminan Pelaksanaan = 5% × Rp ${hps} juta = Rp ${bond} juta.`,
+        },
+        mathBreakdown: {
+          knownVariables: { en: `HPS = Rp ${hps}M, Bid = Rp ${bid}M`, id: `HPS = Rp ${hps} jt, Penawaran = Rp ${bid} jt` },
+          requiredResult: { en: 'Mandatory Jaminan Pelaksanaan', id: 'Nilai Jaminan Pelaksanaan Wajib' },
+          formula: 'Jaminan = 5% × Total HPS',
+          variableDefinitions: { en: 'HPS = Owner Estimate ceiling', id: 'HPS = Harga Perkiraan Sendiri' },
+          calculationSteps: { en: `0.05 × ${hps} = Rp ${bond}M.`, id: `5% × ${hps} = Rp ${bond} juta.` },
+          unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
+          assumptions: { en: 'Perpres 16/2018 tender award.', id: 'Pengadaan sesuai Perpres 16/2018.' },
+          finalResult: { en: `Rp ${bond}M`, id: `Rp ${bond} juta` },
+          interpretation: { en: 'Mitigates low-bid performance failure.', id: 'Melindungi kontrak negara dari risiko penawaran terlampau rendah.' },
+          formulaReferenceId: refId,
+        },
+      };
+    }
+    if (slot === 1) {
+      const fine = 8; // 0.001 * 800 * 10
+      const vals = [80, 8, 16, 4];
+      return {
+        isMath: true,
+        formula: 'Denda = 1‰ × Nilai Kontrak × Hari Keterlambatan',
+        stemEn: `[${trackId}] A Rp 800 million PBJ goods contract finishes 10 calendar days late without force majeure. What is the daily delay penalty computed at 1‰ per day?`,
+        stemId: `[${trackId}] Kontrak pengadaan barang senilai Rp 800 juta terlambat diselesaikan 10 hari kalender tanpa kahar. Berapa total denda keterlambatan dengan tarif 1‰ per hari?`,
+        options: vals.map((v, sIdx) => ({
+          id: `opt_${sIdx + 1}`,
+          text: { en: `Rp ${v} million delay penalty`, id: `Denda sebesar Rp ${v} juta` },
+          distractorRationale: {
+            en: sIdx === 1 ? `Correct: 0.001 × Rp 800M × 10 days = Rp ${fine}M.` : `Incorrect rate: Use 1‰ (0.001), not 1% (0.01) or wrong multiplier -> Rp ${fine}M.`,
+            id: sIdx === 1 ? `Benar: 0,001 × Rp 800 juta × 10 hari = Rp ${fine} juta.` : `Tarif keliru: Gunakan 1 permil (0,001), bukan 1% -> Rp ${fine} juta.`,
+          },
+        })),
+        correctOptionIds: ['opt_2'],
+        explanation: {
+          en: `Under Perpres 16/2018, delay penalty = 1‰ (0.001) × Rp 800M × 10 days = Rp ${fine}M.`,
+          id: `Berdasarkan Perpres 16/2018, denda = 1‰ (0,001) × Rp 800 juta × 10 hari = Rp ${fine} juta.`,
+        },
+        mathBreakdown: {
+          knownVariables: { en: 'Contract = Rp 800M, Late = 10 days', id: 'Kontrak = Rp 800 jt, Terlambat = 10 hari' },
+          requiredResult: { en: 'Total Delay Penalty', id: 'Total Denda Keterlambatan' },
+          formula: 'Denda = 0.001 × Contract × Days',
+          variableDefinitions: { en: '1‰ = 1 per-mille = 0.001', id: '1‰ = 1 per seribu = 0,001' },
+          calculationSteps: { en: `0.001 × 800 × 10 = Rp ${fine}M.`, id: `0,001 × 800 × 10 = Rp ${fine} juta.` },
+          unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
+          assumptions: { en: 'Applied against total contract base per contract terms.', id: 'Dikenakan dari nilai kontrak sesuai klausul.' },
+          finalResult: { en: `Rp ${fine}M`, id: `Rp ${fine} juta` },
+          interpretation: { en: 'Deducted cleanly upon contract invoice settlement.', id: 'Dipotong pada saat pembayaran tagihan kontrak.' },
+          formulaReferenceId: refId,
+        },
+      };
+    }
+    const vals = [25, 40, 200, 100]; // Uang Muka maksimal Usaha Kecil = 50% (Rp 100M dari 200M) or Usaha Non-Kecil 20% = 40M from 200M!
+    return {
+      isMath: true,
+      formula: 'Uang Muka Maks (Usaha Non-Kecil) = 20% × Nilai Kontrak',
+      stemEn: `[${trackId}] A non-small enterprise contractor executes a Rp 200 million procurement contract permitting maximum Uang Muka (advance payment). What is the statutory cap under Perpres 16/2018?`,
+      stemId: `[${trackId}] Penyedia usaha non-kecil melaksanakan kontrak pengadaan Rp 200 juta yang membolehkan Uang Muka maksimal. Berapa batas maksimal Uang Muka sesuai Perpres 16/2018?`,
+      options: vals.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: { en: `Rp ${v} million max advance`, id: `Maksimal Rp ${v} juta` },
+        distractorRationale: {
+          en: sIdx === 1 ? 'Correct: Standard maximum Uang Muka for Usaha Non-Kecil is 20% × Rp 200M = Rp 40M.' : 'Incorrect cap: For Usaha Non-Kecil, Perpres limits Uang Muka to 20% (Rp 40M).',
+          id: sIdx === 1 ? 'Benar: Batas Uang Muka Usaha Non-Kecil maksimal 20% × Rp 200 juta = Rp 40 juta.' : 'Batas keliru: Usaha Non-Kecil dibatasi maksimal 20% (Rp 40 juta).',
+        },
+      })),
+      correctOptionIds: ['opt_2'],
+      explanation: {
+        en: 'Perpres 16/2018 caps advance payments (Uang Muka) at 20% for non-small businesses (0.20 × Rp 200M = Rp 40M), backed by Uang Muka Guarantee.',
+        id: 'Perpres 16/2018 membatasi Uang Muka Usaha Non-Kecil maksimal 20% (0,20 × Rp 200 juta = Rp 40 juta) disertai Jaminan Uang Muka.',
+      },
+      mathBreakdown: {
+        knownVariables: { en: 'Contract = Rp 200M, Non-Small Enterprise cap = 20%', id: 'Kontrak = Rp 200 jt, Usaha Non-Kecil maks = 20%' },
+        requiredResult: { en: 'Max Advance Payment', id: 'Uang Muka Maksimal' },
+        formula: 'Uang Muka = 20% × Nilai Kontrak',
+        variableDefinitions: { en: 'Backed 100% by Guarantee of equal value', id: 'Wajib dijamin Jaminan Uang Muka senilai uang muka' },
+        calculationSteps: { en: '0.20 × 200 = Rp 40M.', id: '20% × 200 = Rp 40 juta.' },
+        unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
+        assumptions: { en: 'Standard single-year non-small contract.', id: 'Kontrak tahun tunggal non-kecil.' },
+        finalResult: { en: 'Rp 40M', id: 'Rp 40 juta' },
+        interpretation: { en: 'Requires advance guarantee before treasury disbursement.', id: 'Pencairan mensyaratkan penyerahan Jaminan Uang Muka.' },
+        formulaReferenceId: refId,
+      },
+    };
+  }
+  if (trackId === 'BSMR-BANK-RISK') {
+    if (slot === 0) {
+      const vals = ['18.00', '12.50', '9.00', '22.00'];
+      return {
+        isMath: true,
+        formula: 'CAR = (Modal / ATMR) × 100%',
+        stemEn: `[${trackId}] A commercial bank holds Regulatory Capital of Rp 360B and Total Risk-Weighted Assets (ATMR) of Rp 2,000B. What is its Capital Adequacy Ratio (CAR / KPMM)?`,
+        stemId: `[${trackId}] Bank umum memiliki Modal KPMM Rp 360 miliar dengan Total ATMR Rp 2.000 miliar. Berapakah rasio kecukupan modal (CAR) bank tersebut?`,
+        options: vals.map((v, sIdx) => ({
+          id: `opt_${sIdx + 1}`,
+          text: { en: `CAR = ${v}% across total ATMR`, id: `CAR = ${v}% terhadap ATMR` },
+          distractorRationale: {
+            en: sIdx === 0 ? 'Correct: (360 / 2,000) × 100% = 18.00%.' : 'Incorrect ratio: Compute (360 / 2,000) × 100% = 18.00%.',
+            id: sIdx === 0 ? 'Benar: (360 / 2.000) × 100% = 18,00%.' : 'Rasio keliru: Hitung (360 / 2.000) × 100% = 18,00%.',
+          },
+        })),
+        correctOptionIds: ['opt_1'],
+        explanation: {
+          en: 'CAR = (360 / 2,000) × 100% = 18.00%.',
+          id: 'CAR = (360 / 2.000) × 100% = 18,00%.',
+        },
+        mathBreakdown: {
+          knownVariables: { en: 'Modal = Rp 360B, ATMR = Rp 2,000B', id: 'Modal = Rp 360 M, ATMR = Rp 2.000 M' },
+          requiredResult: { en: 'Capital Adequacy Ratio', id: 'Rasio CAR' },
+          formula: 'CAR = (Modal / ATMR) × 100%',
+          variableDefinitions: { en: 'ATMR = Aset Tertimbang Menurut Risiko', id: 'ATMR = Aset Tertimbang Menurut Risiko' },
+          calculationSteps: { en: '(360 / 2000) × 100 = 18.00%.', id: '(360 / 2000) × 100 = 18,00%.' },
+          unitConversions: { en: 'Both in Rp billions.', id: 'Sama-sama dalam miliar Rupiah.' },
+          assumptions: { en: 'Compliant with OJK KPMM rules.', id: 'Sesuai aturan KPMM OJK.' },
+          finalResult: { en: '18.00%', id: '18,00%' },
+          interpretation: { en: 'Well above base minimum 8% regulatory threshold.', id: 'Berada di atas ambang dasar ketentuan modal minimum.' },
+          formulaReferenceId: refId,
+        },
+      };
+    }
+    if (slot === 1) {
+      const vals = ['125.0%', '80.0%', '100.0%', '150.0%'];
+      return {
+        isMath: true,
+        formula: 'LCR = (HQLA / Net Cash Outflows 30d) × 100%',
+        stemEn: `[${trackId}] A bank holds Rp 500B in High-Quality Liquid Assets (HQLA) against Rp 400B in 30-day stressed Net Cash Outflows. What is its Liquidity Coverage Ratio (LCR)?`,
+        stemId: `[${trackId}] Sebuah bank memegang Aset Likuid Berkualitas Tinggi (HQLA) Rp 500 miliar menghadapi Net Cash Outflow 30 hari kondisi stres Rp 400 miliar. Berapa LCR bank?`,
+        options: vals.map((v, sIdx) => ({
+          id: `opt_${sIdx + 1}`,
+          text: { en: `LCR = ${v}`, id: `LCR = ${v}` },
+          distractorRationale: {
+            en: sIdx === 0 ? 'Correct: LCR = (500 / 400) × 100% = 125.0%, satisfying the >= 100% OJK minimum.' : 'Incorrect LCR calculation: Divide HQLA (500) by Net Outflows (400) = 125.0%.',
+            id: sIdx === 0 ? 'Benar: LCR = (500 / 400) × 100% = 125,0%, memenuhi syarat minimum >= 100%.' : 'Keliru: Bagi HQLA (500) dengan Net Outflow (400) = 125,0%.',
+          },
+        })),
+        correctOptionIds: ['opt_1'],
+        explanation: {
+          en: 'LCR = (HQLA / 30-day Net Cash Outflows) × 100% = (500 / 400) × 100% = 125.0%.',
+          id: 'LCR = (HQLA / Arus Kas Keluar Bersih 30 Hari) × 100% = (500 / 400) × 100% = 125,0%.',
+        },
+        mathBreakdown: {
+          knownVariables: { en: 'HQLA = Rp 500B, Net Outflow 30d = Rp 400B', id: 'HQLA = Rp 500 M, Net Outflow = Rp 400 M' },
+          requiredResult: { en: 'Liquidity Coverage Ratio', id: 'Rasio Likuiditas LCR' },
+          formula: 'LCR = (HQLA / NCO) × 100%',
+          variableDefinitions: { en: 'HQLA = Cash & sovereign unencumbered bonds', id: 'HQLA = Kas dan SBN likuid bebas jaminan' },
+          calculationSteps: { en: '(500 / 400) × 100% = 125.0%.', id: '(500 / 400) × 100% = 125,0%.' },
+          unitConversions: { en: 'Identical Rp billions.', id: 'Miliar Rupiah seragam.' },
+          assumptions: { en: 'After haircut weightings per OJK LCR rules.', id: 'Setelah pembobotan haircut aset sesuai POJK LCR.' },
+          finalResult: { en: '125.0%', id: '125,0%' },
+          interpretation: { en: 'Exceeds 100% regulatory stress buffer.', id: 'Memenuhi batas ketahanan likuiditas >= 100%.' },
+          formulaReferenceId: refId,
+        },
+      };
+    }
+    const vals = ['2.50%', '5.00%', '1.25%', '4.00%'];
+    return {
+      isMath: true,
+      formula: 'NPL Gross = (Kredit KL + D + M / Total Kredit) × 100%',
+      stemEn: `[${trackId}] Out of Rp 4,000B total credit portfolio, Rp 100B sits in Substandard, Doubtful, and Loss (KL+D+M) buckets. What is the Gross NPL ratio?`,
+      stemId: `[${trackId}] Dari total penyaluran kredit Rp 4.000 miliar, sebesar Rp 100 miliar berstatus Kurang Lancar, Diragukan, dan Macet. Berapa rasio NPL Gross bank?`,
+      options: vals.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: { en: `NPL Gross = ${v}`, id: `NPL Gross = ${v}` },
+        distractorRationale: {
+          en: sIdx === 0 ? 'Correct: (100 / 4,000) × 100% = 2.50% (healthy below 5% ceiling).' : 'Incorrect ratio: Divide 100 by 4,000 × 100% = 2.50%.',
+          id: sIdx === 0 ? 'Benar: (100 / 4.000) × 100% = 2,50% (di bawah batas 5%).' : 'Keliru: Bagi 100 dengan 4.000 × 100% = 2,50%.',
+        },
+      })),
+      correctOptionIds: ['opt_1'],
+      explanation: {
+        en: 'NPL Gross = (Non-Performing Loans Rp 100B / Total Loans Rp 4,000B) × 100% = 2.50%.',
+        id: 'NPL Gross = (Kredit Kolektibilitas 3-5 Rp 100 M / Total Kredit Rp 4.000 M) × 100% = 2,50%.',
+      },
+      mathBreakdown: {
+        knownVariables: { en: 'NPL Loans = Rp 100B, Total Loans = Rp 4,000B', id: 'Kredit Bermasalah = Rp 100 M, Total Kredit = Rp 4.000 M' },
+        requiredResult: { en: 'Gross NPL Ratio', id: 'Rasio NPL Gross' },
+        formula: 'NPL Gross = (NPL / Total Kredit) × 100%',
+        variableDefinitions: { en: 'Kolektibilitas 3 (KL), 4 (D), 5 (M)', id: 'Kolektibilitas 3, 4, dan 5' },
+        calculationSteps: { en: '(100 / 4000) × 100 = 2.50%.', id: '(100 / 4000) × 100 = 2,50%.' },
+        unitConversions: { en: 'In Rp billions.', id: 'Dalam miliar Rupiah.' },
+        assumptions: { en: 'Gross figure before CKPN impairment reserves.', id: 'Angka bruto sebelum cadangan CKPN.' },
+        finalResult: { en: '2.50%', id: '2,50%' },
+        interpretation: { en: 'Stays safely below BI/OJK 5% NPL threshold.', id: 'Masih terjaga aman di bawah ambang peringatan 5%.' },
+        formulaReferenceId: refId,
+      },
+    };
+  }
+  if (trackId === 'TAX-BREVET-AB') {
+    if (slot === 0) {
+      const vals = [14, 22, 30, 8];
+      return {
+        isMath: true,
+        formula: 'PPN Kurang Bayar = (DPP × 11%) - PPN Masukan',
+        stemEn: `[${trackId}] A PKP records taxable sales DPP of Rp 200M (11% Output VAT = Rp 22M) and valid Input VAT of Rp 8M. What is the monthly Net VAT Payable (PPN Kurang Bayar)?`,
+        stemId: `[${trackId}] PKP mencatat DPP penyerahan kena pajak Rp 200 juta (PPN Keluaran 11% = Rp 22 juta) serta PPN Masukan dapat dikreditkan Rp 8 juta. Berapa PPN Kurang Bayar?`,
+        options: vals.map((v, sIdx) => ({
+          id: `opt_${sIdx + 1}`,
+          text: { en: `Rp ${v} million Net VAT payable`, id: `Rp ${v} juta PPN Kurang Bayar` },
+          distractorRationale: {
+            en: sIdx === 0 ? 'Correct: Rp 22M Output VAT minus Rp 8M Input VAT = Rp 14M.' : 'Incorrect crediting: Output VAT (22M) minus Input VAT (8M) = Rp 14M.',
+            id: sIdx === 0 ? 'Benar: PPN Keluaran Rp 22 juta dikurangi PPN Masukan Rp 8 juta = Rp 14 juta.' : 'Keliru: Kurang Bayar = PPN Keluaran (22 jt) - PPN Masukan (8 jt) = Rp 14 juta.',
+          },
+        })),
+        correctOptionIds: ['opt_1'],
+        explanation: {
+          en: 'PPN Kurang Bayar = Rp 22M − Rp 8M = Rp 14M.',
+          id: 'PPN Kurang Bayar = Rp 22 juta − Rp 8 juta = Rp 14 juta.',
+        },
+        mathBreakdown: {
+          knownVariables: { en: 'PK = Rp 22M, PM = Rp 8M', id: 'PK = Rp 22 jt, PM = Rp 8 jt' },
+          requiredResult: { en: 'Monthly Net VAT', id: 'PPN Kurang Bayar' },
+          formula: 'PPN Net = PK - PM',
+          variableDefinitions: { en: 'PK = Pajak Keluaran, PM = Pajak Masukan', id: 'PK = Pajak Keluaran, PM = Pajak Masukan' },
+          calculationSteps: { en: '22 - 8 = Rp 14M.', id: '22 - 8 = Rp 14 juta.' },
+          unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
+          assumptions: { en: 'Valid e-Faktur invoices.', id: 'Faktur pajak sah.' },
+          finalResult: { en: 'Rp 14M', id: 'Rp 14 juta' },
+          interpretation: { en: 'Payable before filing SPT Masa PPN.', id: 'Disetor sebelum lapor SPT Masa PPN.' },
+          formulaReferenceId: refId,
+        },
+      };
+    }
+    if (slot === 1) {
+      const vals = [3, 6, 3.3, 1.5]; // 2% * 150M = 3M (not including PPN!)
+      return {
+        isMath: true,
+        formula: 'PPh Pasal 23 = 2% × DPP Jasa (di luar PPN)',
+        stemEn: `[${trackId}] A corporate client pays management consulting fee DPP of Rp 150M plus 11% VAT (total Rp 166.5M) to a domestic PT with NPWP. How much PPh Pasal 23 must the payer withhold?`,
+        stemId: `[${trackId}] Perusahaan membayar jasa konsultan manajemen dengan DPP Rp 150 juta ditambah PPN 11% (total Rp 166,5 juta) kepada PT dalam negeri ber-NPWP. Berapa PPh Pasal 23 yang wajib dipotong?`,
+        options: vals.map((v, sIdx) => ({
+          id: `opt_${sIdx + 1}`,
+          text: { en: `Rp ${v} million PPh 23 withheld`, id: `Potong PPh 23 sebesar Rp ${v} juta` },
+          distractorRationale: {
+            en: sIdx === 0 ? 'Correct: PPh 23 = 2% × DPP before VAT (Rp 150M) = Rp 3M.' : 'Incorrect base/rate: Withhold 2% against DPP excluding VAT = Rp 3M.',
+            id: sIdx === 0 ? 'Benar: PPh 23 = 2% × DPP sebelum PPN (Rp 150 juta) = Rp 3 juta.' : 'Keliru: Potong 2% dari DPP sebelum PPN (Rp 150 juta) = Rp 3 juta.',
+          },
+        })),
+        correctOptionIds: ['opt_1'],
+        explanation: {
+          en: 'PPh 23 = 2% × Rp 150M (DPP excluding VAT) = Rp 3M.',
+          id: 'PPh Pasal 23 = 2% × Rp 150 juta (DPP tidak termasuk PPN) = Rp 3 juta.',
+        },
+        mathBreakdown: {
+          knownVariables: { en: 'DPP Jasa = Rp 150M, Rate = 2%', id: 'DPP Jasa = Rp 150 jt, Tarif = 2%' },
+          requiredResult: { en: 'PPh 23 Withholding', id: 'Pemotongan PPh 23' },
+          formula: 'PPh23 = 2% × DPP Jasa',
+          variableDefinitions: { en: 'Excludes VAT from gross base', id: 'Dasar potong tidak termasuk PPN' },
+          calculationSteps: { en: '0.02 × 150 = Rp 3M.', id: '2% × 150 = Rp 3 juta.' },
+          unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
+          assumptions: { en: 'Domestic vendor holds valid NPWP.', id: 'Rekanan ber-NPWP.' },
+          finalResult: { en: 'Rp 3M', id: 'Rp 3 juta' },
+          interpretation: { en: 'Issue Bukti Potong Unifikasi.', id: 'Wajib diterbitkan bukti potong e-Bupot.' },
+          formulaReferenceId: refId,
+        },
+      };
+    }
+    const vals = [220, 180, 150, 260]; // Laba 500 + Koreksi Positif 500? Wait: Laba Komersial 800 + Koreksi Positif 200 = PKP 1,000M * 22% PPh Badan = 220M!
+    return {
+      isMath: true,
+      formula: 'PPh Badan (22%) = 22% × (Laba Komersial + Koreksi Positif − Koreksi Negatif)',
+      stemEn: `[${trackId}] After Rp 200M positive fiscal corrections on Rp 800M commercial profit (yielding Rp 1,000M Taxable Income under general 22% corporate rate), what is the Corporate Income Tax (PPh Badan) due?`,
+      stemId: `[${trackId}] Setelah koreksi fiskal positif Rp 200 juta atas laba komersial Rp 800 juta (menghasilkan Penghasilan Kena Pajak Rp 1.000 juta dengan tarif umum PPh Badan 22%), berapa PPh Badan terutang?`,
+      options: vals.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: { en: `Rp ${v} million Corporate Tax`, id: `PPh Badan terutang Rp ${v} juta` },
+        distractorRationale: {
+          en: sIdx === 0 ? 'Correct: PKP = 800 + 200 = Rp 1,000M; 22% × 1,000M = Rp 220M.' : 'Incorrect rate or taxable base: Compute 22% × Rp 1,000M = Rp 220M.',
+          id: sIdx === 0 ? 'Benar: PKP = 800 + 200 = Rp 1.000 juta; 22% × 1.000 = Rp 220 juta.' : 'Keliru: Hitung 22% × Rp 1.000 juta = Rp 220 juta.',
+        },
+      })),
+      correctOptionIds: ['opt_1'],
+      explanation: {
+        en: 'Taxable Income PKP = 800M + 200M = 1,000M; PPh Badan = 22% × 1,000M = Rp 220M.',
+        id: 'Penghasilan Kena Pajak = 800 + 200 = Rp 1.000 juta; PPh Badan (22%) = Rp 220 juta.',
+      },
+      mathBreakdown: {
+        knownVariables: { en: 'Profit = 800M, Pos Corr = 200M, Rate = 22%', id: 'Laba = 800 jt, Koreksi+ = 200 jt, Tarif = 22%' },
+        requiredResult: { en: 'Corporate Income Tax', id: 'PPh Badan Terutang' },
+        formula: 'Tax = 22% × PKP',
+          variableDefinitions: { en: 'UU HPP general CIT rate = 22%', id: 'Tarif umum PPh Badan UU HPP = 22%' },
+          calculationSteps: { en: '0.22 × (800 + 200) = Rp 220M.', id: '22% × 1.000 = Rp 220 juta.' },
+          unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
+          assumptions: { en: 'Non-SME standard corporate tax tier.', id: 'Perusahaan omzet di atas batas fasilitas Pasal 31E.' },
+          finalResult: { en: 'Rp 220M', id: 'Rp 220 juta' },
+          interpretation: { en: 'Reconciles accounting profit to fiscal liability.', id: 'Menjembatani laba komersial ke kewajiban fiskal.' },
+          formulaReferenceId: refId,
+      },
+    };
+  }
+  // BNSP-K3-HSE
+  if (slot === 0) {
+    const vals = ['8.00', '1.60', '4.00', '12.50'];
+    return {
+      isMath: true,
+      formula: 'FR = (Kasus Kecelakaan × 1.000.000) / Total Jam Kerja',
+      stemEn: `[${trackId}] A facility logs 4 lost-time accidents over 500,000 cumulative man-hours under SMK3 (1,000,000-hour baseline). What is the Frequency Rate (FR)?`,
+      stemId: `[${trackId}] Sebuah pabrik mencatat 4 kecelakaan kerja dengan total 500.000 jam kerja orang (basis standar Kemnaker 1.000.000 jam). Berapa nilai Frequency Rate (FR)?`,
+      options: vals.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: { en: `FR = ${v} cases per 1M hours`, id: `FR = ${v} per 1 juta jam` },
+        distractorRationale: {
+          en: sIdx === 0 ? 'Correct: (4 × 1,000,000) / 500,000 = 8.00.' : 'Incorrect multiplier: Use 1,000,000 / 500,000 × 4 = 8.00.',
+          id: sIdx === 0 ? 'Benar: (4 × 1.000.000) / 500.000 = 8,00.' : 'Keliru: Gunakan (4 × 1.000.000) / 500.000 = 8,00.',
+        },
+      })),
+      correctOptionIds: ['opt_1'],
+      explanation: {
+        en: 'FR = (4 × 1,000,000) / 500,000 = 8.00.',
+        id: 'FR = (4 × 1.000.000) / 500.000 = 8,00.',
+      },
+      mathBreakdown: {
+        knownVariables: { en: 'Accidents = 4, Hours = 500,000', id: 'Kasus = 4, Jam = 500.000' },
+        requiredResult: { en: 'Frequency Rate (FR)', id: 'Frequency Rate (FR)' },
+        formula: 'FR = (Cases × 1,000,000) / Hours',
+        variableDefinitions: { en: 'Normalized per million man-hours', id: 'Per 1 juta jam kerja orang' },
+        calculationSteps: { en: '(4 × 1,000,000) / 500,000 = 8.00.', id: '(4 × 1.000.000) / 500.000 = 8,00.' },
+        unitConversions: { en: 'Per 1M hours.', id: 'Per 1 juta jam kerja.' },
+        assumptions: { en: 'Verified lost-time cases.', id: 'Kasus tercatat sah.' },
+        finalResult: { en: '8.00', id: '8,00' },
+        interpretation: { en: 'Tracks P2K3 injury incidence trend.', id: 'Memantau tren kekerapan kecelakaan P2K3.' },
+        formulaReferenceId: refId,
+      },
+    };
+  }
+  if (slot === 1) {
+    const vals = ['120.0', '60.0', '24.0', '240.0'];
+    return {
+      isMath: true,
+      formula: 'SR = (Hari Kerja Hilang × 1.000.000) / Total Jam Kerja',
+      stemEn: `[${trackId}] Recordable workplace injuries cause 60 lost workdays across 500,000 exposure man-hours. What is the Severity Rate (SR) per 1,000,000 hours?`,
+      stemId: `[${trackId}] Kecelakaan kerja menyebabkan 60 hari kerja hilang selama 500.000 jam kerja orang. Berapakah Severity Rate (SR) per 1.000.000 jam kerja?`,
+      options: vals.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: { en: `SR = ${v} lost days per 1M hours`, id: `SR = ${v} hari hilang per 1 juta jam` },
+        distractorRationale: {
+          en: sIdx === 0 ? 'Correct: (60 × 1,000,000) / 500,000 = 120.0.' : 'Incorrect calculation: Divide (60 × 1,000,000) by 500,000 = 120.0.',
+          id: sIdx === 0 ? 'Benar: (60 × 1.000.000) / 500.000 = 120,0.' : 'Keliru: (60 × 1.000.000) / 500.000 = 120,0.',
+        },
+      })),
+      correctOptionIds: ['opt_1'],
+      explanation: {
+        en: 'SR = (60 × 1,000,000) / 500,000 = 120.0 lost workdays per million man-hours.',
+        id: 'SR = (60 × 1.000.000) / 500.000 = 120,0 hari kerja hilang per 1 juta jam kerja.',
+      },
+      mathBreakdown: {
+        knownVariables: { en: 'Lost Days = 60, Hours = 500,000', id: 'Hari Hilang = 60, Jam = 500.000' },
+        requiredResult: { en: 'Severity Rate (SR)', id: 'Severity Rate (SR)' },
+        formula: 'SR = (Lost Days × 1,000,000) / Hours',
+        variableDefinitions: { en: 'Measures injury consequence severity', id: 'Mengukur tingkat keparahan dampak cedera' },
+        calculationSteps: { en: '(60 × 1,000,000) / 500,000 = 120.0.', id: '(60 × 1.000.000) / 500.000 = 120,0.' },
+        unitConversions: { en: 'Per 1M hours.', id: 'Per 1 juta jam.' },
+        assumptions: { en: 'Kemnaker/ANSI standard normalization.', id: 'Normalisasi standar Kemnaker/ANSI.' },
+        finalResult: { en: '120.0', id: '120,0' },
+        interpretation: { en: 'Quantifies operational downtime from injuries.', id: 'Mengukur keparahan hilangnya waktu kerja.' },
+        formulaReferenceId: refId,
+      },
+    };
+  }
+  const vals = ['15.0', '1.5', '30.0', '7.5']; // 3 / 200 * 1000 = 15.0 per 1000 workers
+  return {
+    isMath: true,
+    formula: 'IR = (Jumlah Kecelakaan / Jumlah Pekerja Terpapar) × 1.000',
+    stemEn: `[${trackId}] Among 200 exposed plant workers, 3 reportable occupational injuries occurred during the fiscal year. What is the Incidence Rate (IR) per 1,000 workers?`,
+    stemId: `[${trackId}] Dari 200 tenaga kerja terpapar di area produksi, terjadi 3 kecelakaan kerja selama satu tahun. Berapakah Incidence Rate (IR) per 1.000 pekerja?`,
+    options: vals.map((v, sIdx) => ({
+      id: `opt_${sIdx + 1}`,
+      text: { en: `IR = ${v} per 1,000 workers`, id: `IR = ${v} per 1.000 pekerja` },
+      distractorRationale: {
+        en: sIdx === 0 ? 'Correct: (3 / 200) × 1,000 = 15.0 per 1,000 workers.' : 'Incorrect formula: (3 / 200) × 1,000 = 15.0.',
+        id: sIdx === 0 ? 'Benar: (3 / 200) × 1.000 = 15,0 per 1.000 pekerja.' : 'Keliru: Hitung (3 / 200) × 1.000 = 15,0.',
+      },
+    })),
+    correctOptionIds: ['opt_1'],
+    explanation: {
+      en: 'IR = (3 / 200) × 1,000 = 15.0 injuries per 1,000 exposed workers.',
+      id: 'IR = (3 / 200) × 1.000 = 15,0 kasus per 1.000 pekerja.',
+    },
+    mathBreakdown: {
+      knownVariables: { en: 'Cases = 3, Workers = 200', id: 'Kasus = 3, Pekerja = 200' },
+      requiredResult: { en: 'Incidence Rate (IR)', id: 'Incidence Rate (IR)' },
+      formula: 'IR = (Cases / Workers) × 1,000',
+      variableDefinitions: { en: 'Normalized per 1,000 headcount', id: 'Per 1.000 tenaga kerja' },
+      calculationSteps: { en: '(3 / 200) × 1,000 = 15.0.', id: '(3 / 200) × 1.000 = 15,0.' },
+      unitConversions: { en: 'Per 1,000 workers.', id: 'Per 1.000 pekerja.' },
+      assumptions: { en: 'Annual average exposed headcount.', id: 'Rata-rata tenaga kerja tahunan.' },
+      finalResult: { en: '15.0', id: '15,0' },
+      interpretation: { en: 'Complements FR/SR for headcount risk view.', id: 'Melengkapi FR/SR untuk evaluasi risiko berbasis jumlah pekerja.' },
+      formulaReferenceId: refId,
+    },
+  };
 }
 
 export function generateCurriculumQuestionsForTrack(track) {
@@ -734,7 +1224,6 @@ export function generateCurriculumQuestionsForTrack(track) {
   const concepts = getConceptsForTrack(track);
   const groupRef = GROUP_REFS[track.groupCode] || GROUP_REFS.A;
   const safeRefId = REFERENCE_CATALOG_MAP.has(groupRef.id) ? groupRef.id : 'REF-PMI-PMBOK-7ED-2021';
-  const refMeta = REFERENCE_CATALOG_MAP.get(safeRefId);
 
   const items = [];
   for (let i = 0; i < ITEMS_PER_TRACK; i++) {
@@ -751,11 +1240,15 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     // Inject verified quantitative math questions at indices 21, 31, 41 across tracks
     if (i === 21 || i === 31 || i === 41) {
+      const isIndoQuantTrack = ['PBJ-LKPP-L1', 'BSMR-BANK-RISK', 'TAX-BREVET-AB', 'BNSP-K3-HSE'].includes(track.trackId);
+      const { primaryMeta, mappings, furtherIds } = resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom);
       const mFn = MATH_GENERATORS[(i + track.number) % MATH_GENERATORS.length];
-      const mathObj = mFn(track.trackId, dom.key, safeRefId, i + track.number);
+      const mathObj = isIndoQuantTrack
+        ? buildIndonesianMath(track.trackId, dom.key, primaryMeta.referenceId, i)
+        : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.1',
+        version: '1.0.2',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -778,31 +1271,12 @@ export function generateCurriculumQuestionsForTrack(track) {
         calculationSteps: mathObj.mathBreakdown.calculationSteps,
         assumptions: mathObj.mathBreakdown.assumptions,
         mathBreakdown: mathObj.mathBreakdown,
-        referenceTitle: refMeta.exactTitle,
-        referenceVersion: refMeta.version,
+        referenceTitle: primaryMeta.exactTitle,
+        referenceVersion: primaryMeta.version,
         referenceSection: `${groupRef.sec} — Quantitative Analysis`,
-        referenceUrl: refMeta.officialUrl,
-        referenceMappings: [
-          {
-            referenceId: safeRefId,
-            classification: 'primary',
-            sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
-            relevantChapter: groupRef.sec,
-            relevantSection: 'Quantitative Metrics & Formulas',
-            verifiedClause: null,
-            verifiedPage: null,
-            supportedClaim: {
-              en: `Formula structure and unit discipline aligned with ${refMeta.framework}.`,
-              id: `Struktur rumus dan disiplin satuan selaras dengan ${refMeta.framework}.`,
-            },
-            relevanceExplanation: {
-              en: `Substantiates the quantitative calculation and interpretation under ${track.name.en}.`,
-              id: `Memperkuat perhitungan kuantitatif serta interpretasi pada jalur ${track.name.id}.`,
-            },
-            learningObjectiveAlignment: loCode,
-          },
-        ],
-        furtherReadingIds: [safeRefId],
+        referenceUrl: primaryMeta.officialUrl,
+        referenceMappings: mappings,
+        furtherReadingIds: furtherIds,
         relatedLearningObjectives: [loCode],
         relatedQuestionIds: [`${track.trackId}-${String(((i + 1) % ITEMS_PER_TRACK) + 1).padStart(4, '0')}`],
         underlyingConcept: { en: mathObj.formula, id: mathObj.formula },
@@ -863,7 +1337,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.1',
+      version: '1.0.2',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,
