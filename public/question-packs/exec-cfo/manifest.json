@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-exec-cfo",
+  "trackId": "EXEC-CFO",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "strategy_gov": 15,
+    "value_fin": 13,
+    "tech_risk": 12,
+    "leadership": 10
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 32283,
+  "uncompressedSizeBytes": 389114,
+  "sha256": "becb6b62299c526251cf692f695c36a622fd44703c5d9771c9ad99586ddcc3ca",
+  "uncompressedSha256": "dc9e41feb9e1ee6a51923d5a430f186339a23fa3bd46b184b24224fe7c453d26",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/exec-cfo/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

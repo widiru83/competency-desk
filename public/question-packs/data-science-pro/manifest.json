@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-data-science-pro",
+  "trackId": "DATA-SCIENCE-PRO",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "governance": 13,
+    "architecture": 12,
+    "engineering": 15,
+    "privacy": 10
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 31974,
+  "uncompressedSizeBytes": 370802,
+  "sha256": "9fd2dd7a5bd1c6b96059cf527b0e0a4b71e243dfff0117aed1120e583795e010",
+  "uncompressedSha256": "876bce4117dbd1e4a5eae0d25f3f9617740dceb0af6e7cec501a760e0eb68f5b",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/data-science-pro/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

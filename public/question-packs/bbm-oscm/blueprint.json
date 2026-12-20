@@ -1,0 +1,54 @@
+{
+  "trackId": "BBM-OSCM",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "economics_fin",
+      "label": {
+        "en": "Economics, Accounting & Finance",
+        "id": "Ekonomi, Akuntansi & Keuangan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "strategy_ops",
+      "label": {
+        "en": "Strategy, Operations & Supply Chain",
+        "id": "Strategi, Operasi & Rantai Pasok"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "org_mkt",
+      "label": {
+        "en": "Organization, Marketing & Human Capital",
+        "id": "Organisasi, Pemasaran & SDM"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "governance_res",
+      "label": {
+        "en": "Governance, Ethics & Research Methods",
+        "id": "Tata Kelola, Etika & Metode Riset"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Bachelor of Business — Operations and Supply Chain Management Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

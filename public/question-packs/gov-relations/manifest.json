@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-gov-relations",
+  "trackId": "GOV-RELATIONS",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "mapping": 13,
+    "negotiation": 13,
+    "change": 12,
+    "influence": 12
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 31623,
+  "uncompressedSizeBytes": 380950,
+  "sha256": "9110a74c922717b6d940a966bb7255d328466c2a995745c934fa34104664f2b4",
+  "uncompressedSha256": "b641c12e638e271a33d26ad162dedc13290435cf93f297f3fa500def9aaac3d4",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/gov-relations/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

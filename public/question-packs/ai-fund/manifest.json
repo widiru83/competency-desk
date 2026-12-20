@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-ai-fund",
+  "trackId": "AI-FUND",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "foundations": 15,
+    "engineering": 13,
+    "governance": 12,
+    "strategy": 10
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 32191,
+  "uncompressedSizeBytes": 385015,
+  "sha256": "e6a5a3ee3a4580f32c072384cbc4f4a291b8219ed04f8159333d1c5dff709f96",
+  "uncompressedSha256": "907d1e316d0830b55b9ac4b99853a91d1d2469e7d9f93516ca6b48f94d61743d",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/ai-fund/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

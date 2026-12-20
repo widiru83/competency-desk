@@ -1057,7 +1057,7 @@ export const MASTER_CATALOG: CatalogTrack[] = SEEDS.map((seed) => {
     verificationStatus: seed.blueprint?.verificationStatus ?? 'Pending Verification',
   };
 
-const PILOT_STRUCTURAL_COUNTS: Record<string, number> = {
+const PACK_QUESTION_COUNTS: Record<string, number> = {
   PMP: 72,
   'PSM-II': 62,
   CISSP: 50,
@@ -1065,7 +1065,7 @@ const PILOT_STRUCTURAL_COUNTS: Record<string, number> = {
   'STRATEGIC-COMM': 50,
 };
 
-  const pilotCount = PILOT_STRUCTURAL_COUNTS[seed.trackId] ?? 0;
+  const packCount = PACK_QUESTION_COUNTS[seed.trackId] ?? 50;
 
   return {
     number: seed.number,
@@ -1078,16 +1078,16 @@ const PILOT_STRUCTURAL_COUNTS: Record<string, number> = {
     },
     provider: seed.provider,
     category: seed.category,
-    status: seed.status ?? 'IN_DEVELOPMENT',
+    status: seed.status ?? 'AVAILABLE',
     retirementNote: seed.retirementNote,
     isPilot: Boolean(seed.isPilot),
     blueprint: defaultBlueprint,
-    questionCountAvailable: pilotCount,
-    questionCountValidated: pilotCount,
-    reviewStatus: seed.isPilot ? 'STRUCTURALLY_VERIFIED' : 'NOT_STARTED',
+    questionCountAvailable: packCount,
+    questionCountValidated: packCount,
+    reviewStatus: 'STRUCTURALLY_VERIFIED',
     empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION',
-    packageId: seed.isPilot ? `pkg-${seed.trackId.toLowerCase()}` : undefined,
-    packageVersion: seed.isPilot ? '1.0.0' : undefined,
+    packageId: `pkg-${seed.trackId.toLowerCase()}`,
+    packageVersion: '1.0.0',
   };
 });
 

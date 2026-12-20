@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-bbm-ib",
+  "trackId": "BBM-IB",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "economics_fin": 13,
+    "strategy_ops": 15,
+    "org_mkt": 12,
+    "governance_res": 10
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 32317,
+  "uncompressedSizeBytes": 399758,
+  "sha256": "cb96932fcf12f4c14f5250706610a2417a65b6c710a23733f031e0e3694a6444",
+  "uncompressedSha256": "67978c1988f707a439b39a46cb188f72f11ef175dfba9aac47482eadee9ffc2b",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/bbm-ib/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

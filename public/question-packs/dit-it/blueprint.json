@@ -1,0 +1,54 @@
+{
+  "trackId": "DIT-IT",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "theory",
+      "label": {
+        "en": "Foundations & Formal Methods",
+        "id": "Fondasi & Metode Formal"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "systems",
+      "label": {
+        "en": "Systems, Architecture & Engineering",
+        "id": "Sistem, Arsitektur & Rekayasa"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "data_ai",
+      "label": {
+        "en": "Data, Security & Intelligent Systems",
+        "id": "Data, Keamanan & Sistem Cerdas"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "research_gov",
+      "label": {
+        "en": "Research Methodology & IT Governance",
+        "id": "Metodologi Riset & Tata Kelola TI"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Doctoral IT — Information Technology Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

@@ -1,0 +1,54 @@
+{
+  "trackId": "BCOR",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "risk_gov",
+      "label": {
+        "en": "Risk Governance & Framework",
+        "id": "Tata Kelola & Kerangka Risiko"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "risk_id_analysis",
+      "label": {
+        "en": "Risk Identification & Quantitative Analysis",
+        "id": "Identifikasi & Analisis Kuantitatif Risiko"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "risk_treatment",
+      "label": {
+        "en": "Risk Response & Controls",
+        "id": "Respons & Pengendalian Risiko"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "resilience",
+      "label": {
+        "en": "Resilience, Monitoring & Reporting",
+        "id": "Ketahanan, Pemantauan & Pelaporan"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Business Continuity and Operational Resilience Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

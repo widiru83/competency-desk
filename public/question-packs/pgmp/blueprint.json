@@ -1,0 +1,63 @@
+{
+  "trackId": "PgMP",
+  "blueprintVersion": "ECO-PgMP",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 170,
+  "scoredQuestionCount": 150,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 240,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Strategic Program Management",
+      "label": {
+        "en": "Strategic Program Management",
+        "id": "Manajemen Program Strategis"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Program Life Cycle",
+      "label": {
+        "en": "Program Life Cycle",
+        "id": "Siklus Hidup Program"
+      },
+      "weightPct": 44,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Benefits Management",
+      "label": {
+        "en": "Benefits Management",
+        "id": "Manajemen Manfaat"
+      },
+      "weightPct": 11,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Stakeholder Engagement",
+      "label": {
+        "en": "Stakeholder Engagement",
+        "id": "Keterlibatan Pemangku Kepentingan"
+      },
+      "weightPct": 16,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Governance",
+      "label": {
+        "en": "Governance",
+        "id": "Tata Kelola"
+      },
+      "weightPct": 14,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI PgMP Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

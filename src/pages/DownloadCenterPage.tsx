@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import {
   Download,
   Trash2,
@@ -7,7 +8,9 @@ import {
   CheckCircle2,
   AlertCircle,
   HardDrive,
+  Search,
 } from 'lucide-react';
+import { MASTER_CATALOG_MAP } from '../data/masterCatalog';
 import { db, getStorageStats } from '../database/db';
 import {
   downloadAndInstallPackage,
@@ -19,8 +22,11 @@ import {
 import { useAppStore } from '../stores/appStore';
 import type { InstalledPackageRecord, QuestionPackageManifest } from '../types/domain';
 
+type PackGroupFilter = 'all' | 'certifications' | 'professional' | 'academic' | 'executive' | 'installed';
+
 export const DownloadCenterPage: React.FC = () => {
   const { settings, refreshInstalledPackages } = useAppStore();
+  const [searchParams] = useSearchParams();
   const lang = settings.language;
 
   const [manifests, setManifests] = useState<QuestionPackageManifest[]>([]);
@@ -28,6 +34,8 @@ export const DownloadCenterPage: React.FC = () => {
   const [storage, setStorage] = useState<{ usageBytes: number; quotaBytes: number; persisted: boolean } | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [query, setQuery] = useState(() => searchParams.get('focus') ?? '');
+  const [scopeFilter, setScopeFilter] = useState<PackGroupFilter>('all');
   const [statusMessage, setStatusMessage] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
 
   const reload = async () => {
@@ -76,12 +84,38 @@ export const DownloadCenterPage: React.FC = () => {
     }
   };
 
+  const filteredManifests = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return manifests.filter((m) => {
+      const tr = MASTER_CATALOG_MAP.get(m.trackId);
+      if (scopeFilter === 'installed' && !installedMap[m.trackId]) return false;
+      if (scopeFilter === 'certifications' && tr && !['A', 'B', 'C', 'D', 'E', 'F'].includes(tr.groupCode)) return false;
+      if (scopeFilter === 'professional' && tr && !['G', 'H', 'I', 'J', 'K', 'L', 'M', 'N'].includes(tr.groupCode)) return false;
+      if (scopeFilter === 'academic' && tr && !['O', 'P', 'Q', 'R', 'S', 'T'].includes(tr.groupCode)) return false;
+      if (scopeFilter === 'executive' && tr && tr.groupCode !== 'U') return false;
+      if (!q) return true;
+      return (
+        m.trackId.toLowerCase().includes(q) ||
+        (tr?.name.en.toLowerCase().includes(q) ?? false) ||
+        (tr?.name.id.toLowerCase().includes(q) ?? false) ||
+        (tr?.provider.toLowerCase().includes(q) ?? false)
+      );
+    });
+  }, [manifests, query, scopeFilter, installedMap]);
+
   const installSelected = async () => {
     const targets = manifests.filter((m) => selectedIds.includes(m.trackId));
     for (const m of targets) {
       await installOne(m);
     }
     setSelectedIds([]);
+  };
+
+  const installAllVisible = async () => {
+    const notInstalled = filteredManifests.filter((m) => !installedMap[m.trackId]);
+    for (const m of notInstalled) {
+      await installOne(m);
+    }
   };
 
   const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -172,9 +206,60 @@ export const DownloadCenterPage: React.FC = () => {
               Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
             </span>
             <span>Quota: {storage.quotaBytes ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB` : 'Auto'}</span>
-            <span>Installed Packs: {Object.keys(installedMap).length}</span>
+            <span>Installed Packs: {Object.keys(installedMap).length} / {manifests.length}</span>
           </div>
         )}
+
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <div className="relative flex-1 min-w-[220px]">
+            <Search className="absolute top-2.5 left-3 h-4 w-4 text-slate-400" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={lang === 'id' ? 'Cari kode jalur, sertifikasi, atau akademik...' : 'Search track ID, certification, or degree...'}
+              className="w-full rounded-xl border border-slate-300 bg-white py-2 pr-4 pl-9 text-xs dark:border-slate-700 dark:bg-slate-950"
+            />
+          </div>
+
+          <div className="flex flex-wrap gap-1 rounded-xl border border-slate-200 p-1 dark:border-slate-700">
+            {(
+              [
+                ['all', 'All (200)'],
+                ['certifications', 'Certs'],
+                ['professional', 'Prof'],
+                ['academic', 'Academic'],
+                ['executive', 'Exec'],
+                ['installed', 'Installed'],
+              ] as const
+            ).map(([k, lbl]) => (
+              <button
+                key={k}
+                type="button"
+                onClick={() => setScopeFilter(k)}
+                className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                  scopeFilter === k ? 'bg-blue-700 text-white' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                }`}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+
+          {filteredManifests.some((m) => !installedMap[m.trackId]) && (
+            <button
+              type="button"
+              disabled={Boolean(busyId)}
+              onClick={() => void installAllVisible()}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-blue-300 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 hover:bg-blue-100 disabled:opacity-60 dark:border-blue-800 dark:bg-blue-950/60 dark:text-blue-200"
+            >
+              <Download className="h-3.5 w-3.5" />
+              {lang === 'id'
+                ? `Pasang Semua Tampil (${filteredManifests.filter((m) => !installedMap[m.trackId]).length})`
+                : `Install Visible (${filteredManifests.filter((m) => !installedMap[m.trackId]).length})`}
+            </button>
+          )}
+        </div>
 
         {statusMessage && (
           <div
@@ -196,14 +281,16 @@ export const DownloadCenterPage: React.FC = () => {
       </section>
 
       <div className="space-y-3">
-        {manifests.map((m) => {
+        {filteredManifests.map((m) => {
           const inst = installedMap[m.trackId];
+          const trMeta = MASTER_CATALOG_MAP.get(m.trackId);
           const isBusy = busyId === m.trackId;
           const isChecked = selectedIds.includes(m.trackId);
 
           return (
             <div
               key={m.packageId}
+              data-testid={`pack-row-${m.trackId}`}
               className="flex flex-col justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-5 sm:flex-row sm:items-center dark:border-slate-800 dark:bg-slate-900"
             >
               <div className="flex items-start gap-3">
@@ -220,7 +307,9 @@ export const DownloadCenterPage: React.FC = () => {
                 />
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="font-bold text-slate-900 dark:text-white">{m.trackId}</span>
+                    <span className="font-bold text-slate-900 dark:text-white">
+                      {m.trackId}{trMeta ? ` · ${trMeta.name[lang]}` : ''}
+                    </span>
                     <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[11px] dark:bg-slate-800">
                       v{m.version} · {m.blueprintVersion}
                     </span>

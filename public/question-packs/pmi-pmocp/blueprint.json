@@ -1,0 +1,72 @@
+{
+  "trackId": "PMI-PMOCP",
+  "blueprintVersion": "ECO-2025-PMOCP",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 120,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 165,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Org Alignment",
+      "label": {
+        "en": "Organizational Development and Alignment",
+        "id": "Pengembangan & Penyelarasan Organisasi"
+      },
+      "weightPct": 16,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "PMO Strategy",
+      "label": {
+        "en": "PMO Strategic Elements",
+        "id": "Elemen Strategis PMO"
+      },
+      "weightPct": 18,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "PMO Design",
+      "label": {
+        "en": "PMO Design and Structuring",
+        "id": "Desain & Penstrukturan PMO"
+      },
+      "weightPct": 18,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "PMO Operation",
+      "label": {
+        "en": "PMO Operation and Performance",
+        "id": "Operasi & Kinerja PMO"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "PMO Enhancement",
+      "label": {
+        "en": "PMO Enhancement and Effectiveness",
+        "id": "Peningkatan & Efektivitas PMO"
+      },
+      "weightPct": 18,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "People",
+      "label": {
+        "en": "People",
+        "id": "SDM PMO"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-PMOCP Exam Content Outline (2025)",
+  "verificationStatus": "Officially Verified"
+}

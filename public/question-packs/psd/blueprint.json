@@ -1,0 +1,47 @@
+{
+  "trackId": "PSD",
+  "blueprintVersion": "ScrumGuide-2020",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 80,
+  "scoredQuestionCount": 80,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 60,
+  "officialPassNote": {
+    "en": "Scrum.org passing score is 85% (PSM III/PSPO III use essay grading). Scrum.org does not publish fixed domain percentages.",
+    "id": "Ambang lulus Scrum.org adalah 85% (PSM III/PSPO III menggunakan esai). Scrum.org tidak memublikasikan bobot persentase domain tetap."
+  },
+  "passingRuleType": "OFFICIAL_THRESHOLD",
+  "officialPassPct": 85,
+  "domains": [
+    {
+      "key": "empiricism",
+      "label": {
+        "en": "Empiricism & Scrum Theory",
+        "id": "Empirisme & Teori Scrum"
+      },
+      "weightPct": 0,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "accountabilities",
+      "label": {
+        "en": "Accountabilities & Self-Management",
+        "id": "Akuntabilitas & Pengelolaan Mandiri"
+      },
+      "weightPct": 0,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "value_delivery",
+      "label": {
+        "en": "Value, Flow & Product Delivery",
+        "id": "Nilai, Alur & Penyampaian Produk"
+      },
+      "weightPct": 0,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Scrum Guide 2020 & Scrum.org Professional Scrum Competencies",
+  "sourceUrl": "https://www.scrum.org/assessments",
+  "verificationStatus": "Officially Verified"
+}

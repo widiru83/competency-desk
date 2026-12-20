@@ -1,0 +1,63 @@
+{
+  "trackId": "PMI-SP",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 170,
+  "scoredQuestionCount": 150,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 210,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Schedule Strategy",
+      "label": {
+        "en": "Schedule Strategy",
+        "id": "Strategi Jadwal"
+      },
+      "weightPct": 14,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Schedule Planning",
+      "label": {
+        "en": "Schedule Planning and Development",
+        "id": "Perencanaan & Pengembangan Jadwal"
+      },
+      "weightPct": 31,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Schedule Monitoring",
+      "label": {
+        "en": "Schedule Monitoring and Controlling",
+        "id": "Pemantauan & Pengendalian Jadwal"
+      },
+      "weightPct": 35,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Schedule Closeout",
+      "label": {
+        "en": "Schedule Closeout",
+        "id": "Penutupan Jadwal"
+      },
+      "weightPct": 6,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Stakeholder Comms",
+      "label": {
+        "en": "Stakeholder Communications Management",
+        "id": "Manajemen Komunikasi Pemangku Kepentingan"
+      },
+      "weightPct": 14,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-SP Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

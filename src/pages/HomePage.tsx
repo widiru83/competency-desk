@@ -169,7 +169,7 @@ export const HomePage: React.FC = () => {
             {lang === 'id' ? 'Paket Terpasang' : 'Installed Learning Packs'}
           </p>
           <p className="tnum mt-1 text-2xl font-bold text-slate-900 dark:text-white">
-            {installedPackIds.length} / 5 <span className="text-xs font-normal text-slate-500">pilots</span>
+            {installedPackIds.length} / 200 <span className="text-xs font-normal text-slate-500">packs</span>
           </p>
         </div>
 

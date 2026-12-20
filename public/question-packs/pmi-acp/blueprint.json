@@ -1,0 +1,54 @@
+{
+  "trackId": "PMI-ACP",
+  "blueprintVersion": "ECO-2024-ACP",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 120,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 180,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Mindset",
+      "label": {
+        "en": "Mindset",
+        "id": "Pola Pikir Agile"
+      },
+      "weightPct": 28,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Leadership",
+      "label": {
+        "en": "Leadership",
+        "id": "Kepemimpinan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Product",
+      "label": {
+        "en": "Product",
+        "id": "Produk"
+      },
+      "weightPct": 19,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Delivery",
+      "label": {
+        "en": "Delivery",
+        "id": "Penyampaian Nilai"
+      },
+      "weightPct": 28,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-ACP Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

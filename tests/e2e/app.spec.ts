@@ -120,11 +120,15 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByText(/Welcome back, Widi Raspito Utomo/i)).toBeVisible();
 
-    // 2. Install PSM-II compressed package via Download Center
+    // 2. Install PSM-II & GEN-AI compressed packages via Download Center (200 packs available)
     await page.goto('./#/downloads');
-    const psmRow = page.locator('div').filter({ hasText: 'PSM-II' }).filter({ hasText: 'Download (' }).last();
+    const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
     await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
+
+    const genAiRow = page.getByTestId('pack-row-GEN-AI');
+    await genAiRow.getByRole('button', { name: /Download/i }).click();
+    await expect(page.getByRole('status')).toContainText(/GEN-AI v1\.0\.0 installed/i);
 
     // 3. Study Mode renders Complete 11-Field Learning Experience + Save to Reading List + Personal Note
     await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
@@ -173,7 +177,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
 
     // 1. Verify PSM-II pilot truthfully locks Level 1 certificate assessment
     await page.goto('./#/downloads');
-    const psmRow = page.locator('div').filter({ hasText: 'PSM-II' }).filter({ hasText: 'Download (' }).last();
+    const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
     await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
 

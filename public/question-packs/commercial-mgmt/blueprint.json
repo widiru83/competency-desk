@@ -1,0 +1,54 @@
+{
+  "trackId": "COMMERCIAL-MGMT",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "sourcing",
+      "label": {
+        "en": "Category & Strategic Sourcing",
+        "id": "Kategori & Pengadaan Strategis"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "contracts",
+      "label": {
+        "en": "Contracting & Commercial Management",
+        "id": "Kontrak & Manajemen Komersial"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "supplier_ops",
+      "label": {
+        "en": "Supplier Performance & Supply Chain",
+        "id": "Kinerja Pemasok & Rantai Pasok"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "compliance",
+      "label": {
+        "en": "Procurement Governance & Ethics",
+        "id": "Tata Kelola & Etika Pengadaan"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Commercial Management Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

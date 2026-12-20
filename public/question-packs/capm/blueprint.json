@@ -1,0 +1,54 @@
+{
+  "trackId": "CAPM",
+  "blueprintVersion": "ECO-2023",
+  "effectiveDate": "2023-07-25",
+  "officialQuestionCount": 150,
+  "scoredQuestionCount": 135,
+  "pretestQuestionCount": 15,
+  "officialDurationMinutes": 180,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "PM Fundamentals",
+      "label": {
+        "en": "Project Management Fundamentals and Core Concepts",
+        "id": "Konsep Inti & Dasar Manajemen Proyek"
+      },
+      "weightPct": 36,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Predictive",
+      "label": {
+        "en": "Predictive, Plan-Based Methodologies",
+        "id": "Metodologi Prediktif Berbasis Rencana"
+      },
+      "weightPct": 17,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Agile",
+      "label": {
+        "en": "Agile Frameworks/Methodologies",
+        "id": "Kerangka Kerja / Metodologi Agile"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Business Analysis",
+      "label": {
+        "en": "Business Analysis Frameworks",
+        "id": "Kerangka Analisis Bisnis"
+      },
+      "weightPct": 27,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI CAPM Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

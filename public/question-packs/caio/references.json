@@ -1,0 +1,42 @@
+[
+  {
+    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+    "version": "1.0 / 2023",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAIO"
+  },
+  {
+    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+    "version": "1.0 / 2023",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAIO"
+  },
+  {
+    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+    "version": "1.0 / 2023",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAIO"
+  },
+  {
+    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+    "version": "1.0 / 2023",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAIO"
+  },
+  {
+    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
+    "version": "1.0 / 2023",
+    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAIO"
+  }
+]

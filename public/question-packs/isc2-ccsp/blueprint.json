@@ -1,0 +1,54 @@
+{
+  "trackId": "ISC2-CCSP",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "governance_risk",
+      "label": {
+        "en": "Governance, Risk & Compliance",
+        "id": "Tata Kelola, Risiko & Kepatuhan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "architecture_eng",
+      "label": {
+        "en": "Security Architecture & Engineering",
+        "id": "Arsitektur & Rekayasa Keamanan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "iam_network",
+      "label": {
+        "en": "Network, IAM & Asset Protection",
+        "id": "Jaringan, IAM & Perlindungan Aset"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "secops_testing",
+      "label": {
+        "en": "Security Operations & Assessment",
+        "id": "Operasi & Pengujian Keamanan"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "ISC2 CCSP Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

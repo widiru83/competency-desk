@@ -1,0 +1,42 @@
+[
+  {
+    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+    "version": "2nd Revised Edition",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BUS-INTEL"
+  },
+  {
+    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+    "version": "2nd Revised Edition",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BUS-INTEL"
+  },
+  {
+    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+    "version": "2nd Revised Edition",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BUS-INTEL"
+  },
+  {
+    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+    "version": "2nd Revised Edition",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BUS-INTEL"
+  },
+  {
+    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
+    "version": "2nd Revised Edition",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BUS-INTEL"
+  }
+]

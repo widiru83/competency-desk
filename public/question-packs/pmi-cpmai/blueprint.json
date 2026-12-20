@@ -1,0 +1,63 @@
+{
+  "trackId": "PMI-CPMAI",
+  "blueprintVersion": "ECO-CPMAI",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 120,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 160,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Responsible AI",
+      "label": {
+        "en": "Support Responsible and Trustworthy AI Efforts",
+        "id": "Mendukung AI yang Bertanggung Jawab & Tepercaya"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Business Needs",
+      "label": {
+        "en": "Identify Business Needs and Solutions",
+        "id": "Identifikasi Kebutuhan & Solusi Bisnis"
+      },
+      "weightPct": 26,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Data Needs",
+      "label": {
+        "en": "Identify Data Needs",
+        "id": "Identifikasi Kebutuhan Data"
+      },
+      "weightPct": 26,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Model Dev",
+      "label": {
+        "en": "Manage AI Model Development and Evaluation",
+        "id": "Pengembangan & Evaluasi Model AI"
+      },
+      "weightPct": 16,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Operationalize AI",
+      "label": {
+        "en": "Operationalize AI Solution",
+        "id": "Operasionalisasi Solusi AI"
+      },
+      "weightPct": 17,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-CPMAI Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

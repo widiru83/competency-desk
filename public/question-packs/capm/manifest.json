@@ -1,0 +1,56 @@
+{
+  "packageId": "pkg-capm",
+  "trackId": "CAPM",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "blueprintVersion": "ECO-2023",
+  "effectiveDate": "2023-07-25",
+  "learningObjectivesCount": 15,
+  "domainDistribution": {
+    "PM Fundamentals": 18,
+    "Predictive": 9,
+    "Agile": 10,
+    "Business Analysis": 13
+  },
+  "availableQuestionCount": 50,
+  "validatedQuestionCount": 50,
+  "countByDifficulty": {
+    "foundation": 20,
+    "practitioner": 14,
+    "advanced": 8,
+    "professional": 5,
+    "mastery": 3
+  },
+  "countByType": {
+    "conceptual": 20,
+    "situational_judgment": 12,
+    "analytical": 10,
+    "complex_case": 5,
+    "expert_judgment": 3
+  },
+  "countByLevel": {
+    "1": 20,
+    "2": 14,
+    "3": 8,
+    "4": 5,
+    "5": 3
+  },
+  "compressedSizeBytes": 31598,
+  "uncompressedSizeBytes": 379155,
+  "sha256": "d5adb02033224f3626e6d20f95cbd42c3c7ce541565abed1cca94a13eca964e8",
+  "uncompressedSha256": "bdd120c53c42dbb9ee30e15b7ed3325c5957e1a9a820303344ff554a977d01f6",
+  "requiredAppVersion": "1.0.0-rc.2",
+  "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "downloadPath": "question-packs/capm/questions-v1.0.0.json.gz",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trackId": "PMI-CP",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 120,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 230,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Contracts Management",
+      "label": {
+        "en": "Contracts Management",
+        "id": "Manajemen Kontrak"
+      },
+      "weightPct": 50,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Strategy and Scope",
+      "label": {
+        "en": "Strategy and Scope Management",
+        "id": "Manajemen Strategi & Ruang Lingkup"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Stakeholder Engagement",
+      "label": {
+        "en": "Stakeholder Engagement",
+        "id": "Keterlibatan Pemangku Kepentingan"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Project Governance",
+      "label": {
+        "en": "Project Governance",
+        "id": "Tata Kelola Proyek"
+      },
+      "weightPct": 5,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-CP Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

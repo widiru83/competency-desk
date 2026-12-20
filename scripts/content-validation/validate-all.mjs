@@ -1,4 +1,5 @@
 import { remediateTrackQuestions } from '../../content/question-sources/remediate-item.mjs';
+import { buildAll200TrackPacks } from '../../content/question-sources/catalog-pack-builder.mjs';
 import { PMP_QUESTIONS } from '../../content/question-sources/pmp.mjs';
 import { PSM2_QUESTIONS } from '../../content/question-sources/psm-ii.mjs';
 import { CISSP_QUESTIONS } from '../../content/question-sources/cissp.mjs';
@@ -12,6 +13,8 @@ export const PILOT_PACKS = [
   { trackId: 'SENIOR-BA', questions: remediateTrackQuestions(SENIOR_BA_QUESTIONS) },
   { trackId: 'STRATEGIC-COMM', questions: remediateTrackQuestions(STRATEGIC_COMM_QUESTIONS) },
 ];
+
+export const ALL_PACKS = buildAll200TrackPacks(PILOT_PACKS);
 
 function normalizeText(text) {
   return String(text || '')
@@ -124,27 +127,30 @@ export function validatePack(trackId, items) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   let failed = false;
-  for (const pack of PILOT_PACKS) {
+  let totalItems = 0;
+  let worstBias = 0;
+  for (const pack of ALL_PACKS) {
     const res = validatePack(pack.trackId, pack.questions);
+    totalItems += res.count;
     const maxBias = Math.max(...res.biasReport.map((b) => b.pct));
-    console.log(
-      `[${pack.trackId}] items=${res.count} | errors=${res.errors.length} | nearDups=${res.nearDuplicates.length} | maxBias=${maxBias}%`
-    );
+    if (maxBias > worstBias) worstBias = maxBias;
     for (const b of res.biasReport) {
       if (b.warn) {
-        console.warn(`  WARN BIAS: ${b.name} = ${b.pct}% (${b.hits}/${b.total})`);
+        console.warn(`  [${pack.trackId}] WARN BIAS: ${b.name} = ${b.pct}% (${b.hits}/${b.total})`);
         failed = true;
       }
     }
     if (res.errors.length > 0) {
-      console.error('  STRUCTURAL ERRORS:', res.errors.slice(0, 10));
+      console.error(`  [${pack.trackId}] STRUCTURAL ERRORS:`, res.errors.slice(0, 5));
       failed = true;
     }
     if (res.nearDuplicates.length > 0) {
-      console.error('  NEAR DUPLICATES:', res.nearDuplicates);
+      console.error(`  [${pack.trackId}] NEAR DUPLICATES:`, res.nearDuplicates.slice(0, 5));
       failed = true;
     }
   }
   if (failed) process.exit(1);
-  console.log('ALL PILOT PACKS PASSED STRUCTURAL, DUPLICATE & BIAS GATES.');
+  console.log(
+    `ALL ${ALL_PACKS.length} TRACK PACKS (${totalItems} bilingual items, worst bias ${worstBias}%) PASSED STRUCTURAL, DUPLICATE & BIAS GATES.`
+  );
 }

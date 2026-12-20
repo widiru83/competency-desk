@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { PILOT_PACKS, validatePack } from '../content-validation/validate-all.mjs';
+import { ALL_PACKS, validatePack } from '../content-validation/validate-all.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
 const REPORTS_DIR = path.join(ROOT, 'reports');
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
 
-const results = PILOT_PACKS.map((p) => {
+const results = ALL_PACKS.map((p) => {
   const res = validatePack(p.trackId, p.questions);
   const loSet = new Set(p.questions.map((q) => q.learningObjective));
   const famSet = new Set(p.questions.map((q) => q.scenarioFamily));

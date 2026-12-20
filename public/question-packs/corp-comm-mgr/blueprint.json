@@ -1,0 +1,54 @@
+{
+  "trackId": "CORP-COMM-MGR",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "strategy",
+      "label": {
+        "en": "Communication Strategy & Planning",
+        "id": "Strategi & Perencanaan Komunikasi"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "stakeholders",
+      "label": {
+        "en": "Stakeholder & Executive Advisory",
+        "id": "Pemangku Kepentingan & Penasihatan Eksekutif"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "reputation",
+      "label": {
+        "en": "Reputation, Crisis & Ethics",
+        "id": "Reputasi, Krisis & Etika"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "measurement",
+      "label": {
+        "en": "Research, Channels & Measurement",
+        "id": "Riset, Saluran & Pengukuran"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Corporate Communication Manager Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

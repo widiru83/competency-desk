@@ -1,0 +1,63 @@
+{
+  "trackId": "PfMP",
+  "blueprintVersion": "ECO-PfMP",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 170,
+  "scoredQuestionCount": 150,
+  "pretestQuestionCount": 20,
+  "officialDurationMinutes": 240,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Strategic Alignment",
+      "label": {
+        "en": "Strategic Alignment",
+        "id": "Penyelarasan Strategis"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Governance",
+      "label": {
+        "en": "Governance",
+        "id": "Tata Kelola"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Portfolio Performance",
+      "label": {
+        "en": "Portfolio Performance",
+        "id": "Kinerja Portofolio"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Portfolio Risk Management",
+      "label": {
+        "en": "Portfolio Risk Management",
+        "id": "Manajemen Risiko Portofolio"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Communications Management",
+      "label": {
+        "en": "Communications Management",
+        "id": "Manajemen Komunikasi"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI PfMP Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

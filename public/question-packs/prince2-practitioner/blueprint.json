@@ -1,0 +1,55 @@
+{
+  "trackId": "PRINCE2-PRACTITIONER",
+  "blueprintVersion": "PRINCE2-v7",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 70,
+  "scoredQuestionCount": 70,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "OFFICIAL_THRESHOLD",
+  "officialPassPct": 60,
+  "domains": [
+    {
+      "key": "Principles",
+      "label": {
+        "en": "Applying Principles",
+        "id": "Penerapan 7 Prinsip"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "People",
+      "label": {
+        "en": "Applying People",
+        "id": "Penerapan Aspek People"
+      },
+      "weightPct": 9,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Practices",
+      "label": {
+        "en": "Applying Practices",
+        "id": "Penerapan 7 Praktik"
+      },
+      "weightPct": 51,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Processes",
+      "label": {
+        "en": "Applying Processes",
+        "id": "Penerapan 7 Proses"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PeopleCert PRINCE2 7 Practitioner Syllabus",
+  "verificationStatus": "Officially Verified"
+}

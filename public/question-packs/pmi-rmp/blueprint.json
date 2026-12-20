@@ -1,0 +1,63 @@
+{
+  "trackId": "PMI-RMP",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 115,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 15,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Risk Strategy",
+      "label": {
+        "en": "Risk Strategy and Planning",
+        "id": "Strategi & Perencanaan Risiko"
+      },
+      "weightPct": 22,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Risk Identification",
+      "label": {
+        "en": "Risk Identification",
+        "id": "Identifikasi Risiko"
+      },
+      "weightPct": 23,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Risk Analysis",
+      "label": {
+        "en": "Risk Analysis",
+        "id": "Analisis Risiko"
+      },
+      "weightPct": 23,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Risk Response",
+      "label": {
+        "en": "Risk Response",
+        "id": "Respons Risiko"
+      },
+      "weightPct": 13,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Monitor and Close",
+      "label": {
+        "en": "Monitor and Close Risks",
+        "id": "Pemantauan & Penutupan Risiko"
+      },
+      "weightPct": 19,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-RMP Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

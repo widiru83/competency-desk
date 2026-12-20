@@ -1,0 +1,63 @@
+{
+  "trackId": "PMI-PBA",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 200,
+  "scoredQuestionCount": 175,
+  "pretestQuestionCount": 25,
+  "officialDurationMinutes": 240,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "SCALED_PSYCHOMETRIC_PRACTICE",
+  "domains": [
+    {
+      "key": "Needs Assessment",
+      "label": {
+        "en": "Needs Assessment",
+        "id": "Penilaian Kebutuhan"
+      },
+      "weightPct": 18,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Planning",
+      "label": {
+        "en": "Planning",
+        "id": "Perencanaan"
+      },
+      "weightPct": 22,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Analysis",
+      "label": {
+        "en": "Analysis",
+        "id": "Analisis"
+      },
+      "weightPct": 35,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Traceability",
+      "label": {
+        "en": "Traceability and Monitoring",
+        "id": "Ketertelusuran & Pemantauan"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Evaluation",
+      "label": {
+        "en": "Evaluation",
+        "id": "Evaluasi"
+      },
+      "weightPct": 10,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PMI-PBA Examination Content Outline",
+  "verificationStatus": "Officially Verified"
+}

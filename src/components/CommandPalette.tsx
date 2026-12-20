@@ -59,8 +59,8 @@ export const CommandPalette: React.FC = () => {
     const tracks: NavCommand[] = MASTER_CATALOG.map((tr) => ({
       id: `tr-${tr.trackId}`,
       label: `${tr.trackId} · ${tr.name[lang]}`,
-      sublabel: `${tr.provider} · ${tr.isPilot ? `${tr.questionCountAvailable} Qs Pilot` : tr.status}`,
-      route: tr.isPilot ? `/exam-simulator?track=${encodeURIComponent(tr.trackId)}` : `/certifications?track=${encodeURIComponent(tr.trackId)}`,
+      sublabel: `${tr.provider} · ${tr.questionCountAvailable} Qs · ${tr.status}`,
+      route: `/exam-simulator?track=${encodeURIComponent(tr.trackId)}`,
       kind: 'track',
     }));
     const formulas: NavCommand[] = FORMULA_LAB_ITEMS.map((f) => ({

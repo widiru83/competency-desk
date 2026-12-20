@@ -1,0 +1,64 @@
+{
+  "trackId": "PRINCE2-FOUNDATION",
+  "blueprintVersion": "PRINCE2-v7",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 60,
+  "scoredQuestionCount": 60,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 60,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "OFFICIAL_THRESHOLD",
+  "officialPassPct": 60,
+  "domains": [
+    {
+      "key": "Key Concepts",
+      "label": {
+        "en": "Key Concepts",
+        "id": "Konsep Kunci"
+      },
+      "weightPct": 3,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Principles",
+      "label": {
+        "en": "Principles",
+        "id": "7 Prinsip"
+      },
+      "weightPct": 8,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "People",
+      "label": {
+        "en": "People",
+        "id": "Aspek Manusia (People)"
+      },
+      "weightPct": 14,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Practices",
+      "label": {
+        "en": "Practices",
+        "id": "7 Praktik (Practices)"
+      },
+      "weightPct": 60,
+      "officialWeightPublished": true
+    },
+    {
+      "key": "Processes",
+      "label": {
+        "en": "Processes",
+        "id": "7 Proses"
+      },
+      "weightPct": 15,
+      "officialWeightPublished": true
+    }
+  ],
+  "sourceTitle": "PeopleCert PRINCE2 7 Foundation Syllabus",
+  "verificationStatus": "Officially Verified"
+}

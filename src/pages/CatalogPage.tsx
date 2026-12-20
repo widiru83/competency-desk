@@ -57,8 +57,8 @@ const SCOPE_TITLES: Record<AcademyScope, { en: string; id: string; descEn: strin
   all: {
     en: '200-Track Master Catalog',
     id: 'Katalog Induk 200 Jalur',
-    descEn: 'Full 200-track roadmap spanning 5 live pilot packages and planned future releases.',
-    descId: 'Peta jalan lengkap 200 jalur mencakup 5 paket pilot aktif dan pengembangan bertahap.',
+    descEn: 'Complete 200-track Free Web Edition catalog — every track ships an offline downloadable practice package.',
+    descId: 'Katalog lengkap 200 jalur Edisi Web Gratis — seluruh jalur dilengkapi paket soal siap unduh offline.',
   },
 };
 
@@ -199,7 +199,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
                   {tr.status === 'AVAILABLE' && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
                       <CheckCircle2 className="h-3 w-3" />
-                      {isInstalled ? 'Installed' : `Pilot · ${tr.questionCountAvailable} Qs`}
+                      {isInstalled ? 'Installed' : `${tr.isPilot ? 'Pilot' : 'Pack'} · ${tr.questionCountAvailable} Qs`}
                     </span>
                   )}
                   {tr.status === 'IN_DEVELOPMENT' && (
@@ -236,22 +236,20 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
                   <Info className="h-3.5 w-3.5" />
                   Blueprint
                 </button>
-                {tr.isPilot && (
-                  <button
-                    type="button"
-                    onClick={() =>
-                      navigate(
-                        isInstalled
-                          ? `/exam-simulator?track=${encodeURIComponent(tr.trackId)}`
-                          : `/downloads?focus=${encodeURIComponent(tr.trackId)}`
-                      )
-                    }
-                    className="inline-flex flex-1 items-center justify-center gap-1 rounded-lg bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-800"
-                  >
-                    <Play className="h-3.5 w-3.5" />
-                    {isInstalled ? (lang === 'id' ? 'Buka Ujian' : 'Open Exam') : lang === 'id' ? 'Unduh Paket' : 'Get Package'}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() =>
+                    navigate(
+                      isInstalled
+                        ? `/exam-simulator?track=${encodeURIComponent(tr.trackId)}`
+                        : `/downloads?focus=${encodeURIComponent(tr.trackId)}`
+                    )
+                  }
+                  className="inline-flex flex-1 items-center justify-center gap-1 rounded-lg bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-800"
+                >
+                  <Play className="h-3.5 w-3.5" />
+                  {isInstalled ? (lang === 'id' ? 'Buka Ujian' : 'Open Exam') : lang === 'id' ? 'Unduh Paket' : 'Get Package'}
+                </button>
               </div>
             </div>
           );

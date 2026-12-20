@@ -1,0 +1,54 @@
+{
+  "trackId": "AI-FUND",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "foundations",
+      "label": {
+        "en": "AI & ML Foundations & Modeling",
+        "id": "Fondasi & Pemodelan AI/ML"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "engineering",
+      "label": {
+        "en": "LLM, Generative AI & MLOps",
+        "id": "LLM, AI Generatif & MLOps"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "governance",
+      "label": {
+        "en": "AI Governance, Ethics & Risk (NIST/ISO 42001)",
+        "id": "Tata Kelola, Etika & Risiko AI"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "strategy",
+      "label": {
+        "en": "AI Product, Delivery & Transformation",
+        "id": "Produk, Penyampaian & Transformasi AI"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Artificial Intelligence Fundamentals Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

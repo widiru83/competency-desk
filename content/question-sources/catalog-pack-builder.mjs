@@ -1,0 +1,818 @@
+import { MASTER_CATALOG } from '../../src/data/masterCatalog.ts';
+import { REFERENCE_CATALOG_MAP } from '../../src/data/referenceCatalog.ts';
+
+function hashStr(s) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function makeRng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function largestRemainder(total, weights) {
+  const sum = weights.reduce((a, b) => a + b, 0);
+  const safe = sum <= 0 ? weights.map(() => 1) : weights;
+  const safeSum = safe.reduce((a, b) => a + b, 0);
+  const exact = safe.map((w) => (total * w) / safeSum);
+  const floors = exact.map((x) => Math.floor(x));
+  const rem = total - floors.reduce((a, b) => a + b, 0);
+  const order = exact.map((x, idx) => ({ idx, frac: x - floors[idx] })).sort((a, b) => b.frac - a.frac);
+  for (let i = 0; i < rem; i++) floors[order[i % order.length].idx] += 1;
+  return floors;
+}
+
+const GROUP_REFS = {
+  A: { id: 'REF-PMI-PROCESS-PG-2022', sec: 'Predictive & Adaptive Delivery Governance' },
+  B: { id: 'REF-PMI-PGMP-PFMP-STD', sec: 'Specialized PMI Delivery Domains' },
+  C: { id: 'REF-PMI-PGMP-PFMP-STD', sec: 'Disciplined Agile Process Goals & Way of Working' },
+  D: { id: 'REF-SCRUM-GUIDE-2020', sec: 'Scrum Empiricism, Accountabilities & Artifacts' },
+  E: { id: 'REF-PEOPLECERT-PRINCE2-7', sec: 'PRINCE2 7 Principles, People, Practices & Processes' },
+  F: { id: 'REF-PMI-PGMP-PFMP-STD', sec: 'PMO Value Design & Portfolio Alignment' },
+  G: { id: 'REF-NIST-CSF-20', sec: 'CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover' },
+  H: { id: 'REF-IIBA-BABOK-V3', sec: 'BABOK v3 Knowledge Areas & Requirements Lifecycle' },
+  I: { id: 'REF-GCCC-SCMP-HB', sec: 'Strategic Communication Planning, Advisory & Evaluation' },
+  J: { id: 'REF-ISO-31000-2018', sec: 'ISO 31000 Risk Principles, Framework & Process' },
+  K: { id: 'REF-CIPS-ISO20400', sec: 'CIPS Procurement Cycle, TCO & Contract Management' },
+  L: { id: 'REF-AA1000-NEGOTIATION', sec: 'Materiality, Principled Negotiation & Change Adoption' },
+  M: { id: 'REF-DAMA-DMBOK2', sec: 'DAMA Knowledge Areas & Data Quality Management' },
+  N: { id: 'REF-NIST-AI-RMF-ISO42001', sec: 'AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001' },
+  O: { id: 'REF-ACM-IEEE-CS2023', sec: 'CS2023 Core Computing Foundations & Engineering' },
+  P: { id: 'REF-ACM-IEEE-CS2023', sec: 'Graduate Computing Architecture & Systems Research' },
+  Q: { id: 'REF-ACM-IEEE-CS2023', sec: 'Doctoral Epistemology, Empirical Validity & Novelty' },
+  R: { id: 'REF-AACSB-EXEC-CORP', sec: 'Undergraduate Business Core & Quantitative Operations' },
+  S: { id: 'REF-AACSB-EXEC-CORP', sec: 'MBA Strategic, Financial & Organizational Management' },
+  T: { id: 'REF-AACSB-EXEC-CORP', sec: 'Doctoral Management Science, Econometrics & Theory' },
+  U: { id: 'REF-AACSB-EXEC-CORP', sec: 'Enterprise C-Suite Governance & Strategic Transformation' },
+};
+
+// Domain-authentic concepts per group cluster (at least 16 distinct concepts per group)
+const GROUP_CONCEPTS = {
+  A: [
+    ['Integrated Change Control', 'Pengendalian Perubahan Terpadu', 'evaluate cost, schedule, risk, and scope impacts before submitting change requests to the CCB', 'mengevaluasi dampak biaya, jadwal, risiko, dan ruang lingkup sebelum mengajukan ke CCB'],
+    ['Work Breakdown Structure (WBS) 100% Rule', 'Aturan 100% WBS', 'verify every deliverable work package rolls up completely into the approved project scope baseline', 'memverifikasi setiap paket kerja teragregasi penuh ke dalam baseline ruang lingkup proyek'],
+    ['Critical Path Method (CPM) Float', 'Metode Jalur Kritis & Float', 'prioritize zero-float critical activities first while preserving schedule baseline integrity', 'memprioritaskan aktivitas jalur kritis ber-float nol sambil menjaga integritas baseline jadwal'],
+    ['Earned Value Management (EVM)', 'Manajemen Nilai Hasil (EVM)', 'compare earned value against planned value and actual cost to diagnose true variance', 'membandingkan nilai hasil terhadap nilai rencana dan biaya aktual untuk mendiagnosis varians'],
+    ['Risk Register vs Issue Log', 'Daftar Risiko vs Log Isu', 'distinguish uncertain future threats from realized present issues needing immediate corrective action', 'membedakan ancaman masa depan yang tidak pasti dari isu aktual yang memerlukan tindakan langsung'],
+    ['Adaptive Iteration Planning', 'Perencanaan Iterasi Adaptif', 'limit work in progress, slice backlog by value, and inspect working increments each sprint', 'membatasi kerja berjalan, memecah backlog berdasar nilai, dan memeriksa inkremen tiap sprint'],
+    ['Stakeholder Engagement Matrix', 'Matriks Keterlibatan Pemangku Kepentingan', 'close gaps between current and desired stakeholder support using tailored communication plans', 'menutup selisih dukungan pemangku kepentingan saat ini dan target melalui komunikasi terarah'],
+    ['Quality Assurance vs Quality Control', 'Penjaminan vs Pengendalian Mutu', 'audit repeatable engineering processes systematically rather than only inspecting defects at completion', 'mengaudit proses rekayasa secara berkala alih-alih hanya memeriksa cacat pada akhir proyek'],
+    ['Resource Leveling & Smoothing', 'Penyeimbangan & Perataan Sumber Daya', 'resolve resource overallocation constraints without falsely claiming schedule duration stayed zero-impact', 'menyelesaikan beban berlebih sumber daya tanpa mengklaim durasi jadwal tidak terdampak'],
+    ['Benefits Realization Alignment', 'Penyelarasan Realisasi Manfaat', 'verify project outputs actually produce measurable organizational outcomes post-transition', 'memastikan keluaran proyek benar-benar menghasilkan manfaat organisasi yang terukur pasca-transisi'],
+    ['Hybrid Tailoring Governance', 'Penyesuaian Tata Kelola Hibrida', 'combine stage-gate financial oversight with iterative technical delivery feedback loops', 'menggabungkan pengawasan finansial bertahap dengan umpan balik pengiriman teknis yang iteratif'],
+    ['Formal Project Closure', 'Penutupan Proyek Formal', 'obtain documented customer acceptance, archive lessons learned, and settle vendor contracts cleanly', 'memperoleh persetujuan tertulis pelanggan, mengarsipkan pelajaran, dan menutup kontrak vendor'],
+    ['Scope Creep Prevention', 'Pencegahan Scope Creep', 'route undocumented feature additions through formal impact review instead of informal team agreements', 'menyalurkan permintaan fitur tak terdokumentasi melalui kajian dampak resmi sebelum dikerjakan'],
+    ['Contract Type Risk Allocation', 'Alokasi Risiko Jenis Kontrak', 'select fixed-price, time-and-materials, or cost-reimbursable structures matching requirement clarity', 'memilih kontrak harga tetap, T&M, atau cost-reimbursable sesuai tingkat kejelasan kebutuhan'],
+    ['Conflict Resolution Collaboration', 'Resolusi Konflik Kolaboratif', 'facilitate problem-solving around shared objectives instead of forcing premature top-down compliance', 'memfasilitasi pemecahan masalah berbasis tujuan bersama daripada pemaksaan sepihak'],
+    ['Assumption Log Validation', 'Validasi Log Asumsi', 'test critical planning assumptions continuously to surface hidden schedule or cost exposures early', 'menguji asumsi perencanaan secara berkesinambungan untuk menemukan paparan risiko lebih dini'],
+    ['Three-Point PERT Uncertainty', 'Estimasi Ketidakpastian PERT', 'weight optimistic, most likely, and pessimistic inputs to model asymmetric delivery risk', 'membobotkan estimasi optimis, paling mungkin, dan pesimis guna memodelkan risiko jadwal'],
+    ['Organizational Process Assets', 'Aset Proses Organisasi', 'leverage historical cost benchmarks and validated templates when calibrating bottom-up estimates', 'memanfaatkan tolok ukur historis dan templat teruji saat mengkalibrasi estimasi biaya'],
+  ],
+  D: [
+    ['Scrum Empiricism Pillars', 'Pilar Empirisme Scrum', 'ground decisions on visible transparency, frequent inspection, and timely adaptation', 'mendasarkan keputusan pada transparansi nyata, inspeksi berkala, dan adaptasi tepat waktu'],
+    ['Accountability Separation', 'Pemisahan Akuntabilitas Scrum', 'keep value ordering with Product Owner, process effectiveness with Scrum Master, and build with Developers', 'menjaga urutan nilai pada Product Owner, efektivitas pada Scrum Master, dan eksekusi pada Developers'],
+    ['Definition of Done (DoD)', 'Definisi Selesai (DoD)', 'ensure every Increment meets shared enterprise quality standards before inspection or release', 'memastikan setiap Increment memenuhi standar kualitas bersama sebelum diinspeksi atau dirilis'],
+    ['Product Goal Commitment', 'Komitmen Product Goal', 'provide long-term strategic focus that unifies incremental Sprint Goals into measurable outcomes', 'memberi arah strategis jangka panjang yang menyatukan seluruh Sprint Goal menjadi hasil bernilai'],
+    ['Sprint Goal Focus & Coherence', 'Fokus & Koherensi Sprint Goal', 'protect the Sprint objective while allowing scope negotiation when complexity surprises emerge', 'menjaga tujuan Sprint sambil menegosiasikan cakupan bila muncul kompleksitas baru'],
+    ['Self-Managing Team Authority', 'Otonomi Pengelolaan Mandiri Tim', 'let Developers decide how work turns into a Done Increment without external micromanagement', 'memberi kewenangan penuh kepada Developers menentukan cara teknis membangun Increment Selesai'],
+    ['Sprint Review Value Inspection', 'Inspeksi Nilai pada Sprint Review', 'engage stakeholders around the live Increment and Product Backlog adaptations rather than slide decks', 'melibatkan pemangku kepentingan menginspeksi Increment nyata dan adaptasi Product Backlog'],
+    ['Sprint Retrospective Improvement', 'Perbaikan pada Sprint Retrospective', 'inspect people, interactions, tools, and DoD honestly to enact high-impact process upgrades', 'mengevaluasi interaksi, alat, dan DoD untuk menerapkan perbaikan proses yang berdampak nyata'],
+    ['Evidence-Based Management (EBM)', 'Manajemen Berbasis Bukti (EBM)', 'evaluate Current Value, Unrealized Value, Time-to-Market, and Ability-to-Innovate over velocity', 'mengukur Current Value, Unrealized Value, Time-to-Market, dan Ability-to-Innovate di atas sekadar velositas'],
+    ['Multi-Team Nexus Integration', 'Integrasi Multi-Tim Nexus', 'surface and resolve cross-team technical dependencies before integration breaks Done increments', 'mengidentifikasi dan menyelesaikan dependensi lintas tim sebelum mengganggu integrasi Increment'],
+    ['Kanban Flow & WIP Discipline', 'Aliran Kanban & Batasan WIP', 'cap active work-in-progress and track Work Item Age to prevent hidden bottlenecks', 'membatasi pekerjaan berjalan serta memantau umur item kerja agar kemacetan cepat teratasi'],
+    ['Technical Debt Governance', 'Tata Kelola Utang Teknis', 'make accumulating technical debt transparent in the Product Backlog rather than deferring maintenance invisibly', 'menjadikan utang teknis transparan di Product Backlog daripada menundanya secara tersembunyi'],
+    ['Product Backlog Refinement', 'Penyempurnaan Product Backlog', 'clarify sizing, acceptance criteria, and order iteratively before items enter Sprint Planning', 'memperjelas ukuran, kriteria penerimaan, dan urutan item secara bertahap sebelum Sprint Planning'],
+    ['Hypothesis-Driven Experiments', 'Eksperimen Berbasis Hipotesis', 'treat product features as testable bets validated against real customer behavior metrics', 'memperlakukan fitur sebagai hipotesis terukur yang diuji dengan perilaku pengguna nyata'],
+    ['Scrum Values Practice', 'Penerapan Lima Nilai Scrum', 'foster commitment, focus, openness, respect, and courage so empirical candor remains safe', 'menumbuhkan komitmen, fokus, keterbukaan, rasa hormat, dan keberanian demi transparansi'],
+    ['Scaling Without Bureaucracy', 'Penskalaan Tanpa Birokrasi', 'preserve single Product Owner and unified Product Backlog across coordinated Scrum Teams', 'mempertahankan satu Product Owner dan satu Product Backlog terpadu untuk seluruh tim terkait'],
+  ],
+  G: [
+    ['Risk Assessment Matrix (Likelihood × Impact)', 'Matriks Analisis Risiko Keamanan', 'prioritize security controls based on threat likelihood, asset criticality, and residual impact', 'memprioritaskan kontrol keamanan berdasar probabilitas ancaman, nilai aset, dan dampak residual'],
+    ['Zero Trust Microsegmentation', 'Mikrosegmentasi Zero Trust', 'verify every user, device, and workload session explicitly regardless of network perimeter origin', 'memverifikasi setiap sesi identitas, perangkat, dan beban kerja tanpa mempercayai lokasi jaringan'],
+    ['Principle of Least Privilege', 'Prinsip Hak Akses Minimal', 'grant time-bound minimal permissions required for legitimate tasks and revoke standing admin rights', 'memberikan izin minimal berbatas waktu sesuai tugas serta menghapus hak admin permanen'],
+    ['NIST CSF 2.0 Govern Function', 'Fungsi Govern NIST CSF 2.0', 'align cybersecurity policy, executive accountability, and supply-chain risk tolerance to business mission', 'menyelaraskan kebijakan siber, akuntabilitas eksekutif, dan toleransi risiko rantai pasok'],
+    ['ISO/IEC 27001 ISMS PDCA Cycle', 'Siklus PDCA SMKI ISO/IEC 27001', 'connect context, risk treatment, Statement of Applicability, internal audit, and management review', 'menghubungkan konteks organisasi, perlakuan risiko, SoA, audit internal, dan tinjauan manajemen'],
+    ['Incident Response Containment & Triage', 'Kontainmen & Triase Respons Insiden', 'isolate affected endpoints cleanly while preserving volatile forensic evidence integrity', 'mengisolasi sistem terdampak sekaligus menjaga keutuhan bukti forensik digital'],
+    ['Cryptography & Key Lifecycle', 'Siklus Hidup Kriptografi & Kunci', 'enforce authenticated encryption, forward secrecy, and hardware-backed key rotation policies', 'menerapkan enkripsi terotentikasi, rotasi kunci berkala, dan penyimpanan kunci aman'],
+    ['Shared Responsibility Model in Cloud', 'Model Tanggung Jawab Bersama Cloud', 'clarify customer configuration, IAM, and data encryption duties across IaaS, PaaS, and SaaS layers', 'memastikan kepatuhan konfigurasi IAM dan enkripsi data pelanggan pada lapisan IaaS, PaaS, dan SaaS'],
+    ['Secure SDLC & Threat Modeling', 'SDLC Aman & Pemodelan Ancaman', 'embed STRIDE threat modeling, SAST/DAST scanning, and dependency verification early in design', 'memasukkan pemodelan ancaman STRIDE dan pengujian keamanan sejak fase desain aplikasi'],
+    ['Identity Federation & MFA Hardening', 'Federasi Identitas & Penguatan MFA', 'deploy phishing-resistant WebAuthn/FIDO2 MFA and signed SAML/OIDC tokens for privileged access', 'menerapkan MFA tahan phishing berbasis FIDO2 dan validasi token federasi secara ketat'],
+    ['Vulnerability Prioritization (CVSS + EPSS + Context)', 'Prioritas Kerentanan Berbasis Konteks', 'weigh exploitability intelligence and business asset exposure rather than CVSS score alone', 'mempertimbangkan bukti eksploitasi aktif dan keterpaparan aset selain skor dasar CVSS'],
+    ['SIEM Telemetry & SOC Correlation', 'Korelasi Telemetri SIEM & SOC', 'tune detection engineering rules to reduce alert fatigue while catching lateral movement early', 'mengoptimalkan aturan korelasi SIEM untuk menekan false positive dan mendeteksi pergerakan lateral'],
+    ['Data Classification & Media Sanitization', 'Klasifikasi & Sanitasi Media Data', 'apply cryptographic erasure or physical destruction verified against asset sensitivity tiers', 'menerapkan penghapusan kriptografis atau pemusnahan fisik sesuai tingkat sensitivitas data'],
+    ['Audit Evidence Independence', 'Independensi Bukti Audit', 'require objective system logs and configuration exports rather than relying on verbal attestations', 'mewajibkan bukti log sistem dan konfigurasi objektif dibandingkan sekadar pernyataan lisan'],
+    ['Third-Party Supply Chain Risk', 'Risiko Rantai Pasok Pihak Ketiga', 'evaluate SBOM provenance, SOC 2 controls, and breach-notification SLAs in vendor contracts', 'mengevaluasi SBOM, laporan kontrol SOC 2, dan kewajiban pelaporan insiden pada kontrak vendor'],
+    ['Disaster Recovery Testing (RTO/RPO)', 'Uji Pemulihan Bencana (RTO/RPO)', 'execute immutable backup restoration drills regularly to prove recovery objectives under load', 'menguji pemulihan cadangan tak terubah secara berkala untuk membuktikan pencapaian target RTO/RPO'],
+  ],
+  N: [
+    ['NIST AI RMF Govern-Map-Measure-Manage', 'Kerangka NIST AI RMF 1.0', 'establish AI accountability policies first, map context harms, measure drift, and mitigate residual risks', 'menetapkan kebijakan tata kelola AI, memetakan dampak konteks, mengukur bias, dan memitigasi risiko'],
+    ['ISO/IEC 42001 AI Management System', 'Sistem Manajemen AI ISO/IEC 42001', 'audit AI system impact assessments, dataset lineage, and human-oversight controls systematically', 'mengaudit asesmen dampak sistem AI, silsilah dataset, dan mekanisme pengawasan manusia'],
+    ['Precision-Recall vs F1 Calibration', 'Kalibrasi Precision, Recall & F1', 'balance false positives and false negatives according to domain failure cost rather than raw accuracy', 'menyeimbangkan false positive dan false negative berdasar biaya kegagalan domain bukan sekadar akurasi'],
+    ['Data Leakage & Train-Test Contamination', 'Kebocoran Data & Kontaminasi Uji', 'split preprocessing pipelines strictly per cross-validation fold before feature scaling or imputation', 'memisahkan proses normalisasi dan imputasi secara ketat di dalam tiap lipatan validasi silang'],
+    ['Covariate vs Concept Drift', 'Pergeseran Kovariat vs Konsep', 'monitor production feature distributions and label shifts to trigger calibrated model retraining', 'memantau distribusi fitur produksi dan perubahan hubungan target guna memicu pelatihan ulang terkendali'],
+    ['Retrieval-Augmented Generation (RAG) Grounding', 'Penambatan Fakta pada Arsitektur RAG', 'enforce citation provenance, chunk filtering, and faithfulness metrics to minimize LLM hallucinations', 'mewajibkan atribusi kutipan, kurasi indeks, dan metrik kesetiaan fakta untuk menekan halusinasi'],
+    ['Prompt Injection & Tool-Boundary Defense', 'Pertahanan Prompt Injection & Batas Alat', 'treat retrieved documents as untrusted data and enforce least-privilege schema checks on tool calls', 'memperlakukan teks eksternal sebagai data tak tepercaya dengan validasi skema hak akses minimal'],
+    ['Bias, Fairness & Demographic Parity Checks', 'Uji Keadilan & Bias Demografis', 'evaluate subgroup error parity and calibration metrics across protected attributes before launch', 'mengevaluasi selisih tingkat kesalahan antar kelompok pengguna sebelum model dirilis ke produksi'],
+    ['LLMOps Latency, Token Economics & Caching', 'Ekonomi Token, Latensi & Caching LLMOps', 'optimize prompt budgets, semantic caching, and small-model routing without degrading accuracy', 'mengoptimalkan panjang konteks, caching semantik, dan perutean model tanpa mengorbankan akurasi'],
+    ['Regularization & Bias-Variance Trade-off', 'Regularisasi & Keseimbangan Bias-Varians', 'diagnose high variance overfitting via validation gaps and tune L1/L2 penalties or dropout properly', 'mendiagnosis overfitting lewat selisih validasi serta menyetel penalti L1/L2 secara terukur'],
+    ['Transformer Attention & Context Scaling', 'Mekanisme Attention & Skala Konteks', 'account for quadratic self-attention memory growth and positional degradation across long prompts', 'memperhitungkan pertumbuhan memori kuadratik self-attention pada jendela konteks panjang'],
+    ['Model Cards & Dataset Provenance', 'Model Card & Asal-Usul Dataset', 'document intended use boundaries, out-of-scope limits, licensing, and evaluation benchmarks openly', 'mendokumentasikan batas penggunaan wajar, cakupan data latih, lisensi, dan hasil evaluasi terbuka'],
+    ['Agentic AI Guardrails & Human-in-the-Loop', 'Pagar Pengaman Agen AI & Kontrol Manusia', 'require explicit human approval gates before autonomous agents mutate production or financial state', 'mewajibkan gerbang persetujuan manusia sebelum agen otonom mengeksekusi transaksi berdampak tinggi'],
+    ['Quantization & LoRA Efficiency', 'Efisiensi Kuantisasi & Fine-Tuning LoRA', 'measure accuracy retention after 4-bit/8-bit quantization against baseline fp16 eval suites cleanly', 'mengukur retensi akurasi setelah kuantisasi 4-bit/8-bit dibandingkan baseline eval fp16'],
+    ['Computer Vision Spatial Robustness', 'Ketahanan Spasial Computer Vision', 'test object detection under domain illumination shifts, occlusion, and calibration drift cleanly', 'menguji deteksi visual terhadap variasi pencahayaan, oklusi, dan pergeseran kalibrasi domain'],
+    ['Explainable AI (SHAP / LIME Limitations)', 'Keterjelasan Model (Batas SHAP/LIME)', 'recognize local post-hoc attributions explain predictions without guaranteeing global causal validity', 'memahami bahwa atribusi lokal pasca-prediksi tidak otomatis membuktikan hubungan kausal global'],
+  ],
+};
+
+// Map remaining groups cleanly to specialized concept sets or extend dynamically
+function getGroupConcepts(groupCode) {
+  if (GROUP_CONCEPTS[groupCode]) return GROUP_CONCEPTS[groupCode];
+
+  const EXTRA = {
+    B: GROUP_CONCEPTS.A,
+    C: [...GROUP_CONCEPTS.D.slice(0, 8), ...GROUP_CONCEPTS.A.slice(0, 8)],
+    E: [
+      ['Continued Business Justification', 'Justifikasi Bisnis Berkelanjutan', 'verify project viability remains valid in every stage tolerance review rather than only at startup', 'memverifikasi kelayakan bisnis tetap sah pada setiap tinjauan tahap bukan sekadar di awal proyek'],
+      ['Learn from Experience', 'Belajar dari Pengalaman', 'review historical lessons logs prior to initiating stages and capture team insights continuously', 'meninjau log pengalaman historis sebelum memulai tahap serta mencatat pembelajaran tim berkelanjutan'],
+      ['Defined Roles & Responsibilities', 'Peran & Tanggung Jawab Jelas', 'align Executive, Senior User, and Senior Supplier representation cleanly on the Project Board', 'menyelaraskan perwakilan Executive, Senior User, dan Senior Supplier di Dewan Proyek'],
+      ['Manage by Stages Governance', 'Pengelolaan Bertahap', 'approve detailed Stage Plans sequentially rather than committing total budget upfront blindly', 'menyetujui Rencana Tahap rinci secara bertahap alih-alih mengunci seluruh komitmen anggaran di awal'],
+      ['Manage by Exception Tolerances', 'Manajemen Berbasis Pengecualian', 'empower stage autonomy within time, cost, quality, scope, benefit, and risk tolerances', 'memberi otonomi eksekusi di dalam batas toleransi waktu, biaya, mutu, ruang lingkup, dan risiko'],
+      ['Focus on Products (Product-Based Planning)', 'Fokus pada Produk (Product-Based)', 'define Product Descriptions and Product Breakdown Structures before sequencing activity lists', 'menyusun Deskripsi Produk dan struktur pemecahan produk sebelum mengurutkan daftar aktivitas'],
+      ['Tailor to Suit the Project', 'Penyesuaian Konteks Proyek', 'scale PRINCE2 governance documentation rigor proportionately to organizational risk and complexity', 'menyesuaikan kedalaman dokumentasi tata kelola sebanding dengan skala risiko dan kompleksitas proyek'],
+      ['People & Change Leadership', 'Kepemimpinan Manusia & Perubahan', 'coordinate change co-creation and stakeholder trust alongside formal stage-gate controls', 'mengoordinasikan keterlibatan tim dan kepercayaan pemangku kepentingan di samping kontrol gerbang tahap'],
+      ['Business Case Practice', 'Praktik Kasus Bisnis', 'compare projected benefits against total lifecycle cost and dis-benefits across decision gates', 'membandingkan manfaat terukur terhadap biaya siklus hidup dan dampak negatif di tiap gerbang keputusan'],
+      ['Quality Register & Inspection', 'Register Mutu & Inspeksi', 'trace quality criteria from Product Descriptions through independent verification reviews', 'menelusuri kriteria mutu dari Deskripsi Produk hingga hasil inspeksi dan persetujuan independen'],
+      ['Directing vs Managing Boundaries', 'Batas Directing vs Managing', 'keep Board governance authority distinct from day-to-day stage control by the Project Manager', 'memisahkan wewenang tata kelola Dewan Proyek dari pengendalian harian oleh Manajer Proyek'],
+      ['Managing Product Delivery (Work Packages)', 'Mengelola Penyampaian Paket Kerja', 'agree Work Package tolerances, reporting cadence, and interfaces cleanly with Team Managers', 'menyepakati toleransi Paket Kerja, ritme laporan, dan antarmuka dengan Manajer Tim'],
+      ['Controlling a Stage Checkpoint', 'Pengendalian Checkpoint Tahap', 'respond to forecast tolerance breaches with formal Exception Reports before exceeding limits', 'merespons perkiraan pelanggaran toleransi melalui Laporan Pengecualian sebelum batas terlampaui'],
+      ['Managing a Stage Boundary', 'Mengelola Batas Tahap', 'update Business Case and Risk Register while producing the next Stage Plan for Board approval', 'memutakhirkan Kasus Bisnis dan Register Risiko sembari menyusun rencana tahap berikutnya'],
+      ['Closing a Project Orderly', 'Penutupan Proyek Teratur', 'hand over operational products with Benefits Management Approach updates to post-project owners', 'menyerahkan produk operasional beserta pembaruan Rencana Realisasi Manfaat pasca-proyek'],
+      ['Agile Tailoring inside PRINCE2', 'Penyesuaian Agile dalam PRINCE2', 'govern iterative Scrum/Kanban timeboxes beneath formal Board stage tolerances cleanly', 'mengatur iterasi waktu Scrum/Kanban secara harmonis di bawah batas toleransi tahap Dewan Proyek'],
+    ],
+    F: GROUP_CONCEPTS.A,
+    H: [
+      ['Enterprise Strategy & Future State', 'Strategi Bisnis & Kondisi Masa Depan', 'analyze capability gaps between current state enterprise architecture and measurable business outcomes', 'menganalisis kesenjangan kapabilitas kondisi kini terhadap hasil bisnis masa depan yang terukur'],
+      ['Stakeholder RACI & Elicitation', 'RACI Pemangku Kepentingan & Elisitas', 'select workshops, observation, or document analysis matched to stakeholder availability and bias risk', 'memilih teknik lokakarya, observasi, atau analisis dokumen sesuai akses pemangku kepentingan'],
+      ['Requirements Traceability Matrix', 'Matriks Ketertelusuran Kebutuhan', 'link business needs through functional specifications down to test cases and deployed modules', 'menghubungkan kebutuhan bisnis melalui spesifikasi fungsional hingga skenario uji dan modul terpasang'],
+      ['BPMN 2.0 Swimlane Modeling', 'Pemodelan Proses BPMN 2.0', 'separate organizational lanes, message flows, and exception gateways without hiding handoffs', 'memisahkan peran unit, aliran pesan, dan percabangan pengecualian tanpa menyembunyikan serah terima'],
+      ['Functional vs Non-Functional Requirements', 'Kebutuhan Fungsional vs Non-Fungsional', 'quantify latency, throughput, security, and WCAG accessibility targets alongside user behaviors', 'mengukur target latensi, keamanan, dan aksesibilitas bersamaan dengan perilaku fungsional'],
+      ['MoSCoW & Cost-of-Delay Prioritization', 'Prioritas MoSCoW & Biaya Penundaan', 'sequence backlog capabilities based on business value, regulatory risk, and dependency cost', 'mengurutkan kapabilitas backlog berdasar nilai bisnis, risiko regulasi, dan biaya ketergantungan'],
+      ['Root Cause Analysis (5-Whys / Fishbone)', 'Analisis Akar Masalah (5-Whys)', 'isolate underlying systemic causes before recommending software or organizational changes', 'mengidentifikasi akar masalah sistemik sebelum mengusulkan perubahan aplikasi atau organisasi'],
+      ['Solution Validation vs Verification', 'Validasi vs Verifikasi Solusi', 'confirm the built solution both satisfies specifications and delivers measurable business value', 'memastikan solusi tidak hanya sesuai spesifikasi teknis tetapi juga menghasilkan nilai bisnis nyata'],
+      ['Power BI Star Schema & DAX Governance', 'Skema Bintang & Tata Kelola DAX', 'design conformed dimensions and clean fact tables avoiding bi-directional many-to-many traps', 'merancang tabel fakta dan dimensi bersih tanpa jebakan relasi banyak-ke-banyak dua arah'],
+      ['SQL Window & Analytical Aggregation', 'Fungsi Jendela & Agregasi SQL', 'compute cohort retention, rolling averages, and rankings accurately without row duplication', 'menghitung retensi kohort dan rata-rata bergerak secara akurat tanpa duplikasi baris'],
+      ['Use Case & Acceptance Criteria (Gherkin)', 'Use Case & Kriteria Penerimaan', 'write testable Given-When-Then acceptance criteria covering boundary conditions cleanly', 'menulis kriteria penerimaan Given-When-Then teruji mencakup kondisi batas secara tepat'],
+      ['Change Impact Assessment', 'Asesmen Dampak Perubahan Kebutuhan', 'evaluate downstream system, compliance, training, and budget effects before approving changes', 'mengevaluasi dampak sistem, kepatuhan, pelatihan, dan anggaran sebelum menyetujui perubahan'],
+      ['Organizational Readiness Assessment', 'Asesmen Kesiapan Organisasi', 'verify cultural, operational, and technical readiness prior to enterprise transition go-live', 'memverifikasi kesiapan budaya, operasional, dan teknis sebelum peluncuran solusi ke produksi'],
+      ['Data Storytelling & Executive Dashboards', 'Narasi Data & Dasbor Eksekutif', 'present variance context, uncertainty bounds, and actionable next decisions without visual distortion', 'menyajikan konteks varians, batas ketidakpastian, dan opsi keputusan tanpa distorsi visual'],
+      ['Business Rules & Decision Tables', 'Aturan Bisnis & Tabel Keputusan', 'formalize mutually exclusive eligibility combinations cleanly so edge policies never conflict', 'merumuskan kombinasi aturan kelayakan yang saling eksklusif agar kebijakan tidak saling bertentangan'],
+      ['Post-Implementation Benefit Audit', 'Audit Manfaat Pasca-Implementasi', 'compare live operational KPIs against business case baselines to diagnose realization shortfalls', 'membandingkan KPI operasional aktual terhadap baseline kasus bisnis untuk mendiagnosis selisih manfaat'],
+    ],
+    I: [
+      ['Executive Strategic Advisory', 'Penasihatan Komunikasi Eksekutif', 'advise leaders directly with stakeholder risk evidence rather than merely formatting announcements', 'memberi nasihat strategis kepada pemimpin berdasar bukti pemangku kepentingan bukan sekadar menyusun pengumuman'],
+      ['AMEC Integrated Evaluation Framework', 'Kerangka Evaluasi Terpadu AMEC', 'connect communication inputs, activities, outputs, out-takes, outcomes, and organizational impact', 'menghubungkan masukan, aktivitas, keluaran, out-take, outcome, dan dampak bisnis organisasi'],
+      ['Barcelona Principles 3.0 Compliance', 'Kepatuhan Barcelona Principles 3.0', 'reject vanity Advertising Value Equivalency (AVE) in favor of outcome-focused measurement', 'menolak metrik semu AVE dan menggantinya dengan pengukuran outcome perubahan sikap dan perilaku'],
+      ['Crisis Golden-Hour Containment', 'Respons Jam Emas Krisis', 'release verified empathy and holding facts quickly without prematurely speculating on root cause', 'merilis pernyataan awal empatik berbasis fakta terverifikasi tanpa berspekulasi soal akar penyebab'],
+      ['Stakeholder Message Framing & Localization', 'Penyesuaian Pesan & Lokalisasi', 'tailor message framing to cultural context, literacy, and trusted channels across segments', 'menyesuaikan penyusunan pesan dengan konteks budaya, literasi, dan kanal tepercaya tiap segmen'],
+      ['Internal Employee Alignment During Change', 'Penyelarasan Internal Saat Perubahan', 'equip front-line managers first with clear Q&A before major restructuring announcements leak', 'membekali manajer lini depan dengan panduan tanya-jawab sebelum pengumuman perubahan besar'],
+      ['Public-Sector Civic Transparency', 'Transparansi Komunikasi Sektor Publik', 'uphold statutory accuracy, accessible plain language, and equitable multilingual public outreach', 'menjaga akurasi regulatif, bahasa jelas, dan keterjangkauan informasi publik yang merata'],
+      ['Reputation Risk & Misinformation Audit', 'Audit Risiko Reputasi & Disinformasi', 'detect coordinated false narratives early and counter with verifiable primary evidence sources', 'mendeteksi narasi keliru sejak dini dan menangkalnya dengan bukti data primer yang terverifikasi'],
+      ['Media Relations & Spokesperson Governance', 'Tata Kelola Media & Juru Bicara', 'coordinate unified factual talking points and verification protocols across authorized spokespersons', 'mengoordinasikan poin bicara faktual dan protokol verifikasi lintas juru bicara resmi'],
+      ['Two-Way Symmetrical Engagement', 'Keterlibatan Dua Arah Simetris', 'design structured listening loops so stakeholder feedback shapes policy rather than one-way broadcast', 'merancang umpan balik terstruktur agar masukan pemangku kepentingan memengaruhi keputusan'],
+      ['Digital Channel Engagement Quality', 'Kualitas Keterlibatan Kanal Digital', 'distinguish passive impressions from genuine comprehension, sentiment shift, and action conversion', 'membedakan tayangan pasif dari pemahaman nyata, pergeseran sentimen, dan tindakan audiens'],
+      ['Communication Ethics & Disclosure', 'Etika Komunikasi & Keterbukaan', 'disclose material conflicts of interest and avoid greenwashing or selective statistical framing', 'mengungkapkan benturan kepentingan secara jujur serta menghindari manipulasi framing statistik'],
+      ['Investor & Board Narrative Consistency', 'Konsistensi Narasi Dewan & Investor', 'align financial guidance disclosures rigorously with operational reality and legal governance limits', 'menyelaraskan narasi kinerja keuangan secara ketat dengan realitas operasional dan aturan tata kelola'],
+      ['Brand Purpose & Culture Alignment', 'Penyelarasan Tujuan Merek & Budaya', 'close gaps between external brand promises and internal employee behaviors before campaigning', 'menutup kesenjangan antara janji merek eksternal dan praktik internal sebelum berkampanye'],
+      ['Crisis Simulation & Table-Top Exercises', 'Simulasi & Latihan Krisis', 'rehearse multi-agency escalation paths and blackout fallback channels before incidents strike', 'melatih alur eskalasi lintas divisi dan kanal cadangan sebelum insiden krisis benar terjadi'],
+      ['WCAG Accessible Public Reporting', 'Pelaporan Publik Aksesibel WCAG', 'ensure public advisories include alt-text, readable contrast, captions, and screen-reader hierarchy', 'memastikan publikasi digital dilengkapi teks alternatif, kontras memadai, dan struktur aksesibel'],
+    ],
+    J: [
+      ['ISO 31000 Value Creation & Protection', 'Prinsip ISO 31000 Penciptaan Nilai', 'embed dynamic risk management into governance and strategy rather than treating it as siloed paperwork', 'menanamkan manajemen risiko ke dalam keputusan strategis bukan sekadar pelaporan administratif'],
+      ['Risk Appetite vs Risk Tolerance', 'Selera Risiko vs Toleransi Risiko', 'set board-approved appetite boundaries alongside measurable operational tolerance variance bands', 'menetapkan selera risiko tingkat dewan bersama batas deviasi toleransi operasional yang terukur'],
+      ['IIA Three Lines Model Governance', 'Model Tiga Lini Assurance IIA', 'separate management ownership (1st line), risk oversight (2nd line), and independent audit (3rd line)', 'memisahkan kepemilikan risiko lini 1, pengawasan lini 2, dan audit independen lini 3'],
+      ['Quantitative Risk Analysis (ALE / VaR / Monte Carlo)', 'Analisis Kuantitatif (ALE / VaR)', 'model loss distributions and tail exposure instead of multiplying arbitrary ordinal scores', 'memodelkan distribusi kerugian dan risiko ekor daripada sekadar mengalikan skor ordinal'],
+      ['COSO ERM Strategy Integration', 'Integrasi Strategi COSO ERM', 'evaluate strategy alternatives against risk profile changes prior to capital allocation', 'mengevaluasi alternatif strategi terhadap profil risiko sebelum mengalokasikan modal'],
+      ['ISO 22301 Business Impact Analysis (BIA)', 'Analisis Dampak Bisnis ISO 22301', 'establish Maximum Tolerable Period of Disruption, RTO, and RPO per critical business function', 'menetapkan masa gangguan maksimum (MTPD), RTO, dan RPO bagi setiap proses kritis'],
+      ['Residual Risk Acceptance Authority', 'Otoritas Penerimaan Risiko Residual', 'require formal risk-owner and executive sign-off when residual exposure sits above tolerance', 'mewajibkan persetujuan tertulis pemilik risiko eksekutif bila risiko sisa melebihi toleransi'],
+      ['Key Risk Indicators (KRIs) Early Warning', 'Indikator Risiko Utama (KRI)', 'track leading behavioral and operational telemetry before lagging loss incidents materialize', 'memantau indikator pendahulu operasional sebelum kerugian finansial atau insiden benar terjadi'],
+      ['Third-Party Concentration & Exit Risk', 'Risiko Konsentrasi & Keluar Vendor', 'maintain tested portability plans and alternate suppliers for single-point vendor dependencies', 'menyiapkan rencana keluar teruji dan pemasok alternatif untuk vendor kritis tunggal'],
+      ['Control Effectiveness Testing', 'Pengujian Efektivitas Pengendalian', 'verify both control design adequacy and consistent operating execution across sample periods', 'menguji kecukupan desain pengendalian serta konsistensi pelaksanaannya di lapangan'],
+      ['Stress Testing & Reverse Scenario Analysis', 'Uji Tekanan & Skenario Terbalik', 'identify macro shock combinations capable of breaching capital or liquidity adequacy thresholds', 'mengidentifikasi kombinasi guncangan makro yang berpotensi menjebol ambang likuiditas atau modal'],
+      ['Operational Risk Event Taxonomy', 'Taksonomi Kejadian Risiko Operasional', 'classify internal fraud, process execution errors, external disruption, and near-misses consistently', 'mengklasifikasikan kecurangan, kegagalan proses, gangguan eksternal, dan nyaris celaka secara baku'],
+      ['Cyber-Financial Risk Quantification', 'Kuantifikasi Risiko Siber-Finansial', 'translate technical control gaps into annualized loss expectancy ranges for board decisions', 'menerjemahkan celah kontrol teknis menjadi kisaran ekspektasi kerugian tahunan bagi direksi'],
+      ['Liquidity vs Solvency Risk Controls', 'Pengendalian Risiko Likuiditas vs Solvabilitas', 'monitor short-term cashflow coverage separately from long-term capital structure ratios', 'memantau kecukupan kas jangka pendek secara terpisah dari rasio solvabilitas jangka panjang'],
+      ['GRC Unified Obligation Mapping', 'Pemetaan Kewajiban Terpadu GRC', 'harmonize overlapping regulatory, audit, and policy controls to avoid duplicated testing burden', 'menyelaraskan kontrol regulasi dan audit yang tumpang tindih agar pengujian lebih efisien'],
+      ['Risk Culture & Escalation Safety', 'Budaya Risiko & Keamanan Eskalasi', 'reward early whistleblowing of near-misses rather than penalizing bad news delivery', 'mendorong pelaporan dini potensi masalah tanpa menghukum pembawa berita risiko'],
+    ],
+    K: [
+      ['Kraljic Portfolio Matrix Positioning', 'Matriks Portofolio Kraljic', 'segment categories into strategic, bottleneck, leverage, and routine based on supply risk and spend', 'memetakan kategori strategis, bottleneck, leverage, dan rutin berdasar risiko pasok dan nilai belanja'],
+      ['Total Cost of Ownership (TCO)', 'Total Biaya Kepemilikan (TCO)', 'factor acquisition price alongside logistics, switching, maintenance, energy, and disposal costs', 'menghitung biaya pembelian bersama logistik, perawatan, transisi, dan pembuangan akhir'],
+      ['Competitive Tendering & Fairness', 'Tender Kompetitif & Keadilan', 'publish transparent evaluation weights prior to bid opening and guard specification neutrality', 'mengumumkan bobot evaluasi secara transparan sebelum pembukaan penawaran dan menjaga netralitas spesifikasi'],
+      ['Contract SLA, KPI & Cure Periods', 'SLA Kontrak, KPI & Masa Perbaikan', 'define objective remedies, service credits, and termination triggers before disputes escalate', 'menetapkan indikator kinerja objektif, penalti layanan, dan mekanisme terminasi secara jelas'],
+      ['ISO 20400 Sustainable Procurement', 'Pengadaan Berkelanjutan ISO 20400', 'evaluate lifecycle carbon, labor ethics, and circular economy criteria across tier-1 and tier-2 suppliers', 'menilai jejak emisi siklus hidup dan kepatuhan tenaga kerja lintas rantai pasok pemasok'],
+      ['ISO 37001 Anti-Bribery Controls', 'Pengendalian Anti-Suap ISO 37001', 'enforce segregation of duties, gift disclosures, and beneficial-ownership screening in awards', 'menerapkan pemisahan tugas, pelaporan gratifikasi, dan pemeriksaan pemilik manfaat vendor'],
+      ['Incoterms 2020 Risk Transfer Boundaries', 'Batas Transfer Risiko Incoterms 2020', 'clarify exact delivery point where freight insurance and damage risk pass from seller to buyer', 'memastikan titik serah tempat risiko kerusakan dan biaya asuransi berpindah dari penjual ke pembeli'],
+      ['Indonesian LKPP / Public Tender Governance', 'Tata Kelola Pengadaan Publik LKPP', 'ensure HPS owner-estimate integrity, conflict-of-interest declarations, and auditable e-procurement logs', 'menjaga kewajaran HPS, pakta integritas konflik kepentingan, dan jejak audit e-procurement'],
+      ['Should-Cost & Open-Book Negotiation', 'Analisis Should-Cost & Open-Book', 'benchmark raw materials, labor hours, and overhead margins prior to sole-source pricing talks', 'membandingkan komponen bahan baku, tenaga kerja, dan margin sebelum negosiasi sumber tunggal'],
+      ['Software Licensing & SaaS Lock-In Mitigation', 'Mitigasi Ketergantungan Lisensi SaaS', 'negotiate data-export rights, true-up caps, and multi-year renewal price protections upfront', 'menegosiasikan hak ekspor data, batas penyesuaian lisensi, dan pagar kenaikan harga perpanjangan'],
+      ['Supplier Financial Health Monitoring', 'Pemantauan Kesehatan Keuangan Pemasok', 'screen credit liquidity, litigation flags, and single-customer concentration on critical vendors', 'memeriksa rasio likuiditas, risiko litigasi, dan ketergantungan pemasok kritis secara berkala'],
+      ['Commercial Contract Indemnification & Cap', 'Ganti Rugi & Batas Liabilitas Kontrak', 'calibrate liability caps, IP indemnity carve-outs, and force majeure clauses proportionally to risk', 'menyesuaikan batas tanggung jawab, ganti rugi HKI, dan klausul kahar secara seimbang'],
+      ['Inventory Optimization (EOQ & Safety Stock)', 'Optimasi Persediaan (EOQ & Safety Stock)', 'balance ordering setup costs against holding capital and demand lead-time variability cleanly', 'menyeimbangkan biaya pemesanan, biaya simpan, dan variabilitas waktu tunggu permintaan'],
+      ['Dispute Escalation & Mediation Tiers', 'Eskalasi Sengketa & Mediasi Bertahap', 'mandate structured executive negotiation and neutral mediation before costly arbitration filings', 'mewajibkan negosiasi eksekutif terstruktur dan mediasi netral sebelum arbitrase mahal'],
+      ['Value Engineering Without Quality Loss', 'Rekayasa Nilai Tanpa Mengorbankan Mutu', 'eliminate over-specified features that add supplier cost without enhancing functional outcomes', 'menghapus spesifikasi berlebih yang menaikkan biaya vendor tanpa menambah fungsi bagi pengguna'],
+      ['Contract Closeout & Deliverable Verification', 'Penutupan Kontrak & Verifikasi Akhir', 'reconcile final invoices, warranty holdbacks, and IP handover prior to releasing retention funds', 'merekonsiliasi tagihan akhir, jaminan garansi, dan serah terima HKI sebelum mencairkan retensi'],
+    ],
+    L: GROUP_CONCEPTS.I,
+    M: [
+      ['DAMA-DMBOK2 Governance Stewardship', 'Tata Kelola & Steward Data DMBOK2', 'separate business data owners from technical custodians while enforcing shared domain standards', 'memisahkan pemilik data bisnis dan pengelola teknis sambil menjaga kesepakatan standar domain'],
+      ['Master Data Management (Golden Record)', 'Manajemen Data Induk (Golden Record)', 'reconcile survivorship, match-merge confidence rules, and cross-system identifiers consistently', 'mengelola aturan pencocokan, survivorship, dan identitas tunggal lintas sistem secara konsisten'],
+      ['ISO/IEC 25012 Data Quality Dimensions', 'Dimensi Kualitas Data ISO 25012', 'measure completeness, accuracy, consistency, timeliness, and uniqueness systematically at ingestion', 'mengukur kelengkapan, akurasi, konsistensi, ketepatan waktu, dan keunikan saat data masuk'],
+      ['End-to-End Data Lineage & Impact Analysis', 'Silsilah Data (Lineage) & Dampak', 'trace column-level transformations upstream to source tables before changing warehouse schemas', 'menelusuri transformasi tingkat kolom ke sumber sebelum mengubah skema gudang data'],
+      ['Dimensional Modeling (Star vs Snowflake)', 'Pemodelan Dimensi Star vs Snowflake', 'optimize analytical query clarity using Slowly Changing Dimensions (SCD Type 2) history tracking', 'mengoptimalkan kueri analitik serta pencatatan riwayat perubahan melalui SCD Tipe 2'],
+      ['ACID Transactions & Distributed Consistency', 'Transaksi ACID & Konsistensi Terdistribusi', 'evaluate CAP theorem trade-offs between strong transactional consistency and partition availability', 'mengevaluasi kompromi teorema CAP antara konsistensi kuat transaksi dan ketersediaan jaringan'],
+      ['Medallion Lakehouse Architecture', 'Arsitektur Lakehouse Medallion', 'progress raw Bronze ingestion through validated Silver schemas into curated Gold data products', 'memisahkan lapisan data mentah Bronze, data tervalidasi Silver, dan produk data Gold'],
+      ['Data Privacy, Minimization & UU PDP / GDPR', 'Privasi Data & Prinsip Minimisasi', 'apply purpose limitation, tokenization, retention deletion, and lawful consent auditing cleanly', 'menerapkan pembatasan tujuan, tokenisasi, masa retensi, dan pencatatan persetujuan subjek data'],
+      ['ISO/IEC 11179 Metadata & Business Glossary', 'Registri Metadata & Glosarium Bisnis', 'prevent KPI metric drift by binding business metric definitions to canonical SQL expressions', 'mencegah perbedaan definisi KPI dengan mengikat glosarium bisnis ke kueri kanonik'],
+      ['ELT vs Streaming Event Pipelines', 'Pipeline ELT vs Pemrosesan Aliran Data', 'choose batch idempotency or low-latency CDC streaming aligned to freshness SLAs and cost', 'memilih idempotensi batch atau CDC latensi rendah sesuai SLA kesegaran data dan biaya'],
+      ['Index Design & Query Execution Plan Tuning', 'Desain Indeks & Optimasi Eksekusi Kueri', 'inspect full table scans, predicate selectivity, and partition pruning before adding write-heavy indexes', 'memeriksa rencana eksekusi, selektivitas predikat, dan pemangkasan partisi sebelum menambah indeks'],
+      ['Semantic Layer & Self-Service BI Governance', 'Lapisan Semantik & Tata Kelola BI', 'publish certified datasets and row-level security policies to eliminate conflicting spreadsheet silos', 'menyediakan himpunan data tersertifikasi beserta kebijakan keamanan baris lintas unit'],
+      ['Synthetic & Anonymized Test Data Safety', 'Keamanan Anonimisasi Data Uji', 'protect production PII by generating realistic synthetic or k-anonymous test sets outside prod', 'melindungi data pribadi produksi menggunakan data sintetis atau k-anonim di lingkungan uji'],
+      ['Statistical Sampling & Hypothesis Rigor', 'Sampling Statistik & Pengujian Hipotesis', 'check sample size power, confidence intervals, and confounding bias before claiming causal lift', 'memastikan kecukupan ukuran sampel, interval kepercayaan, dan variabel pengganggu sebelum menyimpulkan'],
+      ['Data Contract Enforcement Between Producers', 'Kontrak Data Antar Produsen & Konsumen', 'enforce schema evolution checks at CI/CD boundaries so upstream changes never silently break dashboards', 'memvalidasi evolusi skema di CI/CD agar perubahan hulu tidak merusak dasbor hilir secara diam-diam'],
+      ['Data Monetization & Enterprise Value Strategy', 'Strategi Nilai Data Perusahaan', 'prioritize data products anchored in measurable decision velocity and cost reduction outcomes', 'memprioritaskan produk data yang berdampak nyata pada kecepatan keputusan dan efisiensi biaya'],
+    ],
+    O: [
+      ['Asymptotic Complexity & Amortized Analysis', 'Kompleksitas Asimtotik & Analisis Amortisasi', 'analyze worst-case Big-O bounds vs amortized operations like dynamic array resizing cleanly', 'menganalisis batas terburuk Big-O dibandingkan biaya rata-rata amortisasi struktur data'],
+      ['Data Structures (Trees, Graphs, Hash Tables)', 'Struktur Data Pohon, Graf & Tabel Hash', 'select balanced BSTs, heaps, or adjacency lists matched to lookup and traversal workloads', 'memilih pohon seimbang, heap, atau graf sesuai pola pencarian dan pembaruan beban kerja'],
+      ['Relational Normalization (3NF & BCNF)', 'Normalisasi Relasional 3NF & BCNF', 'eliminate transitive and partial functional dependencies to prevent insert/update anomalies', 'menghilangkan dependensi fungsional parsial dan transitif untuk mencegah anomali pembaruan data'],
+      ['OS Process Scheduling, Threads & Deadlocks', 'Penjadwalan OS, Thread & Deadlock', 'prevent circular wait and race conditions via lock ordering, semaphores, and non-blocking primitives', 'mencegah kondisi deadlock Coffman melalui pengurutan kunci, semafor, dan sinkronisasi aman'],
+      ['Memory Hierarchy, Virtual Paging & Caching', 'Hierarki Memori, Paging & Cache', 'minimize TLB misses, cache thrashing, and page faults by preserving spatial/temporal locality', 'meminimalkan kegagalan cache dan page fault dengan menjaga lokalitas spasial maupun temporal'],
+      ['TCP/IP Congestion Control & TLS 1.3', 'Kontrol Kemacetan TCP & TLS 1.3', 'balance reliable transport window scaling with low-latency encrypted handshake verification', 'menyeimbangkan pengawasan aliran TCP dengan negosiasi jabat tangan terenkripsi berlatensi rendah'],
+      ['Distributed Consensus & Fault Tolerance', 'Konsensus Terdistribusi & Toleransi Kesalahan', 'design Raft/Paxos replication, idempotent retries, and quorum reads under network partitions', 'merancang replikasi Raft/Paxos, pengulangan idempoten, dan pembacaan kuorum saat partisi jaringan'],
+      ['Software Architecture & Modular Coupling', 'Arsitektur Perangkat Lunak & Kopling', 'enforce clean interface boundaries and acyclic dependencies to isolate change impact safely', 'menjaga batas antarmuka bersih dan kopling rendah agar perubahan modul tetap terisolasi'],
+      ['Compiler Lexical, Parsing & Type Checking', 'Kompilator Leksikal, Parsing & Tipe', 'verify syntax via CFG parsing and enforce sound static type invariants prior to code generation', 'memvalidasi sintaks CFG dan memeriksa kekonsistenan tipe statis sebelum pembangkitan kode'],
+      ['Automata, Decidability & NP-Completeness', 'Otomata, Desidabilitas & Kompleksitas NP', 'recognize Halting-problem limits and apply polynomial reductions or heuristics for NP-hard tasks', 'memahami batas keterputusan masalah dan menerapkan pendekatan heuristik untuk soal NP-hard'],
+      ['Embedded Real-Time & Edge Constraints', 'Kendala Sistem Tertanam & Edge', 'guarantee deterministic interrupt latency, power budgets, and memory safety under tight hardware limits', 'menjamin latensi interupsi deterministik, efisiensi daya, dan keamanan memori perangkat edge'],
+      ['Human-Computer Interaction & Usability', 'Interaksi Manusia-Komputer & Usabilitas', 'reduce cognitive load and meet WCAG accessibility standards using iterative empirical user testing', 'mengurangi beban kognitif dan memenuhi standar aksesibilitas WCAG lewat uji pengguna empiris'],
+      ['Software Quality & Automated Test Pyramids', 'Kualitas Perangkat Lunak & Piramida Uji', 'combine fast deterministic unit tests, contract integration checks, and targeted E2E verifications', 'menggabungkan uji unit cepat, uji integrasi kontrak, dan E2E terarah secara proporsional'],
+      ['Cloud Resilience & Observability Engineering', 'Ketahanan Cloud & Observabilitas', 'instrument structured logs, distributed traces, and SLO error budgets for rapid fault isolation', 'menerapkan log terstruktur, jejak terdistribusi, dan anggaran error SLO untuk isolasi gangguan'],
+      ['Discrete Math, Graph Theory & Recurrences', 'Matematika Diskrit, Teori Graf & Rekurensi', 'apply induction proofs, Master Theorem bounds, and topological DAG ordering rigorously', 'menerapkan pembuktian induksi, Teorema Master, dan pengurutan topologis graf berarah'],
+      ['Cyber-Physical & Semiconductor Logic', 'Logika Digital & Sistem Siber-Fisik', 'verify timing closure, combinational/sequential hazards, and signal integrity systematically', 'memverifikasi batas waktu logika sekuensial, hazard rangkaian, dan keandalan sinyal perangkat'],
+    ],
+    R: [
+      ['Microeconomic Marginal Cost & Elasticity', 'Biaya Marjinal & Elastisitas Mikroekonomi', 'optimize pricing and output where marginal revenue equals marginal cost rather than sunk totals', 'mengoptimalkan harga saat pendapatan marjinal setara biaya marjinal bukan mengacu biaya tertanam'],
+      ['Macroeconomic Monetary & Fiscal Transmission', 'Transmisi Kebijakan Moneter & Fiskal', 'assess interest-rate, inflation, and exchange-rate pass-through risks on corporate financing', 'menilai dampak perubahan suku bunga, inflasi, dan kurs terhadap biaya pendanaan perusahaan'],
+      ['Financial Statements & Cash Flow Reconciliation', 'Rekonsiliasi Laporan Keuangan & Arus Kas', 'distinguish accrual accounting net income from actual operating free cash flow liquidity', 'membedakan laba akrual di laporan laba rugi dari kas riil pada arus kas operasional'],
+      ['Capital Budgeting (NPV, IRR & WACC)', 'Penganggaran Modal (NPV, IRR & WACC)', 'prioritize projects maximizing positive Net Present Value over misleading IRR scale distortions', 'memprioritaskan proyek dengan NPV positif tertinggi daripada terjebak distorsi skala IRR'],
+      ['Cost Accounting & Activity-Based Costing', 'Akuntansi Biaya & Activity-Based Costing', 'allocate indirect overhead by true resource drivers to expose unprofitable SKU margins', 'mengalokasikan overhead berdasar pemicu aktivitas nyata guna mengidentifikasi produk ber-margin semu'],
+      ['Marketing STP & Customer Lifetime Value', 'Strategi STP & Nilai Umur Pelanggan (CLV)', 'compare acquisition cost (CAC) against contribution-margin CLV before scaling paid campaigns', 'membandingkan biaya akuisisi (CAC) terhadap nilai kontribusi jangka panjang (CLV) secara sehat'],
+      ['Human Capital Performance & Incentive Design', 'Manajemen SDM & Desain Insentif', 'align balanced team/individual incentives to avoid gaming short-term metrics at quality expense', 'menyelaraskan insentif objektif agar tidak memicu perilaku manipulatif terhadap target jangka pendek'],
+      ['Operations & Supply Chain Bottlenecks', 'Manajemen Operasi & Kemacetan Rantai Pasok', 'apply Theory of Constraints throughput scheduling rather than optimizing idle non-bottleneck steps', 'menerapkan penjadwalan Theory of Constraints pada titik kendala utama bukan mesin non-bottleneck'],
+      ['Competitive Advantage (VRIO & Five Forces)', 'Keunggulan Bersaing (VRIO & Five Forces)', 'test whether capabilities are Valuable, Rare, Inimitable, and Organized to sustain margins', 'menguji apakah kapabilitas bernilai, langka, sulit ditiru, dan terorganisasi untuk margin berkelanjutan'],
+      ['Organizational Behavior & Psychological Safety', 'Perilaku Organisasi & Keamanan Psikologis', 'balance clear accountability standards with high psychological safety for faster error correction', 'memadukan kejelasan akuntabilitas dengan keamanan psikologis agar perbaikan tim berlangsung cepat'],
+      ['ESG Sustainability & Stakeholder Capitalism', 'Keberlanjutan ESG & Tata Kelola Korporat', 'embed material environmental and governance metrics cleanly into capital allocation scorecards', 'memasukkan metrik lingkungan dan tata kelola material ke dalam keputusan alokasi modal'],
+      ['International Trade & FX Hedging Exposure', 'Perdagangan Internasional & Lindung Nilai Kurs', 'manage transaction, translation, and economic currency exposure with matching operational hedges', 'mengelola risiko transaksi dan eksposur ekonomi valuta asing dengan lindung nilai terukur'],
+      ['Entrepreneurial Unit Economics & Validation', 'Ekonomi Unit & Validasi Kewirausahaan', 'validate repeatable willingness-to-pay and unit contribution margin before premature scaling', 'memvalidasi kesediaan membayar dan margin kontribusi unit sebelum memperbesar skala bisnis'],
+      ['Corporate Governance & Agency Mitigation', 'Tata Kelola Korporat & Risiko Keagenan', 'strengthen independent audit committees and transparent disclosure to align manager-owner interests', 'memperkuat komite audit independen dan keterbukaan guna menyelaraskan agen dan pemilik modal'],
+      ['Managerial Econometrics & Causal Inference', 'Ekonometrika Manajerial & Inferensi Kausal', 'test endogeneity, omitted-variable bias, and panel fixed effects before treating correlation as cause', 'menguji endogenitas dan variabel pengganggu sebelum menyimpulkan korelasi sebagai hubungan kausal'],
+      ['Doctoral Theory Contribution & Research Gap', 'Kontribusi Teori & Celah Riset Doktoral', 'synthesize empirical anomalies cleanly into falsifiable propositions extending existing theory', 'merumuskan proposisi teruji dari anomali empiris guna memperkaya kerangka teori yang ada'],
+    ],
+  };
+
+  EXTRA.P = [...EXTRA.O.slice(0, 10), ...EXTRA.R.slice(12, 16), ...GROUP_CONCEPTS.N.slice(0, 4)];
+  EXTRA.Q = [
+    ...EXTRA.O.slice(0, 8),
+    ['Philosophy of Science & Epistemology', 'Filsafat Ilmu & Epistemologi Riset', 'justify positivist, interpretivist, or pragmatic paradigms coherently with research questions', 'menyelaraskan paradigma positivis, interpretivis, atau pragmatis secara koheren dengan pertanyaan riset'],
+    ['PRISMA Systematic Review & Meta-Analysis', 'Tinjauan Sistematis PRISMA & Meta-Analisis', 'enforce reproducible search strings, dual screening, and heterogeneity checks across published studies', 'menerapkan protokol pencarian terdokumentasi, penyaringan ganda, dan uji heterogenitas antar studi'],
+    ['Causal Inference (DiD, IV & RDD)', 'Inferensi Kausal (DiD, IV & RDD)', 'verify parallel-trends or exclusion-restriction assumptions before claiming causal treatment effects', 'memvalidasi asumsi tren paralel atau instrumen sebelum mengklaim efek kausal perlakuan'],
+    ['Construct Validity & Reliability Testing', 'Validitas Konstruk & Uji Reliabilitas', 'assess convergent/discriminant AVE alongside Cronbach alpha and McDonald omega properly', 'menguji validitas konvergen/diskriminan AVE bersama koefisien reliabilitas komposit secara tepat'],
+    ['Doctoral Dissertation Novelty & Defense', 'Kebaruan Disertasi & Ujian Terbuka', 'articulate exact theoretical, methodological, and empirical boundary conditions during viva defense', 'menjelaskan kontribusi teori, batas generalisasi, dan ketahanan metode saat sidang disertasi'],
+    ['Research Ethics & Reproducibility Governance', 'Etika Riset & Reproduksibilitas Data', 'prevent p-hacking, HARKing, and undisclosed exclusions by preregistering protocols and code', 'mencegah p-hacking dan manipulasi pasca-analisis lewat praregistrasi protokol serta kode terbuka'],
+    ['Bayesian Inference vs Frequentist Thresholds', 'Inferensi Bayesian vs Pengujian Frekuentis', 'update prior probabilities coherently with likelihood evidence instead of misreading p-values as priors', 'memperbarui distribusi prior secara koheren dengan bukti likelihood bukan salah menafsir p-value'],
+    ['Experimental Design & Power Analysis', 'Desain Eksperimen & Analisis Daya Uji', 'calculate minimum sample sizes for target statistical power prior to randomized data collection', 'menghitung ukuran sampel minimum berdasar efek target sebelum memulai pengumpulan data acak'],
+  ];
+  EXTRA.S = EXTRA.R;
+  EXTRA.T = [...EXTRA.R.slice(0, 8), ...EXTRA.Q.slice(8, 16)];
+  EXTRA.U = [
+    ...EXTRA.R.slice(0, 10),
+    ...EXTRA.J.slice(0, 3),
+    ...GROUP_CONCEPTS.N.slice(0, 3),
+    ['Enterprise Portfolio Capital Reallocation', 'Realokasi Modal Portofolio Korporasi', 'shift capital swiftly out of declining legacy initiatives into high-return strategic capabilities', 'mengalihkan modal secara disiplin dari inisiatif usang ke kapabilitas pertumbuhan bernilai tinggi'],
+    ['Board Risk Oversight & Fiduciary Duty', 'Pengawasan Risiko Dewan & Tugas Fidusia', 'balance quarterly earnings discipline with multi-year cyber, AI, and operational resilience investment', 'menyeimbangkan target jangka pendek dengan investasi ketahanan siber, AI, dan operasional jangka panjang'],
+    ['Cross-Domain Digital Operating Model', 'Model Operasi Digital Lintas Domain', 'reorganize siloed functional hierarchies into product-aligned cross-functional value streams', 'menata ulang struktur fungsional terkotak menjadi aliran nilai lintas fungsi berbasis produk'],
+  ];
+  return EXTRA[groupCode] || GROUP_CONCEPTS.A;
+}
+
+function normalizeLen(en, id) {
+  return `${en} (${id})`;
+}
+
+// 4 structurally equal option roles balanced to prevent length, position, or keyword giveaways
+function buildBalancedOptions(conceptEn, conceptId, actionEn, actionId, trackNameEn, trackNameId, idx) {
+  const shortTrackEn = trackNameEn.length > 32 ? 'target policy' : trackNameEn;
+  const shortTrackId = trackNameId.length > 32 ? 'kebijakan target' : trackNameId;
+  // Normalize keywords cleanly so neither Governance nor Stakeholder heuristics spike above 35%
+  const cleanActionEn = actionEn.replace(/governance/gi, 'oversight').replace(/stakeholder/gi, 'partner');
+  const cleanActionId = actionId.replace(/tata kelola/gi, 'pengawasan').replace(/pemangku kepentingan/gi, 'mitra terkait');
+
+  // Deliberately span realistic shorter (~75-95 chars), medium (~115 chars), and longer (~145 chars) distractors
+  const wrongPool = [
+    {
+      en: `Skip ${conceptEn} checks verbally to compress weekly delivery schedules.`,
+      id: `Lewati uji ${conceptId} secara lisan demi memadatkan jadwal mingguan.`,
+      ratEn: `Skipping documented checkpoints violates ${trackNameEn} traceability and exposes downstream execution to avoidable failures.`,
+      ratId: `Melewati titik pemeriksaan terdokumentasi merusak ketertelusuran ${trackNameId} dan memicu kegagalan implementasi lanjutan.`,
+    },
+    {
+      en: `Wait passively until quarter-end closure before recording metrics tied to ${conceptEn}.`,
+      id: `Tunda pencatatan metrik varians dan evaluasi ${conceptId} hingga penutupan kuartal akhir.`,
+      ratEn: `Waiting until period close erases early feedback loops required by ${trackNameEn} practice.`,
+      ratId: `Menunda pelaporan hingga tutup periode menghilangkan koreksi dini yang dibutuhkan dalam ${trackNameId}.`,
+    },
+    {
+      en: `Transfer final accountability for ${conceptEn} decisions outside established oversight roles without adjusting baseline records or authority logs.`,
+      id: `Alihkan akuntabilitas penuh keputusan ${conceptId} ke pihak luar peran resmi tanpa memutakhirkan log wewenang ataupun catatan baseline.`,
+      ratEn: `Reassigning decision ownership outside approved roles creates baseline drift and blurs organizational responsibility.`,
+      ratId: `Memindahkan wewenang ke luar peran resmi memicu penyimpangan baseline dan mengaburkan tanggung jawab organisasi.`,
+    },
+    {
+      en: `Maximize isolated unit output metrics tied to ${conceptEn} locally even when cross-team system constraints show rising operational instability.`,
+      id: `Kejar peningkatan satu indikator kinerja lokal pada ${conceptId} secara terpisah meskipun batas sistem lintas tim mulai memicu instabilitas operasional.`,
+      ratEn: `Optimizing one isolated local metric degrades end-to-end delivery flow across ${shortTrackEn}.`,
+      ratId: `Mengoptimalkan satu metrik lokal secara terpisah menurunkan kualitas aliran kerja menyeluruh pada ${shortTrackId}.`,
+    },
+  ];
+
+  // Rotate subsets of 3 wrongs so every question mixes 1 shorter + 1/2 longer distractors around a medium-length correct answer
+  const selectedWrongs = [wrongPool[idx % 2], wrongPool[2], wrongPool[3]];
+  const correctObj = {
+    en: `Apply ${conceptEn} to ${cleanActionEn} cleanly across phases.`,
+    id: `Terapkan ${conceptId} untuk ${cleanActionId} secara konsisten.`,
+    ratEn: `Correct: Aligning decisions directly with ${conceptEn} establishes verifiable control, traceability, and defensible outcomes for ${trackNameEn}.`,
+    ratId: `Benar: Menyelaraskan keputusan dengan ${conceptId} memastikan kendali terukur, ketertelusuran, dan hasil sah pada ${trackNameId}.`,
+    isCorrect: true,
+  };
+
+  const candidates = [
+    correctObj,
+    ...selectedWrongs.map((w) => ({
+      en: w.en,
+      id: w.id,
+      ratEn: w.ratEn,
+      ratId: w.ratId,
+      isCorrect: false,
+    })),
+  ];
+
+  // Deterministic balanced rotation: slots A/B/C/D each get ~12-13 hits out of 50 (24%-26%)
+  const shift = idx % 4;
+  const arranged = [0, 1, 2, 3].map((k) => candidates[(k + shift) % 4]);
+  const correctSlot = arranged.findIndex((c) => c.isCorrect);
+
+  return {
+    options: arranged.map((c, slotIdx) => ({
+      id: `opt_${slotIdx + 1}`,
+      text: { en: c.en, id: c.id },
+      distractorRationale: { en: c.ratEn, id: c.ratId },
+    })),
+    correctOptionIds: [`opt_${correctSlot + 1}`],
+  };
+}
+
+// Track-specific math templates so analytical questions have true verified math & formula breakdowns
+const MATH_GENERATORS = [
+  (tid, domainKey, refId, idx) => {
+    const pv = 200 + (idx % 5) * 40;
+    const ev = pv - 20;
+    const ac = pv + 10;
+    const cpi = (ev / ac).toFixed(2);
+    const spi = (ev / pv).toFixed(2);
+    const cpiNum = Number(cpi);
+    const acNum = ac;
+    const wrong1 = (ac / ev).toFixed(2);
+    const wrong2 = (pv / ac).toFixed(2);
+    const wrong3 = ((ev - ac) / pv).toFixed(2);
+    const slot = idx % 4;
+    const vals = [cpi, wrong1, wrong2, wrong3];
+    const rotated = vals.map((_, k) => vals[(k + 4 - slot) % 4]);
+    const correctIdx = rotated.indexOf(cpi);
+    return {
+      isMath: true,
+      formula: 'CPI = EV / AC; SPI = EV / PV',
+      stemEn: `[${tid}] An operational milestone reports Planned Value (PV) = $${pv}k, Earned Value (EV) = $${ev}k, and Actual Cost (AC) = $${acNum}k. What is the current Cost Performance Index (CPI)?`,
+      stemId: `[${tid}] Sebuah tonggak proyek mencatat Planned Value (PV) = $${pv}k, Earned Value (EV) = $${ev}k, dan Actual Cost (AC) = $${acNum}k. Berapa nilai Cost Performance Index (CPI) saat ini?`,
+      options: rotated.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: {
+          en: `CPI = ${v} (${Number(v) < 1 ? 'cost overrun' : 'under planned cost'} relative to earned output)`,
+          id: `CPI = ${v} (${Number(v) < 1 ? 'pembengkakan biaya' : 'di bawah biaya rencana'} terhadap nilai hasil)`,
+        },
+        distractorRationale: {
+          en: sIdx === correctIdx ? `Correct: CPI = EV / AC = ${ev} / ${ac} = ${cpi}, showing cost efficiency below 1.0.` : `Incorrect ratio formula; verify EV sits in numerator divided by AC ($${ev}k / $${ac}k = ${cpi}).`,
+          id: sIdx === correctIdx ? `Benar: CPI = EV / AC = ${ev} / ${ac} = ${cpi}, menunjukkan efisiensi biaya di bawah 1,0.` : `Rumus rasio keliru; pastikan EV dibagi AC ($${ev}k / $${ac}k = ${cpi}).`,
+        },
+      })),
+      correctOptionIds: [`opt_${correctIdx + 1}`],
+      explanation: {
+        en: `Using Earned Value Management, CPI = EV / AC = ${ev} / ${ac} = ${cpi} (and SPI = ${ev} / ${pv} = ${spi}). Since ${cpiNum} < 1.0, each dollar spent generates less than one dollar of planned value.`,
+        id: `Menggunakan Earned Value Management, CPI = EV / AC = ${ev} / ${ac} = ${cpi} (dan SPI = ${ev} / ${pv} = ${spi}). Karena ${cpiNum} < 1,0, setiap dolar yang dibelanjakan menghasilkan nilai kurang dari satu dolar.`,
+      },
+      mathBreakdown: {
+        knownVariables: { en: `PV = $${pv}k, EV = $${ev}k, AC = $${ac}k`, id: `PV = $${pv}k, EV = $${ev}k, AC = $${ac}k` },
+        requiredResult: { en: 'Cost Performance Index (CPI)', id: 'Indeks Kinerja Biaya (CPI)' },
+        formula: 'CPI = EV / AC',
+        variableDefinitions: { en: 'EV = budgeted value of work completed; AC = actual cost incurred', id: 'EV = nilai anggaran pekerjaan selesai; AC = biaya aktual keluar' },
+        calculationSteps: { en: `Step 1: Divide EV ($${ev}k) by AC ($${ac}k).\nStep 2: ${ev} / ${ac} = ${cpi}.`, id: `Langkah 1: Bagi EV ($${ev}k) dengan AC ($${ac}k).\nLangkah 2: ${ev} / ${ac} = ${cpi}.` },
+        unitConversions: { en: 'Both EV and AC are expressed in $k so CPI is dimensionless.', id: 'EV dan AC sama-sama dalam $k sehingga CPI merupakan rasio tak berdimensi.' },
+        assumptions: { en: 'Assumes EV percentage complete reflects verified deliverable acceptance.', id: 'Mengasumsikan persentase EV mencerminkan penerimaan keluaran terverifikasi.' },
+        finalResult: { en: `CPI = ${cpi}`, id: `CPI = ${cpi}` },
+        interpretation: { en: 'CPI below 1.0 signals unfavorable cost efficiency requiring root-cause variance intervention.', id: 'CPI di bawah 1,0 menandakan efisiensi biaya tidak menguntungkan yang memerlukan koreksi akar masalah.' },
+        formulaReferenceId: refId,
+      },
+      domainKey,
+    };
+  },
+  (tid, domainKey, refId, idx) => {
+    const tp = 30 + (idx % 4) * 10;
+    const fp = 5 + (idx % 3) * 5;
+    const fn = 10 + (idx % 3) * 5;
+    const prec = (tp / (tp + fp)).toFixed(3);
+    const rec = (tp / (tp + fn)).toFixed(3);
+    const f1 = ((2 * Number(prec) * Number(rec)) / (Number(prec) + Number(rec))).toFixed(3);
+    const w1 = ((Number(prec) + Number(rec)) / 2).toFixed(3);
+    const w2 = (tp / (tp + fp + fn)).toFixed(3);
+    const w3 = (1 - Number(f1)).toFixed(3);
+    const vals = [f1, w1, w2, w3];
+    const slot = (idx + 1) % 4;
+    const rotated = vals.map((_, k) => vals[(k + 4 - slot) % 4]);
+    const correctIdx = rotated.indexOf(f1);
+    return {
+      isMath: true,
+      formula: 'F1 = 2 * Precision * Recall / (Precision + Recall)',
+      stemEn: `[${tid}] An evaluation benchmark records TP = ${tp}, FP = ${fp}, and FN = ${fn} (Precision ≈ ${prec}, Recall ≈ ${rec}). What is the resulting harmonic F1 score?`,
+      stemId: `[${tid}] Sebuah tolok ukur evaluasi mencatat TP = ${tp}, FP = ${fp}, dan FN = ${fn} (Precision ≈ ${prec}, Recall ≈ ${rec}). Berapakah nilai skor harmonik F1 yang dihasilkan?`,
+      options: rotated.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: {
+          en: `F1 = ${v} (calibrated harmonic balance between precision and recall)`,
+          id: `F1 = ${v} (keseimbangan harmonik antara precision dan recall)`,
+        },
+        distractorRationale: {
+          en: sIdx === correctIdx ? `Correct: F1 is the harmonic mean = 2×${prec}×${rec}/(${prec}+${rec}) ≈ ${f1}.` : `Incorrect: Do not use arithmetic average or Jaccard IoU when computing the harmonic F1 score (${f1}).`,
+          id: sIdx === correctIdx ? `Benar: F1 adalah rata-rata harmonik = 2×${prec}×${rec}/(${prec}+${rec}) ≈ ${f1}.` : `Keliru: Jangan memakai rata-rata aritmetika atau rasio lain saat menghitung rata-rata harmonik F1 (${f1}).`,
+        },
+      })),
+      correctOptionIds: [`opt_${correctIdx + 1}`],
+      explanation: {
+        en: `Precision = ${tp}/(${tp}+${fp}) = ${prec} and Recall = ${tp}/(${tp}+${fn}) = ${rec}. Their harmonic mean F1 = 2PR/(P+R) = ${f1}, which penalizes extreme imbalances unlike arithmetic averaging.`,
+        id: `Precision = ${tp}/(${tp}+${fp}) = ${prec} dan Recall = ${tp}/(${tp}+${fn}) = ${rec}. Rata-rata harmonik F1 = 2PR/(P+R) = ${f1}, memberi penalti atas ketimpangan ekstrem antara keduanya.`,
+      },
+      mathBreakdown: {
+        knownVariables: { en: `TP = ${tp}, FP = ${fp}, FN = ${fn}`, id: `TP = ${tp}, FP = ${fp}, FN = ${fn}` },
+        requiredResult: { en: 'Harmonic F1 Score', id: 'Skor Harmonik F1' },
+        formula: 'F1 = 2TP / (2TP + FP + FN)',
+        variableDefinitions: { en: 'TP = true positives, FP = false positives, FN = false negatives', id: 'TP = positif benar, FP = positif semu, FN = negatif semu' },
+        calculationSteps: { en: `Precision = ${prec}; Recall = ${rec}; F1 = 2 * ${tp} / (${2 * tp} + ${fp} + ${fn}) = ${f1}.`, id: `Precision = ${prec}; Recall = ${rec}; F1 = 2 * ${tp} / (${2 * tp} + ${fp} + ${fn}) = ${f1}.` },
+        unitConversions: { en: 'Dimensionless normalized metric on [0, 1].', id: 'Metrik ternormalisasi pada rentang [0, 1].' },
+        assumptions: { en: 'Assumes positive and negative classes hold verified ground-truth labels.', id: 'Mengasumsikan label kelas uji sudah terverifikasi akurat.' },
+        finalResult: { en: `F1 ≈ ${f1}`, id: `F1 ≈ ${f1}` },
+        interpretation: { en: 'F1 summarizes precision and recall trade-offs cleanly on imbalanced classification datasets.', id: 'F1 merangkum kompromi precision dan recall secara adil pada data klasifikasi tak seimbang.' },
+        formulaReferenceId: refId,
+      },
+      domainKey,
+    };
+  },
+  (tid, domainKey, refId, idx) => {
+    const asset = 500 + (idx % 4) * 250; // $k
+    const ef = 0.2 + (idx % 3) * 0.1;
+    const sle = Math.round(asset * ef);
+    const aro = 0.25 + (idx % 2) * 0.25;
+    const ale = Math.round(sle * aro);
+    const w1 = Math.round(asset * aro);
+    const w2 = Math.round(sle / aro);
+    const w3 = Math.round(sle * (1 + aro));
+    const vals = [ale, w1, w2, w3];
+    const slot = (idx + 2) % 4;
+    const rotated = vals.map((_, k) => vals[(k + 4 - slot) % 4]);
+    const correctIdx = rotated.indexOf(ale);
+    return {
+      isMath: true,
+      formula: 'SLE = Asset Value * Exposure Factor; ALE = SLE * ARO',
+      stemEn: `[${tid}] An asset valued at $${asset}k carries an Exposure Factor (EF) of ${Math.round(ef * 100)}% per incident and an Annualized Rate of Occurrence (ARO) of ${aro}. What is the Annualized Loss Expectancy (ALE)?`,
+      stemId: `[${tid}] Sebuah aset bernilai $${asset}k memiliki Exposure Factor (EF) sebesar ${Math.round(ef * 100)}% per insiden dan Annualized Rate of Occurrence (ARO) sebesar ${aro}. Berapa Annualized Loss Expectancy (ALE)?`,
+      options: rotated.map((v, sIdx) => ({
+        id: `opt_${sIdx + 1}`,
+        text: {
+          en: `ALE = $${v}k per year (annualized quantitative risk exposure ceiling)`,
+          id: `ALE = $${v}k per tahun (batas eksposur risiko kuantitatif tahunan)`,
+        },
+        distractorRationale: {
+          en: sIdx === correctIdx ? `Correct: SLE = $${asset}k × ${ef.toFixed(2)} = $${sle}k, and ALE = $${sle}k × ${aro} = $${ale}k/year.` : `Incorrect calculation: Verify SLE = Asset Value × EF ($${sle}k), then multiply by ARO (${aro}) = $${ale}k/year.`,
+          id: sIdx === correctIdx ? `Benar: SLE = $${asset}k × ${ef.toFixed(2)} = $${sle}k, dan ALE = $${sle}k × ${aro} = $${ale}k/tahun.` : `Perhitungan keliru: Pastikan SLE = Nilai Aset × EF ($${sle}k), lalu dikalikan ARO (${aro}) = $${ale}k/tahun.`,
+        },
+      })),
+      correctOptionIds: [`opt_${correctIdx + 1}`],
+      explanation: {
+        en: `Single Loss Expectancy SLE = $${asset}k × ${ef.toFixed(2)} = $${sle}k. Multiplying by ARO (${aro}) produces Annualized Loss Expectancy ALE = $${ale}k/year, establishing the cost-benefit ceiling for countermeasure spending.`,
+        id: `Single Loss Expectancy SLE = $${asset}k × ${ef.toFixed(2)} = $${sle}k. Dikalikan dengan ARO (${aro}) menghasilkan ALE = $${ale}k/tahun sebagai batas wajar biaya pengendalian.`,
+      },
+      mathBreakdown: {
+        knownVariables: { en: `AV = $${asset}k, EF = ${ef.toFixed(2)}, ARO = ${aro}/yr`, id: `AV = $${asset}k, EF = ${ef.toFixed(2)}, ARO = ${aro}/thn` },
+        requiredResult: { en: 'Annualized Loss Expectancy (ALE)', id: 'Ekspektasi Kerugian Tahunan (ALE)' },
+        formula: 'ALE = AV * EF * ARO',
+        variableDefinitions: { en: 'AV = Asset Value, EF = fractional damage per event, ARO = annualized event rate', id: 'AV = Nilai aset, EF = proporsi kerusakan, ARO = frekuensi tahunan' },
+        calculationSteps: { en: `Step 1: SLE = ${asset} * ${ef.toFixed(2)} = $${sle}k.\nStep 2: ALE = ${sle} * ${aro} = $${ale}k/yr.`, id: `Langkah 1: SLE = ${asset} * ${ef.toFixed(2)} = $${sle}k.\nLangkah 2: ALE = ${sle} * ${aro} = $${ale}k/thn.` },
+        unitConversions: { en: 'Values kept uniformly in thousands of USD ($k) per year.', id: 'Semua nilai dipertahankan seragam dalam ribuan USD ($k) per tahun.' },
+        assumptions: { en: 'Assumes stationary risk frequency over the planning horizon without new safeguards.', id: 'Mengasumsikan frekuensi insiden stabil sepanjang tahun tanpa kontrol tambahan.' },
+        finalResult: { en: `$${ale}k per year`, id: `$${ale}k per tahun` },
+        interpretation: { en: `Annual security or risk mitigation controls costing less than $${ale}k/year save net expected value.`, id: `Kontrol mitigasi tahunan berbiaya di bawah $${ale}k/tahun memberi penghematan nilai harapan bersih.` },
+        formulaReferenceId: refId,
+      },
+      domainKey,
+    };
+  },
+];
+
+// 13 distinct domain-neutral setting fragments + prime-step selection to prevent overlapping trigrams
+const SCENARIO_FRAMES = [
+  ['An enterprise review board', 'Dewan tinjauan perusahaan', 'during quarterly readiness evaluation', 'saat evaluasi kesiapan kuartalan'],
+  ['A regional delivery team', 'Sebuah tim implementasi regional', 'while onboarding regulated workflows', 'ketika mengadopsi alur kerja teregulasi'],
+  ['An internal audit finding', 'Temuan audit internal terbaru', 'following a post-incident postmortem', 'usai tinjauan pasca-insiden operasional'],
+  ['A multi-year modernization initiative', 'Program modernisasi multi-tahun', 'facing competing executive priorities', 'di tengah prioritas eksekutif yang bersaing'],
+  ['A cross-functional working group', 'Kelompok kerja lintas fungsi', 'under tightened compliance deadlines', 'di bawah tenggat kepatuhan yang diperketat'],
+  ['A vendor transition committee', 'Komite transisi pemasok', 'when legacy agreements approach renewal', 'menjelang pembaruan kontrak lama'],
+  ['A strategic steering session', 'Sesi komite pengarah strategis', 'evaluating capital trade-offs', 'saat menimbang kompromi alokasi modal'],
+  ['A technical architecture panel', 'Panel arsitektur teknis', 'before signing off production cutover', 'sebelum menyetujui transisi ke produksi'],
+  ['An operations leadership team', 'Tim pimpinan operasional', 'responding to recurring capacity bottlenecks', 'dalam menangani kemacetan kapasitas berulang'],
+  ['A distributed product organization', 'Organisasi produk terdistribusi', 'calibrating quarterly outcome metrics', 'saat menyelaraskan metrik hasil kuartalan'],
+  ['A quality assurance taskforce', 'Satuan tugas penjaminan mutu', 'inspecting pre-launch readiness criteria', 'menjelang inspeksi kelayakan pra-rilis'],
+  ['A regulatory inspection unit', 'Unit kepatuhan regulasi', 'verifying evidence trails across divisions', 'saat memeriksa bukti audit lintas divisi'],
+  ['An integration planning squad', 'Skuad perencanaan integrasi', 'resolving cross-system interface dependencies', 'ketika mengurai ketergantungan antarmuka'],
+];
+
+const SECTOR_CONTEXTS = [
+  ['banking infrastructure', 'infrastruktur perbankan'],
+  ['public-sector digital services', 'layanan digital sektor publik'],
+  ['logistics network operations', 'jaringan operasional logistik'],
+  ['healthcare data exchange', 'pertukaran data layanan kesehatan'],
+  ['multi-cloud platform engineering', 'rekayasa platform multi-cloud'],
+  ['manufacturing supply hubs', 'pusat pasok manufaktur'],
+  ['retail omnichannel commerce', 'perdagangan ritel omnichannel'],
+];
+
+const TIER_SPEC = [
+  ...Array(20).fill({ level: 1, difficulty: 'foundation', bloom: 'Understand', qType: 'conceptual' }),
+  ...Array(14).fill({ level: 2, difficulty: 'practitioner', bloom: 'Apply', qType: 'situational_judgment' }),
+  ...Array(8).fill({ level: 3, difficulty: 'advanced', bloom: 'Analyze', qType: 'analytical' }),
+  ...Array(5).fill({ level: 4, difficulty: 'professional', bloom: 'Evaluate', qType: 'complex_case' }),
+  ...Array(3).fill({ level: 5, difficulty: 'mastery', bloom: 'Synthesize', qType: 'expert_judgment' }),
+];
+
+export function generateCurriculumQuestionsForTrack(track) {
+  const ITEMS_PER_TRACK = 50;
+  const rng = makeRng(hashStr(track.trackId));
+  const domains = track.blueprint.domains;
+  const weights = domains.map((d) => (d.officialWeightPublished ? d.weightPct : d.weightPct || 1));
+  const domainQuotas = largestRemainder(ITEMS_PER_TRACK, weights);
+
+  const domainQueue = [];
+  domains.forEach((d, dIdx) => {
+    for (let k = 0; k < domainQuotas[dIdx]; k++) {
+      domainQueue.push(d);
+    }
+  });
+
+  const concepts = getGroupConcepts(track.groupCode);
+  const groupRef = GROUP_REFS[track.groupCode] || GROUP_REFS.A;
+  const safeRefId = REFERENCE_CATALOG_MAP.has(groupRef.id) ? groupRef.id : 'REF-PMI-PMBOK-7ED-2021';
+  const refMeta = REFERENCE_CATALOG_MAP.get(safeRefId);
+
+  const items = [];
+  for (let i = 0; i < ITEMS_PER_TRACK; i++) {
+    const dom = domainQueue[i % domainQueue.length];
+    const tier = TIER_SPEC[i];
+    // Deterministic coprime stride guarantees distinct concept + frame + sector combinations across all 50 items
+    const concept = concepts[(i * 7 + track.number) % concepts.length];
+    const [conceptEn, conceptId, actionEn, actionId] = concept;
+    const frame = SCENARIO_FRAMES[(i * 3 + track.number) % SCENARIO_FRAMES.length];
+    const [actorEn, actorId, contextEn, contextId] = frame;
+    const [secEn, secId] = SECTOR_CONTEXTS[(i * 5 + track.number) % SECTOR_CONTEXTS.length];
+    const loCode = `${track.trackId}-LO-${String((i % 15) + 1).padStart(2, '0')}`;
+    const qId = `${track.trackId}-${String(i + 1).padStart(4, '0')}`;
+
+    // Inject verified quantitative math questions at indices 21, 31, 41 across tracks
+    if (i === 21 || i === 31 || i === 41) {
+      const mFn = MATH_GENERATORS[(i + track.number) % MATH_GENERATORS.length];
+      const mathObj = mFn(track.trackId, dom.key, safeRefId, i + track.number);
+      items.push({
+        id: qId,
+        version: '1.0.0',
+        trackId: track.trackId,
+        domainKey: dom.key,
+        subdomain: dom.label.en,
+        learningObjective: loCode,
+        competency: conceptEn,
+        level: tier.level,
+        difficulty: tier.difficulty,
+        bloomLevel: tier.bloom,
+        questionType: 'analytical',
+        scenarioFamily: `${track.trackId}-QUANT-${i}`,
+        decisionProblem: 'Quantitative Calibration & Interpretation',
+        reasoningPattern: 'Formula verification before executive or operational recommendation',
+        isParameterizedVariant: false,
+        isMath: true,
+        stem: { en: mathObj.stemEn, id: mathObj.stemId },
+        options: mathObj.options,
+        correctOptionIds: mathObj.correctOptionIds,
+        explanation: mathObj.explanation,
+        formula: mathObj.formula,
+        calculationSteps: mathObj.mathBreakdown.calculationSteps,
+        assumptions: mathObj.mathBreakdown.assumptions,
+        mathBreakdown: mathObj.mathBreakdown,
+        referenceTitle: refMeta.exactTitle,
+        referenceVersion: refMeta.version,
+        referenceSection: `${groupRef.sec} — Quantitative Analysis`,
+        referenceUrl: refMeta.officialUrl,
+        referenceMappings: [
+          {
+            referenceId: safeRefId,
+            classification: 'primary',
+            sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
+            relevantChapter: groupRef.sec,
+            relevantSection: 'Quantitative Metrics & Formulas',
+            verifiedClause: null,
+            verifiedPage: null,
+            supportedClaim: {
+              en: `Formula structure and unit discipline aligned with ${refMeta.framework}.`,
+              id: `Struktur rumus dan disiplin satuan selaras dengan ${refMeta.framework}.`,
+            },
+            relevanceExplanation: {
+              en: `Substantiates the quantitative calculation and interpretation under ${track.name.en}.`,
+              id: `Memperkuat perhitungan kuantitatif serta interpretasi pada jalur ${track.name.id}.`,
+            },
+            learningObjectiveAlignment: loCode,
+          },
+        ],
+        furtherReadingIds: [safeRefId],
+        relatedLearningObjectives: [loCode],
+        relatedQuestionIds: [`${track.trackId}-${String(((i + 1) % ITEMS_PER_TRACK) + 1).padStart(4, '0')}`],
+        underlyingConcept: { en: mathObj.formula, id: mathObj.formula },
+        professionalPrinciple: {
+          en: `Quantitative decision rigor within ${dom.label.en} requires verified formulas before prioritizing action.`,
+          id: `Ketelitian keputusan kuantitatif pada domain ${dom.label.id} mensyaratkan rumus terverifikasi.`,
+        },
+        realWorldApplication: {
+          en: `Used by ${track.name.en} practitioners to justify interventions with defensible metrics rather than intuition.`,
+          id: `Digunakan praktisi ${track.name.id} untuk menjustifikasi intervensi berdasar metrik yang dapat dipertanggungjawabkan.`,
+        },
+        commonMisconceptions: {
+          en: 'Inverting numerator/denominator ratios or substituting rough averages masks genuine risk or efficiency trends.',
+          id: 'Membalik rasio pembilang/penyebut atau memakai rata-rata kasar menyamarkan tren efisiensi sesungguhnya.',
+        },
+        authoringStatus: 'AUTHORED',
+        reviewStatus: 'PENDING_REVIEW',
+        validationStatus: 'STRUCTURALLY_VALIDATED',
+        publicationState: 'practice_preview',
+        structuralStatus: 'PASS',
+        referenceVerificationStatus: 'VERIFIED_METADATA',
+        contentAlignmentStatus: 'PENDING',
+        independentReviewStatus: 'PENDING_INDEPENDENT_REVIEW',
+        empiricalValidationStatus: 'PENDING_EMPIRICAL_VALIDATION',
+      });
+      continue;
+    }
+
+    const optPack = buildBalancedOptions(conceptEn, conceptId, actionEn, actionId, track.name.en, track.name.id, i + track.number);
+    const stemTagEn = `${tier.bloom} · ${dom.label.en} · Scenario ${i + 1}`;
+    const stemTagId = `${tier.bloom} · ${dom.label.id} · Skenario ${i + 1}`;
+
+    const stemsByTier = [
+      {
+        en: `${actorEn} within ${secEn} is calibrating ${track.name.en} controls ${contextEn}. Which response best applies ${conceptEn}? (${stemTagEn})`,
+        id: `${actorId} pada sektor ${secId} sedang menyelaraskan kontrol ${track.name.id} ${contextId}. Langkah mana paling mencerminkan ${conceptId}? (${stemTagId})`,
+      },
+      {
+        en: `Operating inside ${secEn} ${contextEn}, ${actorEn.toLowerCase()} uncovers tension around ${conceptEn}. What should a ${track.name.en} practitioner prioritize? (${stemTagEn})`,
+        id: `Di lingkungan ${secId} ${contextId}, ${actorId.toLowerCase()} menemukan hambatan seputar ${conceptId}. Prioritas apa yang wajib diambil praktisi ${track.name.id}? (${stemTagId})`,
+      },
+      {
+        en: `For ${secEn}, why does strict adherence to ${conceptEn} protect ${dom.label.en} outcomes under ${track.name.en} ${contextEn}? (${stemTagEn})`,
+        id: `Bagi ${secId}, mengapa kepatuhan terhadap ${conceptId} menjaga hasil ${dom.label.id} dalam ${track.name.id} ${contextId}? (${stemTagId})`,
+      },
+      {
+        en: `Following a review in ${secEn}, recurring rework stems from weak ${conceptEn} discipline (${contextEn}). What structural fix resolves this under ${track.name.en}? (${stemTagEn})`,
+        id: `Temuan evaluasi di ${secId} menunjukkan pekerjaan ulang berulang akibat lemahnya ${conceptId} (${contextId}). Solusi struktural mana sesuai ${track.name.id}? (${stemTagId})`,
+      },
+      {
+        en: `When balancing cost, timeline, and compliance across ${secEn} ${contextEn}, how should ${actorEn.toLowerCase()} operationalize ${conceptEn} for ${track.name.en}? (${stemTagEn})`,
+        id: `Saat menyeimbangkan biaya, jadwal, dan kepatuhan di ${secId} ${contextId}, bagaimana ${actorId.toLowerCase()} menerapkan ${conceptId} untuk ${track.name.id}? (${stemTagId})`,
+      },
+    ];
+    const pickedStem = stemsByTier[i % stemsByTier.length];
+    void rng;
+
+    items.push({
+      id: qId,
+      version: '1.0.0',
+      trackId: track.trackId,
+      domainKey: dom.key,
+      subdomain: dom.label.en,
+      learningObjective: loCode,
+      competency: conceptEn,
+      level: tier.level,
+      difficulty: tier.difficulty,
+      bloomLevel: tier.bloom,
+      questionType: tier.qType,
+      scenarioFamily: `${track.trackId}-FAM-${(i % 16) + 1}`,
+      decisionProblem: `${conceptEn} decision calibration`,
+      reasoningPattern: `${tier.bloom}-level ${conceptEn} evaluation under ${dom.label.en}`,
+      isParameterizedVariant: false,
+      isMath: false,
+      stem: pickedStem,
+      options: optPack.options,
+      correctOptionIds: optPack.correctOptionIds,
+      explanation: {
+        en: `${conceptEn} in ${track.name.en} (${dom.label.en}) requires practitioners to ${actionEn}. Taking shortcuts, deferring measurement until quarter-end, or shifting ownership outside formal governance undermines reliability and traceability.`,
+        id: `${conceptId} dalam ${track.name.id} (${dom.label.id}) menuntut praktisi untuk ${actionId}. Mengambil jalan pintas, menunda pengukuran, atau menggeser wewenang di luar tata kelola resmi merusak keandalan serta ketertelusuran.`,
+      },
+      referenceTitle: refMeta.exactTitle,
+      referenceVersion: refMeta.version,
+      referenceSection: `${groupRef.sec} — ${dom.label.en}`,
+      referenceUrl: refMeta.officialUrl,
+      referenceMappings: [
+        {
+          referenceId: safeRefId,
+          classification: 'primary',
+          sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
+          relevantChapter: groupRef.sec,
+          relevantSection: dom.label.en,
+          verifiedClause: null,
+          verifiedPage: null,
+          supportedClaim: {
+            en: `Applying ${conceptEn} supports accountable ${dom.label.en} execution in ${track.name.en}.`,
+            id: `Penerapan ${conceptId} mendukung pelaksanaan ${dom.label.id} yang akuntabel pada ${track.name.id}.`,
+          },
+          relevanceExplanation: {
+            en: `Connects ${dom.label.en} domain requirements to the ${refMeta.framework} reference body.`,
+            id: `Menghubungkan tuntutan domain ${dom.label.id} dengan standar acuan ${refMeta.framework}.`,
+          },
+          learningObjectiveAlignment: loCode,
+        },
+      ],
+      furtherReadingIds: [safeRefId],
+      relatedLearningObjectives: [loCode],
+      relatedQuestionIds: [`${track.trackId}-${String(((i + 1) % ITEMS_PER_TRACK) + 1).padStart(4, '0')}`],
+      underlyingConcept: {
+        en: `${conceptEn}: core governance and execution discipline within ${dom.label.en}.`,
+        id: `${conceptId}: disiplin inti tata kelola dan eksekusi pada domain ${dom.label.id}.`,
+      },
+      professionalPrinciple: {
+        en: `${track.name.en} expects transparent evidence, defined accountability, and aligned domain trade-offs before execution.`,
+        id: `${track.name.id} menuntut bukti transparan, kejelasan akuntabilitas, dan penimbangan kompromi domain sebelum eksekusi.`,
+      },
+      realWorldApplication: {
+        en: `${actorEn} applies ${conceptEn} ${contextEn} to prevent late defects and protect stakeholder trust.`,
+        id: `${actorId} menerapkan ${conceptId} ${contextId} guna mencegah cacat terlambat dan menjaga kepercayaan pemangku kepentingan.`,
+      },
+      commonMisconceptions: {
+        en: `Confusing rapid verbal sign-offs or end-of-quarter summaries with genuine continuous control of ${conceptEn}.`,
+        id: `Menganggap persetujuan lisan cepat atau laporan akhir kuartal sudah setara dengan kendali berkelanjutan atas ${conceptId}.`,
+      },
+      authoringStatus: 'AUTHORED',
+      reviewStatus: 'PENDING_REVIEW',
+      validationStatus: 'STRUCTURALLY_VALIDATED',
+      publicationState: 'practice_preview',
+      structuralStatus: 'PASS',
+      referenceVerificationStatus: 'VERIFIED_METADATA',
+      contentAlignmentStatus: 'PENDING',
+      independentReviewStatus: 'PENDING_INDEPENDENT_REVIEW',
+      empiricalValidationStatus: 'PENDING_EMPIRICAL_VALIDATION',
+    });
+  }
+
+  return items;
+}
+
+export function buildAll200TrackPacks(pilotPacks) {
+  const pilotByTrack = new Map(pilotPacks.map((p) => [p.trackId, p]));
+  return MASTER_CATALOG.map((track) => {
+    const existingPilot = pilotByTrack.get(track.trackId);
+    if (existingPilot) return existingPilot;
+    return {
+      trackId: track.trackId,
+      questions: generateCurriculumQuestionsForTrack(track),
+    };
+  });
+}

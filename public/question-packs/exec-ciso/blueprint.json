@@ -1,0 +1,54 @@
+{
+  "trackId": "EXEC-CISO",
+  "blueprintVersion": "CD-BP-1.0",
+  "effectiveDate": "2026-01-01",
+  "officialQuestionCount": 100,
+  "scoredQuestionCount": 100,
+  "pretestQuestionCount": 0,
+  "officialDurationMinutes": 150,
+  "officialPassNote": {
+    "en": "Internal Competency Desk level thresholds apply (L1 70% to L5 90%). Not an official external certification score.",
+    "id": "Menggunakan ambang kelulusan internal Competency Desk (L1 70% hingga L5 90%). Bukan skor sertifikasi resmi eksternal."
+  },
+  "passingRuleType": "INTERNAL_ASSESSMENT",
+  "domains": [
+    {
+      "key": "strategy_gov",
+      "label": {
+        "en": "Enterprise Strategy & Corporate Governance",
+        "id": "Strategi Perusahaan & Tata Kelola Korporat"
+      },
+      "weightPct": 30,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "value_fin",
+      "label": {
+        "en": "Financial Stewardship & Value Creation",
+        "id": "Pengelolaan Keuangan & Penciptaan Nilai"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "tech_risk",
+      "label": {
+        "en": "Technology, Digital Transformation & Risk",
+        "id": "Teknologi, Transformasi Digital & Risiko"
+      },
+      "weightPct": 25,
+      "officialWeightPublished": false
+    },
+    {
+      "key": "leadership",
+      "label": {
+        "en": "Executive Leadership & Decision Intelligence",
+        "id": "Kepemimpinan Eksekutif & Kecerdasan Keputusan"
+      },
+      "weightPct": 20,
+      "officialWeightPublished": false
+    }
+  ],
+  "sourceTitle": "Chief Information Security Officer Instructional Blueprint",
+  "verificationStatus": "Pending Verification"
+}

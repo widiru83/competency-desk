@@ -409,8 +409,7 @@ export const ExamSimulatorPage: React.FC = () => {
 
   // =================== STAGE: SETUP ===================
   if (stage === 'setup') {
-    const pilotChoices = ['PMP', 'PSM-II', 'CISSP', 'SENIOR-BA', 'STRATEGIC-COMM'];
-    const allTrackChoices = Array.from(new Set([...installedPackIds, ...pilotChoices]));
+    const allTrackChoices = Array.from(new Set([...installedPackIds, ...Array.from(MASTER_CATALOG_MAP.keys())]));
 
     return (
       <div className="space-y-6">

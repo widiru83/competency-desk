@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { REFERENCE_CATALOG } from '../../src/data/referenceCatalog.ts';
 import { MASTER_CATALOG_MAP } from '../../src/data/masterCatalog.ts';
-import { PILOT_PACKS, validatePack } from '../content-validation/validate-all.mjs';
+import { ALL_PACKS, validatePack } from '../content-validation/validate-all.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
@@ -13,7 +13,7 @@ const PACKS_DIR = path.join(ROOT, 'public/question-packs');
 const CATALOG_DIR = path.join(ROOT, 'public/catalog');
 
 const BLUEPRINT_META = Object.fromEntries(
-  PILOT_PACKS.map((p) => [p.trackId, MASTER_CATALOG_MAP.get(p.trackId)?.blueprint])
+  ALL_PACKS.map((p) => [p.trackId, MASTER_CATALOG_MAP.get(p.trackId)?.blueprint])
 );
 
 fs.mkdirSync(PACKS_DIR, { recursive: true });
@@ -23,7 +23,7 @@ const nowIso = new Date().toISOString();
 const manifests = [];
 const allRefsMap = new Map();
 
-for (const pack of PILOT_PACKS) {
+for (const pack of ALL_PACKS) {
   const qa = validatePack(pack.trackId, pack.questions);
   if (qa.errors.length > 0 || qa.nearDuplicates.length > 0 || qa.biasReport.some((b) => b.warn)) {
     console.error(`QA FAILED for ${pack.trackId}. Aborting pack build.`);
@@ -129,9 +129,6 @@ for (const pack of PILOT_PACKS) {
   fs.writeFileSync(path.join(packDir, 'references.json'), JSON.stringify([...packRefs.values()], null, 2));
 
   manifests.push(manifest);
-  console.log(
-    `Built ${pack.trackId}: ${pack.questions.length} items | ${compressedBytes.byteLength} B gz (${uncompressedBytes} B raw) | sha256=${sha256.slice(0, 16)}...`
-  );
 }
 
 fs.writeFileSync(
