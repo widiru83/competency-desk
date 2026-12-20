@@ -2,7 +2,7 @@
   "packageId": "pkg-adv-stake-eng",
   "trackId": "ADV-STAKE-ENG",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31664,
-  "uncompressedSizeBytes": 378125,
-  "sha256": "a87f5827c3e1f73da4c3000a369f9cdb89ad292d7a9408f26bdef8b7f57adcb6",
-  "uncompressedSha256": "98a18b97f44f1dd1538f39bd9f135a10832a4238ee569ceba441699ed96694a5",
+  "compressedSizeBytes": 31607,
+  "uncompressedSizeBytes": 379466,
+  "sha256": "c0f156c5823e2290c76a6e8fdb7ceaa6430cb7a2aca1a81f4836409fbc2920c0",
+  "uncompressedSha256": "12f52bab32d782b3ad4414b07f8bdd91c3e1a45365420b428447d8209c739e94",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

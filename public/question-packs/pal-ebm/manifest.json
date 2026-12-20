@@ -2,7 +2,7 @@
   "packageId": "pkg-pal-ebm",
   "trackId": "PAL-EBM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 30963,
-  "uncompressedSizeBytes": 369551,
-  "sha256": "4ce5b85afc293c47244d3795626c5d70ced69f72c6fcccb130ec81d9af1cac0b",
-  "uncompressedSha256": "ddb69ddc26f1c2af0e7778047767fb01f1d38dfb000ac0a530937f24ac8919d4",
+  "compressedSizeBytes": 30885,
+  "uncompressedSizeBytes": 370360,
+  "sha256": "77a6fa3fe7f481d438338b92e9791181bc38bd07677088e6780830866ebc3d76",
+  "uncompressedSha256": "76d0fe053206f401d08d44d2539fdedee5c1728dd42993b61b841281ae87d714",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

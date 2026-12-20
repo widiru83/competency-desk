@@ -1,7 +1,9 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Search, Bookmark } from 'lucide-react';
+import { Search, Bookmark, ExternalLink, BookOpen } from 'lucide-react';
 import { db } from '../database/db';
+import { getReferenceEntry } from '../data/referenceCatalog';
+import { PaginationControls } from '../components/PaginationControls';
 import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
 import { useAppStore } from '../stores/appStore';
 import type { QuestionItem } from '../types/domain';
@@ -18,6 +20,12 @@ export const QuestionBankPage: React.FC = () => {
   const [domainFilter, setDomainFilter] = useState('ALL');
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(20);
+
+  useEffect(() => {
+    setPage(1);
+  }, [trackId, domainFilter, onlyBookmarked, query]);
 
   useEffect(() => {
     void (async () => {
@@ -41,10 +49,16 @@ export const QuestionBankPage: React.FC = () => {
       return (
         it.id.toLowerCase().includes(q) ||
         it.stem[lang].toLowerCase().includes(q) ||
-        it.competency.toLowerCase().includes(q)
+        it.competency.toLowerCase().includes(q) ||
+        it.referenceTitle.toLowerCase().includes(q)
       );
     });
   }, [items, domainFilter, onlyBookmarked, bookmarked, query, lang]);
+
+  const pagedItems = useMemo(() => {
+    const start = (page - 1) * pageSize;
+    return filtered.slice(start, start + pageSize);
+  }, [filtered, page, pageSize]);
 
   const toggleBookmark = async (q: QuestionItem) => {
     if (bookmarked.has(q.id)) {
@@ -123,15 +137,32 @@ export const QuestionBankPage: React.FC = () => {
         </div>
       </div>
 
+      <PaginationControls
+        totalItems={filtered.length}
+        page={page}
+        pageSize={pageSize}
+        pageSizeOptions={[10, 20, 50, 100]}
+        onPageChange={setPage}
+        onPageSizeChange={(sz) => {
+          setPageSize(sz);
+          setPage(1);
+        }}
+        lang={lang}
+        itemLabel={{ en: 'questions', id: 'soal' }}
+      />
+
       <div className="space-y-3">
         {filtered.length === 0 ? (
           <div className="rounded-2xl border border-slate-200 bg-white p-6 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900">
             No matching questions found. Install packages from the Download Center if this track is empty.
           </div>
         ) : (
-          filtered.slice(0, 60).map((q) => {
+          pagedItems.map((q) => {
             const open = expandedId === q.id;
             const isBm = bookmarked.has(q.id);
+            const primaryMap = q.referenceMappings?.find((m) => m.classification === 'primary') ?? q.referenceMappings?.[0];
+            const primaryRef = primaryMap ? getReferenceEntry(primaryMap.referenceId) : undefined;
+            const sourceUrl = primaryRef?.freeAlternativeUrl || primaryRef?.officialUrl || q.referenceUrl;
             return (
               <div
                 key={q.id}
@@ -150,6 +181,27 @@ export const QuestionBankPage: React.FC = () => {
                       <span>· {q.difficulty}</span>
                     </div>
                     <p className="text-sm font-medium text-slate-900 dark:text-white">{q.stem[lang]}</p>
+                    <div className="mt-2 flex flex-wrap items-center gap-2 text-[11px] text-slate-600 dark:text-slate-400">
+                      <span className="inline-flex items-center gap-1 rounded-md bg-slate-100 px-2 py-0.5 font-medium dark:bg-slate-800">
+                        <BookOpen className="h-3 w-3 text-blue-600" />
+                        {primaryRef ? `${primaryRef.authorOrOrg} — ${primaryRef.exactTitle} (${primaryRef.publicationYear})` : `${q.referenceTitle} (${q.referenceVersion})`}
+                      </span>
+                      {primaryMap?.relevantSection && (
+                        <span className="text-slate-500">§ {primaryMap.relevantSection}</span>
+                      )}
+                      {sourceUrl && (
+                        <a
+                          href={sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="inline-flex items-center gap-1 font-semibold text-blue-700 hover:underline dark:text-blue-400"
+                        >
+                          <ExternalLink className="h-3 w-3" />
+                          {lang === 'id' ? 'Sumber Resmi' : 'Official Source'}
+                        </a>
+                      )}
+                    </div>
                   </button>
                   <button
                     type="button"
@@ -169,6 +221,20 @@ export const QuestionBankPage: React.FC = () => {
           })
         )}
       </div>
+
+      <PaginationControls
+        totalItems={filtered.length}
+        page={page}
+        pageSize={pageSize}
+        pageSizeOptions={[10, 20, 50, 100]}
+        onPageChange={setPage}
+        onPageSizeChange={(sz) => {
+          setPageSize(sz);
+          setPage(1);
+        }}
+        lang={lang}
+        itemLabel={{ en: 'questions', id: 'soal' }}
+      />
     </div>
   );
 };

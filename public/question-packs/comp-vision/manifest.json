@@ -2,7 +2,7 @@
   "packageId": "pkg-comp-vision",
   "trackId": "COMP-VISION",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32117,
-  "uncompressedSizeBytes": 374466,
-  "sha256": "c6dbc9128549157962dd8b775c14953ed0dc839ed15b147ed32ae613d7103ef2",
-  "uncompressedSha256": "de1e62c50af4e9c9a62821a4f7f736d5026a6b038f546e568c2a910c19803ecc",
+  "compressedSizeBytes": 32015,
+  "uncompressedSizeBytes": 372579,
+  "sha256": "f218a78bfbfbcd741618125de9a33985aa7267cf081ac7b6e3c258eff1a6f844",
+  "uncompressedSha256": "a76b26f409038d227cd54b5ad3eb4d40e0789ed5e73ad39fdef9b798ba92c92a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

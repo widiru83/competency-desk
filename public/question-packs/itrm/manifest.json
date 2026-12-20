@@ -2,7 +2,7 @@
   "packageId": "pkg-itrm",
   "trackId": "ITRM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31651,
-  "uncompressedSizeBytes": 370587,
-  "sha256": "aefda1f811dd3512f2c487e38c13273c1664cfeb625e777963c38b147a027939",
-  "uncompressedSha256": "ce447d87b33d1da92795c4f2933f131566c41d9f449e9a480f316d6aebf82f7a",
+  "compressedSizeBytes": 31575,
+  "uncompressedSizeBytes": 370369,
+  "sha256": "859a6968d0749f7175e5b209ed602ec839b87aef88ba1d67dd3349a20c770cc9",
+  "uncompressedSha256": "7aa832c80b778c4e57269702974f8e1506dcff7ecef8c6dbc78e5980c42b8349",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

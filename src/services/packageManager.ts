@@ -33,7 +33,13 @@ function resolveBaseUrl(relativePath: string): string {
 }
 
 export async function fetchAvailablePackageIndex(): Promise<PackageCatalogIndex> {
-  const res = await fetch(resolveBaseUrl('catalog/package-manifest.json'));
+  const manifestUrl = resolveBaseUrl('catalog/package-manifest.json');
+  let res: Response;
+  try {
+    res = await fetch(manifestUrl, { cache: 'no-cache' });
+  } catch {
+    res = await fetch(manifestUrl);
+  }
   if (!res.ok) {
     throw new Error(`Failed to fetch package manifest (${res.status})`);
   }

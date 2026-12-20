@@ -2,7 +2,7 @@
   "packageId": "pkg-pmo-strategist",
   "trackId": "PMO-STRATEGIST",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31423,
-  "uncompressedSizeBytes": 362353,
-  "sha256": "556a28173bb1b7d22ea773ccb575347c945da26f2807f1a28e67e8f6a4a57ddd",
-  "uncompressedSha256": "69765512900a7f680badae9871089161b3070487df32e263c8b3cc757ec41560",
+  "compressedSizeBytes": 31352,
+  "uncompressedSizeBytes": 361288,
+  "sha256": "da04a58ca82d59181ce6808d0e0afd58dab3affd310593e29a2a1669421a9d3d",
+  "uncompressedSha256": "b659b7444786f5b0517d684517ecb54dedb49da7d693a85b2134b89918bf577d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

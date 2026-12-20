@@ -2,7 +2,7 @@
   "packageId": "pkg-capm",
   "trackId": "CAPM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ECO-2023",
   "effectiveDate": "2023-07-25",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31598,
-  "uncompressedSizeBytes": 379155,
-  "sha256": "d5adb02033224f3626e6d20f95cbd42c3c7ce541565abed1cca94a13eca964e8",
-  "uncompressedSha256": "bdd120c53c42dbb9ee30e15b7ed3325c5957e1a9a820303344ff554a977d01f6",
+  "compressedSizeBytes": 31500,
+  "uncompressedSizeBytes": 379161,
+  "sha256": "b64d1c488f9132850ba53dd248d1f99b81e2b5590050b12721c7ae487119ea0a",
+  "uncompressedSha256": "30bbe5dcf74916679fe2668dcff1f52ff036a6facd12ff2897ee9bcfaaa3d92d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-prince2-foundation",
   "trackId": "PRINCE2-FOUNDATION",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "PRINCE2-v7",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,10 +36,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31377,
-  "uncompressedSizeBytes": 364549,
-  "sha256": "d2f2243e097b1a7be2931548a84bec49f9df4b7c55027ff69fc413b0e8e35f06",
-  "uncompressedSha256": "da8066fdad84bd5d8cf678920d73d8f02017a8a4f7aefd4476a80a5264100ca2",
+  "compressedSizeBytes": 31269,
+  "uncompressedSizeBytes": 364293,
+  "sha256": "14e434756a55d4ee664d669d54f728a7b99916c4418e23d84844364801d0acd9",
+  "uncompressedSha256": "3a6f668590a10ec2eba65160c95cecf7c2c63da98888a3b38e0562a85fcb5b28",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

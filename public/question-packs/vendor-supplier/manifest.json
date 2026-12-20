@@ -2,7 +2,7 @@
   "packageId": "pkg-vendor-supplier",
   "trackId": "VENDOR-SUPPLIER",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32098,
-  "uncompressedSizeBytes": 383591,
-  "sha256": "a0454b61d0ca3e8103551f1c45514cc5d6a79951ed492f622bc21e8583183564",
-  "uncompressedSha256": "f23301fe0f50470f5eaa4afca1bbe7ca2da7995041cf640025e03a29b22f9f8a",
+  "compressedSizeBytes": 32030,
+  "uncompressedSizeBytes": 385002,
+  "sha256": "35b7b2622f0b0c0783ae6a9d3a18b5d873ebff9154475a11dd7240f8b9143d66",
+  "uncompressedSha256": "4c1262a9d9337726c755ffc39956ebbbb351417939cee8ff357b043dcfc7cb27",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

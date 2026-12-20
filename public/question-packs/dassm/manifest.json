@@ -2,7 +2,7 @@
   "packageId": "pkg-dassm",
   "trackId": "DASSM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31401,
-  "uncompressedSizeBytes": 389018,
-  "sha256": "5af6064fc8f3081c75f49c42fabc037cbc32ab85eb3e8e1dfe2f659702398395",
-  "uncompressedSha256": "38a55a0b4a43e8e33b5244d5ea61a9bcb0714fe773df079e0353ae9737eff603",
+  "compressedSizeBytes": 31358,
+  "uncompressedSizeBytes": 387927,
+  "sha256": "cd12d54d444168fa29de3625f2d8eaf9694b8bc5385cc2616e40da4fedca6c04",
+  "uncompressedSha256": "2212fd96b294d9e9c2ae0f5eca3bbd554f09d4edf5b1c695b7ef2e19bb0d6ef7",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

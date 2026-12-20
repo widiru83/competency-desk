@@ -2,7 +2,7 @@
   "packageId": "pkg-isc2-ccsp",
   "trackId": "ISC2-CCSP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31802,
-  "uncompressedSizeBytes": 362115,
-  "sha256": "bb709b611dd1ce3c6c74d8a4cc83b1f1863e2bc24ee6d401ee3efd9b7cf7f1c6",
-  "uncompressedSha256": "85529114d3c15250ee99f9c327b44468856d172dc99f6c1ecca8921707e84f44",
+  "compressedSizeBytes": 34169,
+  "uncompressedSizeBytes": 378527,
+  "sha256": "a6f3fd4cd76b842b61d883d5b5d2fbffbca5f7c4c8787a5a3f89fcd877447323",
+  "uncompressedSha256": "4faacb6265219431ee451dcf68cd54db80fcc70ab8bccd472c97bb7eb6856d64",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-dac",
   "trackId": "DAC",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31357,
-  "uncompressedSizeBytes": 379044,
-  "sha256": "37f8278c15a124824b4ae431a84a89ed18c8116b73e98b9e1082a1372d6ab320",
-  "uncompressedSha256": "fd13a0b726c29b78d447bb0778408e1c60b187a108798d90f4da6c3c2e9aa2fd",
+  "compressedSizeBytes": 31283,
+  "uncompressedSizeBytes": 377947,
+  "sha256": "1621a96d23ebdcc80d1cf43b87231daa8e278fd476c68eb3689d3dd87830ea64",
+  "uncompressedSha256": "e43105e7f1bf088da430ae5f3c2a8274a7c49d106c21a727cdd53bff1ec4e499",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

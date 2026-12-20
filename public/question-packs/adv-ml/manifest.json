@@ -2,7 +2,7 @@
   "packageId": "pkg-adv-ml",
   "trackId": "ADV-ML",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32169,
-  "uncompressedSizeBytes": 379945,
-  "sha256": "b2a92c24fc1383927dbda4ccdfc710bdfdd7a0d18e22af7f7afe4e6200671a7a",
-  "uncompressedSha256": "4a1c555c6c069973cf169dbe383f91b2df96ed3355ff3d8acb9759e4fd06bb7b",
+  "compressedSizeBytes": 32065,
+  "uncompressedSizeBytes": 378062,
+  "sha256": "6846d6ab45d30faebe138e157c93eee7b86d01719abd858e2f4337bdea8a86b1",
+  "uncompressedSha256": "dda34f9650e260097fcb8dd0f2369ebb1d7642317c5ae66c75f241312a57c4c7",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

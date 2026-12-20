@@ -2,7 +2,7 @@
   "packageId": "pkg-dbm-idt",
   "trackId": "DBM-IDT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32863,
-  "uncompressedSizeBytes": 404232,
-  "sha256": "8ac171b7dd046402bd30a5aab142eb4183baf578c8c33bed2d315744b9ecab5c",
-  "uncompressedSha256": "d374f475baeea84be3ca734a49dc710c6990f69a645ebe0aac951e1146ec8ae7",
+  "compressedSizeBytes": 32673,
+  "uncompressedSizeBytes": 403261,
+  "sha256": "6e35f9d5a271d1213657f24e50939ac9c5a263c9f6c3ff72f79cb8a28eb06230",
+  "uncompressedSha256": "ba2ab3326c14928440c89a4d2436cf75f687968fee2bf04fca89103f64b08102",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

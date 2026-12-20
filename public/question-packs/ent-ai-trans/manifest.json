@@ -2,7 +2,7 @@
   "packageId": "pkg-ent-ai-trans",
   "trackId": "ENT-AI-TRANS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32205,
-  "uncompressedSizeBytes": 383784,
-  "sha256": "4f913ae69865260f8b7fab31e69e306e491b3304410326e0097d5b933f793b5d",
-  "uncompressedSha256": "2b67e0f45c6d025b55d1da451c5cc89893c77ab2db404fa4fda5ea47d89a6695",
+  "compressedSizeBytes": 32096,
+  "uncompressedSizeBytes": 381879,
+  "sha256": "edeae5c77f57e48ab59d12192b6e8e4938f549b429d3b853b830b293df78c894",
+  "uncompressedSha256": "3d8690ad808c05f0f04072fb7ff85b8db64f2befbd9eed0ce8a2e738d6577d46",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

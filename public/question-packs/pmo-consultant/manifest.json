@@ -2,7 +2,7 @@
   "packageId": "pkg-pmo-consultant",
   "trackId": "PMO-CONSULTANT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31425,
-  "uncompressedSizeBytes": 362136,
-  "sha256": "81b1364085c8073f2718582161d63a4b6353ea45dcfda0acd7b4cbf7e33078d6",
-  "uncompressedSha256": "5a00dbe1325fc01ce52c0429bde3bde7a018e2f4e12ba2eb0bbc2b607bcd8272",
+  "compressedSizeBytes": 31372,
+  "uncompressedSizeBytes": 361088,
+  "sha256": "b69bb54aa9ec4b0007396b6a54d72271b2e5ff133e2c1c3ad2673ecb2f2c8897",
+  "uncompressedSha256": "2be68c725e6626373d056d805a4f57807e35b8793f0e8d12fbd094c039cff406",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-mbm-strat",
   "trackId": "MBM-STRAT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32314,
-  "uncompressedSizeBytes": 398146,
-  "sha256": "62ba04ed67c74d0b5c02997bb5424ac9bcd1d9b851f910e25e21ea5b78f6d562",
-  "uncompressedSha256": "d4192141d09232fd5418371ab0a6340d02eba16774cea1652c5788a931005de9",
+  "compressedSizeBytes": 33586,
+  "uncompressedSizeBytes": 400880,
+  "sha256": "e2195bfb05da1aed45cbc74d0a5e925c1794f063398504c0f63b8dec48b1ac6f",
+  "uncompressedSha256": "faae0df30dec5ea0e45507ba9602cbea44a4ff7ad27e8ad8831b12296d2a79fc",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

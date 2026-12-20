@@ -2,7 +2,7 @@
   "packageId": "pkg-frm-gen",
   "trackId": "FRM-GEN",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31573,
-  "uncompressedSizeBytes": 376158,
-  "sha256": "06f71e12d984bf03734ad2c6067cad4ad8a318a88b81f3a83d1455962c0d6527",
-  "uncompressedSha256": "0c2d5afed4f71a573c7d9feb08086f656e9e40f0229763b1f67dd1d75e436751",
+  "compressedSizeBytes": 31495,
+  "uncompressedSizeBytes": 375934,
+  "sha256": "b86a18503453a8616a7e7107d1cd7dc6a077483291180a8cd5686ad8e72b8d83",
+  "uncompressedSha256": "e056f55110be7ecb2c81753ccad4b256fd1ec20f65c7ebde2d337f2180610503",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

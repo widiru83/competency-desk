@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-stake-mgmt",
   "trackId": "EXEC-STAKE-MGMT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31666,
-  "uncompressedSizeBytes": 379561,
-  "sha256": "4df054654a54ebba039e7c590dd15b7bb5bb0977b667e175e73f6424c68f376d",
-  "uncompressedSha256": "4965b9225f012444e826d10936102f488ea8e318ce1d94fb7fb45aa2928ea6bb",
+  "compressedSizeBytes": 31599,
+  "uncompressedSizeBytes": 380904,
+  "sha256": "87422f956d2561aea8fd14fe9dee3be28a6900112fceb71718262118b9e536e3",
+  "uncompressedSha256": "29d30d692822e95247fad0ce89283475071237fe9b1ac4d243a3da5e9e70c55e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

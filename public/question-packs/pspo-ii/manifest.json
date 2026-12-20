@@ -2,7 +2,7 @@
   "packageId": "pkg-pspo-ii",
   "trackId": "PSPO-II",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31077,
-  "uncompressedSizeBytes": 375119,
-  "sha256": "765c1cad0dda679af09890258e2b2c2a471e11e6282ba841759247abcbb4746a",
-  "uncompressedSha256": "e0bb7bb8abbb18f9f1c7d5999f8d5a54765326829c702013772436f4f675649e",
+  "compressedSizeBytes": 30995,
+  "uncompressedSizeBytes": 375938,
+  "sha256": "a6b1f123716339df7c07ee73891151a5401bf3536c2cbfd3fbc3588f9245ea4f",
+  "uncompressedSha256": "1b59518eb8d4c9ae89027d41c6810fc420636d91910179acdd47854835f7d173",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

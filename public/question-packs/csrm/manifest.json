@@ -2,7 +2,7 @@
   "packageId": "pkg-csrm",
   "trackId": "CSRM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31571,
-  "uncompressedSizeBytes": 378117,
-  "sha256": "4bd4567dd19dcb24859bdd7d2330ff9d778025ff781e6103df66b30b3ba51bb7",
-  "uncompressedSha256": "9a4432be593e4b5ff3911acde2421e5472f8102e5987155c705f4d6864906520",
+  "compressedSizeBytes": 31513,
+  "uncompressedSizeBytes": 377878,
+  "sha256": "02d1cf2c50b30dcec02318edf943d04031f875dff52e7f4fa5df22394a403dac",
+  "uncompressedSha256": "d03b78c66ac05d122fdc5d9bb02d85896103e92f4cd1cefd3463c9161fb817d6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

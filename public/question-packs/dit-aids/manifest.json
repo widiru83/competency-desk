@@ -2,7 +2,7 @@
   "packageId": "pkg-dit-aids",
   "trackId": "DIT-AIDS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32276,
-  "uncompressedSizeBytes": 396284,
-  "sha256": "f43be77f02c11681ec86a9f777f63d2376201b4883a17c364cd16314f2f83961",
-  "uncompressedSha256": "29ec3ed2a16ba8b33e4d5f53c98cca46be09cb5e38c973d76a1a120807177f57",
+  "compressedSizeBytes": 33359,
+  "uncompressedSizeBytes": 399342,
+  "sha256": "9d109ce51fc8a55caca99ab7927bd145fadc619cd00be9cac5b0cc857ef68023",
+  "uncompressedSha256": "ade292763f2ad2de1fc7b97cc2d0907c1a2bbf88f5520a6c3ce492ec44f23f5c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

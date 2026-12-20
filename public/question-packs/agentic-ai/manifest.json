@@ -2,7 +2,7 @@
   "packageId": "pkg-agentic-ai",
   "trackId": "AGENTIC-AI",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32145,
-  "uncompressedSizeBytes": 383352,
-  "sha256": "8999efaad6fae44d3107d72a3431f43aa2e90fb9a34fd6b9607b30a91a4b74bd",
-  "uncompressedSha256": "8f6cf16c473b6b7d98870331a3da1da91022c9963b9d1e9612046105f3a010bf",
+  "compressedSizeBytes": 32061,
+  "uncompressedSizeBytes": 381466,
+  "sha256": "6aa52643217dbc7807f464350247f7fa9cacad7bc982a4c1337a8d6894ed0d48",
+  "uncompressedSha256": "00a7d1f07c647f50c7aca34921ef5f093749f20de15852ba688bdc63d9256022",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

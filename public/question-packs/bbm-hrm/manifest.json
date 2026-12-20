@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-hrm",
   "trackId": "BBM-HRM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32409,
-  "uncompressedSizeBytes": 401590,
-  "sha256": "4f39b9fcb9af0948fb6a4a6490420d79bbff6ab7fc7c596fa90c0a80b4418305",
-  "uncompressedSha256": "9b9105fac82bdb8aec02ef550429af197974fac804e51a01f38e95f5e258fe20",
+  "compressedSizeBytes": 33118,
+  "uncompressedSizeBytes": 403225,
+  "sha256": "6630a9fb6536f4c5e09e94d0affe6217d368c4749f711bda036e521b9235be0c",
+  "uncompressedSha256": "5412e5ee16edfd46395bf60b7af2cc2d501a63cc86bc68a7eefa506d6a1bfafd",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

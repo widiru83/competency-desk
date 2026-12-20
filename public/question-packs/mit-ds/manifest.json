@@ -2,7 +2,7 @@
   "packageId": "pkg-mit-ds",
   "trackId": "MIT-DS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32212,
-  "uncompressedSizeBytes": 381011,
-  "sha256": "344d0012739b2a8dc53d42b728296ebeb37068d4fc7eebfe750200ec40176347",
-  "uncompressedSha256": "e88e2ac006d31c3a8e9d2c63cd28931994037cc169b166a208bde1a8a28aad9b",
+  "compressedSizeBytes": 32778,
+  "uncompressedSizeBytes": 382975,
+  "sha256": "ad4452eb4a528ac31601e98490f6e439e4c54744f2341412e7b92cb81a81bb5a",
+  "uncompressedSha256": "4e6990910ed4d7c08609598521623e460a30630f5d60e9bc58d10df1455bc85d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

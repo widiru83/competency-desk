@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-bti",
   "trackId": "EXEC-BTI",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32264,
-  "uncompressedSizeBytes": 395543,
-  "sha256": "07783d2f5e2f7ba879a6c8d3418f8324811a6bbcfcc478f0a99ee27c4d65a11b",
-  "uncompressedSha256": "a7b1ec02b8b1950aa794f3fefc6dce4fc58a6c4cd75862dc1b62504968706eb3",
+  "compressedSizeBytes": 32195,
+  "uncompressedSizeBytes": 393822,
+  "sha256": "202da8d6521a5a27bc7fcef89572891961a2bceadc97cbdb0e8d845eac4f2063",
+  "uncompressedSha256": "f9262028cb5986a471255130bc9a30e68ac6cd9d1b9952f78ce8577c2822d58c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

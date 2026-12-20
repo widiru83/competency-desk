@@ -2,7 +2,7 @@
   "packageId": "pkg-data-arch",
   "trackId": "DATA-ARCH",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31867,
-  "uncompressedSizeBytes": 371191,
-  "sha256": "767fc950f213b8eab6c16beb7966aa4bcb67b8a043520eb4be140f65fed6e80d",
-  "uncompressedSha256": "060bdc65f7bbad9ca06cb483be0365a85c2f76ae8ab4a7c6d2ffd87338c636f6",
+  "compressedSizeBytes": 32449,
+  "uncompressedSizeBytes": 372686,
+  "sha256": "02a85ac5fc2ba6d369bc9b5e0aef6f751c0a7dac189d31ea0bd8cf8c2aa5e3e1",
+  "uncompressedSha256": "39d3f6215287ab8a6ad4b92643aaec21bbbd6acbb904dee3c2857b1b6b17b3c8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

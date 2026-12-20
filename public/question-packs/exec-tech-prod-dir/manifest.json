@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-tech-prod-dir",
   "trackId": "EXEC-TECH-PROD-DIR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32294,
-  "uncompressedSizeBytes": 395597,
-  "sha256": "839c11310139da883c4f2dcfb8ebc4b884f265b5412d71e32de35b0dac43511e",
-  "uncompressedSha256": "6d46d72e5d4e3416a2c1d818693b4897454b0b308ef910352a3d8fd113ba5cf2",
+  "compressedSizeBytes": 32213,
+  "uncompressedSizeBytes": 393864,
+  "sha256": "05bd55c4dcb1bd6148f6c98fcf3406e8c26915b096002616722f341a2a666b17",
+  "uncompressedSha256": "1a29fb3b2d71ca17fbb228cb9d25bf9c465ca1cfd347b440bde536e69a2e5753",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

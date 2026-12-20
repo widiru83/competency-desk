@@ -2,7 +2,7 @@
   "packageId": "pkg-pal-i",
   "trackId": "PAL-I",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 30959,
-  "uncompressedSizeBytes": 369650,
-  "sha256": "ae5628a6e53fa1f88d8751d8ae74e1185e8f9f8a7fa737c48958df390bfaa318",
-  "uncompressedSha256": "7f47506be89243ff74a42f93a50d80ca44d021220162ddb89143f556bf64a286",
+  "compressedSizeBytes": 30886,
+  "uncompressedSizeBytes": 370473,
+  "sha256": "955eb3de492b15d69e9839e00d688c0e7075597a80c00534ab94e94f68ca7a1a",
+  "uncompressedSha256": "6c56190a70cbd2eb69f5b5b7b283ba909f4bab08fd2e7e96f453907149cf1a14",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

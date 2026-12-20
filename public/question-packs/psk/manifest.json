@@ -2,7 +2,7 @@
   "packageId": "pkg-psk",
   "trackId": "PSK",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31003,
-  "uncompressedSizeBytes": 368483,
-  "sha256": "c03315159ba0c7ec126072ff62da11b57c1e23437f047b9ec446b79d680e4548",
-  "uncompressedSha256": "8c6406321551ac620fbddc0eb32e4339d9641fcce08378a7a084bf77e5dbc5de",
+  "compressedSizeBytes": 30939,
+  "uncompressedSizeBytes": 369308,
+  "sha256": "7b7d0b7d984c5a07c7549615460b717d091a09e210012c9365748623b5682a90",
+  "uncompressedSha256": "e5ea60f0e7d28b2707d474721ae81a3970140cdf4d4188f214364e8033b51741",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

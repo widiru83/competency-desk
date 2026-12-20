@@ -114,6 +114,10 @@ const GROUP_CONCEPTS = {
     ['Audit Evidence Independence', 'Independensi Bukti Audit', 'require objective system logs and configuration exports rather than relying on verbal attestations', 'mewajibkan bukti log sistem dan konfigurasi objektif dibandingkan sekadar pernyataan lisan'],
     ['Third-Party Supply Chain Risk', 'Risiko Rantai Pasok Pihak Ketiga', 'evaluate SBOM provenance, SOC 2 controls, and breach-notification SLAs in vendor contracts', 'mengevaluasi SBOM, laporan kontrol SOC 2, dan kewajiban pelaporan insiden pada kontrak vendor'],
     ['Disaster Recovery Testing (RTO/RPO)', 'Uji Pemulihan Bencana (RTO/RPO)', 'execute immutable backup restoration drills regularly to prove recovery objectives under load', 'menguji pemulihan cadangan tak terubah secara berkala untuk membuktikan pencapaian target RTO/RPO'],
+    ['Antivirus Signatures vs Behavioral EDR/XDR', 'Antivirus Signature vs Deteksi Perilaku EDR', 'combine heuristic behavioral process monitoring and AMSI script inspection with endpoint containment', 'memadukan pemantauan perilaku proses EDR serta inspeksi skrip dengan karantina titik akhir otomatis'],
+    ['Malware Sandboxing, Allowlisting & Ransomware Containment', 'Sandbox Malware, Allowlisting & Isolasi Ransomware', 'enforce application allowlisting, tamper protection, and immutable offline backups against lateral encryption', 'menerapkan daftar putih aplikasi, proteksi anti-tamper, serta cadangan tak terubah dari enkripsi ransomware'],
+    ['Blockchain Distributed Ledger & Smart Contract Security', 'Keamanan Blockchain & Smart Contract', 'audit consensus finality, private-key MPC custody, oracle integrity, and contract reentrancy defenses', 'mengaudit finalitas konsensus, kustodi kunci MPC, integritas oracle, dan proteksi celah smart contract'],
+    ['Applied Cryptography, AEAD & Hardware Root of Trust (TPM)', 'Kriptografi Terapan & Modul Chip TPM', 'bind AES-256-GCM encryption and ECDSA signing keys to FIPS-validated hardware TPM silicon chips', 'mengikat kunci enkripsi AES-256-GCM dan tanda tangan ECDSA ke modul chip perangkat keras TPM'],
   ],
   N: [
     ['NIST AI RMF Govern-Map-Measure-Manage', 'Kerangka NIST AI RMF 1.0', 'establish AI accountability policies first, map context harms, measure drift, and mitigate residual risks', 'menetapkan kebijakan tata kelola AI, memetakan dampak konteks, mengukur bias, dan memitigasi risiko'],
@@ -251,6 +255,7 @@ function getGroupConcepts(groupCode) {
       ['Statistical Sampling & Hypothesis Rigor', 'Sampling Statistik & Pengujian Hipotesis', 'check sample size power, confidence intervals, and confounding bias before claiming causal lift', 'memastikan kecukupan ukuran sampel, interval kepercayaan, dan variabel pengganggu sebelum menyimpulkan'],
       ['Data Contract Enforcement Between Producers', 'Kontrak Data Antar Produsen & Konsumen', 'enforce schema evolution checks at CI/CD boundaries so upstream changes never silently break dashboards', 'memvalidasi evolusi skema di CI/CD agar perubahan hulu tidak merusak dasbor hilir secara diam-diam'],
       ['Data Monetization & Enterprise Value Strategy', 'Strategi Nilai Data Perusahaan', 'prioritize data products anchored in measurable decision velocity and cost reduction outcomes', 'memprioritaskan produk data yang berdampak nyata pada kecepatan keputusan dan efisiensi biaya'],
+      ['Blockchain Merkle Proofs & Immutable Audit Logs', 'Bukti Merkle Blockchain & Log Audit Tak Terubah', 'evaluate permissioned distributed ledgers versus ACID relational warehouses before persisting audit trails', 'membandingkan distributed ledger berizin terhadap gudang data ACID sebelum menyimpan jejak audit'],
     ],
     O: [
       ['Asymptotic Complexity & Amortized Analysis', 'Kompleksitas Asimtotik & Analisis Amortisasi', 'analyze worst-case Big-O bounds vs amortized operations like dynamic array resizing cleanly', 'menganalisis batas terburuk Big-O dibandingkan biaya rata-rata amortisasi struktur data'],
@@ -268,7 +273,10 @@ function getGroupConcepts(groupCode) {
       ['Software Quality & Automated Test Pyramids', 'Kualitas Perangkat Lunak & Piramida Uji', 'combine fast deterministic unit tests, contract integration checks, and targeted E2E verifications', 'menggabungkan uji unit cepat, uji integrasi kontrak, dan E2E terarah secara proporsional'],
       ['Cloud Resilience & Observability Engineering', 'Ketahanan Cloud & Observabilitas', 'instrument structured logs, distributed traces, and SLO error budgets for rapid fault isolation', 'menerapkan log terstruktur, jejak terdistribusi, dan anggaran error SLO untuk isolasi gangguan'],
       ['Discrete Math, Graph Theory & Recurrences', 'Matematika Diskrit, Teori Graf & Rekurensi', 'apply induction proofs, Master Theorem bounds, and topological DAG ordering rigorously', 'menerapkan pembuktian induksi, Teorema Master, dan pengurutan topologis graf berarah'],
-      ['Cyber-Physical & Semiconductor Logic', 'Logika Digital & Sistem Siber-Fisik', 'verify timing closure, combinational/sequential hazards, and signal integrity systematically', 'memverifikasi batas waktu logika sekuensial, hazard rangkaian, dan keandalan sinyal perangkat'],
+      ['Basic Chip Semiconductor CMOS & Wafer Scaling', 'Dasar Chip Semikonduktor CMOS & Litografi', 'verify transistor gate timing, thermal TDP envelopes, clock synchronization, and silicon yield tolerances', 'memverifikasi waktu tunda gerbang transistor CMOS, batas termal TDP, dan toleransi hasil fabrikasi silikon'],
+      ['CPU Pipelining, Branch Prediction & L1/L2 Cache Coherency', 'Pipelining CPU, Cache SRAM & Arsitektur Chip', 'minimize instruction pipeline hazards and SRAM/DRAM cache misses through locality-aware memory design', 'mengurangi hazard pipeline instruksi dan kegagalan cache SRAM/DRAM melalui desain lokalitas memori'],
+      ['Blockchain Consensus, Hash Chaining & Cryptography (ECDSA/AES)', 'Konsensus Blockchain & Kriptografi Kripto', 'bind cryptographic hash pointers and ECDSA signatures cleanly under BFT/PoS consensus rules', 'menautkan pointer hash kriptografis serta tanda tangan ECDSA sesuai aturan konsensus BFT/PoS'],
+      ['Endpoint Antivirus, Heuristic Malware & EDR Telemetry', 'Antivirus Titik Akhir, Heuristik & Telemetri EDR', 'correlate signature scanning with behavioral syscalls, sandbox verdict rules, and isolate compromised hosts', 'mengombinasikan pemindaian signature, analisis perilaku syscall EDR, sandbox, dan karantina cepat'],
     ],
     R: [
       ['Microeconomic Marginal Cost & Elasticity', 'Biaya Marjinal & Elastisitas Mikroekonomi', 'optimize pricing and output where marginal revenue equals marginal cost rather than sunk totals', 'mengoptimalkan harga saat pendapatan marjinal setara biaya marjinal bukan mengacu biaya tertanam'],
@@ -287,6 +295,7 @@ function getGroupConcepts(groupCode) {
       ['Corporate Governance & Agency Mitigation', 'Tata Kelola Korporat & Risiko Keagenan', 'strengthen independent audit committees and transparent disclosure to align manager-owner interests', 'memperkuat komite audit independen dan keterbukaan guna menyelaraskan agen dan pemilik modal'],
       ['Managerial Econometrics & Causal Inference', 'Ekonometrika Manajerial & Inferensi Kausal', 'test endogeneity, omitted-variable bias, and panel fixed effects before treating correlation as cause', 'menguji endogenitas dan variabel pengganggu sebelum menyimpulkan korelasi sebagai hubungan kausal'],
       ['Doctoral Theory Contribution & Research Gap', 'Kontribusi Teori & Celah Riset Doktoral', 'synthesize empirical anomalies cleanly into falsifiable propositions extending existing theory', 'merumuskan proposisi teruji dari anomali empiris guna memperkaya kerangka teori yang ada'],
+      ['Digital Ledger Blockchain & Crypto-Asset Custody Risk', 'Blockchain Ledger & Risiko Kustodi Aset Kripto', 'verify regulatory reserve audits, MPC private-key governance, and settlement finality before enterprise adoption', 'memverifikasi audit cadangan regulasi, tata kelola kunci MPC, serta finalitas penyelesaian transaksi kripto'],
     ],
   };
 
@@ -580,6 +589,68 @@ const TIER_SPEC = [
   ...Array(3).fill({ level: 5, difficulty: 'mastery', bloom: 'Synthesize', qType: 'expert_judgment' }),
 ];
 
+function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom) {
+  let primaryId = safeRefId;
+  if (/chip|semiconductor|cmos|cpu pipelin|sram|silicon|tpm/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-IEEE-SEMICONDUCTOR-CHIP')) {
+    primaryId = 'REF-IEEE-SEMICONDUCTOR-CHIP';
+  } else if (/blockchain|merkle|ledger|smart contract|consensus/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-8202-BLOCKCHAIN')) {
+    primaryId = 'REF-NIST-8202-BLOCKCHAIN';
+  } else if (/cryptograph|crypto|ecdsa|aes|key lifecycle|custody/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-CRYPTO-SUITE')) {
+    primaryId = 'REF-NIST-CRYPTO-SUITE';
+  } else if (/antivirus|malware|edr|ransomware|allowlist/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-SP800-83-MALWARE')) {
+    primaryId = 'REF-NIST-SP800-83-MALWARE';
+  }
+
+  const primaryMeta = REFERENCE_CATALOG_MAP.get(primaryId) || REFERENCE_CATALOG_MAP.get(safeRefId);
+  const suppMeta = REFERENCE_CATALOG_MAP.get(safeRefId);
+
+  const mappings = [
+    {
+      referenceId: primaryMeta.referenceId,
+      classification: 'primary',
+      sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
+      relevantChapter: groupRef.sec,
+      relevantSection: dom.label.en,
+      verifiedClause: null,
+      verifiedPage: null,
+      supportedClaim: {
+        en: `Substantiates ${conceptEn} principles and decision criteria within ${dom.label.en}.`,
+        id: `Membuktikan prinsip serta kriteria keputusan ${conceptEn} pada domain ${dom.label.id}.`,
+      },
+      relevanceExplanation: {
+        en: `Authoritative reference (${primaryMeta.authorOrOrg}, ${primaryMeta.publicationYear}) backing technical correctness for ${track.name.en}.`,
+        id: `Sumber resmi (${primaryMeta.authorOrOrg}, ${primaryMeta.publicationYear}) yang melandasi kebenaran materi untuk ${track.name.id}.`,
+      },
+      learningObjectiveAlignment: loCode,
+    },
+  ];
+
+  const furtherIds = [primaryMeta.referenceId];
+  if (suppMeta && suppMeta.referenceId !== primaryMeta.referenceId) {
+    furtherIds.push(suppMeta.referenceId);
+    mappings.push({
+      referenceId: suppMeta.referenceId,
+      classification: 'supplementary',
+      sourceRole: 'METHODOLOGY_STANDARD',
+      relevantChapter: groupRef.sec,
+      relevantSection: track.name.en,
+      verifiedClause: null,
+      verifiedPage: null,
+      supportedClaim: {
+        en: `Connects ${dom.label.en} competencies to overall ${track.name.en} track curriculum.`,
+        id: `Menghubungkan kompetensi ${dom.label.id} dengan kerangka jalur ${track.name.id}.`,
+      },
+      relevanceExplanation: {
+        en: `Provides overarching framework context from ${suppMeta.authorOrOrg} (${suppMeta.publicationYear}).`,
+        id: `Memberikan konteks kerangka kurikulum menyeluruh dari ${suppMeta.authorOrOrg} (${suppMeta.publicationYear}).`,
+      },
+      learningObjectiveAlignment: loCode,
+    });
+  }
+
+  return { primaryMeta, mappings, furtherIds };
+}
+
 export function generateCurriculumQuestionsForTrack(track) {
   const ITEMS_PER_TRACK = 50;
   const rng = makeRng(hashStr(track.trackId));
@@ -695,6 +766,7 @@ export function generateCurriculumQuestionsForTrack(track) {
     }
 
     const optPack = buildBalancedOptions(conceptEn, conceptId, actionEn, actionId, track.name.en, track.name.id, i + track.number);
+    const { primaryMeta, mappings, furtherIds } = resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom);
     const stemTagEn = `${tier.bloom} · ${dom.label.en} · Scenario ${i + 1}`;
     const stemTagId = `${tier.bloom} · ${dom.label.id} · Skenario ${i + 1}`;
 
@@ -747,31 +819,12 @@ export function generateCurriculumQuestionsForTrack(track) {
         en: `${conceptEn} in ${track.name.en} (${dom.label.en}) requires practitioners to ${actionEn}. Taking shortcuts, deferring measurement until quarter-end, or shifting ownership outside formal governance undermines reliability and traceability.`,
         id: `${conceptId} dalam ${track.name.id} (${dom.label.id}) menuntut praktisi untuk ${actionId}. Mengambil jalan pintas, menunda pengukuran, atau menggeser wewenang di luar tata kelola resmi merusak keandalan serta ketertelusuran.`,
       },
-      referenceTitle: refMeta.exactTitle,
-      referenceVersion: refMeta.version,
+      referenceTitle: primaryMeta.exactTitle,
+      referenceVersion: primaryMeta.version,
       referenceSection: `${groupRef.sec} — ${dom.label.en}`,
-      referenceUrl: refMeta.officialUrl,
-      referenceMappings: [
-        {
-          referenceId: safeRefId,
-          classification: 'primary',
-          sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
-          relevantChapter: groupRef.sec,
-          relevantSection: dom.label.en,
-          verifiedClause: null,
-          verifiedPage: null,
-          supportedClaim: {
-            en: `Applying ${conceptEn} supports accountable ${dom.label.en} execution in ${track.name.en}.`,
-            id: `Penerapan ${conceptId} mendukung pelaksanaan ${dom.label.id} yang akuntabel pada ${track.name.id}.`,
-          },
-          relevanceExplanation: {
-            en: `Connects ${dom.label.en} domain requirements to the ${refMeta.framework} reference body.`,
-            id: `Menghubungkan tuntutan domain ${dom.label.id} dengan standar acuan ${refMeta.framework}.`,
-          },
-          learningObjectiveAlignment: loCode,
-        },
-      ],
-      furtherReadingIds: [safeRefId],
+      referenceUrl: primaryMeta.officialUrl,
+      referenceMappings: mappings,
+      furtherReadingIds: furtherIds,
       relatedLearningObjectives: [loCode],
       relatedQuestionIds: [`${track.trackId}-${String(((i + 1) % ITEMS_PER_TRACK) + 1).padStart(4, '0')}`],
       underlyingConcept: {

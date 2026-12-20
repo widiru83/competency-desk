@@ -2,7 +2,7 @@
   "packageId": "pkg-bit-is",
   "trackId": "BIT-IS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32206,
-  "uncompressedSizeBytes": 384773,
-  "sha256": "b7e0fd82ccd6691e41d1b6103faeb6e0b2ec9ffc25e38423ddb5a9542d424216",
-  "uncompressedSha256": "28e1f6600d2924954b778bd779649ec340a6364db3fbd777329506bb686e3536",
+  "compressedSizeBytes": 34842,
+  "uncompressedSizeBytes": 400029,
+  "sha256": "b62767054039c14bcf9692e9e245ccc224af2eca17fc4d46a5b29687e4889473",
+  "uncompressedSha256": "e557cae26354701d9decbac2de0868ba3e6dbdf68915517a1beff54c721c9ff6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-proj-prog-comm",
   "trackId": "PROJ-PROG-COMM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31982,
-  "uncompressedSizeBytes": 383336,
-  "sha256": "45cb76b8c2c45134ab7abd38857951c05f7a9880b217fa3ab9cd0e4c0fc3df6c",
-  "uncompressedSha256": "883f567aa7fc2d6868485b6debf302488693f0b9d6bbb002d3f5b6c366a3f31a",
+  "compressedSizeBytes": 31932,
+  "uncompressedSizeBytes": 386023,
+  "sha256": "c70f3de7582e7972603c0c38b10f35bdf7f8bd0e428ee9df8cd9694ca7fbbfc0",
+  "uncompressedSha256": "ac6e42b5170135a8dd2b7d494e9083614935c7ed13c6cd747e8ca16e34b50968",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-ceo",
   "trackId": "EXEC-CEO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32294,
-  "uncompressedSizeBytes": 389477,
-  "sha256": "e936b9f7bb97b83949479c8057dee5083251d5d6028a61f8927736a1ce179bfc",
-  "uncompressedSha256": "432d67ab4fdeb4095f0baefa797c1c032152dd45e44dd3db6f54db35a1ad2649",
+  "compressedSizeBytes": 32195,
+  "uncompressedSizeBytes": 387775,
+  "sha256": "52ec5b367ee5a94c9415f7f20e200efb2fffa2b678a63f91bf029b3d7f82943d",
+  "uncompressedSha256": "ad2c4ce63e3e75ad1b5c360cd0fefd7c79a198265970531a9739effd84768cbc",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

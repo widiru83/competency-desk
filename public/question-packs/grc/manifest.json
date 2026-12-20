@@ -2,7 +2,7 @@
   "packageId": "pkg-grc",
   "trackId": "GRC",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31671,
-  "uncompressedSizeBytes": 378960,
-  "sha256": "49bb05d342dceb6da1e86a0ad238ebe04c403b90ece3afd6ad9a2df2734c19c2",
-  "uncompressedSha256": "ebda26072f663b89c82e3c8d15db35d451d9eb0c782147a5b50a81f744dd0604",
+  "compressedSizeBytes": 31604,
+  "uncompressedSizeBytes": 378746,
+  "sha256": "849807c9786c2958184822dbc9dd90e7d6e56b0aa8c7d9351590c92a89538233",
+  "uncompressedSha256": "883fc678fe070eeb533246d28a5e9e314a9fdb3eb13a77b760f786ec73fb70f6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

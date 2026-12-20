@@ -2,7 +2,7 @@
   "packageId": "pkg-big-data",
   "trackId": "BIG-DATA",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31945,
-  "uncompressedSizeBytes": 382017,
-  "sha256": "d7cd6dae5c98b16076b6a6e2d69bff85fa6ed6607da83859c761db6443310991",
-  "uncompressedSha256": "7f36e900498f24d8212402c02bc7e38ed797c615f43af8fac92c469808489333",
+  "compressedSizeBytes": 32906,
+  "uncompressedSizeBytes": 385060,
+  "sha256": "79a2c7524c5cd48d093cf73fad88f4179ba3a2d6b017ce5f0c79c64bccba8c39",
+  "uncompressedSha256": "2c74622772f1a4d04864ec630d3551d16399745681b931bd3b2e05e3b505fe56",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

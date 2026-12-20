@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-cio",
   "trackId": "EXEC-CIO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32266,
-  "uncompressedSizeBytes": 391140,
-  "sha256": "a8c8bbf6bb69a129b2ef75ae71a662e64178741f5359814455c22b4ea8d8f5bf",
-  "uncompressedSha256": "fd43e31bb0df1d0ae7e120c164227f3996d5115add45c5928aff4f341424613e",
+  "compressedSizeBytes": 32181,
+  "uncompressedSizeBytes": 389395,
+  "sha256": "eda133c4c30e67b4f79fb90aa03f6f84a2e0ff7bdd8ba992b1a90925924d7aab",
+  "uncompressedSha256": "59605c240f5c94f1fa9cfb6c21891cbeff1301755a140baeec10079df4ca9b15",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

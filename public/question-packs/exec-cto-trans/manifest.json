@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-cto-trans",
   "trackId": "EXEC-CTO-TRANS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32328,
-  "uncompressedSizeBytes": 395052,
-  "sha256": "27bc899dcb687766d184ce9f0e04ce276a63f7f174afdd33418996185bee0944",
-  "uncompressedSha256": "a4b27e2d36cf422523e533466aea78636c00e19a1b7ba9488b26ca21941002f1",
+  "compressedSizeBytes": 32240,
+  "uncompressedSizeBytes": 393311,
+  "sha256": "68176916e77c2da3bf26e5b731220bbe0679b399caee34332d9ddd1ee66d2abb",
+  "uncompressedSha256": "dbebdff4eb8588415a3fb0e9a6a5ebdf2b9f8000044cf78a22b5477cea549582",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

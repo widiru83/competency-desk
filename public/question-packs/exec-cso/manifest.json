@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-cso",
   "trackId": "EXEC-CSO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32243,
-  "uncompressedSizeBytes": 388734,
-  "sha256": "47c780f9aab30d48592df0d5585385b651060a2def8161e234e21cbdb681a509",
-  "uncompressedSha256": "ad866c54ed553611ed234e6e1b05cef479f4c9d834bc6211b6b1f658944368d9",
+  "compressedSizeBytes": 32145,
+  "uncompressedSizeBytes": 387024,
+  "sha256": "76d45091a629911ecf37d2d531eae7f4cbc85b97148d34d18cd3e9be4e177156",
+  "uncompressedSha256": "944edda57d4e100517744a281e73618b02c3b276778cb625df3f7b020ef58394",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

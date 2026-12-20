@@ -2,7 +2,7 @@
   "packageId": "pkg-cdo",
   "trackId": "CDO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31913,
-  "uncompressedSizeBytes": 369845,
-  "sha256": "9856ac90492a59818ee26fbe986baf82adf51289f45563351b8088698b4c586f",
-  "uncompressedSha256": "cc0f465c4152d8993013772e24c416fcbc664ac85604af3da6034bd4427b9aee",
+  "compressedSizeBytes": 32824,
+  "uncompressedSizeBytes": 372504,
+  "sha256": "bf6879cd4e0bf8353c6904013114d9a7ab9e467bbd621bfa863c8f2ec1249272",
+  "uncompressedSha256": "3f3ac1ee3df5eed2568d483410335758eab772b27e550ef8954d25e2cffa5adb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

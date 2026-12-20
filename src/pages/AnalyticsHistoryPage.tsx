@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { BarChart3, History as HistoryIcon, AlertTriangle, RefreshCw } from 'lucide-react';
 import { db } from '../database/db';
+import { PaginationControls } from '../components/PaginationControls';
 import { useAppStore } from '../stores/appStore';
 import type {
   ExamResultRecord,
@@ -19,6 +20,10 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
   const [exposures, setExposures] = useState<QuestionExposureRecord[]>([]);
   const [srQueue, setSrQueue] = useState<SpacedRepetitionRecord[]>([]);
   const [events, setEvents] = useState<LearningHistoryEvent[]>([]);
+  const [attemptPage, setAttemptPage] = useState(1);
+  const [attemptPageSize, setAttemptPageSize] = useState(15);
+  const [eventPage, setEventPage] = useState(1);
+  const [eventPageSize, setEventPageSize] = useState(15);
 
   useEffect(() => {
     void (async () => {
@@ -93,7 +98,7 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                  {results.map((r) => (
+                  {results.slice((attemptPage - 1) * attemptPageSize, attemptPage * attemptPageSize).map((r) => (
                     <tr key={r.resultId}>
                       <td className="py-2.5 pr-3 text-slate-500">{r.completedAt.slice(0, 16).replace('T', ' ')}</td>
                       <td className="py-2.5 pr-3 font-bold">{r.trackId}</td>
@@ -110,12 +115,29 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
               </table>
             </div>
           )}
+          {results.length > attemptPageSize && (
+            <div className="mt-3">
+              <PaginationControls
+                totalItems={results.length}
+                page={attemptPage}
+                pageSize={attemptPageSize}
+                pageSizeOptions={[10, 15, 30, 50]}
+                onPageChange={setAttemptPage}
+                onPageSizeChange={(sz) => {
+                  setAttemptPageSize(sz);
+                  setAttemptPage(1);
+                }}
+                lang={lang}
+                itemLabel={{ en: 'attempts', id: 'sesi' }}
+              />
+            </div>
+          )}
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
           <h2 className="mb-3 text-base font-bold">Local Activity Audit Log</h2>
           <ul className="divide-y divide-slate-100 text-xs dark:divide-slate-800">
-            {events.slice(0, 30).map((ev) => (
+            {events.slice((eventPage - 1) * eventPageSize, eventPage * eventPageSize).map((ev) => (
               <li key={ev.eventId} className="flex items-center justify-between py-2">
                 <div>
                   <span className="font-semibold">{ev.title}</span>
@@ -125,6 +147,23 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
               </li>
             ))}
           </ul>
+          {events.length > eventPageSize && (
+            <div className="mt-3">
+              <PaginationControls
+                totalItems={events.length}
+                page={eventPage}
+                pageSize={eventPageSize}
+                pageSizeOptions={[15, 30, 60]}
+                onPageChange={setEventPage}
+                onPageSizeChange={(sz) => {
+                  setEventPageSize(sz);
+                  setEventPage(1);
+                }}
+                lang={lang}
+                itemLabel={{ en: 'events', id: 'aktivitas' }}
+              />
+            </div>
+          )}
         </section>
       </div>
     );

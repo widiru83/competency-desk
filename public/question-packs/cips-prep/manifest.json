@@ -2,7 +2,7 @@
   "packageId": "pkg-cips-prep",
   "trackId": "CIPS-PREP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32039,
-  "uncompressedSizeBytes": 381358,
-  "sha256": "dc2acad7923dc14cf4771c64d9c4033a62ed04eebe83426a514eea61f183db67",
-  "uncompressedSha256": "d26a6551781fb16f7b861c9a72849f3df6f20ab37dd17995c0a72a00ad824858",
+  "compressedSizeBytes": 31996,
+  "uncompressedSizeBytes": 382779,
+  "sha256": "490ae3a4c9dfb4de4fde117175ca9631d4720faedea8a0d4d2d7095c050c4eb0",
+  "uncompressedSha256": "ddfd1c0043a1c53b0ef4649d3bb591efcc1e0f258799261226966ab7661e553c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

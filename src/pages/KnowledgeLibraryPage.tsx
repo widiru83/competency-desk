@@ -13,6 +13,7 @@ import {
   Unlock,
 } from 'lucide-react';
 import { db } from '../database/db';
+import { PaginationControls } from '../components/PaginationControls';
 import { REFERENCE_CATALOG } from '../data/referenceCatalog';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
@@ -41,6 +42,8 @@ export const KnowledgeLibraryPage: React.FC = () => {
   const [levelFilter, setLevelFilter] = useState('ALL');
   const [frameworkFilter, setFrameworkFilter] = useState('ALL');
   const [yearFilter, setYearFilter] = useState('ALL');
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(15);
 
   const [readingList, setReadingList] = useState<ReadingListRecord[]>([]);
   const [readingHistory, setReadingHistory] = useState<ReadingHistoryRecord[]>([]);
@@ -112,6 +115,15 @@ export const KnowledgeLibraryPage: React.FC = () => {
       );
     });
   }, [query, trackFilter, accessFilter, orgFilter, levelFilter, frameworkFilter, yearFilter, lang]);
+
+  useEffect(() => {
+    setPage(1);
+  }, [query, trackFilter, accessFilter, orgFilter, levelFilter, frameworkFilter, yearFilter]);
+
+  const pagedRefs = useMemo(() => {
+    const start = (page - 1) * pageSize;
+    return filtered.slice(start, start + pageSize);
+  }, [filtered, page, pageSize]);
 
   const readingMap = useMemo(() => new Map(readingList.map((r) => [r.referenceId, r])), [readingList]);
 
@@ -307,7 +319,20 @@ export const KnowledgeLibraryPage: React.FC = () => {
       {tab === 'catalog' && (
         <div className="grid gap-6 lg:grid-cols-3">
           <div className="space-y-3 lg:col-span-2">
-            {filtered.map((r) => {
+            <PaginationControls
+              totalItems={filtered.length}
+              page={page}
+              pageSize={pageSize}
+              pageSizeOptions={[10, 15, 30, 60]}
+              onPageChange={setPage}
+              onPageSizeChange={(sz) => {
+                setPageSize(sz);
+                setPage(1);
+              }}
+              lang={lang}
+              itemLabel={{ en: 'references', id: 'referensi' }}
+            />
+            {pagedRefs.map((r) => {
               const saved = readingMap.get(r.referenceId);
               const isSelected = selectedRef?.referenceId === r.referenceId;
               return (
@@ -380,6 +405,19 @@ export const KnowledgeLibraryPage: React.FC = () => {
                 </div>
               );
             })}
+            <PaginationControls
+              totalItems={filtered.length}
+              page={page}
+              pageSize={pageSize}
+              pageSizeOptions={[10, 15, 30, 60]}
+              onPageChange={setPage}
+              onPageSizeChange={(sz) => {
+                setPageSize(sz);
+                setPage(1);
+              }}
+              lang={lang}
+              itemLabel={{ en: 'references', id: 'referensi' }}
+            />
           </div>
 
           {/* Selected Reference Inspector */}

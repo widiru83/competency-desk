@@ -2,7 +2,7 @@
   "packageId": "pkg-psu",
   "trackId": "PSU",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 30913,
-  "uncompressedSizeBytes": 367959,
-  "sha256": "551b9503573529886843d8a3b0e48993a48b1df3557527318d76534a09694d95",
-  "uncompressedSha256": "7623afad0830c4b70c4a15577898a75b8e1a28d1e37a365c2ffc89ebba62dc6b",
+  "compressedSizeBytes": 30818,
+  "uncompressedSizeBytes": 368783,
+  "sha256": "441bde15a8839c09797e26988a2e1fc325ffd56181862a181b3e0091df5dffc7",
+  "uncompressedSha256": "6787f6bac12e69c60a87a5c115b240f50587064bcdcb29bb1dc0697a7bc14f3e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

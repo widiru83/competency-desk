@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-sbp",
   "trackId": "EXEC-SBP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32259,
-  "uncompressedSizeBytes": 391704,
-  "sha256": "8206dc0dc4e304fb79037e2273de105b4698c94d41ade9d787a771092fdb6da7",
-  "uncompressedSha256": "bbe6174093e236602754606fd3c1ef4d7490159ee90f367e93807745bf269870",
+  "compressedSizeBytes": 32171,
+  "uncompressedSizeBytes": 389968,
+  "sha256": "7ef647d25bae73267dddf80d105399bead8de71d1616a95e4e51495132e5e779",
+  "uncompressedSha256": "fd443b91daf8f06e8f10d3fe8539fc967df5a6243b8d50e02d86f6bb0dacfada",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

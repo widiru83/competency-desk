@@ -2,7 +2,7 @@
   "packageId": "pkg-srm",
   "trackId": "SRM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31596,
-  "uncompressedSizeBytes": 375030,
-  "sha256": "a223ee99fa8c5a982ec894bb71d3957c9a846953702bc87051c8bf8962bccc6f",
-  "uncompressedSha256": "5d119dd9b89f768b0e4bbecd9172f90167968f9584347673e462e035ce7af186",
+  "compressedSizeBytes": 31534,
+  "uncompressedSizeBytes": 374805,
+  "sha256": "12089360217fbbedae113f341583e3ccbd8713145703883219902d97439075ed",
+  "uncompressedSha256": "1a120640fffb102156ce80911a4859131c98ebce62985f2348f9c81dce2d5def",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-dbm-strat",
   "trackId": "DBM-STRAT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32324,
-  "uncompressedSizeBytes": 395737,
-  "sha256": "583277b1a74558fae2b4360d15f962f8b3d01fa7f735c70f856022af54291201",
-  "uncompressedSha256": "6953d8959d4788891c7fed8c116709aef11be0f1a028fec4c8d4f454bbaec968",
+  "compressedSizeBytes": 32248,
+  "uncompressedSizeBytes": 394790,
+  "sha256": "1a765a1b6fa0710229f0060cad4a575ab171cd9e7cd06c5d61ec175cf4b25961",
+  "uncompressedSha256": "3d5d9222a116d2cbf783352dea5927bcf2afc36bfb6517eb6e1e63c8e3ca69fb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

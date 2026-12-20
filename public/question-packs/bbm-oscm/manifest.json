@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-oscm",
   "trackId": "BBM-OSCM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33331,
-  "uncompressedSizeBytes": 409680,
-  "sha256": "fa5e5e59d91f2adb0c6a81008fbd585604d89fcd9db9beab911534222bf6844c",
-  "uncompressedSha256": "120227897f4f9de465ee6168c848db0a801295483f0aec91a3d8f1d4fceb1e17",
+  "compressedSizeBytes": 34323,
+  "uncompressedSizeBytes": 412676,
+  "sha256": "1e389be6890547c56b020eb6e2e23fc2f2a8af94f7cb618cd243316a81812461",
+  "uncompressedSha256": "95caf5bb90c36a5499b3cf5bccbdcfb22e42d4df037b91da5409b20da37a8317",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-data-privacy",
   "trackId": "DATA-PRIVACY",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31969,
-  "uncompressedSizeBytes": 382519,
-  "sha256": "1c0c50090e91559cc9b74d208de43026cbd85483c9a3fa3440804ea223d3d2bb",
-  "uncompressedSha256": "174a5f6675e04ba18c169214cb0071a43082273f1c37aecd47a1712141612654",
+  "compressedSizeBytes": 32916,
+  "uncompressedSizeBytes": 385540,
+  "sha256": "59a369de63df4e2eb95e1d102eef9773b3aa4965ea346d83f7a0afdb570a92e1",
+  "uncompressedSha256": "fae11b1dcc4f3e254f8f157cde29508528656393f3bfe6b427b65ed30d9bdcb1",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

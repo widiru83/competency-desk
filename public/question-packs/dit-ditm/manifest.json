@@ -2,7 +2,7 @@
   "packageId": "pkg-dit-ditm",
   "trackId": "DIT-DITM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32330,
-  "uncompressedSizeBytes": 398973,
-  "sha256": "4faab79848e4719c0ab4023a67c764a371d2752cb696447f06f05c2465afa496",
-  "uncompressedSha256": "031c588fee65a3c36d69aab7d891e339ed892cee4df83991e15f093de9914f7c",
+  "compressedSizeBytes": 33436,
+  "uncompressedSizeBytes": 402067,
+  "sha256": "f398f57b9bcd0b3fa9a41ac5be1fe660850b486cbc6fc62da740e986edcb2773",
+  "uncompressedSha256": "07aee69f9668ed72dcca1fbca0192ec59043d2cfbbdb4a3633bf28572bf0076a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

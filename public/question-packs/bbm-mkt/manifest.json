@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-mkt",
   "trackId": "BBM-MKT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32388,
-  "uncompressedSizeBytes": 398976,
-  "sha256": "f725ac59fe22c5080b44c9e52a6b471c2b295c8b885669819795662877b1d669",
-  "uncompressedSha256": "8283de73397f9e05db65612920fb7dcf3a8e47752a4c6e89e598ddccef7757b8",
+  "compressedSizeBytes": 33104,
+  "uncompressedSizeBytes": 400497,
+  "sha256": "cc0fb454d4d30b71ad8a391eeb8d11a49af7beacdaf1f4272a19e592343141f5",
+  "uncompressedSha256": "c0ca96fa4049083b711fc23d465b39df28b8eee1a639ee363e0f6da86485aa4d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

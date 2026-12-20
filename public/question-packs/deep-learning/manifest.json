@@ -2,7 +2,7 @@
   "packageId": "pkg-deep-learning",
   "trackId": "DEEP-LEARNING",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32149,
-  "uncompressedSizeBytes": 373670,
-  "sha256": "04c4aaf58dbd905a85e3a72acf63681b3cec70fa4e35cdc1831b5bd04b455b1b",
-  "uncompressedSha256": "b9f9774ba2f7a3798b350376c1ee923aa097df2be9185a4fefdd3acc77d34cd1",
+  "compressedSizeBytes": 32073,
+  "uncompressedSizeBytes": 371753,
+  "sha256": "e220386d314fa40155c9fa5423bb81bcf0a5cc85edf8bf9e42f176246ec95107",
+  "uncompressedSha256": "a3fd122d3df74189b7694d66141a63c0d78c9a645f19751be8b6298b99a285e6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

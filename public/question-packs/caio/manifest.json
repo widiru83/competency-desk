@@ -2,7 +2,7 @@
   "packageId": "pkg-caio",
   "trackId": "CAIO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32202,
-  "uncompressedSizeBytes": 372445,
-  "sha256": "6eb82883c67b3422a4c3d305485ff30a1b27bffd4c2a9e84d8b7dbcc8affe24b",
-  "uncompressedSha256": "22269bff86bf886f49c9e26bab768fe75529786844974d9ef0c65f04e6dfc1b5",
+  "compressedSizeBytes": 32128,
+  "uncompressedSizeBytes": 370540,
+  "sha256": "da182129bbde91df4d143637426ad1f61fd89af4b32bbd6939eb8a262553ae5e",
+  "uncompressedSha256": "2036657f134f1aad0e0262a3dd9dbdc02f6099dfcbe00501868c9c7518807f45",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

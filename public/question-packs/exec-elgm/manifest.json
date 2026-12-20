@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-elgm",
   "trackId": "EXEC-ELGM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32449,
-  "uncompressedSizeBytes": 400870,
-  "sha256": "3a27ba3898dfd015646751829c7fa822603388928e32d77629c1d703afc35a84",
-  "uncompressedSha256": "fc515a1b3fe534e0313c3fecde2ccb208b2b06e836fa0328b67ad1fd69e5ccf2",
+  "compressedSizeBytes": 32245,
+  "uncompressedSizeBytes": 399125,
+  "sha256": "ebe4423d9b19e3eb077a7f284b1794305938389cfe436c685967cd04aaf88e81",
+  "uncompressedSha256": "7a02500eb5c5b40d1a417e736a71be31066fc8297f7b32710e796c8bb4caf873",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

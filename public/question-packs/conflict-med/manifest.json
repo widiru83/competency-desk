@@ -2,7 +2,7 @@
   "packageId": "pkg-conflict-med",
   "trackId": "CONFLICT-MED",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31646,
-  "uncompressedSizeBytes": 377124,
-  "sha256": "aae1f2d548e91140d2d277a2b93420c95dc4aad0432f2ceb2a678d31f9396640",
-  "uncompressedSha256": "f281f7117f443739a8088f2f34a77e60b3568ac2387bc73c61637eabf78b8871",
+  "compressedSizeBytes": 31581,
+  "uncompressedSizeBytes": 378481,
+  "sha256": "c692f19a6631a6aba95e343067a76f24786edba5d2619e96faea39fd7de71a8b",
+  "uncompressedSha256": "ac9fc1d0511bbe18341863b469252cab70e5b5984ceb05570d18cb36db8b0d86",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

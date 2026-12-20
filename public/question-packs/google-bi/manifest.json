@@ -2,7 +2,7 @@
   "packageId": "pkg-google-bi",
   "trackId": "GOOGLE-BI",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31667,
-  "uncompressedSizeBytes": 378767,
-  "sha256": "2463dff13c754ed98e5764ca7f08bdddbaa1d9a8590ab1f402ffc8780308a208",
-  "uncompressedSha256": "ba9aab3284322473328e3aa965ae7b1da29fccaa6da754466c8cddf4c9e17dea",
+  "compressedSizeBytes": 31630,
+  "uncompressedSizeBytes": 381145,
+  "sha256": "656bb2a2897ef5ef7fa7858844e3879d57ff1edb13608a1b447735e974126870",
+  "uncompressedSha256": "813101bb17fb889bcb931b77b30c2c8d00692813a79a14f7621921583b2bc6dc",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

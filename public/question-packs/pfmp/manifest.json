@@ -2,7 +2,7 @@
   "packageId": "pkg-pfmp",
   "trackId": "PfMP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ECO-PfMP",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,10 +36,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31516,
-  "uncompressedSizeBytes": 363757,
-  "sha256": "8471ae0366273d6df7c625fe58b07a58a42fa814f3e2ebea22d69968eb134d9a",
-  "uncompressedSha256": "a5f551a0217aa197be298c2f5b4b96d2f69e714c002c373ce1dd4bf143caf6d0",
+  "compressedSizeBytes": 31433,
+  "uncompressedSizeBytes": 365239,
+  "sha256": "9483c0903c2a88123c19228689076fb055c9628d4e39fc296c13857b75cd1607",
+  "uncompressedSha256": "7618446b613a327d94bf61638b1f4afcf7fb08d921ae4bfad5056d4f747e3f09",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

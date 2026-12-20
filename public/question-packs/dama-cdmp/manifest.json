@@ -2,7 +2,7 @@
   "packageId": "pkg-dama-cdmp",
   "trackId": "DAMA-CDMP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31938,
-  "uncompressedSizeBytes": 374305,
-  "sha256": "6573fe9aa40ce1d49ec43e911349696ae08ad0d6c475ce719cd6c633b8e5731d",
-  "uncompressedSha256": "89e4bdb43ca7385125556b046db4862e69e4d605856116ac124314d667beb829",
+  "compressedSizeBytes": 32478,
+  "uncompressedSizeBytes": 375568,
+  "sha256": "73b161087237505c85f44fafa87745bc4a0086399791f8bfa6d80dddfd81e305",
+  "uncompressedSha256": "45c7e5e06d03139ffa13c24684c901960d5f52a6c0ce27a35c75a8801672140c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

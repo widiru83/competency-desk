@@ -2,7 +2,7 @@
   "packageId": "pkg-gccc-scmp",
   "trackId": "GCCC-SCMP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32074,
-  "uncompressedSizeBytes": 387819,
-  "sha256": "c300f454d542024bd312247beb98bfd8b5fb08853a12101c03fc0736b94fee0f",
-  "uncompressedSha256": "0f73371f97f816a6051e7fad0dea67cc2663ffc02c06211913907862e6584451",
+  "compressedSizeBytes": 32006,
+  "uncompressedSizeBytes": 390509,
+  "sha256": "746bdd821efed23c64559472a49a4e648668873de7565714e6e2381899da54b5",
+  "uncompressedSha256": "9069d5151858ec2d070e2c79b6c5cccf4ad0b624ed42a671e629397309c63d26",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

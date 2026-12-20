@@ -2,7 +2,7 @@
   "packageId": "pkg-gen-ai",
   "trackId": "GEN-AI",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32164,
-  "uncompressedSizeBytes": 383520,
-  "sha256": "198b57ea6a2e15ddd9567a6f86222417296c7c73f459718ab4887cdd83663830",
-  "uncompressedSha256": "cbbb9477ee6a1b41db4f12c6faaba070a5c51ebdb0eac8a0b41d7c0a4c4a5052",
+  "compressedSizeBytes": 32069,
+  "uncompressedSizeBytes": 381622,
+  "sha256": "bc97f0437bdcdd25d13096c3d7d77bbdc041ef5928904c527e24a0e82b466b48",
+  "uncompressedSha256": "1916639a14e3989a9f9b31fc0c7b1d3eb582b358b9ea551aa3120588b3263d58",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

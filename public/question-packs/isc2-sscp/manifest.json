@@ -2,7 +2,7 @@
   "packageId": "pkg-isc2-sscp",
   "trackId": "ISC2-SSCP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31803,
-  "uncompressedSizeBytes": 362065,
-  "sha256": "297d4e29a5c6f0226d544c1e6b141c169474f7138f29aad133d9e983dedcd543",
-  "uncompressedSha256": "1105031db4d604425460ca97cceb5f301ceec3c64f049200f12f6e236dd296b9",
+  "compressedSizeBytes": 33895,
+  "uncompressedSizeBytes": 377584,
+  "sha256": "616f722b28defb06aa443fe98119ce3b155521664123c064f3fac1b7b510a3b6",
+  "uncompressedSha256": "0a21164088033663a063ea4185bcb2699fa24b5e21ba7185b0f0e86f396c3b49",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

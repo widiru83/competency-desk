@@ -1,5 +1,6 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { PaginationControls } from '../components/PaginationControls';
 import {
   Search,
   CheckCircle2,
@@ -69,7 +70,13 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
 
   const [query, setQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'PILOT' | 'INSTALLED'>('ALL');
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(18);
   const [selectedBlueprint, setSelectedBlueprint] = useState<CatalogTrack | null>(null);
+
+  useEffect(() => {
+    setPage(1);
+  }, [scope, query, statusFilter]);
 
   const allowedGroups = SCOPE_GROUPS[scope];
   const header = SCOPE_TITLES[scope];
@@ -90,6 +97,11 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
       );
     });
   }, [allowedGroups, statusFilter, installedPackIds, query]);
+
+  const pagedTracks = useMemo(() => {
+    const start = (page - 1) * pageSize;
+    return filtered.slice(start, start + pageSize);
+  }, [filtered, page, pageSize]);
 
   return (
     <div className="space-y-6">
@@ -182,9 +194,23 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
         </section>
       )}
 
+      <PaginationControls
+        totalItems={filtered.length}
+        page={page}
+        pageSize={pageSize}
+        pageSizeOptions={[12, 18, 36, 60, 200]}
+        onPageChange={setPage}
+        onPageSizeChange={(sz) => {
+          setPageSize(sz);
+          setPage(1);
+        }}
+        lang={lang}
+        itemLabel={{ en: 'tracks', id: 'jalur' }}
+      />
+
       {/* Track Cards */}
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {filtered.map((tr) => {
+        {pagedTracks.map((tr) => {
           const isInstalled = installedPackIds.includes(tr.trackId);
           return (
             <div
@@ -255,6 +281,20 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
           );
         })}
       </div>
+
+      <PaginationControls
+        totalItems={filtered.length}
+        page={page}
+        pageSize={pageSize}
+        pageSizeOptions={[12, 18, 36, 60, 200]}
+        onPageChange={setPage}
+        onPageSizeChange={(sz) => {
+          setPageSize(sz);
+          setPage(1);
+        }}
+        lang={lang}
+        itemLabel={{ en: 'tracks', id: 'jalur' }}
+      />
 
       {/* Blueprint Modal */}
       {selectedBlueprint && (

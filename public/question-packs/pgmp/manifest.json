@@ -2,7 +2,7 @@
   "packageId": "pkg-pgmp",
   "trackId": "PgMP",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ECO-PgMP",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,10 +36,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31485,
-  "uncompressedSizeBytes": 362799,
-  "sha256": "80ac8b523d91eb40c72e8bf4a9eded7de71c790feec1ba02707ab3d386e8cf99",
-  "uncompressedSha256": "237eabec9b7ec914c56cd0d422553ac71043b8b7d041817e7567594c8f252609",
+  "compressedSizeBytes": 31389,
+  "uncompressedSizeBytes": 364216,
+  "sha256": "23fa9dd404ec15376dbbbe0567803f1d6e6f19c006213651949fca6363eac959",
+  "uncompressedSha256": "f0226a4c7d3aeb4a07d487a40b232883f4b1b79618e7bdfd958711a185668d57",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

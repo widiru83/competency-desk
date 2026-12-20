@@ -2,7 +2,7 @@
   "packageId": "pkg-org-lead-inf",
   "trackId": "ORG-LEAD-INF",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31690,
-  "uncompressedSizeBytes": 380659,
-  "sha256": "5f75b9ed7d209caa318dcb59d0ca7c5a803b20f53b248a8b6fdf0c1405ebd532",
-  "uncompressedSha256": "2cfbeafe7e758ee06e8167f8dd95ddc612c41cc434307578a25ce1cfb988a415",
+  "compressedSizeBytes": 31639,
+  "uncompressedSizeBytes": 382024,
+  "sha256": "fdc986820f3fa479959a609d61b3f6c766d9c4b962327196f2c808e951138dd1",
+  "uncompressedSha256": "817d0222702a66cdfec53a7d87755c815587eb26d01cb5c3a55c11d41e36479b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

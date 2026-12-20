@@ -2,7 +2,7 @@
   "packageId": "pkg-ai-project",
   "trackId": "AI-PROJECT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32271,
-  "uncompressedSizeBytes": 378460,
-  "sha256": "875e92c59b1681aadebe4824fbdd5f79f12bd3d7a45e466385a5fe9e663ec8b2",
-  "uncompressedSha256": "f13bb68aabbd4a22be44b7a8cb97312613dbec098639af7db80d275121ba75aa",
+  "compressedSizeBytes": 32177,
+  "uncompressedSizeBytes": 376573,
+  "sha256": "03abe2fff6ea56745b88338fc40c2d477ee72b051f81c852ccb893d48e3494ca",
+  "uncompressedSha256": "f85ec0da9c110004510b67fc5348000f748543f183f0205bff5592cb801a58b2",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

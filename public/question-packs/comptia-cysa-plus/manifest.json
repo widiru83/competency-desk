@@ -2,7 +2,7 @@
   "packageId": "pkg-comptia-cysa-plus",
   "trackId": "COMPTIA-CYSA-PLUS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31933,
-  "uncompressedSizeBytes": 367659,
-  "sha256": "bafbe8df42ef5e5b74b202a18c8625507d179fb92f54c5e139af332d267ca2c5",
-  "uncompressedSha256": "dc3307e4a37767d5180665dda208c30d945407e2c2c7df3108af294218ff5654",
+  "compressedSizeBytes": 33912,
+  "uncompressedSizeBytes": 380680,
+  "sha256": "148f22ddfed804fc61ee63a5cfd805927eb391bb68835bb3976ada713968e84e",
+  "uncompressedSha256": "f0113fefe359fc19fcc34c307c4f76c9a18f3adc41a6f4b15c28d30d29486c3a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

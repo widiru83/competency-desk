@@ -2,7 +2,7 @@
   "packageId": "pkg-google-cybersec",
   "trackId": "GOOGLE-CYBERSEC",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32025,
-  "uncompressedSizeBytes": 385658,
-  "sha256": "6bdad00fde736c4dd058553c34e8827dcc111a61fda6d2d268a0d4e0cc9c5ebd",
-  "uncompressedSha256": "7bcf79c5b4cb6448359676bb473cf24d87d31593af1898c6fe5719545c250b40",
+  "compressedSizeBytes": 34347,
+  "uncompressedSizeBytes": 401050,
+  "sha256": "8dede3b045b268e5321920de6e0dc87b5ed9fbddfd71d9ee0c2a3ac590758a0b",
+  "uncompressedSha256": "f0f17e76441d227d562089e07d89a2fd5290078240a6111b44541219ea9c7b3e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-it-ba",
   "trackId": "IT-BA",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31613,
-  "uncompressedSizeBytes": 370809,
-  "sha256": "e7c6af24b78e52bf9ac807422e56edbaf457dc841960523d0566bec000287b09",
-  "uncompressedSha256": "99ffe060de3797d2026c76b9db0ffd22da0af88370a8e0a9fdf9dd997db7574d",
+  "compressedSizeBytes": 31542,
+  "uncompressedSizeBytes": 373146,
+  "sha256": "e09fe6d94f84c9d6b3a7bc9be2a684333aa5e2696340dc56dc376f4f33c5bbfb",
+  "uncompressedSha256": "46c58465fd288696c6eb789d2d4cea7693c804cea096793cfc8e05c60af4d96f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

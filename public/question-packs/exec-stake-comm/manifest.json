@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-stake-comm",
   "trackId": "EXEC-STAKE-COMM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32014,
-  "uncompressedSizeBytes": 387245,
-  "sha256": "2a075c700a50203d2750f62d69645c5182b5f80006fbd4b2216c1ef92c6d8e61",
-  "uncompressedSha256": "48b9283c56a09b0e5ac699e0e551dfceb125cfc637db10f362dcb394c582bdc7",
+  "compressedSizeBytes": 31942,
+  "uncompressedSizeBytes": 389930,
+  "sha256": "36f605d94a4638decf3ce85633953e1f309450eef8916e28216590b3a4cb9259",
+  "uncompressedSha256": "319d7301583e60a7553e87a70aa46931cbdf51e745174011dce8c83580c5ea25",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

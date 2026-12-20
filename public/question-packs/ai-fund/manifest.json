@@ -2,7 +2,7 @@
   "packageId": "pkg-ai-fund",
   "trackId": "AI-FUND",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32191,
-  "uncompressedSizeBytes": 385015,
-  "sha256": "e6a5a3ee3a4580f32c072384cbc4f4a291b8219ed04f8159333d1c5dff709f96",
-  "uncompressedSha256": "907d1e316d0830b55b9ac4b99853a91d1d2469e7d9f93516ca6b48f94d61743d",
+  "compressedSizeBytes": 32114,
+  "uncompressedSizeBytes": 383129,
+  "sha256": "6828fff94b14ad6f5b4474fffadf1647763d87998a86b5008560b5d3a92ba8c5",
+  "uncompressedSha256": "9bff48f1c44de0ec386e2007d7bdbd7dfc31992b8dd0f9d80e3238485660760d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

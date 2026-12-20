@@ -10,7 +10,8 @@ import {
   HardDrive,
   Search,
 } from 'lucide-react';
-import { MASTER_CATALOG_MAP } from '../data/masterCatalog';
+import { MASTER_CATALOG, MASTER_CATALOG_MAP } from '../data/masterCatalog';
+import { PaginationControls } from '../components/PaginationControls';
 import { db, getStorageStats } from '../database/db';
 import {
   downloadAndInstallPackage,
@@ -36,6 +37,8 @@ export const DownloadCenterPage: React.FC = () => {
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [query, setQuery] = useState(() => searchParams.get('focus') ?? '');
   const [scopeFilter, setScopeFilter] = useState<PackGroupFilter>('all');
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(20);
   const [statusMessage, setStatusMessage] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
 
   const reload = async () => {
@@ -102,6 +105,20 @@ export const DownloadCenterPage: React.FC = () => {
       );
     });
   }, [manifests, query, scopeFilter, installedMap]);
+
+  useEffect(() => {
+    setPage(1);
+  }, [query, scopeFilter]);
+
+  const totalCatalogCapacity = MASTER_CATALOG.length;
+  const totalAvailableQuestions = useMemo(
+    () => manifests.reduce((sum, m) => sum + m.availableQuestionCount, 0),
+    [manifests]
+  );
+  const pagedManifests = useMemo(() => {
+    const start = (page - 1) * pageSize;
+    return filteredManifests.slice(start, start + pageSize);
+  }, [filteredManifests, page, pageSize]);
 
   const installSelected = async () => {
     const targets = manifests.filter((m) => selectedIds.includes(m.trackId));
@@ -206,7 +223,13 @@ export const DownloadCenterPage: React.FC = () => {
               Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
             </span>
             <span>Quota: {storage.quotaBytes ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB` : 'Auto'}</span>
-            <span>Installed Packs: {Object.keys(installedMap).length} / {manifests.length}</span>
+            <span className="tnum font-semibold text-blue-700 dark:text-blue-400">
+              {lang === 'id'
+                ? `Katalog Tersedia: ${manifests.length} / ${totalCatalogCapacity} Paket (Maks ${totalCatalogCapacity})`
+                : `Catalog Packages: ${manifests.length} / ${totalCatalogCapacity} Ready (Max ${totalCatalogCapacity})`}
+            </span>
+            <span className="tnum">Installed Packs: {Object.keys(installedMap).length} / {totalCatalogCapacity}</span>
+            <span className="tnum">{totalAvailableQuestions.toLocaleString()} Bilingual Qs</span>
           </div>
         )}
 
@@ -280,8 +303,22 @@ export const DownloadCenterPage: React.FC = () => {
         )}
       </section>
 
+      <PaginationControls
+        totalItems={filteredManifests.length}
+        page={page}
+        pageSize={pageSize}
+        pageSizeOptions={[10, 20, 50, 100, 200]}
+        onPageChange={setPage}
+        onPageSizeChange={(sz) => {
+          setPageSize(sz);
+          setPage(1);
+        }}
+        lang={lang}
+        itemLabel={{ en: 'packages', id: 'paket' }}
+      />
+
       <div className="space-y-3">
-        {filteredManifests.map((m) => {
+        {pagedManifests.map((m) => {
           const inst = installedMap[m.trackId];
           const trMeta = MASTER_CATALOG_MAP.get(m.trackId);
           const isBusy = busyId === m.trackId;
@@ -307,6 +344,11 @@ export const DownloadCenterPage: React.FC = () => {
                 />
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
+                    {trMeta && (
+                      <span className="tnum rounded bg-blue-50 px-2 py-0.5 font-mono text-[11px] font-bold text-blue-700 dark:bg-blue-950/60 dark:text-blue-300">
+                        #{String(trMeta.number).padStart(3, '0')}/{totalCatalogCapacity}
+                      </span>
+                    )}
                     <span className="font-bold text-slate-900 dark:text-white">
                       {m.trackId}{trMeta ? ` · ${trMeta.name[lang]}` : ''}
                     </span>
@@ -373,6 +415,20 @@ export const DownloadCenterPage: React.FC = () => {
           );
         })}
       </div>
+
+      <PaginationControls
+        totalItems={filteredManifests.length}
+        page={page}
+        pageSize={pageSize}
+        pageSizeOptions={[10, 20, 50, 100, 200]}
+        onPageChange={setPage}
+        onPageSizeChange={(sz) => {
+          setPageSize(sz);
+          setPage(1);
+        }}
+        lang={lang}
+        itemLabel={{ en: 'packages', id: 'paket' }}
+      />
     </div>
   );
 };

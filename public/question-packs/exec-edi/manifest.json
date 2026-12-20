@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-edi",
   "trackId": "EXEC-EDI",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32240,
-  "uncompressedSizeBytes": 395748,
-  "sha256": "5a89ac29df5cf9e47663ac33e1b9f51378f9640e86260396b2e91b531a693d22",
-  "uncompressedSha256": "6f4f6a414823c93aca901ea85a93accd3c5c0cd3e29e8d3f4e1bb2e38b45ef9d",
+  "compressedSizeBytes": 32156,
+  "uncompressedSizeBytes": 393998,
+  "sha256": "e0230a01f694a0d63196929b405f50d29219bdecfae24b5f473d2488510e75ae",
+  "uncompressedSha256": "59081e7436ba41295370c4828cd11dbf8d308b381126918d12f4fc33c584f100",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

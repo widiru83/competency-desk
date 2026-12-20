@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-mgmt",
   "trackId": "BBM-MGMT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32343,
-  "uncompressedSizeBytes": 393543,
-  "sha256": "2f685ce0b0b3a9a87bbc6dd5276426cece9e736e2eec73023115d6899e1d200c",
-  "uncompressedSha256": "3e989d931e69b1b6d0a53753465fcf020deac19d001d9c01f28efa0ef8c2d0ab",
+  "compressedSizeBytes": 33052,
+  "uncompressedSizeBytes": 394807,
+  "sha256": "4fef8321dcfa2ac6ca84bbbb3983103bdcc4bc9b9a1880841f5dcca417f9b94e",
+  "uncompressedSha256": "5e211431617d3cb114af37712525f992c5c1118cced85f44f35ace05d227e68f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-mit-se",
   "trackId": "MIT-SE",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32256,
-  "uncompressedSizeBytes": 384378,
-  "sha256": "846ceb9988a7f45594b96a8d0bff78b1c06e39ea01b1e6b22635ce480295a536",
-  "uncompressedSha256": "0edc4bb800a9e4fa12f0c51162635ef5c351197b380f46abc68338586b6d8569",
+  "compressedSizeBytes": 33154,
+  "uncompressedSizeBytes": 387301,
+  "sha256": "aaf8157aff88f9b18b86fcb2df84159fee6bfee521cba6ecbb44154494f52a4f",
+  "uncompressedSha256": "0af594229ffbc61a8c3fb3dfa8d07c0d534800e256ea257bcd6c1ce86a28b51f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

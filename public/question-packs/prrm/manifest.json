@@ -2,7 +2,7 @@
   "packageId": "pkg-prrm",
   "trackId": "PRRM",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31651,
-  "uncompressedSizeBytes": 380193,
-  "sha256": "c0476515657f7d3be72afc0630faf7738d8d31c3d14443b12163fa42997a9c29",
-  "uncompressedSha256": "7fb124b5154697eff851762572e4f4ca7cdabca1370d3075ca1eb65ee8e56c91",
+  "compressedSizeBytes": 31604,
+  "uncompressedSizeBytes": 379962,
+  "sha256": "51063d467c44a0cd7d33018741e5aede266f931b4903b1cb0f5e1022e3624350",
+  "uncompressedSha256": "ecbc0ee730972104fd65be739c4565c37619349cb162a27d890af5a831f68037",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

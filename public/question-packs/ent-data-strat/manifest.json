@@ -2,7 +2,7 @@
   "packageId": "pkg-ent-data-strat",
   "trackId": "ENT-DATA-STRAT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31895,
-  "uncompressedSizeBytes": 377413,
-  "sha256": "18742ace1042c961a75ae83af48a658039dc14a330c18367c7c4ff40f340376a",
-  "uncompressedSha256": "46fbbebe76d52b496c462cd9b28abd5b165202eaa5f90d4bfa2ce3192692d97e",
+  "compressedSizeBytes": 32834,
+  "uncompressedSizeBytes": 380440,
+  "sha256": "869bcb7119810855930a4d0e0a923453c74dbd3b508a436ac1d7685e511e054f",
+  "uncompressedSha256": "3e16519cde76cc9e7d75d3dc7ef35927b2fd7adea8c81f008d2245b05dc3fa13",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

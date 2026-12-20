@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-ent",
   "trackId": "BBM-ENT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32271,
-  "uncompressedSizeBytes": 396463,
-  "sha256": "4ec9400f862183060698ca0f0b6ead3b5aa02c3bf3c6a97b223818e3319776dc",
-  "uncompressedSha256": "9841f65ff6f075116e96f8a2d4ecdc783e7f76e6e13c24f08f258520a8e9b04b",
+  "compressedSizeBytes": 33461,
+  "uncompressedSizeBytes": 399397,
+  "sha256": "b99e75b03e9a2bcc670ca8ead48bf71838b7151fd69fd5d6bca34b78ddfb15d8",
+  "uncompressedSha256": "5ace79f6cbdefa0aed6d9c83cb22ed2d8bd64079151387a7d2e619c900415d62",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

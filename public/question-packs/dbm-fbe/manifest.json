@@ -2,7 +2,7 @@
   "packageId": "pkg-dbm-fbe",
   "trackId": "DBM-FBE",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32440,
-  "uncompressedSizeBytes": 400778,
-  "sha256": "d22198eee93873fbecd9bd04b7e4d1ea68981e3462b70fc1549f27d35430e50f",
-  "uncompressedSha256": "6c8823ce6c62e47b8d96d13a44eee0599427070c54aa1a618c6c0d65debfd159",
+  "compressedSizeBytes": 32288,
+  "uncompressedSizeBytes": 399829,
+  "sha256": "cda01198ee9b2bb4e8b4e3548e71037d47513c871b2d7fa8669cf9068f302241",
+  "uncompressedSha256": "9ed740062f7cff401f77721eae8cb707831b747811db141026449659c94cd886",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

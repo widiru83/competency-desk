@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-ba",
   "trackId": "BBM-BA",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32359,
-  "uncompressedSizeBytes": 400290,
-  "sha256": "bc3ae8440343945d8851c20c9164099fee4a5e875c79cc7c7948c06a9918523b",
-  "uncompressedSha256": "6c2bf533e25edf4e0d2ce05e6bf4c8a78288e009d902ffbd9968e5b96750ee8f",
+  "compressedSizeBytes": 33595,
+  "uncompressedSizeBytes": 402967,
+  "sha256": "32eafcd54f2be41fa360cb88ab0784bf4905cacdec78378e1919457c853a6f76",
+  "uncompressedSha256": "bb4795d72d48c57552d32ecbbc1deedcc4e48f0dd6d1db127517204375e73c18",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

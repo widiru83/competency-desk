@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-cfo",
   "trackId": "EXEC-CFO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32283,
-  "uncompressedSizeBytes": 389114,
-  "sha256": "becb6b62299c526251cf692f695c36a622fd44703c5d9771c9ad99586ddcc3ca",
-  "uncompressedSha256": "dc9e41feb9e1ee6a51923d5a430f186339a23fa3bd46b184b24224fe7c453d26",
+  "compressedSizeBytes": 32173,
+  "uncompressedSizeBytes": 387369,
+  "sha256": "3544079d7eba423674ca9e1cc891405c9a2edc48affd504607e640fbb1c38c7d",
+  "uncompressedSha256": "54e5aaf52dcd56e1539217bd178ea83e42b508db214d1c1d6083194852a44222",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

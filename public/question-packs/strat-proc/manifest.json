@@ -2,7 +2,7 @@
   "packageId": "pkg-strat-proc",
   "trackId": "STRAT-PROC",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32085,
-  "uncompressedSizeBytes": 383370,
-  "sha256": "cd7e35bb6d133d9409a6d288cee0e7c77cfa443590a8879b9c7335087576859e",
-  "uncompressedSha256": "0cacb961b2c4bc072965a72925c035d63ae7d536ac9f6896e31ac55389077d30",
+  "compressedSizeBytes": 32025,
+  "uncompressedSizeBytes": 384791,
+  "sha256": "8fed1f26dd56bb5393ca93fddb7be425d41fc3bd62f53313a4c52157e966d2cf",
+  "uncompressedSha256": "5b7e03ad2e46bda31498e8a4e42f399c8786b10fda1a9beb99cf2a804d73aa33",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

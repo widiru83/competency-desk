@@ -2,7 +2,7 @@
   "packageId": "pkg-ai-gov",
   "trackId": "AI-GOV",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32117,
-  "uncompressedSizeBytes": 371543,
-  "sha256": "e3fd2ae61706506dd280ec6b1f4bca6f6f6ea1a430c1dc1e431fb4293d112ffa",
-  "uncompressedSha256": "a8313edd8f0aee1305ed64934ca0bb2669b217d3cf17a172cdac123065d05b67",
+  "compressedSizeBytes": 32062,
+  "uncompressedSizeBytes": 369648,
+  "sha256": "b724662f354952a7af7829090339e7868fb19af79ae1b3fa5e455a9141df6702",
+  "uncompressedSha256": "b0eafd67a486bf135fc0a17e1c6120d2254bca6c60af9fc091a863b4f53c60de",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-ai-risk",
   "trackId": "AI-RISK",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32139,
-  "uncompressedSizeBytes": 375455,
-  "sha256": "67642088ee52b54e447991e726a647f4b4fbf3252425baa0e5bb6a4cd7d8442b",
-  "uncompressedSha256": "b46f4d17a66a93ddaa9fc087496161022429a213904412b8c75b76ca61fcef58",
+  "compressedSizeBytes": 32054,
+  "uncompressedSizeBytes": 373550,
+  "sha256": "308ad0b77613f0904e3686130cd94289970c2bfc6bc85af0c44787dd61815770",
+  "uncompressedSha256": "57a2eaacdfb909d491802c4b156857cdf906697cb209d7cf45d0cf4371a334ef",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

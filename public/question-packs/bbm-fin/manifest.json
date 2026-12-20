@@ -2,7 +2,7 @@
   "packageId": "pkg-bbm-fin",
   "trackId": "BBM-FIN",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32225,
-  "uncompressedSizeBytes": 392959,
-  "sha256": "faabb6653b80247e9da1422331e799285438ac9f51edf3992017f940fc0af958",
-  "uncompressedSha256": "013367634af8a9e9c17a2cf5b843dd0987dfa5a1a5b85dd73265e1383945512c",
+  "compressedSizeBytes": 33434,
+  "uncompressedSizeBytes": 395405,
+  "sha256": "de123f0cda7ab6448906c58d9ef446d6d361c95d7cf752793fc9264e35eef387",
+  "uncompressedSha256": "0f60ad83682908e613cc677f7ab18947672a29f572f39fa70673ae9e21fd3887",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

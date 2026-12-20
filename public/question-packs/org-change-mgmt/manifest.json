@@ -2,7 +2,7 @@
   "packageId": "pkg-org-change-mgmt",
   "trackId": "ORG-CHANGE-MGMT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31593,
-  "uncompressedSizeBytes": 379436,
-  "sha256": "6064a6fa02df31e970894cd7ddfcb958d6abf4c29542aaa26965e5c1c6c91d4d",
-  "uncompressedSha256": "8de56ef23ff452d45b93f42d9babcbb3607e438d7fb839e36097ae4a942abd91",
+  "compressedSizeBytes": 31550,
+  "uncompressedSizeBytes": 380829,
+  "sha256": "602213e2118b14581a3de0dbfc982d8e7c118f47373ade0d0e94e2d77283e3a9",
+  "uncompressedSha256": "d269df17e35fcb47f911e3d48668e1f52f4b489e25008ff35edf9bd222481d4c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

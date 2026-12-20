@@ -2,7 +2,7 @@
   "packageId": "pkg-pmo-practitioner",
   "trackId": "PMO-PRACTITIONER",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31473,
-  "uncompressedSizeBytes": 364447,
-  "sha256": "0ff34b1eee2e6107119cedf6293876e546c990177fbd1784e983c97fbb108a08",
-  "uncompressedSha256": "ca9796804a0816dee5223ee623dc997fabd2d1921ccda07e781542ff96ff85e6",
+  "compressedSizeBytes": 31412,
+  "uncompressedSizeBytes": 363386,
+  "sha256": "ef0ccda53863e18e5b8912b352ed8500857a7c746f6154053b5509f1ea1ca91c",
+  "uncompressedSha256": "4e0ac314ace5c9630be0a2a46a7753c37e40dd4bd5fce1fef2ec1deaf336cf3f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

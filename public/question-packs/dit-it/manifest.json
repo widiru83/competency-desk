@@ -2,7 +2,7 @@
   "packageId": "pkg-dit-it",
   "trackId": "DIT-IT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32237,
-  "uncompressedSizeBytes": 385574,
-  "sha256": "aa6dbab6b5a972aee6000f6606c8bd0d27d83ba4d4b32c2640e662c06f047dbd",
-  "uncompressedSha256": "ee01c71cf8c56d7e8fff0968df9c0ab060731c9cb6bf4226863d7e084de806e0",
+  "compressedSizeBytes": 33445,
+  "uncompressedSizeBytes": 389419,
+  "sha256": "e0d5d3f697ead55a75bccb1a7bd3229f12663c2c6b75b87002f3754ad3dc97a8",
+  "uncompressedSha256": "b30c247c53e2d40e4f4e82caea7e1dea0796208faf8946dd7a15d374def012ad",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

@@ -2,7 +2,7 @@
   "packageId": "pkg-psd",
   "trackId": "PSD",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31044,
-  "uncompressedSizeBytes": 367508,
-  "sha256": "38b7e03eb0ac60788b84c27432b8465a0f9339c87489dcd458465a35defe66c7",
-  "uncompressedSha256": "6f0a595ecd342653766db15fa6fd7eee9e4f37eb8218904cd523ec0760e13659",
+  "compressedSizeBytes": 30980,
+  "uncompressedSizeBytes": 368321,
+  "sha256": "3da7b8b6a704184fc9b15b5e0ce38678035b95cf47cf6c09b6c3932f55fb6821",
+  "uncompressedSha256": "8b812ba84dbbec43c2d832b92df1546940e0b588c1ac16f62a7a597d11285861",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

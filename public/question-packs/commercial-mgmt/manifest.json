@@ -2,7 +2,7 @@
   "packageId": "pkg-commercial-mgmt",
   "trackId": "COMMERCIAL-MGMT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32114,
-  "uncompressedSizeBytes": 377521,
-  "sha256": "054ad8b34f0bbdd9b643cb977b5f9d0587ec882ca98774c198e31f956f845605",
-  "uncompressedSha256": "87c4d5019f7dfd09b72d57bf97b9e6f094d57ffe11e0a41fa166b5744843ee64",
+  "compressedSizeBytes": 32046,
+  "uncompressedSizeBytes": 378929,
+  "sha256": "875d977aad06c8ed20c365ecb8294a44538010442c6171f18ffc4acd552a6533",
+  "uncompressedSha256": "b997039f5ae7231d44d6345a37aba43cffd074101236035d241d6f74e5b21860",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

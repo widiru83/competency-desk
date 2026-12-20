@@ -16,6 +16,14 @@
     "trackId": "DATA-ARCH"
   },
   {
+    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+    "version": "2018 Final",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DATA-ARCH"
+  },
+  {
     "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
     "version": "2nd Revised Edition",
     "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
@@ -36,6 +44,14 @@
     "version": "2nd Revised Edition",
     "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DATA-ARCH"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
+    "version": "2018 Final",
+    "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "DATA-ARCH"
   }

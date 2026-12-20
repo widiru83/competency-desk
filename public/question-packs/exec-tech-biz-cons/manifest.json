@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-tech-biz-cons",
   "trackId": "EXEC-TECH-BIZ-CONS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32290,
-  "uncompressedSizeBytes": 398566,
-  "sha256": "ca29f616f477d989ce75842dd1182e86de33b5e33eec1f4d703512e60e55ad92",
-  "uncompressedSha256": "2daf469c53f1b3645a257361b964859a2acd66bd135fc4ad66955dcea7c3a496",
+  "compressedSizeBytes": 32215,
+  "uncompressedSizeBytes": 396820,
+  "sha256": "7a905b19f59217708c03c57119213d5475a25e7a5ca6ab447a72fa78a81ca0e7",
+  "uncompressedSha256": "f025efb688c72c4bfc5ac5c88c6ed47735bdd4589adff173996505d673b9d08d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

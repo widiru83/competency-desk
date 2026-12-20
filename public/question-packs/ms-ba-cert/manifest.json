@@ -2,7 +2,7 @@
   "packageId": "pkg-ms-ba-cert",
   "trackId": "MS-BA-CERT",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31743,
-  "uncompressedSizeBytes": 390757,
-  "sha256": "320064e4635fc4ca89e4ed998bc5ba07a2ebb78533496a74117e4e47b2eb2088",
-  "uncompressedSha256": "7595371dd5a806d0b216feaa8d4c67f293a8e154a9a6fcd6c27651b41b60af62",
+  "compressedSizeBytes": 31667,
+  "uncompressedSizeBytes": 393119,
+  "sha256": "0066fd3ed3dbe334ce1d5f025c0d005060a0d6c7f120b430231bf500f88182ec",
+  "uncompressedSha256": "072ef7abe6a8deb0bcf3a3504def862416bbe63a195727c9025421866e5ca8b8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

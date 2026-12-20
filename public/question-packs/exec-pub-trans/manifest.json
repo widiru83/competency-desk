@@ -2,7 +2,7 @@
   "packageId": "pkg-exec-pub-trans",
   "trackId": "EXEC-PUB-TRANS",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32279,
-  "uncompressedSizeBytes": 397843,
-  "sha256": "05f48d40bd84de63c9b30216b2854bcdc20674f905824e4225eb9a0e614fd8f9",
-  "uncompressedSha256": "8d3fc1bc818e9d6d0654729e4c4ac68af32335b206842ac9294f3671a9fc778f",
+  "compressedSizeBytes": 32174,
+  "uncompressedSizeBytes": 396106,
+  "sha256": "dfc38fe65590082f7f6154aaca511693d97f0cefeab31442b00121abc398d0e7",
+  "uncompressedSha256": "7a821fed56b460aa22f7e73a251e85d7c0646cb5aee1a5c01bafb965921888b4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

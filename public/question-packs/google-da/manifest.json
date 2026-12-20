@@ -2,7 +2,7 @@
   "packageId": "pkg-google-da",
   "trackId": "GOOGLE-DA",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31686,
-  "uncompressedSizeBytes": 373763,
-  "sha256": "503da77f632c94137d47cd59008504784a7482dd3dd523409a61a93c2a0f2e03",
-  "uncompressedSha256": "9865c2bb2f09b6814e252fc77dfad86d0d783f2049900d707a4187fb329f5be7",
+  "compressedSizeBytes": 31617,
+  "uncompressedSizeBytes": 376114,
+  "sha256": "19c22ad3c6f8f320fcc835fdd86cd44d03cf45d6d28ee033bbe846d3b835f96f",
+  "uncompressedSha256": "4048567d56a41181a3a1ba199375f833a1ee68bccb411f901a34ab68ae558860",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

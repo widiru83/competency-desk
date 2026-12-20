@@ -2,7 +2,7 @@
   "packageId": "pkg-psm-i",
   "trackId": "PSM-I",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31016,
-  "uncompressedSizeBytes": 368864,
-  "sha256": "1b04492d220687ba163dec18ab70d38c353cf071af313a1b0032e96baf5c4ef6",
-  "uncompressedSha256": "e2fd0daa754cf4b8a0f29375b1cfa8b0b17ebf539293d324458c9d75aa152324",
+  "compressedSizeBytes": 30947,
+  "uncompressedSizeBytes": 369675,
+  "sha256": "803c58ee07959e8e0dbe47f892dc476c77deb08537bdb54d99c8ddc97d6caecf",
+  "uncompressedSha256": "87b9bbbe189bd0fed66c6b92ac57de27da889c2a872ecaed8e5a975c756db237",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

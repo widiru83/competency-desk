@@ -2,7 +2,7 @@
   "packageId": "pkg-data-gov",
   "trackId": "DATA-GOV",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31882,
-  "uncompressedSizeBytes": 369666,
-  "sha256": "ea36d450705b92e0649ff8fae9689dc3eb2c6b305cb3923549549cff2bfc3a93",
-  "uncompressedSha256": "90ef9ca778a1654172ba39b7cd12db56e04c2405c3dc124980e354a529e4a750",
+  "compressedSizeBytes": 32809,
+  "uncompressedSizeBytes": 372423,
+  "sha256": "0cba0f1c59bcecd98c1986c11f1c539ff5e8ff291178fd8884cc6a1c4dcb7b62",
+  "uncompressedSha256": "ca615880adb2d8d1def0fc261d8a3e73cede4aa6754be6039a046275d3d5fe4b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

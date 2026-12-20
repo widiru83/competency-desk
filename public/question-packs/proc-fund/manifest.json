@@ -2,7 +2,7 @@
   "packageId": "pkg-proc-fund",
   "trackId": "PROC-FUND",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32103,
-  "uncompressedSizeBytes": 382723,
-  "sha256": "1a401f539fa64af4b2e70699fc11651faa7c9ff61bdf7f89b93c4a3f492b6a2d",
-  "uncompressedSha256": "d133df24b06f6f59acb1d024f185f81e4903f22a2bf930a4fb8d64579806d58e",
+  "compressedSizeBytes": 32053,
+  "uncompressedSizeBytes": 384129,
+  "sha256": "a0d3716f313b376fb7c979318761652c87959a8b21577dc12de06bf77c067db4",
+  "uncompressedSha256": "1dc3bd5eeb53b55134faafd065c93481edc96eb2a407a77f235ae2498561c226",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

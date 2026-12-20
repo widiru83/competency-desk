@@ -2,7 +2,7 @@
   "packageId": "pkg-corp-comm-mgr",
   "trackId": "CORP-COMM-MGR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31970,
-  "uncompressedSizeBytes": 378585,
-  "sha256": "603fdc4c6b8f3483399cebe2fc8974ed2a194ca8af23071a9b593f79c2630b85",
-  "uncompressedSha256": "5f791423358840b1a9f6d36705601ec0ef08ec6931064756b9b32a815667c48f",
+  "compressedSizeBytes": 31927,
+  "uncompressedSizeBytes": 381234,
+  "sha256": "bfb377fc46df03ca8cdb84735915905f685f646778bd0f02ebcada4d78c7372f",
+  "uncompressedSha256": "f83e03e4a1c3e82eb74bf2617f1f2c37f94cd751923dd5281cb3432367a4ce92",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

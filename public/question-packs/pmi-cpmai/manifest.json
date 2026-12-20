@@ -2,7 +2,7 @@
   "packageId": "pkg-pmi-cpmai",
   "trackId": "PMI-CPMAI",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "ECO-CPMAI",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,10 +36,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31761,
-  "uncompressedSizeBytes": 382490,
-  "sha256": "f181ceeafed2a1b00b6863634d846b39e2710cba49b55cae6b435a566885d9d4",
-  "uncompressedSha256": "84ab867e883f499cf3db639577e86f8c22505a264ad909311474f343b0f3214c",
+  "compressedSizeBytes": 31678,
+  "uncompressedSizeBytes": 381130,
+  "sha256": "45f55a6f7a47ebbe3efbc52de42668fc7819f82912afc06e3ea902defa317cfb",
+  "uncompressedSha256": "cf8d49d505239b3ecf790695fedcda1bda2644f0f4c0ec8b700a473b7ed17710",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

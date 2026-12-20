@@ -2,7 +2,7 @@
   "packageId": "pkg-bus-intel",
   "trackId": "BUS-INTEL",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31934,
-  "uncompressedSizeBytes": 373756,
-  "sha256": "ab386d8f146a0c32537d16ed4283fda87802513fc6b28914910d15a597f6f111",
-  "uncompressedSha256": "cd78e47d8434946c0813e91223fb9d7d184d82283a47a9e591bd4b415bd7ef2b",
+  "compressedSizeBytes": 32521,
+  "uncompressedSizeBytes": 375825,
+  "sha256": "b6fb6f2a181cf39f34001bb5bbcd00855c9be9a63dd24452fd6be96e9ac91a0a",
+  "uncompressedSha256": "1d9de0dc237228ce9f88797bb2096aba2dde647ea69ba2316f305d6295dfa04a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

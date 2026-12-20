@@ -120,12 +120,20 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByText(/Welcome back, Widi Raspito Utomo/i)).toBeVisible();
 
-    // 2. Install PSM-II & GEN-AI compressed packages via Download Center (200 packs available)
+    // 2. Verify Download Center pagination reaches #200/200, then install PSM-II & GEN-AI packs
     await page.goto('./#/downloads');
+    await expect(page.getByText(/Catalog Packages: 200 \/ 200/i)).toBeVisible();
+    await expect(page.getByText(/Showing 1–20 of 200 packages/i).first()).toBeVisible();
+
+    await page.getByRole('button', { name: /Last page/i }).first().click();
+    await expect(page.getByText(/#200\/200/)).toBeVisible();
+    await page.getByRole('button', { name: /First page/i }).first().click();
+
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
     await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.0 installed/i);
 
+    await page.getByPlaceholder(/Search track ID/i).fill('GEN-AI');
     const genAiRow = page.getByTestId('pack-row-GEN-AI');
     await genAiRow.getByRole('button', { name: /Download/i }).click();
     await expect(page.getByRole('status')).toContainText(/GEN-AI v1\.0\.0 installed/i);
@@ -165,6 +173,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
 
     await page.goto('./#/question-bank?track=PSM-II');
     await expect(page.getByText(/Showing 62 of 62 loaded items/i)).toBeVisible();
+    await expect(page.getByText(/Official Source/i).first()).toBeVisible();
     await context.setOffline(false);
   });
 

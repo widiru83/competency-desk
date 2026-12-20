@@ -2,7 +2,7 @@
   "packageId": "pkg-google-ada",
   "trackId": "GOOGLE-ADA",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31692,
-  "uncompressedSizeBytes": 380306,
-  "sha256": "83e44526462327d7d81087ac8d8453b12af4f02ed8b8dbe80e0126ad98ca5054",
-  "uncompressedSha256": "5eb128c98fc735966b58e16ebc9608441e2a0b60ba73174e766154ca811b9021",
+  "compressedSizeBytes": 31648,
+  "uncompressedSizeBytes": 382657,
+  "sha256": "37ee1af9b5ad55cb06a51f95600714937d30a9c4104c116a123a42a9c956b050",
+  "uncompressedSha256": "d58c8755b7426f12544e31faeb46bff77628b2b8c6ca6c6308b3199ee8a8516d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

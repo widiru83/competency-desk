@@ -2,7 +2,7 @@
   "packageId": "pkg-data-science-pro",
   "trackId": "DATA-SCIENCE-PRO",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31974,
-  "uncompressedSizeBytes": 370802,
-  "sha256": "9fd2dd7a5bd1c6b96059cf527b0e0a4b71e243dfff0117aed1120e583795e010",
-  "uncompressedSha256": "876bce4117dbd1e4a5eae0d25f3f9617740dceb0af6e7cec501a760e0eb68f5b",
+  "compressedSizeBytes": 32857,
+  "uncompressedSizeBytes": 373099,
+  "sha256": "e12729c7e565f790116afdea5262ddb68807c543ffeaa54305b8daaa3afaafaf",
+  "uncompressedSha256": "8d715fe63f41f28d3c70530f9edfce0a93c53737b7291f7fd0b71f188a101ffd",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

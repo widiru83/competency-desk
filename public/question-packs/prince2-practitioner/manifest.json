@@ -2,7 +2,7 @@
   "packageId": "pkg-prince2-practitioner",
   "trackId": "PRINCE2-PRACTITIONER",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "PRINCE2-v7",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31287,
-  "uncompressedSizeBytes": 371207,
-  "sha256": "aca97e7b97b9ab78682e2ba9000c074b96d95c988743e9fd53f9021f0a0f17ff",
-  "uncompressedSha256": "f0d530ef0e45c79f65adf37facfb8ea3027c130725e64a8529a744c92159a1f3",
+  "compressedSizeBytes": 31180,
+  "uncompressedSizeBytes": 370480,
+  "sha256": "fb9ed3c51db4505ae4da8517478fcf7cb9fed7e1def2b23342d6bb8ac06e6dc7",
+  "uncompressedSha256": "8fac977a124f0d14605600b3d9957523d8e7ba290d3efd099d44581897edf044",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

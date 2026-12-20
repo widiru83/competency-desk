@@ -2,7 +2,7 @@
   "packageId": "pkg-mit-cyber",
   "trackId": "MIT-CYBER",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,10 +35,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32270,
-  "uncompressedSizeBytes": 382787,
-  "sha256": "49ebb64475625e028b9856c4ac9e618832d42887568cee929f2d47e9bf194c1f",
-  "uncompressedSha256": "ad2a680ce07b3517b2deaa2126d265f886ae0767e3e7a2de6b307e19568956b1",
+  "compressedSizeBytes": 33180,
+  "uncompressedSizeBytes": 385681,
+  "sha256": "7dc5e830fa2113842d86fd5e9dd1eb4cdfdf38b3fd07066c8adba15074fd2393",
+  "uncompressedSha256": "f0c3be24101960473065e9a934c9fd1ff9d01dc1fa5fd004827c7297e3564660",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [

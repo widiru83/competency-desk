@@ -2,7 +2,7 @@
   "packageId": "pkg-davsc",
   "trackId": "DAVSC",
   "version": "1.0.0",
-  "publishedAt": "2026-12-20T14:44:14.644Z",
+  "publishedAt": "2026-12-20T15:08:11.009Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,10 +34,10 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31464,
-  "uncompressedSizeBytes": 391400,
-  "sha256": "7a214f8c5db9ed72d241926cbe0a62c8a57fb2bf93c39269348f7144c9e43a8a",
-  "uncompressedSha256": "6642616e91adf2ca04eecbd9d266a31fce31f1f347343fdb689dd7bddae605e1",
+  "compressedSizeBytes": 31420,
+  "uncompressedSizeBytes": 390328,
+  "sha256": "80623d617c615ec3937f54763da0e6b0a2a6b93ffd34c30b51d55ddc456e7b66",
+  "uncompressedSha256": "ccf19e00abd7e90d9c880b60b493ce339831506dc264669444dc276f7be9a961",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
