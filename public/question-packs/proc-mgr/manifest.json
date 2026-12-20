@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-proc-mgr",
   "trackId": "PROC-MGR",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32558,
+  "compressedSizeBytes": 32557,
   "uncompressedSizeBytes": 381109,
-  "sha256": "6f452aa60c73b1d2afb37e403b045a8c2fcbca87f4ccae5aa754392ad69fa8a9",
-  "uncompressedSha256": "8be49f30c388f32959bdfd3b994b8cda943172dbdf8b82f10d4c896b203a643d",
+  "sha256": "f2e902006eac77e43278d89815e3eaa01728a8bf3512120fa6a65a1aed9da472",
+  "uncompressedSha256": "c57534373ce59cdb79ffb34127540375b0db6fda5b8424cd5811ea5e411d883c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/proc-mgr/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/proc-mgr/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

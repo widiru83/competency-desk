@@ -46,8 +46,8 @@ function resolveSubstantiveReferences(q) {
     ) {
       refs.push('REF-PMI-PROCESS-PG-2022');
     }
-    if (refs.length === 0 || /pmbok|domain|stakeholder|team|delivery|uncertainty|governance/i.test(title)) {
-      refs.push('REF-PMI-PMBOK-7ED-2021');
+    if (refs.length === 0 || /pmbok|domain|stakeholder|team|delivery|uncertainty|governance|8th|eco/i.test(title)) {
+      refs.push('REF-PMI-PMBOK-8ED-2025');
     }
   } else if (track === 'PSM-II') {
     if (/kanban|wip|little|sle|work item age|flow metrics/i.test(title)) refs.push('REF-SCRUM-KANBAN-2021');
@@ -208,17 +208,17 @@ export function remediateSingleQuestion(q) {
     ...new Set([...substantiveRefs, ...(blueprintRefId ? [blueprintRefId] : [])]),
   ];
 
-  // Clean ambiguous "7th/8th Ed." label on legacy string fields to match separated canonical edition
+  // Clean ambiguous "7th/8th Ed." label on legacy string fields to match separated canonical 8th Edition
   let cleanRefTitle = q.referenceTitle;
   let cleanRefVersion = q.referenceVersion;
-  if (cleanRefTitle === 'PMBOK Guide' && /7th\/8th/i.test(cleanRefVersion)) {
+  if (cleanRefTitle === 'PMBOK Guide' && (/7th\/8th/i.test(cleanRefVersion) || primaryRefId === 'REF-PMI-PMBOK-8ED-2025')) {
     cleanRefTitle =
       primaryRefId === 'REF-PMI-PROCESS-PG-2022'
         ? 'PMI Process Groups: A Practice Guide'
-        : 'PMI PMBOK Guide — Seventh Edition';
-    cleanRefVersion = primaryRefId === 'REF-PMI-PROCESS-PG-2022' ? '2022 Release' : '7th Edition (2021)';
+        : 'PMI PMBOK® Guide — Eighth Edition';
+    cleanRefVersion = primaryRefId === 'REF-PMI-PROCESS-PG-2022' ? '2022 Release' : '8th Edition (Nov 2025 Digital / Jan 2026 Print)';
   } else if (cleanRefVersion === '7th-8th Ed.' || cleanRefVersion === '7th/8th Ed.') {
-    cleanRefVersion = '2026 ECO / PMBOK 7th Ed. (2021)';
+    cleanRefVersion = '2026 ECO / PMBOK 8th Ed.';
   }
 
   return {

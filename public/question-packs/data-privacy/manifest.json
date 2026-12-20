@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-data-privacy",
   "trackId": "DATA-PRIVACY",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33522,
+  "compressedSizeBytes": 33520,
   "uncompressedSizeBytes": 391631,
-  "sha256": "dee9678915e2991672f91ebe0a2637c5474d9287e5c36cced5aa341e1de18130",
-  "uncompressedSha256": "6f67e79357dfee2b824731d961fca42b07c578782527bb86c907a6b982d11adb",
+  "sha256": "94e07c87e2e9413f503208b8dc6c39ec882878255e2f4b7048082e11cdb8b195",
+  "uncompressedSha256": "c07ed73bc925d71d7c1c54844456746d4236e2628ea09439d95010df627cb407",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-privacy/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/data-privacy/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

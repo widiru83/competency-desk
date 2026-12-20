@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bbm-ent",
   "trackId": "BBM-ENT",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33312,
   "uncompressedSizeBytes": 402931,
-  "sha256": "b587256e2d719027ea2e0d18fc00b40fa016ffa9df5ed841151892d9764b2113",
-  "uncompressedSha256": "a0f8d229b6813972350e3206bd8e2b3ee74e3f7739d83ca26385d1386dc41322",
+  "sha256": "48b3d218877bd216e66f4684dccfeec9147ac478f71a180c296f40f0a90a2bf4",
+  "uncompressedSha256": "7f8cfcd064b19c30efdb5a2b30253cbc77fbf56239cf406e72fe4b48300a4959",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bbm-ent/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/bbm-ent/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

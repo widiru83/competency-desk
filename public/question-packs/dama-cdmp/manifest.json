@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dama-cdmp",
   "trackId": "DAMA-CDMP",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33446,
   "uncompressedSizeBytes": 382423,
-  "sha256": "d5a9ade716ca200608e1d98b2ee29f63ee0c30d200023d9949821d158a54625c",
-  "uncompressedSha256": "f5b5d37177b971f6b269828880ed11a7863db2b7f8c44af41119feacc4664db7",
+  "sha256": "fe3cf4465b469ced3879f94c1880f947574e91f463925b9d90fd8c9c8ab248a0",
+  "uncompressedSha256": "48ec4764a59f1e800a4a0a0fc70b6f78213274e145b03a25dd38e21ea220002e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dama-cdmp/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/dama-cdmp/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

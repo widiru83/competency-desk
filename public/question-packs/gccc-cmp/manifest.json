@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-gccc-cmp",
   "trackId": "GCCC-CMP",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32590,
+  "compressedSizeBytes": 32588,
   "uncompressedSizeBytes": 390989,
-  "sha256": "e3ff5508a32ef58f65194a4ec998c549a42025a1750ac2313276ff0b944ff827",
-  "uncompressedSha256": "333b67180c9b273d05a389f89ed7a61033cbf20f86309c50797c65f3d7ac9378",
+  "sha256": "ecbf46d7005f82fdfc7fb3968f4233e1f30b2e9d7101e49f78bb0c7870a3f6f7",
+  "uncompressedSha256": "75ae121b4bc7d78a9cea71e7a98e1bc277e99cd2c0c2a6b3cfd1d3557ce815d5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/gccc-cmp/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/gccc-cmp/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,7 +1,7 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-20T16:11:20.045Z",
-  "totalCatalogReferences": 63,
+  "generatedAt": "2026-12-20T23:34:40.554Z",
+  "totalCatalogReferences": 64,
   "catalog": [
     {
       "referenceId": "REF-PMI-PMP-ECO-2026",
@@ -41,7 +41,58 @@
         "id": "Mendefinisikan tiga domain dan pernyataan tugas yang diujikan pada ujian PMP efektif Juli 2026 lintas pendekatan prediktif, agile, dan hibrida."
       },
       "recommendedNextReferenceIds": [
-        "REF-PMI-PMBOK-7ED-2021",
+        "REF-PMI-PMBOK-8ED-2025",
+        "REF-PMI-PROCESS-PG-2022",
+        "REF-PMI-AGILE-PG-2017"
+      ]
+    },
+    {
+      "referenceId": "REF-PMI-PMBOK-8ED-2025",
+      "exactTitle": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "authorOrOrg": "Project Management Institute (PMI)",
+      "publisher": "Project Management Institute",
+      "publicationYear": 2025,
+      "frameworkEdition": "Eighth Edition (8th Ed.)",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "officialUrl": "https://www.pmi.org/standards/pmbok",
+      "freeAlternativeUrl": "https://www.pmi.org/certifications/project-management-pmp",
+      "doi": null,
+      "isbn": null,
+      "sourceClassification": "BODY_OF_KNOWLEDGE",
+      "accessClassification": "RESTRICTED_PURCHASE",
+      "accessNote": {
+        "en": "Current PMI flagship standard (digital Nov 2025, print Jan 2026; included with PMI membership or retail purchase). Clause/page verification requires an authorized PMI copy.",
+        "id": "Standar utama PMI terkini (rilis digital Nov 2025, cetak Jan 2026; tersedia bagi anggota PMI atau pembelian resmi). Verifikasi nomor halaman membutuhkan salinan resmi PMI."
+      },
+      "jurisdiction": "Global",
+      "effectiveDate": "2025-11-13",
+      "verificationDate": "2026-12-21",
+      "verificationStatus": "Officially Verified",
+      "supersessionStatus": "CURRENT",
+      "licenseInfo": "© Project Management Institute, Inc. All rights reserved.",
+      "framework": "PMBOK 8th Edition",
+      "academicLevel": "Professional",
+      "relatedTrackIds": [
+        "PMP",
+        "CAPM",
+        "PgMP",
+        "PfMP",
+        "PMI-ACP",
+        "PMI-PMOCP"
+      ],
+      "competencies": [
+        "6 Core Principles",
+        "7 Performance Domains",
+        "40 Non-Prescriptive Processes",
+        "AI, PMO & Procurement Integration",
+        "Value Delivery"
+      ],
+      "educationalSummary": {
+        "en": "Streamlines the Standard for Project Management into 6 core principles, maintains 7 performance domains, reintroduces 40 non-prescriptive processes, and expands coverage of AI, PMOs, and procurement alongside July 2026 PMP ECO readiness.",
+        "id": "Menyederhanakan prinsip menjadi 6 Prinsip Inti, memelihara 7 Domain Kinerja, menghadirkan kembali 40 proses non-preskriptif untuk menyeimbangkan pola pikir dan eksekusi, serta memperluas topik AI, PMO, dan pengadaan sejalan dengan PMP ECO Juli 2026."
+      },
+      "recommendedNextReferenceIds": [
+        "REF-PMI-PMP-ECO-2026",
         "REF-PMI-PROCESS-PG-2022",
         "REF-PMI-AGILE-PG-2017"
       ]
@@ -53,7 +104,7 @@
       "publisher": "Project Management Institute",
       "publicationYear": 2021,
       "frameworkEdition": "Seventh Edition (7th Ed.)",
-      "version": "7th Edition",
+      "version": "7th Edition (Superseded by 8th Ed.)",
       "officialUrl": "https://www.pmi.org/standards/pmbok",
       "freeAlternativeUrl": "https://www.pmi.org/certifications/project-management-pmp",
       "doi": null,
@@ -61,14 +112,14 @@
       "sourceClassification": "BODY_OF_KNOWLEDGE",
       "accessClassification": "RESTRICTED_PURCHASE",
       "accessNote": {
-        "en": "Copyrighted PMI publication (free digital edition included with paid PMI membership or individual purchase). Clause/page-level verification requires authorized member copy.",
-        "id": "Publikasi berhak cipta PMI (tersedia gratis bagi anggota PMI berbayar atau melalui pembelian resmi). Verifikasi nomor halaman membutuhkan salinan resmi."
+        "en": "Prior 2021 PMI edition (12 principles / 8 domains) retained separately for historical curriculum traceability; superseded by PMBOK® Guide — Eighth Edition (2025/2026).",
+        "id": "Edisi PMI 2021 terdahulu (12 prinsip / 8 domain) tetap disimpan terpisah demi keterlacakan historis kurikulum; telah digantikan oleh PMBOK® Guide Edisi ke-8."
       },
       "jurisdiction": "Global",
       "effectiveDate": "2021-08-01",
-      "verificationDate": "2026-12-20",
-      "verificationStatus": "Officially Verified",
-      "supersessionStatus": "CURRENT",
+      "verificationDate": "2026-12-21",
+      "verificationStatus": "Superseded",
+      "supersessionStatus": "SUPERSEDED",
       "licenseInfo": "© Project Management Institute, Inc. All rights reserved.",
       "framework": "PMBOK 7th Edition",
       "academicLevel": "Professional",
@@ -86,12 +137,12 @@
         "Team Stewardship"
       ],
       "educationalSummary": {
-        "en": "Establishes the Standard for Project Management around 12 delivery principles and 8 interacting project performance domains focused on outcomes rather than prescriptive phases alone.",
-        "id": "Menetapkan 12 prinsip manajemen proyek dan 8 domain kinerja proyek yang berfokus pada pencapaian nilai dan outcome organisasi."
+        "en": "Historical 2021 edition structured around 12 delivery principles and 8 performance domains; preserved separately from PMBOK 8th Edition so edition transitions stay auditable.",
+        "id": "Edisi historis 2021 berisi 12 prinsip dan 8 domain kinerja; dipisahkan dari PMBOK Edisi ke-8 agar transisi pembaruan standar tetap akurat."
       },
       "recommendedNextReferenceIds": [
-        "REF-PMI-PROCESS-PG-2022",
-        "REF-PMI-BRM-2019"
+        "REF-PMI-PMBOK-8ED-2025",
+        "REF-PMI-PROCESS-PG-2022"
       ]
     },
     {
@@ -135,7 +186,7 @@
         "id": "Memelihara detail proses prediktif, formula kuantitatif (CPI, SPI, EAC, TCPI, PERT, float CPM), dan alur kendali perubahan terpadu."
       },
       "recommendedNextReferenceIds": [
-        "REF-PMI-PMBOK-7ED-2021",
+        "REF-PMI-PMBOK-8ED-2025",
         "REF-PMI-RISK-2009"
       ]
     },
@@ -2724,8 +2775,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Team Performance Domain — Psychological Safety",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2756,8 +2807,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Stakeholders Performance Domain",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2780,8 +2831,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "People Domain — Build Shared Understanding / Team Charter",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2804,8 +2855,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Team Performance Domain — Leadership & Motivation",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2820,8 +2871,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Uncertainty & Team Performance Domains — Knowledge Transfer",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2836,8 +2887,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "People Domain — Negotiate Project Agreements",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2868,8 +2919,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Uncertainty Performance Domain — Quantitative Risk Analysis",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2885,7 +2936,7 @@
     },
     {
       "title": "PMBOK Guide / PMI Practice Standard for Procurement",
-      "version": "2026 ECO / PMBOK 7th Ed. (2021)",
+      "version": "2026 ECO / PMBOK 8th Ed.",
       "section": "FPIF Contract Economics",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2900,16 +2951,16 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Process Domain — Assess and Manage Risks / Manage Issues",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Process Domain — Plan and Manage Quality of Products/Deliverables",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -2996,24 +3047,24 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Process Domain — Ensure Knowledge Transfer",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Process Domain — Manage Project Artifacts",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Planning Performance Domain — Cost Baseline & Reserves",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3077,7 +3128,7 @@
     },
     {
       "title": "PMBOK Guide / Corporate Finance Alignment",
-      "version": "2026 ECO / PMBOK 7th Ed. (2021)",
+      "version": "2026 ECO / PMBOK 8th Ed.",
       "section": "Business Environment — Project Selection & Benefits",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3092,8 +3143,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "People Domain — Conflict Management",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3116,8 +3167,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Team Performance Domain — Leadership Tailoring",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3148,8 +3199,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Uncertainty Performance Domain — Risk Response Strategies",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3164,8 +3215,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Scope & Requirements Traceability",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3188,16 +3239,16 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Decision Tree Analysis",
       "url": null,
       "verificationStatus": "Officially Verified",
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Process Domain — Establish Project Governance Structure",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3212,8 +3263,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Organizational Structures & PMO Models",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3228,8 +3279,8 @@
       "trackId": "PMP"
     },
     {
-      "title": "PMI PMBOK Guide — Seventh Edition",
-      "version": "7th Edition (2021)",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Delivery Performance Domain — Outcomes & Value",
       "url": null,
       "verificationStatus": "Officially Verified",
@@ -3268,10 +3319,42 @@
       "trackId": "CAPM"
     },
     {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Project Management Fundamentals and Core Concepts",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAPM"
+    },
+    {
       "title": "Process Groups: A Practice Guide",
       "version": "2022 Release",
       "section": "Predictive & Adaptive Delivery Governance — Predictive, Plan-Based Methodologies",
       "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAPM"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Predictive, Plan-Based Methodologies",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAPM"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAPM"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Agile Frameworks/Methodologies",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "CAPM"
     },
@@ -3292,6 +3375,14 @@
       "trackId": "CAPM"
     },
     {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Business Analysis Frameworks",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CAPM"
+    },
+    {
       "title": "Process Groups: A Practice Guide",
       "version": "2022 Release",
       "section": "Predictive & Adaptive Delivery Governance — Business Analysis Frameworks",
@@ -3308,6 +3399,22 @@
       "trackId": "PgMP"
     },
     {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Strategic Program Management",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Program Life Cycle",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
       "title": "Process Groups: A Practice Guide",
       "version": "2022 Release",
       "section": "Predictive & Adaptive Delivery Governance — Program Life Cycle",
@@ -3316,18 +3423,26 @@
       "trackId": "PgMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Predictive & Adaptive Delivery Governance — Benefits Management",
-      "url": "https://www.pmi.org/standards",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Stakeholder Engagement",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
@@ -3342,10 +3457,34 @@
     {
       "title": "Process Groups: A Practice Guide",
       "version": "2022 Release",
+      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022 Release",
       "section": "Predictive & Adaptive Delivery Governance — Governance",
       "url": "https://www.pmi.org/standards",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Governance",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Strategic Alignment",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
     },
     {
       "title": "Process Groups: A Practice Guide",
@@ -3356,6 +3495,14 @@
       "trackId": "PfMP"
     },
     {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Governance",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
       "title": "Process Groups: A Practice Guide",
       "version": "2022 Release",
       "section": "Predictive & Adaptive Delivery Governance — Governance",
@@ -3364,10 +3511,10 @@
       "trackId": "PfMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
       "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
@@ -3380,10 +3527,34 @@
       "trackId": "PfMP"
     },
     {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Portfolio Performance",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Portfolio Risk Management",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
       "title": "Process Groups: A Practice Guide",
       "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Portfolio Risk Management",
+      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
       "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition",
+      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print)",
+      "section": "Predictive & Adaptive Delivery Governance — Communications Management",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },

@@ -128,6 +128,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await expect(page.getByText(/Basic Chip, Semiconductors & Microprocessor Architecture/i).first()).toBeVisible();
     await expect(page.getByText(/Government Procurement Level-1/i).first()).toBeVisible();
     await expect(page.getByText(/ProKanban\.org PK I/i).first()).toBeVisible();
+    await expect(page.getByText(/PMBOK® Guide — Eighth Edition/i).first()).toBeVisible();
 
     await page.goto('./#/downloads');
     await expect(page.getByText(/Catalog Packages: 218 \/ 218/i)).toBeVisible();
@@ -139,12 +140,12 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
 
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.3 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.4 installed/i);
 
     await page.getByPlaceholder(/Search track ID/i).fill('KANBAN-PRO-PK1');
     const kanbanRow = page.getByTestId('pack-row-KANBAN-PRO-PK1');
     await kanbanRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.3 installed/i);
+    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.4 installed/i);
 
     // 3. Study Mode renders Complete 11-Field Learning Experience + Save to Reading List + Personal Note
     await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
@@ -196,7 +197,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.3 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.4 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

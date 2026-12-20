@@ -183,7 +183,7 @@ const SEEDS: RawTrackSeed[] = [
         en: 'PMI uses psychometric scaled scoring (no fixed percentage published). Practice benchmark is separate from official pass/fail.',
         id: 'PMI menggunakan skor skala psikometrik (tanpa persentase kelulusan resmi tetap). Tolok ukur latihan terpisah dari kelulusan resmi.',
       },
-      sourceTitle: 'PMI PMP Examination Content Outline (July 2026) & PMBOK Guide',
+      sourceTitle: 'PMI PMP Examination Content Outline (July 2026) & PMBOK® Guide — Eighth Edition',
       sourceUrl: 'https://www.pmi.org/certifications/project-management-pmp',
       verificationStatus: 'Officially Verified',
       domains: makeDomains([
@@ -209,7 +209,7 @@ const SEEDS: RawTrackSeed[] = [
       pretestQuestionCount: 15,
       officialDurationMinutes: 180,
       passingRuleType: 'SCALED_PSYCHOMETRIC_PRACTICE',
-      sourceTitle: 'PMI CAPM Examination Content Outline',
+      sourceTitle: 'PMI CAPM Examination Content Outline & PMBOK® Guide — Eighth Edition',
       verificationStatus: 'Officially Verified',
       domains: makeDomains([
         ['PM Fundamentals', 'Project Management Fundamentals and Core Concepts', 'Konsep Inti & Dasar Manajemen Proyek', 36],
@@ -1509,7 +1509,7 @@ const PACK_QUESTION_COUNTS: Record<string, number> = {
     reviewStatus: 'STRUCTURALLY_VERIFIED',
     empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION',
     packageId: `pkg-${seed.trackId.toLowerCase()}`,
-    packageVersion: '1.0.3',
+    packageVersion: '1.0.4',
   };
 });
 

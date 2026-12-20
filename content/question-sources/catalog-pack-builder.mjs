@@ -621,6 +621,8 @@ function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom
     if (REFERENCE_CATALOG_MAP.has('REF-W3C-UX-SEO-OWASP')) primaryId = 'REF-W3C-UX-SEO-OWASP';
   } else if (/antivirus|malware|edr|ransomware|allowlist/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-SP800-83-MALWARE')) {
     primaryId = 'REF-NIST-SP800-83-MALWARE';
+  } else if (track.groupCode === 'A' && !/evm|critical path|pert|wbs|contract/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-PMI-PMBOK-8ED-2025')) {
+    primaryId = 'REF-PMI-PMBOK-8ED-2025';
   }
 
   const primaryMeta = REFERENCE_CATALOG_MAP.get(primaryId) || REFERENCE_CATALOG_MAP.get(safeRefId);
@@ -1797,7 +1799,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
   const concepts = getConceptsForTrack(track);
   const groupRef = GROUP_REFS[track.groupCode] || GROUP_REFS.A;
-  const safeRefId = REFERENCE_CATALOG_MAP.has(groupRef.id) ? groupRef.id : 'REF-PMI-PMBOK-7ED-2021';
+  const safeRefId = REFERENCE_CATALOG_MAP.has(groupRef.id) ? groupRef.id : 'REF-PMI-PMBOK-8ED-2025';
 
   const items = [];
   for (let i = 0; i < ITEMS_PER_TRACK; i++) {
@@ -1825,7 +1827,7 @@ export function generateCurriculumQuestionsForTrack(track) {
           : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.3',
+        version: '1.0.4',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -1914,7 +1916,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.3',
+      version: '1.0.4',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-agentic-ai",
   "trackId": "AGENTIC-AI",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32684,
+  "compressedSizeBytes": 32683,
   "uncompressedSizeBytes": 387591,
-  "sha256": "24ab5fffbc4c8d197ee52cd986700618194d1cf4189fabecf8a84dd8bfad46cf",
-  "uncompressedSha256": "10164b6fa57bf177a8736f7fbab1cd8160e9e43c065dd20f965cf4669a0aa8fc",
+  "sha256": "d0799220313ec87d278b63cedeaaf464c470de86e6d94f94d8aa332e696b3587",
+  "uncompressedSha256": "8ce3ab84d68693b3f27f692f08d7e8bced7f0c344ce53b900ac2bfb52145bd0f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/agentic-ai/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/agentic-ai/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -307,6 +307,7 @@ export const HomePage: React.FC = () => {
             {lang === 'id' ? 'Kanban Pro & Keterampilan Global:' : 'Kanban Pro & Global Market Tracks:'}
           </span>
           {[
+            ['PMP', 'PMP (PMBOK 8th Ed.)', 'MAT-PMBOK8-PMP'],
             ['KANBAN-PRO-PK1', 'Kanban Pro (PK I)', 'MAT-KANBAN-PK1'],
             ['AWS-SAA-C03', 'AWS SAA-C03', 'MAT-AWS-SAA'],
             ['AZURE-AZ-104', 'Azure AZ-104', 'MAT-AZURE-AZ104'],

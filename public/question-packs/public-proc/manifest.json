@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-public-proc",
   "trackId": "PUBLIC-PROC",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32542,
+  "compressedSizeBytes": 32541,
   "uncompressedSizeBytes": 389169,
-  "sha256": "4bdd114a379fd30abd4cc21e901d8eeab4bb3b48ee3105ea461fab8e86ef14a8",
-  "uncompressedSha256": "44a37586f7357f792d7e65eb96c37244a08192d32008148314d5759e019a03bf",
+  "sha256": "76634b3a42225768fbe092a6812df987352f1ac82be696b03a3579530da6aeac",
+  "uncompressedSha256": "5c75ba451612c68be2aaf3cdf5509738c381f7e1a79fd2b054a0d7dc8ea41c3d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/public-proc/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/public-proc/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

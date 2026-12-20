@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-comptia-cysa-plus",
   "trackId": "COMPTIA-CYSA-PLUS",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33532,
   "uncompressedSizeBytes": 385105,
-  "sha256": "96e54c46cfd06259aead5a34ebd179ee5ef7a6c79fda42ce2ace0487bcebf7fb",
-  "uncompressedSha256": "c91b2c4ca7e48c21d96a6ae9cb86b05f5a0d50a8c86f0e5a464432432d9f577c",
+  "sha256": "dc04dae662fb05d92e0fe3161684421b95a8b02e5040d36dbb4a4716ad37c75a",
+  "uncompressedSha256": "29ec4c41d56975f7a8b9009ef9f62df07ad458870949aea232d582ada5acc652",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/comptia-cysa-plus/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/comptia-cysa-plus/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

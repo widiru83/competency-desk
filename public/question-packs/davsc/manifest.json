@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-davsc",
   "trackId": "DAVSC",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 30984,
+  "compressedSizeBytes": 30982,
   "uncompressedSizeBytes": 393721,
-  "sha256": "749abb174f5a91c31650566df9661811facd94dfd76c81dc5c94195844f77226",
-  "uncompressedSha256": "81350d18adef3de88c48501b7caaa0565aacc3947562247a8a55cae29c702e32",
+  "sha256": "4b2ff690973716f818f384d1ba74f555df725826b3af1fad38a4f7b64fc0dcdd",
+  "uncompressedSha256": "74bde7f980d41f4aa64187d3bebf79bebd2fc67cb64bfcd70176f4cef99a012f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/davsc/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/davsc/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

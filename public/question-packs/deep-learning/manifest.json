@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-deep-learning",
   "trackId": "DEEP-LEARNING",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33012,
+  "compressedSizeBytes": 33011,
   "uncompressedSizeBytes": 378696,
-  "sha256": "ed1cd6f212c04d6f5a9bec1c8e7ee4ee9150782ef9754a91dc5247ca2e51d59a",
-  "uncompressedSha256": "e5e34acac53822b84609e51c93d252ff87b0f8cd9ddbcea9c68ce694076144a9",
+  "sha256": "998babb6212b8b8b60da63f30c4cdefafa2716a8f30bbffdec8a94d56f2e9ffa",
+  "uncompressedSha256": "a35096a65fab7f5a47b3a347ed2d9f588584fc23281ff48a3fc6f26b723b6b4a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/deep-learning/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/deep-learning/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

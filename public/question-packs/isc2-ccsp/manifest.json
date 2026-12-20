@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-isc2-ccsp",
   "trackId": "ISC2-CCSP",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33821,
+  "compressedSizeBytes": 33820,
   "uncompressedSizeBytes": 382010,
-  "sha256": "612bbcc6f56fca6088fe0734a1eb10dc03dda11945bdfb60c589f572b96babf1",
-  "uncompressedSha256": "f049debb79b6ae834ec8e3beaddd80ab31e6ca8db1603b836df3595db3a99f23",
+  "sha256": "a8b50dc54ae177abaf17dddf5980f0a4c14bbf6a636426247544071d3f93742f",
+  "uncompressedSha256": "78964e08df516a088f11d4b5fe5084568660fa030fe5aff4c053f20d005fd582",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isc2-ccsp/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/isc2-ccsp/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

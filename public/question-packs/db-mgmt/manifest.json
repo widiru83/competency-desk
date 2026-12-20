@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-db-mgmt",
   "trackId": "DB-MGMT",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33495,
   "uncompressedSizeBytes": 380867,
-  "sha256": "283e1e821c389efc4206b5d041092265db9002fd898f7ce74b3c06f34dad5b03",
-  "uncompressedSha256": "8fd864ad7e3312d5b4d82379846eb8f2d75c8be2e0ec40aed7f870cf81799138",
+  "sha256": "d0870b4ce0c2e97104306bde31be14e1ddd831309bf1d63c4af64ab892033eae",
+  "uncompressedSha256": "eb7dfd9b4fb278154f558fdfb8270e79ce14d57ccf69494a2a78323c8f47bf85",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/db-mgmt/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/db-mgmt/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

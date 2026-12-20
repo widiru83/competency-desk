@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-cro",
   "trackId": "CRO",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 31108,
   "uncompressedSizeBytes": 373673,
-  "sha256": "630f1eb0962164699a5442c1ea95c01ffceaf98b20a5afa2b63e45a88e4eded8",
-  "uncompressedSha256": "4517c7759d0b4db0957a99614359f21d43b8ed7d6c4a2a282f4986d1790178eb",
+  "sha256": "fc88b74915abfc8a98b280088d47667498a23ff2293211f9d4400b75f2b2b4a1",
+  "uncompressedSha256": "7fb2181dc94c2d834bec8b0a88a9e1f041144dcb0a867780fbddbc712f033637",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/cro/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/cro/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -11,7 +11,10 @@ describe('Normalized Reference Catalog, Knowledge Library & IndexedDB v2 Migrati
 
   it('separates framework editions cleanly and carries zero fabricated page claims', () => {
     expect(REFERENCE_CATALOG.length).toBeGreaterThanOrEqual(25);
+    expect(REFERENCE_CATALOG_MAP.has('REF-PMI-PMBOK-8ED-2025')).toBe(true);
+    expect(REFERENCE_CATALOG_MAP.get('REF-PMI-PMBOK-8ED-2025')?.supersessionStatus).toBe('CURRENT');
     expect(REFERENCE_CATALOG_MAP.has('REF-PMI-PMBOK-7ED-2021')).toBe(true);
+    expect(REFERENCE_CATALOG_MAP.get('REF-PMI-PMBOK-7ED-2021')?.supersessionStatus).toBe('SUPERSEDED');
     expect(REFERENCE_CATALOG_MAP.has('REF-PMI-PROCESS-PG-2022')).toBe(true);
     expect(REFERENCE_CATALOG_MAP.has('REF-PMI-PMP-ECO-2026')).toBe(true);
     expect(REFERENCE_CATALOG_MAP.get('REF-PMI-PMP-ECO-2026')?.sourceClassification).toBe('EXAM_BLUEPRINT');

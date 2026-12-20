@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmi-cp",
   "trackId": "PMI-CP",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 30994,
   "uncompressedSizeBytes": 370226,
-  "sha256": "8177bf77f70a4840c9b0402bfa7d947026b7d41a4419114c838cf9efe31c688a",
-  "uncompressedSha256": "48dc3915691380f3f36c8f63c9742fd7729f671744108e4269515c49b731919f",
+  "sha256": "91d509c56994cba5793412c692820a2c9a4bfe6f85ce2652727d8ca6086cf435",
+  "uncompressedSha256": "efba0e1b6a379c5d82c90f9fd35ae0feb732c65e77f556106c522d0cca6528bd",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmi-cp/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/pmi-cp/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

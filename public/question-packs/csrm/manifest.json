@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-csrm",
   "trackId": "CSRM",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31129,
+  "compressedSizeBytes": 31128,
   "uncompressedSizeBytes": 381402,
-  "sha256": "69b6f64869960cd6d02a0c942f5d3b5bd76b023c33ec65a5cc384b0663340bed",
-  "uncompressedSha256": "cf160b63f5ff46b05e295bcb257444da7dae25b11a0fcfdb4097fa87813cb9cd",
+  "sha256": "b27c0bbf17c09fdc648b3844b178fcd73729f9d492067714e2375c9af9fd394a",
+  "uncompressedSha256": "12112d8e9ab94431707e15fc81e7435b1db935f570d384fff216db8302d5befb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/csrm/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/csrm/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

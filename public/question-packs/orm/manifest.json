@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-orm",
   "trackId": "ORM",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31186,
+  "compressedSizeBytes": 31185,
   "uncompressedSizeBytes": 380005,
-  "sha256": "5a32150f577e8043655aa186b7bb8cd90da777768d17eac608c4b0fadca2e837",
-  "uncompressedSha256": "713a5c6060d9b8049ab7aa77b931bd946a2fdec84250fc7158a5b776b892a6ff",
+  "sha256": "c8a14b8388857e2a311ace25c353a07515ba3c4317f461a21072bbb7e5186316",
+  "uncompressedSha256": "2145992737aa58c56c8fc709379fe4fa8c0c62738cd193ea2213709f724b19a9",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/orm/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/orm/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

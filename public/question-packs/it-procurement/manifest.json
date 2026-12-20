@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-it-procurement",
   "trackId": "IT-PROCUREMENT",
-  "version": "1.0.3",
-  "publishedAt": "2026-12-20T16:11:20.045Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-20T23:34:40.554Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32569,
+  "compressedSizeBytes": 32568,
   "uncompressedSizeBytes": 390186,
-  "sha256": "be77372d0b561d6d95a40426fb6cb20c5be82e1208a6a1019971865553d2e1f1",
-  "uncompressedSha256": "353b7d6858dced1a467911f97e37babe76170e6f92919892de8db4c89d8f9316",
+  "sha256": "e4c0b334b27fb17f68b750384822e613bdac0da4002cb94e2b7b6145a1ede308",
+  "uncompressedSha256": "c026305209d0c086e5f6dfb5ead6867131956429d61c631057c1b2eefd8ccffb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/it-procurement/questions-v1.0.3.json.gz",
+  "downloadPath": "question-packs/it-procurement/questions-v1.0.4.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-20",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

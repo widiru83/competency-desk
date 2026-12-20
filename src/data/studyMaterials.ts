@@ -881,4 +881,42 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     referenceIds: ['REF-W3C-UX-SEO-OWASP'],
     estimatedMinutes: 12,
   },
+  {
+    id: 'MAT-PMBOK8-PMP',
+    trackId: 'PMP',
+    categoryBadge: { en: 'PMI PMP (2026 ECO & PMBOK 8th Ed.)', id: 'PMI PMP (ECO Juli 2026 & PMBOK 8th Ed.)' },
+    title: {
+      en: 'PMBOK® Guide — Eighth Edition & July 2026 PMP ECO Transition',
+      id: 'PMBOK® Guide Edisi ke-8 & Pembaruan PMP ECO Juli 2026',
+    },
+    subtitle: {
+      en: '6 Core Principles, 7 Performance Domains, 40 Non-Prescriptive Processes, plus expanded AI, PMO & Sustainability in PMP (33/41/26%).',
+      id: '6 Prinsip Inti, 7 Domain Kinerja, 40 Proses Non-Preskriptif, serta penguatan tata kelola AI, PMO & Keberlanjutan di PMP (33/41/26%).',
+    },
+    overview: {
+      en: 'PMI released PMBOK® Guide Eighth Edition in late 2025/Jan 2026, streamlining PMBOK 7th Edition while restoring structured process guidance alongside July 2026 PMP ECO People (33%), Process (41%), and Business Environment (26%).',
+      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026) yang menyederhanakan Edisi ke-7 sambil mengembalikan 40 panduan proses non-preskriptif selaras dengan PMP ECO Juli 2026.',
+    },
+    sections: [
+      {
+        heading: { en: '1. From PMBOK 7th Edition to 8th Edition Structure', id: '1. Perbedaan Struktural PMBOK Edisi ke-7 ke Edisi ke-8' },
+        summary: {
+          en: 'PMBOK 8th Edition streamlines 12 principles down to 6 core principles, refines to 7 performance domains, and reintroduces 40 non-prescriptive processes with modern AI, PMO, and procurement coverage.',
+          id: 'PMBOK Edisi ke-8 memadatkan 12 prinsip menjadi 6 prinsip inti, menggunakan 7 domain kinerja, dan memadukan kembali 40 proses non-preskriptif bersama topik AI, PMO, dan pengadaan modern.',
+        },
+        keyPoints: {
+          en: [
+            'The PMP Examination Content Outline (July 2026) remains the exam blueprint: People 33%, Process 41%, Business Environment 26% across ~40% predictive and ~60% agile/hybrid contexts.',
+            'PMBOK 7th Edition (2021) is preserved separately as a superseded historical reference so edition changes remain fully traceable.',
+          ],
+          id: [
+            'PMP ECO (Juli 2026) tetap menetapkan bobot ujian resmi: People 33%, Process 41%, Business Environment 26% dengan kombinasi prediktif (~40%) dan agile/hibrida (~60%).',
+            'PMBOK Edisi ke-7 (2021) tetap dicatat terpisah sebagai referensi historis (Superseded) agar perubahan antar-edisi dapat diaudit.',
+          ],
+        },
+      },
+    ],
+    referenceIds: ['REF-PMI-PMBOK-8ED-2025', 'REF-PMI-PMP-ECO-2026', 'REF-PMI-PROCESS-PG-2022', 'REF-PMI-PMBOK-7ED-2021'],
+    estimatedMinutes: 14,
+  },
 ];
