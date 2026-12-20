@@ -81,10 +81,16 @@ test.describe('Competency Desk Free Web Edition — E2E & Offline Flow', () => {
     await expect(page.getByText(/Scored Accuracy/i)).toBeVisible();
     await expect(page.getByText(/Domain Performance Breakdown/i)).toBeVisible();
 
-    // 5. True Offline verification after precache
+    // 5. True Offline verification after Service Worker finishes precaching
+    await page.evaluate(async () => {
+      if ('serviceWorker' in navigator) {
+        await navigator.serviceWorker.ready;
+      }
+    });
+    await page.waitForTimeout(1000);
     await context.setOffline(true);
     await page.goto('./#/question-bank?track=PSM-II');
-    await expect(page.getByText(/Showing 62 of 62 loaded items/i)).toBeVisible();
+    await expect(page.getByText(/Showing 62 of 62 loaded items/i)).toBeVisible({ timeout: 10000 });
     await context.setOffline(false);
   });
 
