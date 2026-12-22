@@ -1856,7 +1856,7 @@ export function generateCurriculumQuestionsForTrack(track) {
           : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.7',
+        version: '1.0.8',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -1945,7 +1945,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.7',
+      version: '1.0.8',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,

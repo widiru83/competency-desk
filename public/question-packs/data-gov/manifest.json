@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-data-gov",
   "trackId": "DATA-GOV",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34773,
+  "compressedSizeBytes": 34771,
   "uncompressedSizeBytes": 413908,
-  "sha256": "ed3002f9bc90b4d5c7af0eca3738e6fe1309f69f35af1d7b48008a8c4db89404",
-  "uncompressedSha256": "f8471d8e8c9a7a07dd55ba50835544cb6822976687e939cd3706f88d1423aaa0",
+  "sha256": "186370b078205f99390f7b0bbcee4bee25d2d031b8984e57d1b05d185cfa71a2",
+  "uncompressedSha256": "cac81301dedfb79a4fdd39666cce2d30f94e307807e9d985470c70b293dd5ecd",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-gov/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/data-gov/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

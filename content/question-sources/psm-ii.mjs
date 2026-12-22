@@ -461,10 +461,10 @@ const RAW_PSM2 = [
         isCorrect: true,
       },
       {
-        en: 'Advise the Product Owner to fabricate an 18-month feature schedule just to pass Finance’s approval gate, then ignore it later.',
-        id: 'Menyarankan Product Owner membuat jadwal fitur 18 bulan fiktif sekadar untuk lolos gerbang Keuangan lalu mengabaikannya nanti.',
-        rationaleEn: 'Creates false expectations and destroys organizational trust.',
-        rationaleId: 'Menciptakan janji palsu yang merusak kepercayaan antar bagian.',
+        en: 'Have the Product Owner submit an 18-month deterministic scope schedule to clear Finance capex gates, revising dates later.',
+        id: 'Meminta Product Owner menyusun jadwal fitur deterministik 18 bulan agar lolos gerbang capex Keuangan lalu menyesuaikan kemudian.',
+        rationaleEn: 'Treating a speculative backlog as a deterministic commitment undermines empirical transparency with Finance.',
+        rationaleId: 'Menjadikan backlog spekulatif sebagai komitmen jadwal pasti merusak transparansi empiris dengan pihak Keuangan.',
         isCorrect: false,
       },
       {
@@ -1670,10 +1670,10 @@ const EXTRA_PSM2 = [
         isCorrect: true,
       },
       {
-        en: 'Tell Developers to ignore the CEO email completely until next Sprint Planning.',
-        id: 'Meminta Developers mengabaikan email CEO sepenuhnya hingga Sprint Planning berikutnya.',
-        rationaleEn: 'Ignoring the CEO without PO engagement creates unnecessary executive conflict.',
-        rationaleId: 'Mengabaikan CEO tanpa melibatkan PO memicu ketegangan organisasi yang tidak perlu.',
+        en: 'Shield the Sprint Backlog from stakeholder requests until Sprint Review so current capacity commitments stay intact.',
+        id: 'Membekukan Sprint Backlog dari permintaan pemangku kepentingan hingga Sprint Review agar kapasitas awal terjaga.',
+        rationaleEn: 'Refusing executive dialogue without engaging the Product Owner creates organizational friction instead of shared prioritization.',
+        rationaleId: 'Menutup dialog tanpa melibatkan Product Owner memicu ketegangan organisasi alih-alih penyelarasan nilai.',
         isCorrect: false,
       },
       {
@@ -2152,10 +2152,10 @@ const EXTRA_PSM2 = [
         isCorrect: true,
       },
       {
-        en: 'Ignore Item #42 until the Sprint Retrospective so Cycle Time averages aren’t disrupted.',
-        id: 'Mengabaikan Item #42 sampai Retrospektif agar rata-rata Cycle Time tidak terganggu.',
-        rationaleEn: 'Waiting until Sprint Retrospective forfeits timely adaptation.',
-        rationaleId: 'Menunggu hingga Retrospektif membiarkan keterlambatan berlanjut.',
+        en: 'Defer root-cause inspection of Item #42 until the Sprint Retrospective while completing newer items first.',
+        id: 'Menunda peninjauan akar masalah Item #42 hingga Sprint Retrospective sambil menuntaskan item baru lebih dulu.',
+        rationaleEn: 'Waiting until Sprint Retrospective forfeits timely adaptation while WIP age continues accumulating risk.',
+        rationaleId: 'Menunggu hingga Retrospektif membiarkan keterlambatan berlanjut tanpa adaptasi tepat waktu.',
         isCorrect: false,
       },
       {

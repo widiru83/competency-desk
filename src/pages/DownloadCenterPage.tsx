@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
   Download,
   Trash2,
@@ -10,9 +10,13 @@ import {
   HardDrive,
   Search,
   AlertTriangle,
+  Play,
+  BookOpen,
+  X,
 } from 'lucide-react';
 import { MASTER_CATALOG, MASTER_CATALOG_MAP } from '../data/masterCatalog';
 import { PaginationControls } from '../components/PaginationControls';
+import { getStudyGuideIdForTrack, TrackMaturityBadge } from '../components/TrackMaturityBadge';
 import { db, getStorageStats } from '../database/db';
 import {
   downloadAndInstallPackage,
@@ -29,7 +33,9 @@ type PackGroupFilter = 'all' | 'certifications' | 'professional' | 'academic' | 
 export const DownloadCenterPage: React.FC = () => {
   const { settings, refreshInstalledPackages } = useAppStore();
   const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
   const lang = settings.language;
+  const bannerRef = useRef<HTMLDivElement | null>(null);
 
   const [manifests, setManifests] = useState<QuestionPackageManifest[]>([]);
   const [installedMap, setInstalledMap] = useState<Record<string, InstalledPackageRecord>>({});
@@ -41,6 +47,11 @@ export const DownloadCenterPage: React.FC = () => {
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(20);
   const [statusMessage, setStatusMessage] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
+  const [lastDownloadedNotice, setLastDownloadedNotice] = useState<
+    | { mode: 'single'; trackId: string; trackName: string }
+    | { mode: 'batch'; count: number; trackIds: string[] }
+    | null
+  >(null);
 
   const reload = async () => {
     const [installedRows, st] = await Promise.all([
@@ -71,7 +82,18 @@ export const DownloadCenterPage: React.FC = () => {
     })();
   }, []);
 
-  const installOne = async (manifest: QuestionPackageManifest) => {
+  const announceReady = (
+    notice:
+      | { mode: 'single'; trackId: string; trackName: string }
+      | { mode: 'batch'; count: number; trackIds: string[] }
+  ) => {
+    setLastDownloadedNotice(notice);
+    if (bannerRef.current && typeof bannerRef.current.scrollIntoView === 'function') {
+      bannerRef.current.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  };
+
+  const installOne = async (manifest: QuestionPackageManifest, suppressBanner = false): Promise<boolean> => {
     setBusyId(manifest.trackId);
     setStatusMessage(null);
     try {
@@ -81,8 +103,18 @@ export const DownloadCenterPage: React.FC = () => {
         kind: 'ok',
         text: `${manifest.trackId} v${rec.version} installed (${rec.questionCount} validated questions, SHA-256 verified).`,
       });
+      if (!suppressBanner) {
+        const meta = MASTER_CATALOG_MAP.get(manifest.trackId);
+        announceReady({
+          mode: 'single',
+          trackId: manifest.trackId,
+          trackName: meta ? meta.name[lang] : manifest.trackId,
+        });
+      }
+      return true;
     } catch (err) {
       setStatusMessage({ kind: 'err', text: err instanceof Error ? err.message : String(err) });
+      return false;
     } finally {
       setBusyId(null);
     }
@@ -130,10 +162,18 @@ export const DownloadCenterPage: React.FC = () => {
 
   const installSelected = async () => {
     const targets = manifests.filter((m) => selectedIds.includes(m.trackId));
+    const okIds: string[] = [];
     for (const m of targets) {
-      await installOne(m);
+      if (await installOne(m, true)) okIds.push(m.trackId);
     }
     setSelectedIds([]);
+    if (okIds.length === 1) {
+      const tid = okIds[0]!;
+      const meta = MASTER_CATALOG_MAP.get(tid);
+      announceReady({ mode: 'single', trackId: tid, trackName: meta ? meta.name[lang] : tid });
+    } else if (okIds.length > 1) {
+      announceReady({ mode: 'batch', count: okIds.length, trackIds: okIds });
+    }
   };
 
   const visibleUninstalled = useMemo(
@@ -190,8 +230,16 @@ export const DownloadCenterPage: React.FC = () => {
         return;
       }
     }
+    const okIds: string[] = [];
     for (const m of targets) {
-      await installOne(m);
+      if (await installOne(m, true)) okIds.push(m.trackId);
+    }
+    if (okIds.length === 1) {
+      const tid = okIds[0]!;
+      const meta = MASTER_CATALOG_MAP.get(tid);
+      announceReady({ mode: 'single', trackId: tid, trackName: meta ? meta.name[lang] : tid });
+    } else if (okIds.length > 1) {
+      announceReady({ mode: 'batch', count: okIds.length, trackIds: okIds });
     }
   };
 
@@ -218,6 +266,12 @@ export const DownloadCenterPage: React.FC = () => {
       setStatusMessage({
         kind: 'ok',
         text: `Imported ${rec.trackId} v${rec.version} (${rec.questionCount} questions).`,
+      });
+      const meta = MASTER_CATALOG_MAP.get(rec.trackId);
+      announceReady({
+        mode: 'single',
+        trackId: rec.trackId,
+        trackName: meta ? meta.name[lang] : rec.trackId,
       });
     } catch (err) {
       setStatusMessage({ kind: 'err', text: err instanceof Error ? err.message : String(err) });
@@ -414,6 +468,74 @@ export const DownloadCenterPage: React.FC = () => {
             <span>{statusMessage.text}</span>
           </div>
         )}
+        {lastDownloadedNotice && (
+          <div
+            ref={bannerRef}
+            data-testid="post-download-next-steps"
+            role="region"
+            aria-live="polite"
+            className="mt-4 rounded-xl border-2 border-emerald-500 bg-emerald-50/90 p-4 text-xs text-emerald-950 shadow-xs dark:border-emerald-600 dark:bg-emerald-950/60 dark:text-emerald-100"
+          >
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+              <div className="space-y-1.5">
+                <div className="flex items-center gap-2 font-bold text-emerald-900 dark:text-emerald-200">
+                  <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
+                  {lastDownloadedNotice.mode === 'single'
+                    ? lang === 'id'
+                      ? `Paket ${lastDownloadedNotice.trackId} (${lastDownloadedNotice.trackName}) siap digunakan secara offline`
+                      : `Package ${lastDownloadedNotice.trackId} (${lastDownloadedNotice.trackName}) is ready offline`
+                    : lang === 'id'
+                      ? `${lastDownloadedNotice.count} paket siap digunakan secara offline (${lastDownloadedNotice.trackIds.slice(0, 4).join(', ')}${lastDownloadedNotice.count > 4 ? '...' : ''})`
+                      : `${lastDownloadedNotice.count} packages are ready offline (${lastDownloadedNotice.trackIds.slice(0, 4).join(', ')}${lastDownloadedNotice.count > 4 ? '...' : ''})`}
+                </div>
+                <p className="text-[11px] font-medium text-emerald-900/90 dark:text-emerald-200/90">
+                  {lang === 'id'
+                    ? '1. Terunduh offline → 2. Klik "Mulai Latihan" → 3. Pantau progres di Riwayat Belajar'
+                    : '1. Downloaded offline → 2. Click "Start Practice" → 3. Track progress in Learning History'}
+                </p>
+                <p className="text-[11px] text-amber-800 dark:text-amber-300">
+                  {lang === 'id'
+                    ? 'Catatan: Jalur berstatus Practice Preview — penerbitan sertifikat tetap terkunci sampai tinjauan SME independen selesai.'
+                    : 'Note: Track is in Practice Preview — certificate issuance remains locked until independent SME review is complete.'}
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap items-center gap-2">
+                {lastDownloadedNotice.mode === 'single' ? (
+                  <button
+                    type="button"
+                    data-testid="post-download-start-cta"
+                    onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(lastDownloadedNotice.trackId)}`)}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-emerald-800"
+                  >
+                    <Play className="h-3.5 w-3.5" />
+                    {lang === 'id' ? 'Mulai Latihan Sekarang' : 'Start Practicing Now'}
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    data-testid="post-download-browse-installed"
+                    onClick={() => {
+                      setScopeFilter('installed');
+                      setPage(1);
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-emerald-800"
+                  >
+                    <Play className="h-3.5 w-3.5" />
+                    {lang === 'id' ? 'Pilih Paket Terunduh' : 'Browse Downloaded Packs'}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setLastDownloadedNotice(null)}
+                  aria-label="Dismiss next-step notice"
+                  className="rounded-lg border border-emerald-300 p-1.5 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-700 dark:text-emerald-200"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
       </section>
 
       <PaginationControls
@@ -478,6 +600,7 @@ export const DownloadCenterPage: React.FC = () => {
                         Installed
                       </span>
                     )}
+                    <TrackMaturityBadge trackId={m.trackId} lang={lang} />
                   </div>
                   <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
                     {m.availableQuestionCount} bilingual questions · {(m.compressedSizeBytes / 1024).toFixed(1)} KB gzipped ({(m.uncompressedSizeBytes / 1024).toFixed(1)} KB raw) · {m.learningObjectivesCount} learning objectives
@@ -491,6 +614,38 @@ export const DownloadCenterPage: React.FC = () => {
               <div className="flex flex-wrap items-center gap-2">
                 {inst ? (
                   <>
+                    <button
+                      type="button"
+                      data-testid={`start-practice-${m.trackId}`}
+                      onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(m.trackId)}`)}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white shadow-xs hover:bg-emerald-800"
+                    >
+                      <Play className="h-3.5 w-3.5" />
+                      {lang === 'id' ? 'Mulai Latihan' : 'Start Practice'}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(m.trackId)}&mode=study_mode`)}
+                      className="inline-flex items-center gap-1 rounded-lg border border-emerald-300 bg-emerald-50 px-2.5 py-1.5 text-xs font-semibold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-200"
+                    >
+                      {lang === 'id' ? 'Mode Belajar' : 'Study Mode'}
+                    </button>
+                    {getStudyGuideIdForTrack(m.trackId) && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          navigate(
+                            `/knowledge-library?tab=guides&topic=${encodeURIComponent(
+                              getStudyGuideIdForTrack(m.trackId)!
+                            )}`
+                          )
+                        }
+                        className="inline-flex items-center gap-1 rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                      >
+                        <BookOpen className="h-3.5 w-3.5" />
+                        {lang === 'id' ? 'Panduan' : 'Study Guide'}
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={() => void handleVerify(m.trackId)}

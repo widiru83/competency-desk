@@ -1,5 +1,18 @@
 # Changelog — Competency Desk
 
+## [1.0.8] — 2026-12-22 (Post-Download UX, Discipline Distractors, Pilot Cleanup & Opt-In Community Scoreboard)
+### Added & Remediated
+- **Post-Download UX Guidance (`DownloadCenterPage.tsx`):** Added inline card `Mulai Latihan` / `Start Practice` button, `Mode Belajar` / `Study Mode` quick launch, track `Study Guide` shortcut, and dismissible post-download `aria-live` next-step guidance banner for single and batch installs.
+- **Discipline Distractors, Pilot `dupRefSections` Cleanup & Transparency (`8` Curated Tracks):**
+  - Published [DISCIPLINE_DISTRACTOR_GUIDELINES.md](docs/academic/DISCIPLINE_DISTRACTOR_GUIDELINES.md) across all 6 discipline clusters.
+  - Eliminated all `77` secondary `relevantSection` duplications across the 5 pilot tracks (`PMP`, `PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`) and replaced robotic `realWorldApplication` & cartoonish distractor wording across all `8` curated tracks (`dupSec=0`, `repDec=0`, `repOpener=0`, `crossReuse=0`, `maxBiasPct <= 28%`).
+  - Applied 4 surgical `v1.0.7` statutory/wording polish fixes (`PBJ-LKPP-L1-0001/0021/0046`, `UU-PDP-DPO-0046` Art. 58(5)/61 `Perpres` vs `PP 33/2026`, `TAX-BREVET-AB-0028` `"PMK 50/2025 dan PMK 53/2025"`).
+  - Extended `run-audit.mjs` with cross-track distractor boilerplate & syntactic opener detection (`210` template tracks honestly flagged) and added `<TrackMaturityBadge />` across Catalog, Download Center, and Exam Simulator (`Kurasi Mendalam — Practice Preview` vs `Draft Template — penyempurnaan bertahap`).
+- **Opt-In Community Scoreboard (`IDR 0 / USD 0` OPEX):** Added `src/utils/communityScoreboard.ts` (formula neutralization, PII blocking, deterministic `%` calc, offline TTL cache), `ShareScoreModal.tsx` (unchecked-by-default UU PDP consent box, anonymous/alias modes, live payload preview, `Self-Reported Practice Score` disclosure), `CommunityScoresSection.tsx` on Home, `Code.gs` (`PENDING -> APPROVED` moderation, rate cap, dedupe), [SETUP_GSHEET_SCOREBOARD.md](docs/integrations/gsheet-scoreboard/SETUP_GSHEET_SCOREBOARD.md), and `.github/workflows/deploy.yml` `VITE_COMMUNITY_SCOREBOARD_ENDPOINT` hook (`0` fake community scores shipped).
+
+## [1.0.7] — 2026-12-22 (Wave 1B + Tax Reference Padding Cleanup, WebKit Storage Guard & Sencha Green UI)
+- Eliminated secondary `REF-CIPS-ISO20400`, `REF-AACSB-EXEC-CORP`, and non-technical `REF-NIST-SP800-53R5` padding across `PBJ-LKPP-L1`, `UU-PDP-DPO`, and `TAX-BREVET-AB`, removed cartoonish/filler distractors, clarified `PMK 50/2025` + `PMK 53/2025` crypto VAT boundary, standardized `PP 33/2026` (`Jan 16, 2027`), dropped unverified `POJK 13/2021` `(c)` sub-letter, verified PMBOK 8 Errata `pp. 40/157/170`, added Download Center storage budget warning (`BL-017`), and shipped Sencha-inspired green UI/UX (`40b8e60`).
+
 ## [1.0.6] — 2026-12-22 (2026 Standards Polish, Wave 1B De-Templating, Human-Gated SME Importer & Benchmark Hardening)
 ### Added & Remediated
 - **Wave 1B + Indonesian Tax De-Templating:** Rewrote `#205 PBJ-LKPP-L1` (50 items), `#206 UU-PDP-DPO` (50 items), and `#209 TAX-BREVET-AB` (50 items) into authentic, scenario-rich non-templated items (`repDec = 0`, `repOpener = 0`, `templateRepetitionWarning = false`, heuristic bias `<= 28%`, `0` `"retail omnichannel"` domain bleed), bringing non-templated native tracks to `8 / 218`.

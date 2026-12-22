@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ai-gov",
   "trackId": "AI-GOV",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34073,
+  "compressedSizeBytes": 34074,
   "uncompressedSizeBytes": 412884,
-  "sha256": "5be22e3c999a59e0687f8612ca116c9274b7c57bde5a53ce4d6f2dd33f552c53",
-  "uncompressedSha256": "677b225fe5d5841694c300ad457f14370618e2a532dfccc4fe5ad3db1e98b8af",
+  "sha256": "e015c7b3f9acd2ed3630fad5e02d02139906d4238fc16b7a331be37c245e9d24",
+  "uncompressedSha256": "1cd1d7746623cd3cb33722f3b98c942e7c3c92cc2b42d6a59ff99289348811d0",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ai-gov/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/ai-gov/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

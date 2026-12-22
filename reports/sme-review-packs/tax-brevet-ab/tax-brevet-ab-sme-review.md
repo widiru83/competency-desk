@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — TAX-BREVET-AB (v1.0.7)
+# SME Offline Review Sheet — TAX-BREVET-AB (v1.0.8)
 
-- **Generated**: `2026-12-22T01:05:44.708Z`
-- **Package Version**: `v1.0.7`
-- **Package SHA-256**: `8c4a22c9cad7146ac31300b2b4bbb6649b5495c384b9234576c9f9af8d2def74`
+- **Generated**: `2026-12-22T10:31:58.660Z`
+- **Package Version**: `v1.0.8`
+- **Package SHA-256**: `afd095452b059b3444c8ee32e67df0ac1f5efdb16d1370342c4c0344710f3d87`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -167,7 +167,7 @@
 - [   ] `opt_1`: **EN:** File electronically within 12 full months carrying zero penalty risk if objections fail completely. | **ID:** Mengajukan keberatan hingga 12 bulan tanpa risiko tambahan sanksi kenaikan apabila ditolak oleh DJP.
   - _Rationale EN_: Incorrect: Statutory window is strictly 3 months from SKP dispatch and denial invokes a 30% surcharge.
   - _Rationale ID_: Salah: Jangka waktu pengajuan Keberatan hanya 3 bulan dan penolakan memicu sanksi kenaikan 30%.
-- [   ] `opt_2`: **EN:** Bypass DJP Keberatan entirely and petition local District Commercial Courts (Pengadilan Niaga). | **ID:** Melewati tahap Keberatan ke DJP dan menggugat SKPKB langsung ke Pengadilan Niaga setempat.
+- [   ] `opt_2`: **EN:** Petition the Tax Court (Pengadilan Pajak) directly right after SPHP without submitting DJP Keberatan first. | **ID:** Mengajukan Banding langsung ke Pengadilan Pajak tepat setelah SPHP terbit tanpa mengajukan Keberatan ke DJP.
   - _Rationale EN_: Incorrect: Administrative Keberatan precedes Tax Court (Pengadilan Pajak) appeals rather than civil Commercial Courts.
   - _Rationale ID_: Salah: Sengketa SKP wajib melalui Keberatan di DJP sebelum Banding ke Pengadilan Pajak, bukan ke Pengadilan Niaga.
 - [KEY] `opt_3`: **EN:** File within 3 months paying agreed Rp 50M; 30% surcharge applies upon rejection. | **ID:** Ajukan dalam 3 bulan setelah setor Rp 50 jt; penolakan memicu sanksi kenaikan 30%.
@@ -794,7 +794,7 @@
 ## TAX-BREVET-AB-0028 — tax_ppn | L3 (Analyze / situational_judgment)
 
 - **EN Stem**: Under PMK 50/2025 and PMK 53/2025 (effective August 1, 2025) aligning crypto tax with UU P2SK digital financial assets, how are PPN and PPh applied across crypto asset transfers vs exchange platform (PPMSE) and mining verification services?
-- **ID Stem**: Mengacu PMK 50/2025 jo. PMK 53/2025 (efektif 1 Agustus 2025) yang menyetarakan aset kripto dengan surat berharga sesuai UU P2SK, bagaimana perlakuan PPN dan PPh atas penyerahan koin kripto dibanding jasa PPMSE serta jasa verifikasi penambang (miner)?
+- **ID Stem**: Mengacu PMK 50/2025 dan PMK 53/2025 (efektif 1 Agustus 2025) yang menyetarakan aset kripto dengan surat berharga sesuai UU P2SK, bagaimana perlakuan PPN dan PPh atas penyerahan koin kripto dibanding jasa PPMSE serta jasa verifikasi penambang (miner)?
 - **Correct Key(s)**: `opt_1`
 - **Primary Reference**: `REF-DJP-TAX-HPP-ID` — UU HPP No. 7/2021, PMK 131/2024, PMK 11/2025, PMK 50/2025, PMK 53/2025, PER-11/PJ/2025 & PER-12/PJ/2026 (Coretax DJP) (Section: Reformasi PPN & PPh 22 Aset Kripto | Clause: UNVERIFIED)
 
@@ -813,7 +813,7 @@
   - _Rationale ID_: Salah: Yang dikecualikan dari PPN hanya penyerahan aset kriptonya; jasa PPMSE dan verifikasi miner tetap kena PPN (dan PPh miner beralih ke tarif umum mulai 2026).
 
 - **Explanation (EN)**: Effective August 1, 2025, PMK 50/2025 and PMK 53/2025 reclassify crypto assets as digital financial assets akin to securities: crypto transfers are not subject to PPN (subject to 0.21% domestic PAKD or 1% foreign PPMSE Final PPh 22), while PPMSE electronic exchange services and miner verification services remain subject to PPN (and miners shift to general Art. 17 PPh starting 2026).
-- **Explanation (ID)**: Efektif 1 Agustus 2025, PMK 50/2025 jo. PMK 53/2025 mengatur bahwa penyerahan aset kripto (disetarakan surat berharga) tidak dikenai PPN dan dikenai PPh 22 Final (0,21% PAKD dalam negeri / 1% PPMSE luar negeri), sedangkan jasa platform PPMSE dan jasa verifikasi transaksi oleh miner tetap dikenai PPN.
+- **Explanation (ID)**: Efektif 1 Agustus 2025, PMK 50/2025 dan PMK 53/2025 mengatur bahwa penyerahan aset kripto (disetarakan surat berharga) tidak dikenai PPN dan dikenai PPh 22 Final (0,21% PAKD dalam negeri / 1% PPMSE luar negeri), sedangkan jasa platform PPMSE dan jasa verifikasi transaksi oleh miner tetap dikenai PPN.
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_

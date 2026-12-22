@@ -78,10 +78,10 @@ const RAW_PMP = [
         isCorrect: false,
       },
       {
-        en: 'Bypass the external security gate for minor releases and log the skipped sign-off as accepted technical debt.',
-        id: 'Melewati gerbang keamanan eksternal untuk rilis kecil dan mencatatnya sebagai utang teknis yang diterima.',
-        rationaleEn: 'Bypassing mandatory security controls introduces unacceptable compliance risk.',
-        rationaleId: 'Melewati kontrol keamanan wajib menimbulkan risiko kepatuhan yang tidak dapat diterima.',
+        en: 'Request an executive policy waiver so the external security team signs off post-release to protect sprint velocity.',
+        id: 'Mengajukan pengecualian kebijakan ke manajemen agar tim keamanan menandatangani pasca-rilis demi menjaga kecepatan sprint.',
+        rationaleEn: 'Deferring mandatory security validation until after production exposure introduces unmitigated compliance and breach risk.',
+        rationaleId: 'Menunda validasi keamanan wajib hingga setelah rilis produksi membuka celah kepatuhan dan risiko insiden.',
         isCorrect: false,
       },
       {
@@ -750,10 +750,10 @@ const RAW_PMP = [
         isCorrect: false,
       },
       {
-        en: 'Ignore private messages and enforce a rule that only blockers spoken aloud in steering meetings are valid.',
-        id: 'Mengabaikan pesan pribadi dan memberlakukan aturan bahwa hanya hambatan yang diucapkan di rapat besar yang diakui.',
-        rationaleEn: 'Dismisses real technical risks purely due to communication format.',
-        rationaleId: 'Mengabaikan risiko teknis nyata hanya karena saluran penyampaiannya berbeda.',
+        en: 'Standardize status tracking around formal weekly steering meetings rather than asynchronous side channels.',
+        id: 'Menyeragamkan pelacakan status hanya pada rapat komite mingguan resmi alih-alih kanal pesan asinkron.',
+        rationaleEn: 'Relying solely on formal high-visibility meetings suppresses candid early risk escalation in high-context teams.',
+        rationaleId: 'Membatasi komunikasi risiko hanya di rapat formal menghambat keterbukaan tim berbudaya high-context.',
         isCorrect: false,
       },
       {
@@ -2868,10 +2868,10 @@ const EXTRA_PMP = [
         isCorrect: false,
       },
       {
-        en: 'Ignore the email until bids are opened so no vendor receives updates during the RFP window.',
-        id: 'Mengabaikan email tersebut sampai penawaran dibuka agar tidak ada pembaruan selama masa RFP.',
-        rationaleEn: 'Leaving known ambiguities unresolved leads to incomparable proposals and later claims.',
-        rationaleId: 'Membiarkan ambiguitas menghasilkan proposal yang tidak sebanding dan memicu sengketa.',
+        en: 'Hold the clarification point for post-shortlist negotiation so pre-submission pricing models stay comparable.',
+        id: 'Menahan jawaban klarifikasi hingga tahap negosiasi shortlist agar struktur harga awal antar peserta seragam.',
+        rationaleEn: 'Leaving specification ambiguities unresolved before submission causes non-comparable bids and scope disputes later.',
+        rationaleId: 'Membiarkan ambiguitas spesifikasi sebelum pemasukan penawaran menghasilkan proposal yang tidak sebanding dan memicu sengketa.',
         isCorrect: false,
       },
       {
@@ -3399,10 +3399,10 @@ const EXTRA_PMP = [
         isCorrect: true,
       },
       {
-        en: 'Ignore the partner announcement until the API v1 shutdown date arrives after project handover.',
-        id: 'Mengabaikan pengumuman mitra hingga tanggal penutupan API v1 tiba setelah serah terima proyek.',
-        rationaleEn: 'Handing over an app destined to break in three months destroys product viability.',
-        rationaleId: 'Menyerahkan aplikasi yang akan mati dalam tiga bulan merusak nilai proyek.',
+        en: 'Complete launch against API v1 as baselined and hand API v2 migration over to post-project operations.',
+        id: 'Menyelesaikan peluncuran memakai API v1 sesuai baseline awal dan menyerahkan migrasi API v2 ke tim operasi pasca-proyek.',
+        rationaleEn: 'Handing over an integration scheduled to sunset in three months shifts avoidable rework onto operations.',
+        rationaleId: 'Menyerahkan integrasi yang akan dihentikan dalam tiga bulan membebankan pekerjaan ulang yang seharusnya dievaluasi proyek.',
         isCorrect: false,
       },
       {

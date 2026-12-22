@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PSM-II (v1.0.7)
+# SME Offline Review Sheet — PSM-II (v1.0.8)
 
-- **Generated**: `2026-12-22T01:04:32.474Z`
-- **Package Version**: `v1.0.7`
-- **Package SHA-256**: `3d41428bf9b910f12be625a3dd3e152fb02b94b541034eaab599fcae432692d7`
+- **Generated**: `2026-12-22T10:31:58.294Z`
+- **Package Version**: `v1.0.8`
+- **Package SHA-256**: `b3946cefeb5b2ca408d6b38962481e792bc70f3028d0f5b5601362799f52235c`
 - **Items Count**: `62`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -283,9 +283,9 @@
 - [KEY] `opt_1`: **EN:** Co-design empirical quarterly outcome checkpoints with Finance using EBM. | **ID:** Rancang titik kendali pendanaan empiris per kuartal bersama Keuangan memakai EBM.
   - _Rationale EN_: Correct: Helps remove organizational friction against empiricism while respecting financial governance.
   - _Rationale ID_: Benar: Menyelaraskan tata kelola keuangan dengan empirisme melalui evaluasi nilai berkala.
-- [   ] `opt_2`: **EN:** Advise the Product Owner to fabricate an 18-month feature schedule just to pass Finance’s approval gate, then ignore it later. | **ID:** Menyarankan Product Owner membuat jadwal fitur 18 bulan fiktif sekadar untuk lolos gerbang Keuangan lalu mengabaikannya nanti.
-  - _Rationale EN_: Creates false expectations and destroys organizational trust.
-  - _Rationale ID_: Menciptakan janji palsu yang merusak kepercayaan antar bagian.
+- [   ] `opt_2`: **EN:** Have the Product Owner submit an 18-month deterministic scope schedule to clear Finance capex gates, revising dates later. | **ID:** Meminta Product Owner menyusun jadwal fitur deterministik 18 bulan agar lolos gerbang capex Keuangan lalu menyesuaikan kemudian.
+  - _Rationale EN_: Treating a speculative backlog as a deterministic commitment undermines empirical transparency with Finance.
+  - _Rationale ID_: Menjadikan backlog spekulatif sebagai komitmen jadwal pasti merusak transparansi empiris dengan pihak Keuangan.
 - [   ] `opt_3`: **EN:** Tell Finance that Scrum teams operate without budgets or financial accountability. | **ID:** Menyampaikan kepada Keuangan bahwa tim Scrum bekerja tanpa anggaran maupun akuntabilitas finansial.
   - _Rationale EN_: Scrum welcomes financial discipline through empirical value delivery, not budget anarchy.
   - _Rationale ID_: Scrum tetap menghargai akuntabilitas finansial melalui pencapaian nilai terukur.
@@ -1005,9 +1005,9 @@
 - [KEY] `opt_0`: **EN:** Align priority with the Product Owner and assess Sprint Goal trade-offs. | **ID:** Selaraskan prioritas bersama Product Owner dan nilai dampaknya pada Sprint Goal.
   - _Rationale EN_: Correct: Honors Product Owner accountability and Sprint Goal transparency without ignoring executive urgency.
   - _Rationale ID_: Benar: Menghormati kewenangan PO dan transparansi Sprint Goal tanpa mengabaikan urgensi eksekutif.
-- [   ] `opt_1`: **EN:** Tell Developers to ignore the CEO email completely until next Sprint Planning. | **ID:** Meminta Developers mengabaikan email CEO sepenuhnya hingga Sprint Planning berikutnya.
-  - _Rationale EN_: Ignoring the CEO without PO engagement creates unnecessary executive conflict.
-  - _Rationale ID_: Mengabaikan CEO tanpa melibatkan PO memicu ketegangan organisasi yang tidak perlu.
+- [   ] `opt_1`: **EN:** Shield the Sprint Backlog from stakeholder requests until Sprint Review so current capacity commitments stay intact. | **ID:** Membekukan Sprint Backlog dari permintaan pemangku kepentingan hingga Sprint Review agar kapasitas awal terjaga.
+  - _Rationale EN_: Refusing executive dialogue without engaging the Product Owner creates organizational friction instead of shared prioritization.
+  - _Rationale ID_: Menutup dialog tanpa melibatkan Product Owner memicu ketegangan organisasi alih-alih penyelarasan nilai.
 - [   ] `opt_2`: **EN:** Instruct Developers to execute the CEO’s request immediately without notifying the Product Owner. | **ID:** Memerintahkan Developers langsung mengerjakan permintaan CEO tanpa memberi tahu Product Owner.
   - _Rationale EN_: Bypasses Product Owner accountability.
   - _Rationale ID_: Melangkahi akuntabilitas Product Owner.
@@ -1301,9 +1301,9 @@
 - [KEY] `opt_2`: **EN:** Swarm on Item #42 in Daily Scrum to unblock, pair, or split it with the PO. | **ID:** Fokuskan tim pada Item #42 di Daily Scrum untuk membuka hambatan atau memecahnya.
   - _Rationale EN_: Correct: Work Item Age is a leading indicator enabling intervention before Sprint failure.
   - _Rationale ID_: Benar: Work Item Age adalah indikator dini untuk segera membuka hambatan sebelum Sprint berakhir.
-- [   ] `opt_3`: **EN:** Ignore Item #42 until the Sprint Retrospective so Cycle Time averages aren’t disrupted. | **ID:** Mengabaikan Item #42 sampai Retrospektif agar rata-rata Cycle Time tidak terganggu.
-  - _Rationale EN_: Waiting until Sprint Retrospective forfeits timely adaptation.
-  - _Rationale ID_: Menunggu hingga Retrospektif membiarkan keterlambatan berlanjut.
+- [   ] `opt_3`: **EN:** Defer root-cause inspection of Item #42 until the Sprint Retrospective while completing newer items first. | **ID:** Menunda peninjauan akar masalah Item #42 hingga Sprint Retrospective sambil menuntaskan item baru lebih dulu.
+  - _Rationale EN_: Waiting until Sprint Retrospective forfeits timely adaptation while WIP age continues accumulating risk.
+  - _Rationale ID_: Menunggu hingga Retrospektif membiarkan keterlambatan berlanjut tanpa adaptasi tepat waktu.
 
 - **Explanation (EN)**: Work Item Age is an active, real-time flow metric (unlike completed Cycle Time). Inspecting aging items in Daily Scrum triggers timely swarming before items miss the Sprint.
 - **Explanation (ID)**: Work Item Age adalah metrik aktif real-time yang memicu tindakan kolaboratif cepat di Daily Scrum sebelum item gagal diselesaikan dalam Sprint.

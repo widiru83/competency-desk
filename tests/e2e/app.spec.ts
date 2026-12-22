@@ -122,8 +122,10 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await nameInput.fill('Widi Raspito Utomo');
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
     await expect(page.getByText(/Welcome back, Widi Raspito Utomo/i)).toBeVisible();
+    await expect(page.getByTestId('community-scoreboard-section')).toBeVisible();
+    await expect(page.getByTestId('community-scoreboard-empty')).toBeVisible();
 
-    // 2. Verify Download Center pagination reaches #218/218, Study Guides show Kanban Pro / Indonesian / tech topics, and install PSM-II & KANBAN-PRO-PK1 packs
+    // 2. Verify Download Center pagination reaches #218/218, quality-maturity badges, post-download CTA UX, and Study Guides
     await page.goto('./#/knowledge-library?tab=guides');
     await expect(page.getByText(/Basic Chip, Semiconductors & Microprocessor Architecture/i).first()).toBeVisible();
     await expect(page.getByText(/Government Procurement Level-1/i).first()).toBeVisible();
@@ -133,6 +135,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     await expect(page.getByText(/Catalog Packages: 218 \/ 218/i)).toBeVisible();
     await expect(page.getByText(/Showing 1–20 of 218 packages/i).first()).toBeVisible();
+    await expect(page.getByTestId('maturity-badge-PMP')).toContainText(/Deep-Curated — Practice Preview/i);
 
     await page.getByRole('button', { name: /Last page/i }).first().click();
     await expect(page.getByText(/#218\/218/)).toBeVisible();
@@ -141,12 +144,17 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await expect(page.getByRole('button', { name: /Install Visible \(218 · ~/i })).toBeVisible();
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.7 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.8 installed/i);
+    await expect(page.getByTestId('post-download-next-steps')).toBeVisible();
+    await expect(page.getByTestId('start-practice-PSM-II')).toBeVisible();
 
     await page.getByPlaceholder(/Search track ID/i).fill('KANBAN-PRO-PK1');
     const kanbanRow = page.getByTestId('pack-row-KANBAN-PRO-PK1');
+    await expect(page.getByTestId('maturity-badge-KANBAN-PRO-PK1')).toContainText(/Template Draft — refinement in progress/i);
     await kanbanRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.7 installed/i);
+    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.8 installed/i);
+    await page.getByTestId('start-practice-KANBAN-PRO-PK1').click();
+    await expect(page).toHaveURL(/#\/exam-simulator\?track=KANBAN-PRO-PK1/);
 
     // 3. Pre-Exam Transparency Notice (M-02) + Study Mode Complete 11-Field Learning Experience + BL-012 Report Issue + Save/Notes
     await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
@@ -169,10 +177,15 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByRole('button', { name: /Save Note/i }).click();
     await expect(page.getByText(/Saved locally/i)).toBeVisible();
 
-    // Finish Study Mode & verify Personalized Recommendations + Reload recovery in Knowledge Library
+    // Finish Study Mode & verify Personalized Recommendations + Share Score modal opt-in consent
     await page.getByRole('button', { name: /Finish Exam|Submit/i }).first().click();
     await page.getByRole('dialog').getByRole('button', { name: /Finish Exam|Submit/i }).click();
     await expect(page.getByText(/Scored Accuracy/i)).toBeVisible();
+
+    await page.getByTestId('open-share-score-modal').click();
+    await expect(page.getByTestId('share-consent-checkbox')).not.toBeChecked();
+    await expect(page.getByTestId('share-payload-preview')).toContainText(/self_reported_practice/);
+    await page.getByRole('button', { name: 'Close', exact: true }).click();
 
     // 4. Knowledge Library persists reading list, notes & filters cleanly offline
     await page.evaluate(async () => {
@@ -207,7 +220,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.7 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.8 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

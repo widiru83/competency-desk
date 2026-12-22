@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmo-consultant",
   "trackId": "PMO-CONSULTANT",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32312,
+  "compressedSizeBytes": 32313,
   "uncompressedSizeBytes": 406465,
-  "sha256": "b9fa1f8dce9d3b81ae05b6412b847d26404865de195f49bc7247dc131bd4d127",
-  "uncompressedSha256": "773680c04bb917942a7a180a0d60738dc87ab8bc4057b30442033cc88762f1bd",
+  "sha256": "5acd3025d775d800d4853b74ea98561bf07332610d9ee0ef24773f274bd7d911",
+  "uncompressedSha256": "4dc853bd96a4bed891771f3577e3344cc974d771b72c41485a5420903c585d71",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmo-consultant/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/pmo-consultant/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

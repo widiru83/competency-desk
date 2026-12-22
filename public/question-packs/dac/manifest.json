@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dac",
   "trackId": "DAC",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32958,
+  "compressedSizeBytes": 32955,
   "uncompressedSizeBytes": 421136,
-  "sha256": "9b4ae78fabdc99fa504b996986f2cbe7f026a62d16b0ea4df60634444ebc7c53",
-  "uncompressedSha256": "86e0ef40458f30e6a8e1e489365e11addb39c2360e66667b97ce04d9639bee3a",
+  "sha256": "9291c3caf011bcf1db7f2b59d036d13a0e39287cf9eb63351d858bfcb08f8574",
+  "uncompressedSha256": "92fb9c449c0faaf3885a4bc6e17da39e7e1e77207ea788ac15ee82efb4c4a37b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dac/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/dac/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -283,8 +283,8 @@ const RAW_TAX_BREVET = [
         isCorrect: false,
       },
       {
-        en: 'Bypass DJP Keberatan entirely and petition local District Commercial Courts (Pengadilan Niaga).',
-        id: 'Melewati tahap Keberatan ke DJP dan menggugat SKPKB langsung ke Pengadilan Niaga setempat.',
+        en: 'Petition the Tax Court (Pengadilan Pajak) directly right after SPHP without submitting DJP Keberatan first.',
+        id: 'Mengajukan Banding langsung ke Pengadilan Pajak tepat setelah SPHP terbit tanpa mengajukan Keberatan ke DJP.',
         rationaleEn: 'Incorrect: Administrative Keberatan precedes Tax Court (Pengadilan Pajak) appeals rather than civil Commercial Courts.',
         rationaleId: 'Salah: Sengketa SKP wajib melalui Keberatan di DJP sebelum Banding ke Pengadilan Pajak, bukan ke Pengadilan Niaga.',
         isCorrect: false,
@@ -1349,7 +1349,7 @@ const RAW_TAX_BREVET = [
     decisionProblem: 'Distinguish VAT removal on crypto asset transfers (likened to securities) vs continuing PPN on PPMSE platform and mining verification services under PMK 50/2025 & PMK 53/2025.',
     reasoningPattern: 'Effective Aug 1, 2025, PMK 50/2025 & PMK 53/2025 exclude crypto asset deliveries (digital financial assets likened to securities) from PPN (imposing Final PPh 22: 0.21% domestic PAKD or 1% foreign PPMSE), while PPMSE platform services & miner verification services remain subject to PPN.',
     stemEn: 'Under PMK 50/2025 and PMK 53/2025 (effective August 1, 2025) aligning crypto tax with UU P2SK digital financial assets, how are PPN and PPh applied across crypto asset transfers vs exchange platform (PPMSE) and mining verification services?',
-    stemId: 'Mengacu PMK 50/2025 jo. PMK 53/2025 (efektif 1 Agustus 2025) yang menyetarakan aset kripto dengan surat berharga sesuai UU P2SK, bagaimana perlakuan PPN dan PPh atas penyerahan koin kripto dibanding jasa PPMSE serta jasa verifikasi penambang (miner)?',
+    stemId: 'Mengacu PMK 50/2025 dan PMK 53/2025 (efektif 1 Agustus 2025) yang menyetarakan aset kripto dengan surat berharga sesuai UU P2SK, bagaimana perlakuan PPN dan PPh atas penyerahan koin kripto dibanding jasa PPMSE serta jasa verifikasi penambang (miner)?',
     choices: [
       {
         en: 'Crypto delivery is VAT-exempt (Final PPh 22 applies); PPMSE and miner verification remain VAT-taxable.',
@@ -1381,7 +1381,7 @@ const RAW_TAX_BREVET = [
       },
     ],
     explanationEn: 'Effective August 1, 2025, PMK 50/2025 and PMK 53/2025 reclassify crypto assets as digital financial assets akin to securities: crypto transfers are not subject to PPN (subject to 0.21% domestic PAKD or 1% foreign PPMSE Final PPh 22), while PPMSE electronic exchange services and miner verification services remain subject to PPN (and miners shift to general Art. 17 PPh starting 2026).',
-    explanationId: 'Efektif 1 Agustus 2025, PMK 50/2025 jo. PMK 53/2025 mengatur bahwa penyerahan aset kripto (disetarakan surat berharga) tidak dikenai PPN dan dikenai PPh 22 Final (0,21% PAKD dalam negeri / 1% PPMSE luar negeri), sedangkan jasa platform PPMSE dan jasa verifikasi transaksi oleh miner tetap dikenai PPN.',
+    explanationId: 'Efektif 1 Agustus 2025, PMK 50/2025 dan PMK 53/2025 mengatur bahwa penyerahan aset kripto (disetarakan surat berharga) tidak dikenai PPN dan dikenai PPh 22 Final (0,21% PAKD dalam negeri / 1% PPMSE luar negeri), sedangkan jasa platform PPMSE dan jasa verifikasi transaksi oleh miner tetap dikenai PPN.',
     refTitle: 'UU HPP, PMK 131/2024, PMK 11/2025, PMK 50/2025, PMK 53/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026',
     refVersion: 'PMK 50/2025 & PMK 53/2025 (Efektif 1 Agt 2025)',
     refSection: 'Reformasi PPN & PPh 22 Aset Kripto',
@@ -2484,7 +2484,7 @@ export const TAX_BREVET_AB_QUESTIONS = RAW_TAX_BREVET.map((item, idx) =>
   buildQuestion({
     ...item,
     id: `TAX-BREVET-AB-${String(idx + 1).padStart(4, '0')}`,
-    version: '1.0.7',
+    version: '1.0.8',
     trackId: 'TAX-BREVET-AB',
     refUrl: 'https://www.pajak.go.id/',
     rotateSeed: idx,

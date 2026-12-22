@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { PaginationControls } from '../components/PaginationControls';
+import { TrackMaturityBadge } from '../components/TrackMaturityBadge';
 import {
   Search,
   CheckCircle2,
@@ -252,6 +253,9 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
                 <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                   {tr.provider} · {tr.category}
                 </p>
+                <div className="mt-2">
+                  <TrackMaturityBadge trackId={tr.trackId} lang={lang} />
+                </div>
                 {tr.retirementNote && (
                   <p className="mt-2 rounded-lg bg-amber-50 p-2 text-[11px] text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">
                     {tr.retirementNote[lang]}

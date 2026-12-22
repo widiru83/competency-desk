@@ -169,8 +169,8 @@ describe('v1.0.5 Standards Remediation, Security & Hardening Gates', () => {
     expect(REFERENCE_CATALOG_MAP.get('REF-OJK-POJK18-RISK')?.accessNote.en).toMatch(/POJK 13\/POJK\.03\/2021/);
     expect(REFERENCE_CATALOG_MAP.get('REF-PMI-PMBOK-8ED-2025')?.version).toMatch(/Apr 2026 Errata/i);
     expect(REFERENCE_CATALOG_MAP.get('REF-PMI-PMBOK-7ED-2021')?.supersessionStatus).toBe('SUPERSEDED');
-    expect(MASTER_CATALOG_MAP.get('K8S-TERRAFORM-DEVOPS')?.packageVersion).toBe('1.0.7');
-    expect(MASTER_CATALOG_MAP.get('PROMPT-AI-WORKPLACE')?.packageVersion).toBe('1.0.7');
+    expect(MASTER_CATALOG_MAP.get('K8S-TERRAFORM-DEVOPS')?.packageVersion).toBe('1.0.8');
+    expect(MASTER_CATALOG_MAP.get('PROMPT-AI-WORKPLACE')?.packageVersion).toBe('1.0.8');
 
     const taxFormula = FORMULA_LAB_ITEMS.find((f) => f.id === 'tax-ppn-pph23');
     expect(taxFormula?.definition.en).toMatch(/PMK 131\/2024/i);
@@ -269,7 +269,7 @@ describe('v1.0.5 Standards Remediation, Security & Hardening Gates', () => {
         ['scripts/academic-audit/export-sme-pack.mjs', '--track', 'PMP', '--out', tmpDir],
         { cwd: process.cwd(), encoding: 'utf8' }
       );
-      expect(stdout).toContain('PMP (v1.0.7, 72 items)');
+      expect(stdout).toContain('PMP (v1.0.8, 72 items)');
       const csv = fs.readFileSync(path.join(tmpDir, 'pmp', 'pmp-sme-review.csv'), 'utf8');
       expect(csv).toContain('PENDING_REVIEW');
       expect(csv).toContain('sme_decision,sme_reviewer_id,sme_review_date');

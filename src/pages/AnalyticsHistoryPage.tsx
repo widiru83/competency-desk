@@ -1,8 +1,10 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { BarChart3, History as HistoryIcon, AlertTriangle, RefreshCw } from 'lucide-react';
+import { BarChart3, History as HistoryIcon, AlertTriangle, RefreshCw, Share2 } from 'lucide-react';
 import { db } from '../database/db';
 import { PaginationControls } from '../components/PaginationControls';
+import { ShareScoreModal, type ShareScoreTarget } from '../components/ShareScoreModal';
+import { getSharedSubmissionIds } from '../utils/communityScoreboard';
 import { useAppStore } from '../stores/appStore';
 import type {
   ExamResultRecord,
@@ -24,6 +26,8 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
   const [attemptPageSize, setAttemptPageSize] = useState(15);
   const [eventPage, setEventPage] = useState(1);
   const [eventPageSize, setEventPageSize] = useState(15);
+  const [shareTarget, setShareTarget] = useState<ShareScoreTarget | null>(null);
+  const [sharedIds, setSharedIds] = useState<Set<string>>(() => getSharedSubmissionIds());
 
   useEffect(() => {
     void (async () => {
@@ -95,22 +99,54 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
                     <th className="py-2 pr-3">Mode</th>
                     <th className="py-2 pr-3">Score</th>
                     <th className="py-2 pr-3">Outcome</th>
+                    <th className="py-2 pr-3 text-right">{lang === 'id' ? 'Komunitas' : 'Community'}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                  {results.slice((attemptPage - 1) * attemptPageSize, attemptPage * attemptPageSize).map((r) => (
-                    <tr key={r.resultId}>
-                      <td className="py-2.5 pr-3 text-slate-500">{r.completedAt.slice(0, 16).replace('T', ' ')}</td>
-                      <td className="py-2.5 pr-3 font-bold">{r.trackId}</td>
-                      <td className="py-2.5 pr-3">{r.mode.replace(/_/g, ' ')}</td>
-                      <td className="tnum py-2.5 pr-3 font-bold">
-                        {r.scoredPct.toFixed(1)}% ({r.scoredCorrect}/{r.scoredQuestions})
-                      </td>
-                      <td className="py-2.5 pr-3">
-                        {r.certificateEligible ? (r.passed ? 'Passed' : 'Not Passed') : 'Practice'}
-                      </td>
-                    </tr>
-                  ))}
+                  {results.slice((attemptPage - 1) * attemptPageSize, attemptPage * attemptPageSize).map((r) => {
+                    const isShared = sharedIds.has(r.resultId);
+                    return (
+                      <tr key={r.resultId}>
+                        <td className="py-2.5 pr-3 text-slate-500">{r.completedAt.slice(0, 16).replace('T', ' ')}</td>
+                        <td className="py-2.5 pr-3 font-bold">{r.trackId}</td>
+                        <td className="py-2.5 pr-3">{r.mode.replace(/_/g, ' ')}</td>
+                        <td className="tnum py-2.5 pr-3 font-bold">
+                          {r.scoredPct.toFixed(1)}% ({r.scoredCorrect}/{r.scoredQuestions})
+                        </td>
+                        <td className="py-2.5 pr-3">
+                          {r.certificateEligible ? (r.passed ? 'Passed' : 'Not Passed') : 'Practice'}
+                        </td>
+                        <td className="py-2.5 pr-3 text-right">
+                          <div className="inline-flex items-center gap-1.5">
+                            {isShared && (
+                              <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                                {lang === 'id' ? 'Sudah dikirim' : 'Shared'}
+                              </span>
+                            )}
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setShareTarget({
+                                  submissionId: r.resultId,
+                                  trackId: r.trackId,
+                                  trackTitle: r.trackTitleSnapshot?.[lang] || r.trackId,
+                                  level: r.level ?? 1,
+                                  mode: r.mode,
+                                  score: r.scoredCorrect,
+                                  totalQuestions: r.scoredQuestions,
+                                  completedAt: r.completedAt,
+                                })
+                              }
+                              className="inline-flex items-center gap-1 rounded border border-slate-300 px-2 py-1 text-[11px] font-semibold text-slate-700 hover:bg-emerald-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                            >
+                              <Share2 className="h-3 w-3 text-emerald-700 dark:text-emerald-400" />
+                              {lang === 'id' ? 'Bagikan' : 'Share'}
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
@@ -165,6 +201,15 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
             </div>
           )}
         </section>
+
+        {shareTarget && (
+          <ShareScoreModal
+            open={Boolean(shareTarget)}
+            onClose={() => setShareTarget(null)}
+            entry={shareTarget}
+            onShared={(id) => setSharedIds(new Set([...sharedIds, id]))}
+          />
+        )}
       </div>
     );
   }

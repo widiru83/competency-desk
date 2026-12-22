@@ -20,7 +20,7 @@ import { auditQuestionBank, validateQuestionStructure } from '../../src/validati
 const ROOT = path.resolve(process.cwd());
 
 function loadPackQuestions(slug: string): QuestionItem[] {
-  const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.7.json.gz');
+  const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.8.json.gz');
   const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8')) as {
     questions: QuestionItem[];
   };
@@ -158,7 +158,7 @@ describe('v1.0.7 Academic Quality Integrity Cleanup, 2026 Regulatory Precision &
     const mockManifest: QuestionPackageManifest = {
       packageId: 'pkg-pmp',
       trackId: 'PMP',
-      version: '1.0.7',
+      version: '1.0.8',
       publishedAt: '2026-12-22T00:00:00.000Z',
       blueprintVersion: 'ECO-2026-07',
       effectiveDate: '2026-12-22',
@@ -175,12 +175,12 @@ describe('v1.0.7 Academic Quality Integrity Cleanup, 2026 Regulatory Precision &
       sha256: 'abc',
       requiredAppVersion: '1.0.0',
       languages: ['en', 'id'],
-      updateHistory: [{ version: '1.0.7', date: '2026-12-22', summary: 'Test' }],
-      downloadPath: 'question-packs/pmp/questions-v1.0.7.json.gz',
+      updateHistory: [{ version: '1.0.8', date: '2026-12-22', summary: 'Test' }],
+      downloadPath: 'question-packs/pmp/questions-v1.0.8.json.gz',
     };
 
     vi.spyOn(packageManager, 'fetchAvailablePackageIndex').mockResolvedValue({
-      catalogVersion: '1.0.7',
+      catalogVersion: '1.0.8',
       generatedAt: '2026-12-22T00:00:00.000Z',
       packages: [mockManifest],
     });
@@ -202,6 +202,6 @@ describe('v1.0.7 Academic Quality Integrity Cleanup, 2026 Regulatory Precision &
     expect(warn).toHaveTextContent(/78\.0%/);
     expect(warn).toHaveTextContent(/Safari\/iOS/i);
     expect(screen.getByRole('button', { name: /Install Visible \(1 · ~4\.0 MB\)/i })).toBeInTheDocument();
-    expect(MASTER_CATALOG_MAP.get('PMP')?.packageVersion).toBe('1.0.7');
+    expect(MASTER_CATALOG_MAP.get('PMP')?.packageVersion).toBe('1.0.8');
   });
 });

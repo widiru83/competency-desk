@@ -9,8 +9,8 @@ Competency Desk is an offline-first, local-first, privacy-first Progressive Web 
 
 - **Free Web Edition**: All available learning tracks, exam modes, analytics, certificates, and social achievement cards are 100% free with zero subscriptions, zero ads, and zero login.
 - **Offline-First & Local-First**: Powered by IndexedDB (Dexie.js), Service Worker + Workbox Cache Storage, and modular gzipped question packages (`public/question-packs/*.json.gz`).
-- **Zero Mandatory Publisher OPEX**: Static hosting compatible (GitHub Pages at `/competency-desk/` or configurable `VITE_BASE_PATH`).
-- **Privacy-First**: Single-user passwordless local profile stored strictly in IndexedDB. No telemetry, no tracking, no automatic server transmission.
+- **Zero Mandatory Publisher OPEX**: Static hosting compatible (GitHub Pages at `/competency-desk/` or configurable `VITE_BASE_PATH`), with optional zero-cost opt-in Community Scoreboard via Google Apps Script (`VITE_COMMUNITY_SCOREBOARD_ENDPOINT`).
+- **Privacy-First**: Single-user passwordless local profile stored strictly in IndexedDB. No telemetry, no tracking, no automatic server transmission (public score sharing occurs only upon explicit user consent).
 - **Academic Integrity**: Strict separation between software engine, blueprints, academic content, and empirical validation. Unreviewed or incomplete banks are explicitly labeled `In Development` / `Pending Empirical Validation`.
 
 ## Project Structure

@@ -18,6 +18,7 @@ import {
   fetchAvailablePackageIndex,
 } from '../services/packageManager';
 import { useAppStore } from '../stores/appStore';
+import { CommunityScoresSection } from '../components/CommunityScoresSection';
 import type {
   CertificateRecord,
   ExamResultRecord,
@@ -545,6 +546,9 @@ export const HomePage: React.FC = () => {
           )}
         </section>
       </div>
+
+      {/* Opt-In Community Scoreboard */}
+      <CommunityScoresSection />
     </div>
   );
 };

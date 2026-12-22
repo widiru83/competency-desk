@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-isaca-cisa",
   "trackId": "ISACA-CISA",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34673,
+  "compressedSizeBytes": 34671,
   "uncompressedSizeBytes": 408995,
-  "sha256": "9f2b864272c14a208b4884efd6931f2df6a770482ccd20f07f3b6385659af64b",
-  "uncompressedSha256": "04fa7ce0ddc891643589e8f18098eb7fef7029674f43d9ba70cd904ab11f015c",
+  "sha256": "509e8ccb1d04d90615d2e00629d3eadeff1c48a7afa4f3dbd5146e937897232b",
+  "uncompressedSha256": "c045fe8bc301e432e43d6a740ed0c255a45a5d30980af3fad7d8037f50124c7d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isaca-cisa/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/isaca-cisa/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

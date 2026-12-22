@@ -165,14 +165,87 @@ export function remediateSingleQuestion(q) {
     primaryRefId.startsWith('REF-PMI-ETHICS') ||
     primaryRefId.startsWith('REF-ISC2-ETHICS');
 
+const SECONDARY_SECTION_LABELS = {
+  'REF-PMI-PMBOK-8ED-2025': 'PMBOK Guide 8th Ed. — Performance Domains & Value Delivery Governance',
+  'REF-PMI-PROCESS-PG-2022': 'Process Groups: A Practice Guide — Baseline Control & Predictive Processes',
+  'REF-PMI-AGILE-PG-2017': 'PMI Agile Practice Guide — Adaptive Delivery & Servant Leadership',
+  'REF-PMI-RISK-2009': 'PMI Practice Standard for Project Risk Management — Risk Quantification',
+  'REF-PMI-WBS-3ED-2019': 'PMI Practice Standard for WBS — Scope Decomposition',
+  'REF-PMI-BRM-2019': 'PMI Benefits Realization Management — Value Governance',
+  'REF-PMI-ETHICS': 'PMI Code of Ethics and Professional Conduct',
+  'REF-SCRUM-GUIDE-2020': 'The Scrum Guide (2020) — Theory, Accountabilities, Events & Artifacts',
+  'REF-SCRUM-EBM-2024': 'Evidence-Based Management Guide — Key Value Areas & Experimentation',
+  'REF-SCRUM-NEXUS-2021': 'The Nexus Guide — Scaled Cross-Team Integration & Dependencies',
+  'REF-SCRUM-KANBAN-2021': 'Kanban Guide for Scrum Teams — Flow Metrics, WIP & SLE',
+  'REF-ISC2-CISSP-CBK-6ED': 'ISC2 CISSP CBK (6th Ed.) — Security Architecture, Risk & Operations',
+  'REF-NIST-SP800-53R5': 'AC-3/AC-6 Access Enforcement & SC-28 Protection of Information at Rest (NIST SP 800-53 Rev. 5)',
+  'REF-NIST-SP800-61R2': 'NIST SP 800-61 Rev. 2 — Incident Response & Recovery Coordination',
+  'REF-NIST-SP800-30R1': 'NIST SP 800-30 Rev. 1 — Qualitative & Quantitative Risk Assessment',
+  'REF-IIBA-BABOK-V3': 'IIBA BABOK Guide v3 — Knowledge Areas & Underlying Competencies',
+  'REF-IIBA-AGILE-EXT-V2': 'Agile Extension to BABOK Guide v2 — Iterative Discovery & Prioritization',
+  'REF-IABC-GLOBAL-STD': 'IABC Global Standard — Ethics, Consistency & Strategic Context',
+  'REF-AMEC-IEF': 'AMEC Integrated Evaluation Framework — Outputs, Outtakes & Outcomes',
+  'REF-CIPR-CRISIS': 'CIPR Issues & Crisis Communication Standards',
+};
+
+function buildDisciplineApplication(q) {
+  const tid = q.trackId;
+  if (tid === 'PBJ-LKPP-L1') {
+    return {
+      en: `Applied by PPK, Pokja Pemilihan, or Village Procurement teams in ${q.subdomain} to enforce Perpres 16/2018 jo. 46/2025 compliance.`,
+      id: `Diterapkan oleh PPK, Pokja Pemilihan, atau TPK Desa pada aspek ${q.subdomain} sesuai Perpres 16/2018 jo. 46/2025.`,
+    };
+  }
+  if (tid === 'UU-PDP-DPO') {
+    return {
+      en: `Applied by Controllers, Processors, and Data Protection Officers (PPDP) to audit lawful processing and safeguards in ${q.subdomain}.`,
+      id: `Diterapkan Pengendali Data, Prosesor Data, dan PPDP/DPO saat mengevaluasi kepatuhan UU No. 27/2022 pada aspek ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'TAX-BREVET-AB') {
+    return {
+      en: `Applied by Indonesian corporate tax teams and PKP filers to verify accurate UU HPP / Coretax treatment under ${q.subdomain}.`,
+      id: `Diterapkan praktisi pajak dan PKP dalam verifikasi pelaporan UU HPP & Coretax DJP pada cakupan ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'CISSP') {
+    return {
+      en: `Used by security architects and CISSP practitioners to balance defensive control assurance, risk exposure, and regulatory obligations in ${q.subdomain}.`,
+      id: `Digunakan arsitek keamanan dan praktisi keamanan informasi untuk menyeimbangkan kontrol pertahanan, risiko, dan tata kelola pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'PSM-II') {
+    return {
+      en: `Practiced by advanced Scrum Masters to coach Scrum Teams and leadership toward stronger empiricism and flow transparency in ${q.subdomain}.`,
+      id: `Diterapkan Scrum Master tingkat lanjut untuk membimbing tim dan manajemen agar tetap empiris dan transparan pada situasi ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'SENIOR-BA') {
+    return {
+      en: `Used by senior business analysts to connect stakeholder discovery, requirements traceability, and measurable business outcomes in ${q.subdomain}.`,
+      id: `Digunakan Business Analyst senior untuk menyelaraskan elisitasi kebutuhan, keterlacakan artefak, dan dampak bisnis pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'STRATEGIC-COMM') {
+    return {
+      en: `Applied by strategic communication leads to align stakeholder research, channel framing, and outcome measurement in ${q.subdomain}.`,
+      id: `Diterapkan pemimpin komunikasi strategis untuk menyelaraskan riset audiens, penyampaian pesan, dan pengukuran dampak pada ${q.subdomain}.`,
+    };
+  }
+  return {
+    en: `Applied in ${q.subdomain} to evaluate options empirically, align stakeholder accountability, and maintain baselined delivery control.`,
+    id: `Diterapkan pada praktik ${q.subdomain} untuk mengevaluasi opsi berbasis bukti serta menjaga akuntabilitas tata kelola.`,
+  };
+}
+
   const referenceMappings = substantiveRefs.map((refId, idx) => {
     let mappedSection = q.referenceSection;
-    if (
-      q.trackId === 'UU-PDP-DPO' &&
-      refId === 'REF-NIST-SP800-53R5' &&
-      idx > 0
-    ) {
-      mappedSection = 'AC-3/AC-6 Access Enforcement & SC-28 Protection of Information at Rest (NIST SP 800-53 Rev. 5)';
+    if (idx > 0) {
+      const candidate = SECONDARY_SECTION_LABELS[refId] || `${refId} — Supporting Standards Context`;
+      mappedSection =
+        candidate.trim().toLowerCase() === String(q.referenceSection || '').trim().toLowerCase()
+          ? `${candidate} (Supporting Reference)`
+          : candidate;
     }
     return {
       referenceId: refId,
@@ -257,10 +330,7 @@ export function remediateSingleQuestion(q) {
       en: q.reasoningPattern,
       id: q.explanation.id,
     },
-    realWorldApplication: {
-      en: `Applied during ${q.domainKey} engagements when resolving "${q.decisionProblem.toLowerCase()}" before unverified escalation or scope drift occurs.`,
-      id: `Diterapkan pada praktik ${q.domainKey} ketika menuntaskan masalah "${q.subdomain}" secara akuntabel dan berbasis bukti.`,
-    },
+    realWorldApplication: buildDisciplineApplication(q),
     commonMisconceptions: {
       en: misconceptionsEn,
       id: misconceptionsId,

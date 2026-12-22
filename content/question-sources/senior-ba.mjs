@@ -2216,10 +2216,10 @@ const RAW_SENIOR_BA = [
         isCorrect: false,
       },
       {
-        en: 'Do nothing because 14% adoption proves suppliers simply dislike technology.',
-        id: 'Tidak berbuat apa-apa karena adopsi 14% membuktikan pemasok tidak menyukai teknologi.',
-        rationaleEn: 'Wrongly blames users for missing invitation triggers and buried UI.',
-        rationaleId: 'Salah menyalahkan pengguna atas pemicu undangan dan UI yang tersembunyi.',
+        en: 'Mandate compulsory supplier onboarding webinars while keeping current email notification workflows unchanged.',
+        id: 'Mewajibkan webinar pelatihan portal pemasok tanpa mengubah alur pemicu email undangan saat ini.',
+        rationaleEn: 'Training alone cannot overcome broken notification triggers and hidden onboarding links in the user journey.',
+        rationaleId: 'Pelatihan semata tidak menyelesaikan absennya pemicu undangan tender serta navigasi portal yang tersembunyi.',
         isCorrect: false,
       },
       {

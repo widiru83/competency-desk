@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pal-ebm",
   "trackId": "PAL-EBM",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32445,
+  "compressedSizeBytes": 32443,
   "uncompressedSizeBytes": 411381,
-  "sha256": "5ac59ee012e3c37e8a3824c41e6e17abfe9b6a53f0a57824c80880dbcb9f8429",
-  "uncompressedSha256": "ccf6bc96bde92ac71aa852791f4771757efd994b88f80556bdd52d31ac52196d",
+  "sha256": "8040f3afa7b181bc2471a0a5c704f883fce81ea9f1f7f95c096064de922f072d",
+  "uncompressedSha256": "e2c7ec3e1b2c128b5121ebd79549fb154ab2c60a81b77c7d44fea90fbc67809c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pal-ebm/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/pal-ebm/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

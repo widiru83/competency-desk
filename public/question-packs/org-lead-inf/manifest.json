@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-org-lead-inf",
   "trackId": "ORG-LEAD-INF",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33503,
+  "compressedSizeBytes": 33501,
   "uncompressedSizeBytes": 429902,
-  "sha256": "dbe024b9cbcb1685ac91029bcac5d0059ca5b9d1f4db28166a2362f929bfcaeb",
-  "uncompressedSha256": "b1761649bc8abd33aaebc3fcf5e192ac6322aa494fce9d6a14189e6942e6222e",
+  "sha256": "6e2dd2719be0588cb60cb55d990fdd2989aedf4b81e9e5876495a3f8e2376cca",
+  "uncompressedSha256": "5652c0c41f6994a793cf45adcd93f62e3c5bd13cd9bbb332b07e73cdfb82e954",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/org-lead-inf/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/org-lead-inf/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

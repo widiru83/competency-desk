@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-oscm",
   "trackId": "MBM-OSCM",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34865,
+  "compressedSizeBytes": 34862,
   "uncompressedSizeBytes": 458164,
-  "sha256": "85a4f5c172ffc97e880ad15808aa03128e525e80c14144472c2e7310e564f85c",
-  "uncompressedSha256": "e1f55e366bdbbff3b88f27d4075177cd278f8efe242a5fc23e00b37b2c03a483",
+  "sha256": "5ab9e8be9c2b16a4f2292ffbe5777cd5e4251eddbe3f3290cd45183a285ef07a",
+  "uncompressedSha256": "e2ce9e4e19be06bd27ed5f08903b8dbae32013e95387194c32bcbab493a317b6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-oscm/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/mbm-oscm/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

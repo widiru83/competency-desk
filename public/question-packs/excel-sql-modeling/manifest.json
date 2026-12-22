@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-excel-sql-modeling",
   "trackId": "EXCEL-SQL-MODELING",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 35070,
   "uncompressedSizeBytes": 478297,
-  "sha256": "12e4eb49be581d58617973658eef1af3780049bc290ab6c91e0bef4755981710",
-  "uncompressedSha256": "ce1f2b306f5ecc743630684741774bcbaf5fdfe7d98b93d953bb9ec5fcd29628",
+  "sha256": "4fc58a5f80667ba424f72420c2e278981d2d225edc20ecfb47e1d0f9012bdb71",
+  "uncompressedSha256": "171b4085c0a1daa660f7a5d6071d78c3341ab3591c4c077e84b02e3454b71807",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/excel-sql-modeling/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/excel-sql-modeling/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

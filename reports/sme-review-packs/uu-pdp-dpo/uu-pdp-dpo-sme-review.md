@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — UU-PDP-DPO (v1.0.7)
+# SME Offline Review Sheet — UU-PDP-DPO (v1.0.8)
 
-- **Generated**: `2026-12-22T01:04:32.353Z`
-- **Package Version**: `v1.0.7`
-- **Package SHA-256**: `d6a71335a7f70b3ef8a8e99abc76e8f03bf72225661915cf849444cdf380d9a6`
+- **Generated**: `2026-12-22T10:31:58.599Z`
+- **Package Version**: `v1.0.8`
+- **Package SHA-256**: `034e50140b83260a07ec510960ac55965114aca639a54faf04925af4e8777612`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -1205,7 +1205,7 @@
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Skema Berjenjang Transfer Lintas Batas | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Bypass Article 56 whenever cloud centers hold ISO 27001. | **ID:** Abaikan Pasal 56 setiap kali server luar bersertifikat ISO.
+- [   ] `opt_0`: **EN:** Rely on the vendor ISO/IEC 27001 certification alone as full statutory Article 56 equivalence. | **ID:** Menjadikan sertifikat ISO/IEC 27001 vendor cloud saja sebagai pemenuhan otomatis kesetaraan Pasal 56.
   - _Rationale EN_: Incorrect: ISO 27001 certifies security management, not legal binding enforceable data subject safeguards.
   - _Rationale ID_: Salah: Sertifikat keamanan informasi tidak otomatis memenuhi prasyarat hukum transfer lintas batas Pasal 56.
 - [   ] `opt_1`: **EN:** Move CRM tables first and audit country laws at year-end. | **ID:** Pindah data lebih dulu lalu uji kesetaraan hukum akhir tahun.
@@ -1315,8 +1315,8 @@
 
 ## UU-PDP-DPO-0046 — pdp_dpo | L3 (Analyze / situational_judgment)
 
-- **EN Stem**: Under Articles 58–60 of UU PDP (operationalized through PP No. 33/2026 entering into force January 16, 2027), how is the Indonesian Supervisory Authority positioned and what enforcement powers does it hold?
-- **ID Stem**: Mengacu Pasal 58–60 UU PDP (beserta tata laksana PP No. 33/2026 yang efektif 16 Januari 2027), bagaimana posisi kelembagaan Lembaga Penyelenggara PDP Indonesia dan apa wewenang utamanya?
+- **EN Stem**: Under Articles 58–60 of UU PDP (with institutional establishment governed by a dedicated Perpres per Art. 58(5)/61, alongside general implementing rules in PP No. 33/2026 effective Jan 16, 2027), how is the Indonesian Supervisory Authority positioned and what enforcement powers does it hold?
+- **ID Stem**: Mengacu Pasal 58–60 UU PDP (yang pembentukan kelembagaannya ditetapkan melalui Perpres tersendiri sesuai Pasal 58 ayat (5) & Pasal 61, berdampingan dengan PP No. 33/2026 efektif 16 Januari 2027), bagaimana kedudukan Lembaga Penyelenggara PDP dan apa wewenangnya?
 - **Correct Key(s)**: `opt_3`
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Kedudukan & Kewenangan Lembaga Pengawas | Clause: UNVERIFIED)
 
@@ -1331,11 +1331,11 @@
   - _Rationale EN_: Incorrect: Criminal violations follow law enforcement investigation and judicial courts, while the Authority enforces administrative sanctions.
   - _Rationale ID_: Salah: Lembaga Pengawas mengeksekusi sanksi administratif, sedangkan proses pidana dan gugatan perdata ditempuh melalui peradilan.
 - [KEY] `opt_3`: **EN:** Reports directly to the President with audit, summons, and Art. 57 sanctioning authority. | **ID:** Bertanggung jawab ke Presiden dengan wewenang audit, pemanggilan, dan sanksi Pasal 57.
-  - _Rationale EN_: Correct: Articles 58–60 anchor the authority directly under Presidential oversight holding full supervisory and sanctioning jurisdiction.
-  - _Rationale ID_: Benar: Pasal 58-60 menempatkan lembaga pengawas PDP di bawah dan bertanggung jawab kepada Presiden untuk mengawasi, mengaudit, memediasi aduan, hingga menjatuhkan sanksi administratif.
+  - _Rationale EN_: Correct: Articles 58–60 anchor the authority directly under Presidential oversight holding full supervisory and sanctioning jurisdiction (instituted by Perpres under Art. 58(5)).
+  - _Rationale ID_: Benar: Pasal 58–60 menempatkan lembaga pengawas PDP di bawah dan bertanggung jawab kepada Presiden untuk mengawasi, mengaudit, memediasi aduan, hingga menjatuhkan sanksi administratif.
 
-- **Explanation (EN)**: Articles 58–60 designate a Presidentially appointed supervisory institution tasked with policy formulation, compliance audits, cross-authority enforcement, dispute mediation, and imposition of Article 57 administrative sanctions, operationalized under PP No. 33/2026.
-- **Explanation (ID)**: Pasal 58–60 menetapkan lembaga pengawas yang bertanggung jawab kepada Presiden untuk perumusan kebijakan, pengawasan kepatuhan, penyidikan administratif, serta penjatuhan sanksi Pasal 57 yang dirinci dalam PP No. 33/2026.
+- **Explanation (EN)**: Articles 58–60 designate a Presidentially appointed supervisory institution tasked with policy formulation, compliance audits, cross-authority enforcement, dispute mediation, and Article 57 administrative sanctions. Its institutional establishment requires a separate Perpres (Art. 58(5) & 61), distinct from PP No. 33/2026 (promulgated Jul 16, 2026; effective Jan 16, 2027).
+- **Explanation (ID)**: Pasal 58–60 menetapkan lembaga pengawas yang bertanggung jawab kepada Presiden untuk perumusan kebijakan, pengawasan kepatuhan, penyidikan administratif, serta penjatuhan sanksi Pasal 57. Pembentukan lembaganya diatur melalui Perpres tersendiri (Pasal 58 ayat (5) & Pasal 61), terpisah dari PP No. 33/2026 (berlaku 16 Jan 2027).
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_

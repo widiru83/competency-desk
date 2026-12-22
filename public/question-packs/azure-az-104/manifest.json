@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-azure-az-104",
   "trackId": "AZURE-AZ-104",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "AZ-104-2025",
   "effectiveDate": "2025-01-01",
   "learningObjectivesCount": 15,
@@ -38,18 +38,18 @@
   },
   "compressedSizeBytes": 34339,
   "uncompressedSizeBytes": 471632,
-  "sha256": "403398d1b9b1cce8917dfe34d48b0aed2a0c1d2b180a2986f455ac8a9a035d2e",
-  "uncompressedSha256": "950bfccc96aa8848ff89ef9c5f1f4311b3cac2dcdfd51ea6724c23625f73cfb2",
+  "sha256": "629c07f931186ac07b24bcddd84b8b42fee3512a13a02e28e4fd1b97c3eb1075",
+  "uncompressedSha256": "c2415516b313b98ae60580cb544921e7f0ce8420bc159657b8f6401564c2b228",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/azure-az-104/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/azure-az-104/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

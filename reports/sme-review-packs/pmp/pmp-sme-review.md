@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PMP (v1.0.7)
+# SME Offline Review Sheet — PMP (v1.0.8)
 
-- **Generated**: `2026-12-22T01:04:32.414Z`
-- **Package Version**: `v1.0.7`
-- **Package SHA-256**: `528c119c8a05482003dbfacf78e1f724c25ab0cd270c5fbc231441edc1ce09e4`
+- **Generated**: `2026-12-22T10:31:58.227Z`
+- **Package Version**: `v1.0.8`
+- **Package SHA-256**: `fb68533f4404e346f252d17af3429a66336126467c30f4b3c7ab3831aafe92fc`
 - **Items Count**: `72`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -51,9 +51,9 @@
 - [   ] `opt_1`: **EN:** Instruct developers to work overtime on new features while waiting so individual utilization stays at 100%. | **ID:** Memerintahkan pengembang lembur mengerjakan fitur baru sembari menunggu agar utilisasi individu tetap 100%.
   - _Rationale EN_: Maximizing utilization creates excess WIP rather than clearing the delivery bottleneck.
   - _Rationale ID_: Memaksakan utilisasi hanya menumpuk WIP tanpa menyelesaikan hambatan pengiriman nilai.
-- [   ] `opt_2`: **EN:** Bypass the external security gate for minor releases and log the skipped sign-off as accepted technical debt. | **ID:** Melewati gerbang keamanan eksternal untuk rilis kecil dan mencatatnya sebagai utang teknis yang diterima.
-  - _Rationale EN_: Bypassing mandatory security controls introduces unacceptable compliance risk.
-  - _Rationale ID_: Melewati kontrol keamanan wajib menimbulkan risiko kepatuhan yang tidak dapat diterima.
+- [   ] `opt_2`: **EN:** Request an executive policy waiver so the external security team signs off post-release to protect sprint velocity. | **ID:** Mengajukan pengecualian kebijakan ke manajemen agar tim keamanan menandatangani pasca-rilis demi menjaga kecepatan sprint.
+  - _Rationale EN_: Deferring mandatory security validation until after production exposure introduces unmitigated compliance and breach risk.
+  - _Rationale ID_: Menunda validasi keamanan wajib hingga setelah rilis produksi membuka celah kepatuhan dan risiko insiden.
 - [   ] `opt_3`: **EN:** Ask the Scrum Master to take over writing unit tests so developers can manually document security evidence. | **ID:** Meminta Scrum Master mengambil alih penulisan unit test agar pengembang dapat mendokumentasikan bukti keamanan.
   - _Rationale EN_: Misallocates accountability and leaves the external queue unaddressed.
   - _Rationale ID_: Salah mengalokasikan akuntabilitas dan membiarkan antrean eksternal tetap macet.
@@ -451,9 +451,9 @@
 - **Primary Reference**: `REF-PMI-PMBOK-8ED-2025` — A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata) (Section: People Domain — Lead a Team / Cultural Intelligence | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Ignore private messages and enforce a rule that only blockers spoken aloud in steering meetings are valid. | **ID:** Mengabaikan pesan pribadi dan memberlakukan aturan bahwa hanya hambatan yang diucapkan di rapat besar yang diakui.
-  - _Rationale EN_: Dismisses real technical risks purely due to communication format.
-  - _Rationale ID_: Mengabaikan risiko teknis nyata hanya karena saluran penyampaiannya berbeda.
+- [   ] `opt_0`: **EN:** Standardize status tracking around formal weekly steering meetings rather than asynchronous side channels. | **ID:** Menyeragamkan pelacakan status hanya pada rapat komite mingguan resmi alih-alih kanal pesan asinkron.
+  - _Rationale EN_: Relying solely on formal high-visibility meetings suppresses candid early risk escalation in high-context teams.
+  - _Rationale ID_: Membatasi komunikasi risiko hanya di rapat formal menghambat keterbukaan tim berbudaya high-context.
 - [   ] `opt_1`: **EN:** Replace the partner team’s local tech lead with a louder spokesperson from headquarters. | **ID:** Mengganti pemimpin teknis lokal tim mitra dengan juru bicara yang lebih vokal dari kantor pusat.
   - _Rationale EN_: Undermines trust and cultural inclusion.
   - _Rationale ID_: Merusak kepercayaan serta inklusivitas budaya antar tim.
@@ -1707,9 +1707,9 @@
 - [   ] `opt_2`: **EN:** Reply privately only to the vendor that asked, rewarding their attentiveness with an informational advantage. | **ID:** Membalas secara pribadi hanya kepada vendor yang bertanya sebagai penghargaan atas ketelitian mereka.
   - _Rationale EN_: Asymmetric bidder disclosures violate fair procurement rules and invalidate tenders.
   - _Rationale ID_: Memberi informasi khusus kepada satu peserta melanggar asas keadilan tender.
-- [   ] `opt_3`: **EN:** Ignore the email until bids are opened so no vendor receives updates during the RFP window. | **ID:** Mengabaikan email tersebut sampai penawaran dibuka agar tidak ada pembaruan selama masa RFP.
-  - _Rationale EN_: Leaving known ambiguities unresolved leads to incomparable proposals and later claims.
-  - _Rationale ID_: Membiarkan ambiguitas menghasilkan proposal yang tidak sebanding dan memicu sengketa.
+- [   ] `opt_3`: **EN:** Hold the clarification point for post-shortlist negotiation so pre-submission pricing models stay comparable. | **ID:** Menahan jawaban klarifikasi hingga tahap negosiasi shortlist agar struktur harga awal antar peserta seragam.
+  - _Rationale EN_: Leaving specification ambiguities unresolved before submission causes non-comparable bids and scope disputes later.
+  - _Rationale ID_: Membiarkan ambiguitas spesifikasi sebelum pemasukan penawaran menghasilkan proposal yang tidak sebanding dan memicu sengketa.
 
 - **Explanation (EN)**: Bidder conferences and RFP Q&A addenda must be distributed identically and simultaneously to all prospective sellers to ensure fair competition.
 - **Explanation (ID)**: Klarifikasi dan adendum RFP wajib dibagikan secara identik dan serentak kepada seluruh peserta tender.
@@ -2020,9 +2020,9 @@
 - [KEY] `opt_0`: **EN:** Assess the cost, schedule, and technical impact of migrating to API v2 now versus post-launch, and present options to the sponsor/CCB. | **ID:** Menilai dampak biaya, jadwal, dan teknis migrasi ke API v2 sekarang dibanding pasca-rilis, lalu memaparkan opsi kepada sponsor/CCB.
   - _Rationale EN_: Correct: Evaluates external dependency deprecation quantitatively before choosing pre- vs post-launch migration.
   - _Rationale ID_: Benar: Mengevaluasi dampak teknis dan jadwal penghentian API eksternal sebelum keputusan migrasi diambil.
-- [   ] `opt_1`: **EN:** Ignore the partner announcement until the API v1 shutdown date arrives after project handover. | **ID:** Mengabaikan pengumuman mitra hingga tanggal penutupan API v1 tiba setelah serah terima proyek.
-  - _Rationale EN_: Handing over an app destined to break in three months destroys product viability.
-  - _Rationale ID_: Menyerahkan aplikasi yang akan mati dalam tiga bulan merusak nilai proyek.
+- [   ] `opt_1`: **EN:** Complete launch against API v1 as baselined and hand API v2 migration over to post-project operations. | **ID:** Menyelesaikan peluncuran memakai API v1 sesuai baseline awal dan menyerahkan migrasi API v2 ke tim operasi pasca-proyek.
+  - _Rationale EN_: Handing over an integration scheduled to sunset in three months shifts avoidable rework onto operations.
+  - _Rationale ID_: Menyerahkan integrasi yang akan dihentikan dalam tiga bulan membebankan pekerjaan ulang yang seharusnya dievaluasi proyek.
 - [   ] `opt_2`: **EN:** Rewrite all integration modules onto API v2 immediately without telling the sponsor about a four-week delay. | **ID:** Menulis ulang seluruh modul integrasi ke API v2 segera tanpa memberitahu sponsor tentang keterlambatan empat minggu.
   - _Rationale EN_: Unapproved schedule slips and hidden scope shifts breach governance.
   - _Rationale ID_: Perubahan jadwal dan lingkup tanpa persetujuan melanggar tata kelola proyek.

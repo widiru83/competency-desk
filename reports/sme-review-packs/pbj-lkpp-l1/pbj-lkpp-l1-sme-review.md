@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.7)
+# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.8)
 
-- **Generated**: `2026-12-22T01:04:32.292Z`
-- **Package Version**: `v1.0.7`
-- **Package SHA-256**: `c3166889298111e6283d21e14abebc9643acba2a45a43411a0c041600cd20efc`
+- **Generated**: `2026-12-22T10:31:58.539Z`
+- **Package Version**: `v1.0.8`
+- **Package SHA-256**: `21102c498e640905818da4fa0bbe8ee79e8325cee0fcee4c8b1cd9047a6792ab`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -26,7 +26,7 @@
   - _Rationale EN_: Incorrect: Small village works prioritize swakelola, local micro businesses, or appropriate simplified selection.
   - _Rationale ID_: Salah: Pekerjaan desa berskala kecil memprioritaskan swakelola, penyedia lokal, atau mekanisme sederhana yang proporsional.
 - [   ] `opt_3`: **EN:** Managed by district Pokja Pemilihan teams replacing village-appointed implementers. | **ID:** Ditangani oleh Pokja Pemilihan tingkat kabupaten menggantikan Tim Pelaksana desa.
-  - _Rationale EN_: Incorrect: Village authorities execute village procurement without surrendering local authority to ministry Pokja.
+  - _Rationale EN_: Incorrect: Village authorities execute village procurement through TPK without surrendering local authority to district Pokja Pemilihan.
   - _Rationale ID_: Salah: Pemerintah desa tetap melaksanakan pengadaannya sendiri sesuai aturan teknis desa dan pedoman LKPP.
 
 - **Explanation (EN)**: Perpres No. 46 Tahun 2025 formally incorporates Pemerintah Desa procurement (Articles 64A-64C), prioritizing local village/district UMKM and structured accountability.
@@ -609,8 +609,8 @@
   - _Rationale EN_: Incorrect: Skipping fairness clarification and using contract value instead of HPS for guarantee violates Perpres Article 33.
   - _Rationale ID_: Salah: Melewati klarifikasi kewajaran harga dan memakai dasar nilai kontrak alih-alih HPS menyalahi aturan jaminan.
 
-- **Explanation (EN)**: Bids below 80% of HPS trigger Pokja price fairness clarification (Art. 44/LKPP guidelines). If confirmed feasible and awarded, Performance Bond becomes 5% of total HPS.
-- **Explanation (ID)**: Penawaran di bawah 80% HPS wajib diklarifikasi kewajaran harganya terlebih dahulu; apabila dinyatakan wajar dan menjadi pemenang, Jaminan Pelaksanaan dihitung 5% dari nilai total HPS.
+- **Explanation (EN)**: Bids below 80% of HPS trigger Pokja price fairness clarification under Perpres 16/2018 Article 26(5) and LKPP tender evaluation guidelines. If confirmed feasible and awarded, the Performance Bond becomes 5% of total HPS per Article 33(3)(b).
+- **Explanation (ID)**: Penawaran di bawah 80% HPS wajib diklarifikasi kewajaran harganya sesuai Pasal 26 ayat (5) Perpres 16/2018 dan pedoman evaluasi LKPP; apabila dinyatakan wajar dan menjadi pemenang, Jaminan Pelaksanaan sebesar 5% dari nilai total HPS (Pasal 33 ayat (3) huruf b).
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_
@@ -657,14 +657,14 @@
 - [   ] `opt_0`: **EN:** Bargain in SPSE chat until one bidder drops below HPS. | **ID:** Tawar di pesan SPSE sampai salah satu peserta turun di bawah HPS.
   - _Rationale EN_: Incorrect: Open tender does not permit informal collective bargaining once bids exceed HPS.
   - _Rationale ID_: Salah: Tender terbuka melarang negosiasi kolektif harga penawaran peserta setelah seluruhnya melebihi HPS.
-- [   ] `opt_1`: **EN:** Cancel the agency health budget permanently and divert DIPA allocations toward outside philanthropic grants. | **ID:** Membatalkan pagu anggaran permanen dan mengalihkan sisa DIPA ke program hibah organisasi nirlaba.
-  - _Rationale EN_: Incorrect: Re-examining HPS and re-tendering restores valid competition without abandoning service needs.
-  - _Rationale ID_: Salah: Peninjauan ulang HPS dan tender ulang harus ditempuh alih-alih langsung membatalkan kebutuhan layanan.
+- [   ] `opt_1`: **EN:** Freeze procurement indefinitely to the next fiscal year while keeping existing tender documents unrevised. | **ID:** Menunda pengadaan ke tahun anggaran berikutnya tanpa merevisi dokumen spesifikasi maupun HPS.
+  - _Rationale EN_: Incorrect: Re-examining HPS and re-tendering restores valid competition within the active fiscal year.
+  - _Rationale ID_: Salah: Peninjauan ulang HPS dan tender ulang harus ditempuh alih-alih menunda tanpa evaluasi spesifikasi.
 - [KEY] `opt_2`: **EN:** Review specs/HPS with PPK and run Tender Ulang prior to direct appointment. | **ID:** Reviu spesifikasi/HPS bersama PPK lalu lakukan Tender Ulang sebelum penunjukan langsung.
   - _Rationale EN_: Correct: First failure triggers document/HPS audit and Tender Ulang; Penunjukan Langsung is permitted only when repeat tender also fails.
   - _Rationale ID_: Benar: Setelah tender pertama gagal, dilakukan peninjauan dokumen/HPS dan Tender Ulang; Penunjukan Langsung baru sah bila tender ulang gagal.
-- [   ] `opt_3`: **EN:** Bypass Tender Ulang and award the lowest offer above HPS. | **ID:** Lewati Tender Ulang dan langsung tunjuk penawar di atas HPS.
-  - _Rationale EN_: Incorrect: Signing above HPS violates budget ceiling and bypassing Tender Ulang breaks statutory order.
+- [   ] `opt_3`: **EN:** Negotiate directly with the lowest bidder above HPS without conducting a repeat tender. | **ID:** Bernegosiasi langsung dengan penawar terendah di atas HPS tanpa melalui Tender Ulang.
+  - _Rationale EN_: Incorrect: Signing above HPS violates budget ceiling and direct appointment requires Tender Ulang failure first.
   - _Rationale ID_: Salah: Kontrak tidak boleh melampaui HPS dan penunjukan langsung tidak dapat diambil sebelum tender ulang gagal.
 
 - **Explanation (EN)**: When bids exceed HPS or no bids pass evaluation, Pokja declares Tender Gagal, audits specs/HPS with PPK, and executes Tender Ulang. Penunjukan Langsung follows only if the repeat tender fails.
@@ -1334,8 +1334,8 @@
   - _Rationale EN_: Correct: Identical metadata authorship plus shared domicile constitute classic Persekongkolan horizontal indicators requiring verification.
   - _Rationale ID_: Benar: Kesamaan metadata dokumen, kesalahan penulisan identik, dan alamat kembar merupakan indikasi kuat persekongkolan horizontal untuk diverifikasi dan ditindak.
 
-- **Explanation (EN)**: When multiple independent indicators (identical file metadata, shared address/beneficial owners, synchronized errors) point toward Persekongkolan Horizontal, Pokja verifies objectively and triggers rejection + sanction reporting.
-- **Explanation (ID)**: Bila ditemukan indikasi persekongkolan (kesamaan metadata penulis, kesalahan identik, atau afiliasi pemilik manfaat), Pokja memverifikasi secara objektif untuk membatalkan penawaran dan memproses sanksi.
+- **Explanation (EN)**: When multiple independent indicators (identical file metadata, shared address/beneficial owners, synchronized errors) point toward Persekongkolan Horizontal, Pokja verifies objectively, disqualifies colluding bids, and proposes Daftar Hitam sanctions under Article 78(5).
+- **Explanation (ID)**: Bila ditemukan indikasi persekongkolan (kesamaan metadata penulis, kesalahan identik, atau afiliasi pemilik manfaat), Pokja memverifikasi secara objektif, menggugurkan penawaran terbukti bersekongkol, dan mengusulkan Sanksi Daftar Hitam sesuai Pasal 78 ayat (5).
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_

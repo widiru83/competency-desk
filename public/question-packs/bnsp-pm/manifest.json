@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bnsp-pm",
   "trackId": "BNSP-PM",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34649,
+  "compressedSizeBytes": 34648,
   "uncompressedSizeBytes": 462326,
-  "sha256": "75d2bfdcabad7ea57b2f06fdf70b6c0f147485a72cf8cbf9950f3882390dc015",
-  "uncompressedSha256": "d431d36ca4407e7e69bf8114b3acf02b7e17086eccf9acc0871d05c09380454d",
+  "sha256": "b2d60ad881cbf4432af131a64067dd3251d5cc027a19f4a981516a9f28a43b7f",
+  "uncompressedSha256": "a42414ad121db63a74ed8930795ab15453da582d6e8c7309a3f382dea902fec3",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bnsp-pm/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/bnsp-pm/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

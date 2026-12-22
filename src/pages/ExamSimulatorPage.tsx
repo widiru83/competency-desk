@@ -14,6 +14,7 @@ import {
   AlertTriangle,
   Download,
   EyeOff,
+  Share2,
 } from 'lucide-react';
 import { db } from '../database/db';
 import { MASTER_CATALOG_MAP } from '../data/masterCatalog';
@@ -34,6 +35,8 @@ import {
 import { buildPostExamRecommendations } from '../services/recommendationService';
 import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
 import { ReportQuestionButton } from '../components/ReportQuestionButton';
+import { ShareScoreModal } from '../components/ShareScoreModal';
+import { TrackMaturityBadge } from '../components/TrackMaturityBadge';
 import { evaluateArithmeticExpression } from '../security/safeArithmetic';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
@@ -92,6 +95,7 @@ export const ExamSimulatorPage: React.FC = () => {
   const [calcOutput, setCalcOutput] = useState('');
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<ReviewFilter>('all');
+  const [shareModalOpen, setShareModalOpen] = useState(false);
 
   const lastTickRef = useRef<number>(Date.now());
   const submittingRef = useRef<boolean>(false);
@@ -124,7 +128,15 @@ export const ExamSimulatorPage: React.FC = () => {
 
   useEffect(() => {
     const paramTrack = searchParams.get('track');
+    const paramMode = searchParams.get('mode') as ExamMode | null;
+    const paramSpecific = searchParams.get('specific');
     if (paramTrack && paramTrack !== trackId) setTrackId(paramTrack);
+    if (paramMode && paramMode !== mode) setMode(paramMode);
+    if (paramSpecific) {
+      setSpecificQuestionIds(
+        paramSpecific.split(',').map((s) => s.trim()).filter(Boolean)
+      );
+    }
   }, [searchParams]);
 
   useEffect(() => {
@@ -462,9 +474,12 @@ export const ExamSimulatorPage: React.FC = () => {
             {/* Left config column */}
             <div className="space-y-4 lg:col-span-2">
               <div>
-                <label htmlFor="exam-track-select" className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300">
-                  Track / Package
-                </label>
+                <div className="mb-1 flex flex-wrap items-center justify-between gap-2">
+                  <label htmlFor="exam-track-select" className="block text-xs font-semibold text-slate-700 dark:text-slate-300">
+                    Track / Package
+                  </label>
+                  <TrackMaturityBadge trackId={trackId} lang={lang} />
+                </div>
                 <select
                   id="exam-track-select"
                   value={trackId}
@@ -1226,6 +1241,15 @@ export const ExamSimulatorPage: React.FC = () => {
               )}
               <button
                 type="button"
+                data-testid="open-share-score-modal"
+                onClick={() => setShareModalOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-200"
+              >
+                <Share2 className="h-3.5 w-3.5" />
+                {lang === 'id' ? 'Bagikan Skor ke Publik' : 'Share Score Publicly'}
+              </button>
+              <button
+                type="button"
                 onClick={() => window.print()}
                 className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-semibold dark:border-slate-700"
               >
@@ -1466,6 +1490,21 @@ export const ExamSimulatorPage: React.FC = () => {
             })}
           </div>
         </section>
+
+        <ShareScoreModal
+          open={shareModalOpen}
+          onClose={() => setShareModalOpen(false)}
+          entry={{
+            submissionId: result.resultId,
+            trackId: result.trackId,
+            trackTitle: result.trackTitleSnapshot[lang],
+            level: result.level ?? 1,
+            mode: result.mode,
+            score: result.scoredCorrect,
+            totalQuestions: result.scoredQuestions,
+            completedAt: result.completedAt,
+          }}
+        />
       </div>
     );
   }

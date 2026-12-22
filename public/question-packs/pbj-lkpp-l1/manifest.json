@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pbj-lkpp-l1",
   "trackId": "PBJ-LKPP-L1",
-  "version": "1.0.7",
-  "publishedAt": "2026-12-22T01:05:42.436Z",
+  "version": "1.0.8",
+  "publishedAt": "2026-12-22T10:31:55.904Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 6
   },
-  "compressedSizeBytes": 65416,
-  "uncompressedSizeBytes": 376813,
-  "sha256": "c3166889298111e6283d21e14abebc9643acba2a45a43411a0c041600cd20efc",
-  "uncompressedSha256": "48a7e7001277cd4cdb0b3f284b8a788c0aefdf10d37abe27191a00eff181105d",
+  "compressedSizeBytes": 64993,
+  "uncompressedSizeBytes": 374101,
+  "sha256": "21102c498e640905818da4fa0bbe8ee79e8325cee0fcee4c8b1cd9047a6792ab",
+  "uncompressedSha256": "2d11b03c0b4c127c0ca787282c249cccad1a112617a2b1a653859bb6ec5793cf",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pbj-lkpp-l1/questions-v1.0.7.json.gz",
+  "downloadPath": "question-packs/pbj-lkpp-l1/questions-v1.0.8.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

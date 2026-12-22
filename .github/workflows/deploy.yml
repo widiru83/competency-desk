@@ -43,6 +43,8 @@ jobs:
         run: pnpm typecheck && pnpm lint && pnpm test
 
       - name: Production Build
+        env:
+          VITE_COMMUNITY_SCOREBOARD_ENDPOINT: ${{ vars.VITE_COMMUNITY_SCOREBOARD_ENDPOINT }}
         run: pnpm build
 
       - name: Upload Pages artifact
