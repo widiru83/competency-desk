@@ -1,55 +1,54 @@
 {
   "packageId": "pkg-tax-brevet-ab",
   "trackId": "TAX-BREVET-AB",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "tax_kup": 13,
-    "tax_pph": 15,
+    "tax_pph": 13,
     "tax_ppn": 12,
-    "tax_fiscal_recon": 10
+    "tax_fiscal_recon": 12
   },
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 17,
+    "practitioner": 27,
+    "advanced": 4,
+    "professional": 0,
+    "mastery": 2
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 15,
+    "conceptual": 17,
+    "analytical": 16,
+    "complex_case": 2
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 17,
+    "2": 27,
+    "3": 4,
+    "4": 0,
+    "5": 2
   },
-  "compressedSizeBytes": 34151,
-  "uncompressedSizeBytes": 473703,
-  "sha256": "f75961feb1da6f28e97147bf241a7df65e4a5657ec65e4b8be4a638d36713ec8",
-  "uncompressedSha256": "5c8f9cd368c7ab85261b350da8545c75ff9e8189b2529db7998b2cc515864db4",
+  "compressedSizeBytes": 74987,
+  "uncompressedSizeBytes": 513971,
+  "sha256": "9642a3c322dd697498f1c4c264fd37ebcc0067c655688d557977db62af0d0d48",
+  "uncompressedSha256": "0e2bb71f27d6ff167d8f97126a6f93b0888f1dda5973224fe5d81e4ee2ccab29",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/tax-brevet-ab/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/tax-brevet-ab/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

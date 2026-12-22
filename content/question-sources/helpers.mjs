@@ -8,6 +8,7 @@ import { remediateSingleQuestion } from './remediate-item.mjs';
 export function buildQuestion(spec) {
   const {
     id,
+    version = '1.0.0',
     trackId,
     domainKey,
     subdomain,
@@ -54,7 +55,7 @@ export function buildQuestion(spec) {
 
   return remediateSingleQuestion({
     id,
-    version: '1.0.0',
+    version,
     trackId,
     domainKey,
     subdomain,

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-data-analytics",
   "trackId": "DATA-ANALYTICS",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34805,
-  "uncompressedSizeBytes": 415036,
-  "sha256": "7a5d52314154abd88362aa1e1d054b4000ceefe95291d1814e2c2796bf158805",
-  "uncompressedSha256": "178410f6aaf66421a76e414fab7aec95a8a0e41e8483af26f1fda3d6ead308b5",
+  "compressedSizeBytes": 34868,
+  "uncompressedSizeBytes": 415150,
+  "sha256": "f70d9a41c45d432581378556e807ccaf920af37d510162c51bffcd2ded508dc9",
+  "uncompressedSha256": "3c9d5084f51a806109c3b5a077de2af0810ddc2c7a90fe769e531d463d961ed4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-analytics/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/data-analytics/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

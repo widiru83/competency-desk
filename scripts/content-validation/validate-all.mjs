@@ -5,6 +5,9 @@ import { PSM2_QUESTIONS } from '../../content/question-sources/psm-ii.mjs';
 import { CISSP_QUESTIONS } from '../../content/question-sources/cissp.mjs';
 import { SENIOR_BA_QUESTIONS } from '../../content/question-sources/senior-ba.mjs';
 import { STRATEGIC_COMM_QUESTIONS } from '../../content/question-sources/strategic-comm.mjs';
+import { PBJ_LKPP_L1_QUESTIONS } from '../../content/question-sources/pbj-lkpp-l1.mjs';
+import { UU_PDP_DPO_QUESTIONS } from '../../content/question-sources/uu-pdp-dpo.mjs';
+import { TAX_BREVET_AB_QUESTIONS } from '../../content/question-sources/tax-brevet-ab.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -14,7 +17,14 @@ export const PILOT_PACKS = [
   { trackId: 'STRATEGIC-COMM', questions: remediateTrackQuestions(STRATEGIC_COMM_QUESTIONS) },
 ];
 
-export const ALL_PACKS = buildAll200TrackPacks(PILOT_PACKS);
+export const HAND_AUTHORED_PACKS = [
+  ...PILOT_PACKS,
+  { trackId: 'PBJ-LKPP-L1', questions: remediateTrackQuestions(PBJ_LKPP_L1_QUESTIONS) },
+  { trackId: 'UU-PDP-DPO', questions: remediateTrackQuestions(UU_PDP_DPO_QUESTIONS) },
+  { trackId: 'TAX-BREVET-AB', questions: remediateTrackQuestions(TAX_BREVET_AB_QUESTIONS) },
+];
+
+export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);
 
 function normalizeText(text) {
   return String(text || '')

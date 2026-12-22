@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-21T23:52:24.584Z",
+  "generatedAt": "2026-12-22T00:35:23.094Z",
   "totalCatalogReferences": 67,
   "catalog": [
     {
@@ -61,8 +61,8 @@
       "sourceClassification": "BODY_OF_KNOWLEDGE",
       "accessClassification": "RESTRICTED_PURCHASE",
       "accessNote": {
-        "en": "Current PMI flagship standard (digital Nov 2025, print Jan 2026; Second Printing Errata sheet updated Apr 2026 clarifying scope, estimation techniques, and fallback risk response terms). Verified page numbers require authorized PMI copy.",
-        "id": "Standar utama PMI terkini (digital Nov 2025, cetak Jan 2026; ralat cetakan kedua Apr 2026 mengenai definisi ruang lingkup, teknik estimasi, dan respons risiko fallback). Verifikasi nomor halaman membutuhkan salinan resmi PMI."
+        "en": "Current PMI flagship standard (digital Nov 2025, print Jan 2026; Second Printing Errata updated Apr 2026 fixing Table 2-6 Scope Creep % & Requirements Stability % on p. 46 and Start-to-finish (SF) successor/predecessor wording on p. 185). Verified page numbers require authorized PMI copy.",
+        "id": "Standar utama PMI terkini (digital Nov 2025, cetak Jan 2026; Ralat Cetakan Kedua Apr 2026 meluruskan rumus Tabel 2-6 Scope Creep % & Requirements Stability % hal. 46 serta definisi Start-to-finish (SF) hal. 185). Verifikasi halaman lengkap membutuhkan salinan resmi PMI."
       },
       "jurisdiction": "Global",
       "effectiveDate": "2025-11-13",
@@ -2310,8 +2310,8 @@
       "sourceClassification": "PUBLIC_STANDARD",
       "accessClassification": "PUBLIC_FREE",
       "accessNote": {
-        "en": "Free official Indonesian public procurement statutes consolidating Perpres 16/2018, Perpres 12/2021, and Second Amendment Perpres 46/2025 (enacted Apr 30, 2025) governing PPK, Pokja, HPS, guarantees, and SSKK penalty clauses.",
-        "id": "Naskah hukum resmi gratis mengonsolidasikan Perpres 16/2018, Perpres 12/2021, serta Perubahan Kedua Perpres No. 46 Tahun 2025 (berlaku 30 April 2025) mengenai HPS, jaminan pelaksanaan, dan klausul SSKK."
+        "en": "Free official Indonesian public procurement statutes consolidating Perpres 16/2018, Perpres 12/2021, and Second Amendment Perpres 46/2025 (eff. Apr 30, 2025: Pemerintah Desa scope Art. 64A–64C, Rp400M direct construction threshold, e-purchasing priority, removal of \"Toko Daring\" statutory term into e-marketplace/Katalog Elektronik, PDN/UMK preference, and SSKK delay fine clauses).",
+        "id": "Naskah hukum resmi gratis mengonsolidasikan Perpres 16/2018, Perpres 12/2021, dan Perpres No. 46 Tahun 2025 (Pemerintah Desa Pasal 64A–64C, batas Pengadaan Langsung Konstruksi Rp400 juta, penghapusan frasa \"Toko Daring\" menuju ekosistem e-purchasing Katalog Elektronik/lokapasar, prioritas PDN/UMK, serta klausul SSKK)."
       },
       "jurisdiction": "Indonesia",
       "effectiveDate": "2025-04-30",
@@ -2340,20 +2340,20 @@
     },
     {
       "referenceId": "REF-UU-PDP-27-2022",
-      "exactTitle": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
+      "exactTitle": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
       "authorOrOrg": "Pemerintah & DPR Republik Indonesia",
       "publisher": "Lembaran Negara Republik Indonesia / BPK JDIH",
-      "publicationYear": 2022,
-      "frameworkEdition": "UU No. 27 Tahun 2022 (Efektif Penuh Oktober 2024)",
-      "version": "UU 27/2022",
+      "publicationYear": 2026,
+      "frameworkEdition": "UU No. 27/2022 (Efektif Okt 2024) & PP No. 33/2026 (Ditetapkan 16 Jul 2026, Efektif Penuh 16 Jan 2027)",
+      "version": "UU 27/2022 & PP 33/2026",
       "officialUrl": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "doi": null,
       "isbn": null,
       "sourceClassification": "PUBLIC_STANDARD",
       "accessClassification": "PUBLIC_FREE",
       "accessNote": {
-        "en": "Free official Indonesian statutory law defining general vs. specific personal data, 6 lawful bases, Data Protection Officer (PPDP), 3x24h breach notice, and 2% administrative fines.",
-        "id": "Undang-undang resmi gratis yang mengatur data pribadi umum/spesifik, dasar pemrosesan sah, Pejabat Pelindungan Data (DPO/PPDP), notifikasi kebocoran 3x24 jam, dan sanksi."
+        "en": "Free official Indonesian statutory law defining general vs. specific personal data, 6 lawful bases, Data Protection Officer (PPDP), 3x24h breach notice, and 2% administrative fines, implemented by PP No. 33 Tahun 2026 (enacted Jul 16, 2026; 225 articles across 12 chapters; 6-month transition ending Jan 16, 2027).",
+        "id": "Undang-undang resmi gratis tentang data pribadi umum/spesifik, 6 dasar pemrosesan, PPDP/DPO, notifikasi kebocoran 3x24 jam, dan sanksi, beserta aturan pelaksana PP No. 33 Tahun 2026 (225 pasal / 12 bab, masa transisi 6 bulan s.d. 16 Jan 2027)."
       },
       "jurisdiction": "Indonesia",
       "effectiveDate": "2024-10-17",
@@ -2467,20 +2467,20 @@
     },
     {
       "referenceId": "REF-DJP-TAX-HPP-ID",
-      "exactTitle": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
+      "exactTitle": "UU HPP No. 7/2021, PMK 131/2024, PMK 11/2025 (jo. PMK 53/2025), PER-11/PJ/2025 & PER-12/PJ/2026 (Coretax DJP)",
       "authorOrOrg": "Direktorat Jenderal Pajak (DJP) — Kementerian Keuangan RI",
       "publisher": "Kementerian Keuangan Republik Indonesia / Pajak.go.id",
-      "publicationYear": 2025,
-      "frameworkEdition": "UU HPP 7/2021, PMK 131/2024 & PER-11/PJ/2025",
-      "version": "PMK 131/2024 & Coretax 2025",
+      "publicationYear": 2026,
+      "frameworkEdition": "UU HPP 7/2021, PMK 131/2024, PMK 11/2025, PMK 53/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PMK 131/2024, PMK 11/2025 & PER-12/PJ/2026 (Efektif 1 Okt 2026)",
       "officialUrl": "https://www.pajak.go.id/",
       "doi": null,
       "isbn": null,
       "sourceClassification": "PUBLIC_STANDARD",
       "accessClassification": "PUBLIC_FREE",
       "accessNote": {
-        "en": "Free official DJP portals covering PMK 131/2024 (12% statutory VAT rate with 11/12 DPP nilai lain yielding 11% effective for non-luxury BKP/JKP; full 12% for luxury BKP subject to PPnBM), PPh 21/23, and PER-11/PJ/2025 Coretax SPT/e-Faktur rules.",
-        "id": "Portal resmi DJP meliputi PMK 131/2024 (tarif PPN 12% dengan DPP Nilai Lain 11/12 = efektif 11% untuk BKP/JKP non-mewah; 12% penuh untuk BKP mewah/PPnBM), PPh 21/23, serta tata cara Coretax PER-11/PJ/2025."
+        "en": "Free official DJP portals covering PMK 131/2024 (12% statutory VAT × 11/12 DPP nilai lain = 11% effective for non-luxury BKP/JKP vs 12% luxury PPnBM), PMK 11/2025 (consolidating DPP Nilai Lain & Besaran Tertentu, amended by PMK 53/2025 removing crypto trading VAT), and Coretax PER-11/PJ/2025 as amended by PER-12/PJ/2026 (eff. Oct 1, 2026: switching SPT Masa PPN amendments from delta to full replace scheme).",
+        "id": "Portal resmi DJP meliputi PMK 131/2024 (PPN 12% × DPP Nilai Lain 11/12 = efektif 11% non-mewah vs 12% mewah PPnBM), PMK 11/2025 (konsolidasi DPP Nilai Lain & Besaran Tertentu; diubah PMK 53/2025 menghapus PPN kripto), serta PER-11/PJ/2025 yang diubah oleh PER-12/PJ/2026 (berlaku 1 Okt 2026: pembetulan SPT Masa PPN berubah dari skema delta ke skema penggantian penuh/replace)."
       },
       "jurisdiction": "Indonesia",
       "effectiveDate": "2025-05-22",
@@ -2805,19 +2805,19 @@
       "authorOrOrg": "OWASP GenAI Security Project",
       "publisher": "OWASP Foundation",
       "publicationYear": 2026,
-      "frameworkEdition": "2026 Release v1.0 (Aug 2026)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
-      "officialUrl": "https://genai.owasp.org/llm-top-10/",
+      "frameworkEdition": "2026 Release v1.0 (Aug 3, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
+      "officialUrl": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "doi": null,
       "isbn": null,
       "sourceClassification": "PUBLIC_STANDARD",
       "accessClassification": "PUBLIC_FREE",
       "accessNote": {
-        "en": "Free open OWASP GenAI Security Project 2026 standard covering LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM03 Excessive Agency, LLM07 Misinformation, LLM08 Hidden Context Exposure, LLM09 Vector/Embedding Weaknesses, and Agentic risks.",
-        "id": "Standar terbuka gratis OWASP GenAI 2026 (rilis Agustus 2026) meliputi LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM03 Excessive Agency, LLM07 Misinformation, LLM08 Hidden Context Exposure, dan LLM09 Vector/Embedding Weaknesses."
+        "en": "Free open OWASP GenAI Security Project 2026 standard (released Aug 3, 2026) covering LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM03 Excessive Agency, LLM07 Misinformation, LLM08 Hidden Context Exposure, LLM09 Vector/Embedding Weaknesses, and Agentic risks.",
+        "id": "Standar terbuka gratis OWASP GenAI 2026 (dirilis 3 Agustus 2026) meliputi LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM03 Excessive Agency, LLM07 Misinformation, LLM08 Hidden Context Exposure, dan LLM09 Vector/Embedding Weaknesses."
       },
       "jurisdiction": "Global",
-      "effectiveDate": "2026-08-04",
+      "effectiveDate": "2026-08-03",
       "verificationDate": "2026-12-22",
       "verificationStatus": "Officially Verified",
       "supersessionStatus": "CURRENT",
@@ -2861,8 +2861,8 @@
       "sourceClassification": "PUBLIC_STANDARD",
       "accessClassification": "PUBLIC_FREE",
       "accessNote": {
-        "en": "Prior 2025 v2.0 release retained as SUPERSEDED following publication of the OWASP GenAI LLM Top 10 2026 edition (Aug 4, 2026).",
-        "id": "Edisi terdahulu v2.0 (2025) yang dipertahankan sebagai SUPERSEDED setelah terbitnya OWASP GenAI LLM Top 10 edisi 2026 (4 Agt 2026)."
+        "en": "Prior 2025 v2.0 release retained as SUPERSEDED following publication of the OWASP GenAI LLM Top 10 2026 edition (Aug 3, 2026).",
+        "id": "Edisi terdahulu v2.0 (2025) yang dipertahankan sebagai SUPERSEDED setelah terbitnya OWASP GenAI LLM Top 10 edisi 2026 (3 Agt 2026)."
       },
       "jurisdiction": "Global",
       "effectiveDate": "2025-01-01",
@@ -10644,8 +10644,8 @@
       "trackId": "DATA-LITERACY"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10676,8 +10676,8 @@
       "trackId": "DATA-LITERACY"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10700,8 +10700,8 @@
       "trackId": "DATA-LITERACY"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10724,8 +10724,8 @@
       "trackId": "DATA-MGMT-PRO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10748,8 +10748,8 @@
       "trackId": "DATA-MGMT-PRO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10780,8 +10780,8 @@
       "trackId": "DATA-MGMT-PRO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10820,8 +10820,8 @@
       "trackId": "DAMA-CDMP"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10860,8 +10860,8 @@
       "trackId": "DAMA-CDMP"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10884,8 +10884,8 @@
       "trackId": "DAMA-CDMP"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10908,8 +10908,8 @@
       "trackId": "DATA-GOV"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10940,8 +10940,8 @@
       "trackId": "DATA-GOV"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10972,8 +10972,8 @@
       "trackId": "DATA-GOV"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -10988,8 +10988,8 @@
       "trackId": "DATA-ARCH"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11012,8 +11012,8 @@
       "trackId": "DATA-ARCH"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11044,8 +11044,8 @@
       "trackId": "DATA-ARCH"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11092,8 +11092,8 @@
       "trackId": "DATA-ENG"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11124,8 +11124,8 @@
       "trackId": "DATA-ENG"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11148,8 +11148,8 @@
       "trackId": "DATA-ENG"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11172,8 +11172,8 @@
       "trackId": "DATA-ANALYTICS"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11204,8 +11204,8 @@
       "trackId": "DATA-ANALYTICS"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11236,8 +11236,8 @@
       "trackId": "DATA-ANALYTICS"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11252,8 +11252,8 @@
       "trackId": "BUS-INTEL"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11284,8 +11284,8 @@
       "trackId": "BUS-INTEL"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11308,8 +11308,8 @@
       "trackId": "BUS-INTEL"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11324,8 +11324,8 @@
       "trackId": "BUS-INTEL"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11356,8 +11356,8 @@
       "trackId": "DATA-SCIENCE-PRO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11388,8 +11388,8 @@
       "trackId": "DATA-SCIENCE-PRO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11428,8 +11428,8 @@
       "trackId": "DB-MGMT"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11468,8 +11468,8 @@
       "trackId": "DB-MGMT"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11492,8 +11492,8 @@
       "trackId": "DB-MGMT"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11516,8 +11516,8 @@
       "trackId": "BIG-DATA"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11548,8 +11548,8 @@
       "trackId": "BIG-DATA"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11580,8 +11580,8 @@
       "trackId": "BIG-DATA"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11596,8 +11596,8 @@
       "trackId": "DATA-PRIVACY"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11620,8 +11620,8 @@
       "trackId": "DATA-PRIVACY"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11652,8 +11652,8 @@
       "trackId": "DATA-PRIVACY"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11700,8 +11700,8 @@
       "trackId": "CDO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11732,8 +11732,8 @@
       "trackId": "CDO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11756,8 +11756,8 @@
       "trackId": "CDO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11780,8 +11780,8 @@
       "trackId": "ENT-DATA-STRAT"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11820,8 +11820,8 @@
       "trackId": "ENT-DATA-STRAT"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11844,8 +11844,8 @@
       "trackId": "ENT-DATA-STRAT"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
+      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "UU 27/2022 & PP 33/2026",
       "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
@@ -11861,9 +11861,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-FUND"
     },
@@ -11877,9 +11877,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-FUND"
     },
@@ -11901,9 +11901,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-FUND"
     },
@@ -11925,9 +11925,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ML-FUND"
     },
@@ -11957,9 +11957,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ML-FUND"
     },
@@ -11973,9 +11973,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ML-FUND"
     },
@@ -11989,9 +11989,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ADV-ML"
     },
@@ -12013,9 +12013,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ADV-ML"
     },
@@ -12029,9 +12029,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ADV-ML"
     },
@@ -12045,9 +12045,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "DEEP-LEARNING"
     },
@@ -12069,9 +12069,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "DEEP-LEARNING"
     },
@@ -12093,9 +12093,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "DEEP-LEARNING"
     },
@@ -12109,9 +12109,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "DEEP-LEARNING"
     },
@@ -12125,9 +12125,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "GEN-AI"
     },
@@ -12149,9 +12149,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "GEN-AI"
     },
@@ -12173,9 +12173,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "GEN-AI"
     },
@@ -12189,9 +12189,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "LLM"
     },
@@ -12205,9 +12205,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "LLM"
     },
@@ -12229,9 +12229,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "LLM"
     },
@@ -12253,9 +12253,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "NLP"
     },
@@ -12277,9 +12277,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "NLP"
     },
@@ -12301,9 +12301,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "NLP"
     },
@@ -12317,9 +12317,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "COMP-VISION"
     },
@@ -12333,9 +12333,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "COMP-VISION"
     },
@@ -12357,9 +12357,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "COMP-VISION"
     },
@@ -12381,9 +12381,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-ENG"
     },
@@ -12413,9 +12413,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-ENG"
     },
@@ -12429,9 +12429,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-ENG"
     },
@@ -12445,9 +12445,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
@@ -12469,9 +12469,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
@@ -12485,9 +12485,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
@@ -12509,9 +12509,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PRODUCT"
     },
@@ -12541,9 +12541,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PRODUCT"
     },
@@ -12557,9 +12557,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PRODUCT"
     },
@@ -12573,9 +12573,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PROJECT"
     },
@@ -12597,9 +12597,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PROJECT"
     },
@@ -12613,9 +12613,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-PROJECT"
     },
@@ -12637,9 +12637,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-GOV"
     },
@@ -12653,9 +12653,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-GOV"
     },
@@ -12677,9 +12677,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-GOV"
     },
@@ -12693,9 +12693,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-GOV"
     },
@@ -12709,9 +12709,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ETHICAL-AI"
     },
@@ -12733,9 +12733,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ETHICAL-AI"
     },
@@ -12757,9 +12757,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ETHICAL-AI"
     },
@@ -12773,9 +12773,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-RISK"
     },
@@ -12789,9 +12789,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-RISK"
     },
@@ -12813,9 +12813,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AI-RISK"
     },
@@ -12837,9 +12837,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-AI-TRANS"
     },
@@ -12861,9 +12861,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-AI-TRANS"
     },
@@ -12885,9 +12885,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-AI-TRANS"
     },
@@ -12901,9 +12901,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AGENTIC-AI"
     },
@@ -12917,9 +12917,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AGENTIC-AI"
     },
@@ -12941,9 +12941,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "AGENTIC-AI"
     },
@@ -12965,9 +12965,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "CAIO"
     },
@@ -12997,9 +12997,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "CAIO"
     },
@@ -13013,9 +13013,9 @@
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "CAIO"
     },
@@ -17436,14 +17436,6 @@
       "trackId": "CRYPTOGRAPHY"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CRYPTOGRAPHY"
-    },
-    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
@@ -17456,14 +17448,6 @@
       "version": "2023 Updated",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CRYPTOGRAPHY"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CRYPTOGRAPHY"
     },
@@ -17480,14 +17464,6 @@
       "version": "2023 Updated",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CRYPTOGRAPHY"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CRYPTOGRAPHY"
     },
@@ -17516,14 +17492,6 @@
       "trackId": "CRYPTOGRAPHY"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CRYPTOGRAPHY"
-    },
-    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
@@ -17548,14 +17516,6 @@
       "trackId": "ANTIVIRUS-EDR"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ANTIVIRUS-EDR"
-    },
-    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
@@ -17568,14 +17528,6 @@
       "version": "Rev. 1",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ANTIVIRUS-EDR"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "ANTIVIRUS-EDR"
     },
@@ -17604,14 +17556,6 @@
       "trackId": "ANTIVIRUS-EDR"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ANTIVIRUS-EDR"
-    },
-    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
@@ -17628,89 +17572,801 @@
       "trackId": "ANTIVIRUS-EDR"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ANTIVIRUS-EDR"
-    },
-    {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Planning, RUP & HPS Estimation",
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Perpres 46/2025",
+      "section": "Ruang Lingkup Desa (Pasal 64A-64C)",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PBJ-LKPP-L1"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Selection, Tender, SPSE & e-Katalog",
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 26 Perpres PBJ",
+      "section": "Penyusunan & Penetapan HPS",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PBJ-LKPP-L1"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 26 Perpres PBJ & PMK 131/2024",
+      "section": "Komponen Keuntungan & PPN dalam HPS",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PBJ-LKPP-L1"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contract Execution, Bonds & Delay Penalties",
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 20 Pemaketan",
+      "section": "Larangan Pemecahan Paket",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PBJ-LKPP-L1"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — PA/KPA/PPK/Pokja Ethics, TKDN & Protests",
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 11-13 Pelaku PBJ",
+      "section": "Pemisahan Tugas PPK dan Pokja Pemilihan",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PBJ-LKPP-L1"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
-      "section": "DAMA Knowledge Areas & Data Quality Management — General vs Specific Data & 6 Lawful Bases",
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 66 PDN & TKDN",
+      "section": "Kewajiban Penggunaan Produk Dalam Negeri",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 22 RUP / SIRUP",
+      "section": "Pengumuman Rencana Umum Pengadaan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 18 & 47 Swakelola",
+      "section": "Klasifikasi Penyelenggara Swakelola Tipe I-IV",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 19 Spesifikasi Teknis",
+      "section": "Aturan Penyebutan Merek Terbatas",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 3 Jenis Pengadaan",
+      "section": "Jasa Konsultansi vs Jasa Lainnya",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 65 Porsi UMK-K",
+      "section": "Alokasi 40% Usaha Mikro, Kecil & Koperasi",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 68 Pengadaan Berkelanjutan",
+      "section": "Aspek Ekonomi, Sosial & Lingkungan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 21 Konsolidasi Pengadaan",
+      "section": "Strategi Konsolidasi UKPBJ",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 38 Perpres 46/2025",
+      "section": "Batas Nilai Pengadaan Langsung Konstruksi Rp 400 Juta",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 1 & 38 Perpres 46/2025",
+      "section": "Transformasi E-Purchasing & Katalog Elektronik",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 38 & 50 e-Purchasing",
+      "section": "Prioritas E-Purchasing Katalog Elektronik",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 41 Pemilihan Konsultan",
+      "section": "Metode Seleksi Jasa Konsultansi",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 44 Kualifikasi",
+      "section": "Prakualifikasi vs Pascakualifikasi",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Evaluasi Kualitas dan Biaya",
+      "section": "Rumus Evaluasi Teknis dan Biaya Konsultansi",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 40 E-Reverse Auction",
+      "section": "Tata Cara Pemasukan Harga Berulang",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 33 & Evaluasi Harga",
+      "section": "Klarifikasi Penawaran di Bawah 80% HPS",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 50-51 Sanggah",
+      "section": "Perbedaan Sanggah dan Sanggah Banding",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 51 Tender/Seleksi Gagal",
+      "section": "Tindak Lanjut Tender Ulang",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 38 ayat (5)",
+      "section": "Kriteria Khusus Penunjukan Langsung",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 38 Tender Cepat & SIKaP",
+      "section": "Prasyarat Pelaksanaan Tender Cepat",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal KSO & Kemitraan",
+      "section": "Tanggung Jawab Renteng KSO",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 33 Jaminan Pelaksanaan",
+      "section": "Aturan Jaminan di Bawah 80% HPS",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 79 & Klausul SSKK",
+      "section": "Denda Keterlambatan 1 Permil & Dasar SSKK",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 54 Perubahan Kontrak",
+      "section": "Batas Penambahan Nilai Kontrak 10%",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 27 Jenis Kontrak",
+      "section": "Lumsum vs Harga Satuan vs Waktu Penugasan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 29 Uang Muka",
+      "section": "Batas Persentase Uang Muka",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 52 SPPBJ",
+      "section": "Prasyarat Penerbitan SPPBJ",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 55 Keadaan Kahar",
+      "section": "Prosedur Pemberitahuan 14 Hari Kalender",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 56 Pemberian Kesempatan",
+      "section": "Penyelesaian Kontrak Melampaui Tahun Anggaran",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 53 Penyesuaian Harga",
+      "section": "Syarat Kontrak Tahun Jamak Bulan Ke-13",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 35 & 57 Serah Terima",
+      "section": "Retensi 5% vs Jaminan Pemeliharaan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 78 Pemutusan & Sanksi",
+      "section": "Pemutusan Kontrak Sepihak & Pencairan Jaminan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 53 & Pengendalian Kontrak",
+      "section": "Larangan Pengalihan Pekerjaan Utama",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 7 Etika Pengadaan",
+      "section": "Pencegahan Benturan Kepentingan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 78 Sanksi Daftar Hitam",
+      "section": "Durasi Daftar Hitam 1 vs 2 Tahun",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 77 Pengawasan & Pengaduan",
+      "section": "Peran APIP dalam Penanganan Pengaduan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 6 Prinsip Pengadaan",
+      "section": "Prinsip Transparan vs Terbuka",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 74-75 SDM & UKPBJ",
+      "section": "Kelembagaan UKPBJ & Jabatan Fungsional PBJ",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 70-71 Sistem Elektronik",
+      "section": "Keterbukaan Penjelasan & Jejak Audit SPSE",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 11-14 Tata Kelola Dokumen",
+      "section": "Penyimpanan Arsip Pemilihan & Kontrak",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 7 & 78 Anti-Persekongkolan",
+      "section": "Deteksi Indikasi Persekongkolan Horizontal",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 76 Pengawasan Internal",
+      "section": "Probity Audit Preventif APIP",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 67 Preferensi Harga",
+      "section": "Perhitungan Harga Evaluasi Akhir (HEA)",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 85 Penyelesaian Sengketa",
+      "section": "Musyawarah, Mediasi & LPS LKPP",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+      "version": "Pasal 7 Anti-Gratifikasi & Korupsi",
+      "section": "Larangan Fasilitas Penyedia Saat Pemeriksaan",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PBJ-LKPP-L1"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 2 UU PDP & PP 33/2026",
+      "section": "Keberlakuan Ekstrateritorial & Masa Transisi PP",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "UU-PDP-DPO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Subject Rights, Consent & RoPA Registry",
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 4 Klasifikasi Data",
+      "section": "Data Pribadi Spesifik vs Umum",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "UU-PDP-DPO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 20 Dasar Pemrosesan",
+      "section": "Enam Dasar Pemrosesan Sah",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "UU-PDP-DPO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Security Safeguards, DPIA & 3x24h Breach Notice",
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 22 Persetujuan Sah",
+      "section": "Syarat Persetujuan Eksplisit",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "UU-PDP-DPO"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-      "version": "UU 27/2022",
-      "section": "DAMA Knowledge Areas & Data Quality Management — DPO (PPDP) Role, Cross-Border Transfer & Sanctions",
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 25 Data Anak",
+      "section": "Persetujuan Orang Tua dan Wali",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 16 Prinsip Pemrosesan",
+      "section": "Pembatasan Tujuan & Minimisasi Data",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 1 & 51 Pengendali vs Prosesor",
+      "section": "Tanggung Jawab Pengendali dan Prosesor",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 50 Pengendali Bersama",
+      "section": "Kesepakatan Pengendali Data Bersama",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 42-44 Retensi & Pemusnahan",
+      "section": "Batasan Penghapusan vs Kewajiban Hukum",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 31 Perekaman Pemrosesan",
+      "section": "Inventarisasi Aktivitas Pemrosesan (RoPA)",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 21 Informasi Transparan",
+      "section": "Unsur Wajib Pemberitahuan Privasi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 20 ayat (2) huruf f",
+      "section": "Uji Keseimbangan Kepentingan Sah",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 48 Aksi Korporasi",
+      "section": "Pemberitahuan Merger dan Akuisisi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 6 & 30 SLA Perbaikan",
+      "section": "Batas Waktu Perbaikan 3×24 Jam",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 7 & 32 Akses Salinan Data",
+      "section": "Verifikasi Identitas Pemohon DSAR",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 10 Keputusan Otomatis",
+      "section": "Keberatan atas Pemrofilan Otomatis",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 9 & 40 Penarikan Persetujuan",
+      "section": "Penghentian Pemrosesan 3×24 Jam",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 13 Portabilitas Data",
+      "section": "Format Terstruktur & Interoperabilitas",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 11 Pembatasan Pemrosesan",
+      "section": "Pembatasan Sementara vs Penghapusan",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 15 Pengecualian Hak",
+      "section": "Kepentingan Penegakan Hukum & Keuangan",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 12 Hak Gugat & Ganti Rugi",
+      "section": "Kompensasi Perdata Subjek Data",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 21 & 26 Disabilitas",
+      "section": "Keteraksesan Penyandang Disabilitas",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 29 & 30 Akurasi Mitra",
+      "section": "Sinkronisasi Pembaruan ke Prosesor/Mitra",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 1 Subjek Data Perseorangan",
+      "section": "Data Orang Perseorangan vs Badan Hukum",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 30, 32, 40 (SLA 3×24 Jam)",
+      "section": "Pengukuran Kepatuhan Waktu Layanan DSAR",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 1 & 35 Pseudonimisasi",
+      "section": "Data Pseudonim vs Data Anonim Sejati",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 46 Kegagalan Pelindungan Data",
+      "section": "Notifikasi Tertulis 3×24 Jam & Muatan Wajib",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 46 & 51 Alur Insiden Prosesor",
+      "section": "Kewajiban Eskalasi Prosesor ke Pengendali",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 35 Keamanan Data Pribadi",
+      "section": "Enkripsi & Penilaian Risiko Pencurian Aset",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 35-39 Pengawasan Internal",
+      "section": "Kontrol Akses Karyawan & RBAC",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 57 Sanksi Administratif",
+      "section": "Jenis Sanksi & Plafon Denda 2%",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 57 ayat (3)",
+      "section": "Perhitungan Plafon Denda 2%",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 67-70 Ketentuan Pidana",
+      "section": "Pidana Pencurian & Penjualan Data Pribadi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 46 Saat Diketahui",
+      "section": "Pemicu Awal Tenggat 3×24 Jam",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 35 & 46 Forensik Insiden",
+      "section": "Preservasi Bukti Digital Insiden",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 35 & 46 Penilaian Risiko Insiden",
+      "section": "Triage Dampak Kebocoran & Enkripsi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 16 & 35 Privacy by Design",
+      "section": "Data Uji Sintetis vs PII Produksi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 16 & 35 Minimisasi API",
+      "section": "Pengamanan Integrasi API Pihak Ketiga",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 53 Penunjukan PPDP/DPO",
+      "section": "Tiga Kriteria Wajib Penunjukan DPO",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 53-54 Independensi DPO",
+      "section": "Larangan Benturan Kepentingan Rangkap Jabatan",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 34 Kewajiban DPIA",
+      "section": "Pemicu Penilaian Dampak Risiko Tinggi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 56 Transfer Lintas Batas",
+      "section": "Skema Berjenjang Transfer Lintas Batas",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 54 Tugas PPDP/DPO",
+      "section": "Empat Fungsi Wajib DPO",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 53 ayat (3) Sumber DPO",
+      "section": "DPO Internal vs Eksternal",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 51 Pengawasan Prosesor",
+      "section": "Uji Tuntas Vendor & DPA",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 58-60 Lembaga Pengawas",
+      "section": "Kedudukan & Kewenangan Lembaga Pengawas",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "PP No. 33/2026 Masa Transisi",
+      "section": "Kesiapan Kepatuhan Menuju 16 Januari 2027",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 34 Penanganan Risiko Sisa DPIA",
+      "section": "Evaluasi Risiko Residual & Eskalasi",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 16, 21 & 42 CCTV",
+      "section": "Tata Kelola CCTV & Masa Simpan Rekaman",
+      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "verificationStatus": "Officially Verified",
+      "trackId": "UU-PDP-DPO"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+      "version": "Pasal 56 Audit Kepatuhan Transfer",
+      "section": "Prioritas Mitigasi Vendor Lintas Batas",
       "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
       "verificationStatus": "Officially Verified",
       "trackId": "UU-PDP-DPO"
@@ -17796,41 +18452,401 @@
       "trackId": "BSMR-BANK-RISK"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "Undergraduate Business Core & Quantitative Operations — General Tax Provisions (KUP), NPWP, SPT & Sanctions",
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PER-12/PJ/2026 (Efektif 1 Okt 2026)",
+      "section": "Skema Replace Pembetulan SPT Coretax",
       "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "TAX-BREVET-AB"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "Undergraduate Business Core & Quantitative Operations — Withholding Income Tax (PPh 21 TER, PPh 23 & PPh 25)",
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "UU HPP No. 7/2021 & PMK Coretax",
+      "section": "NPWP 16 Digit & NITKU Cabang",
       "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "TAX-BREVET-AB"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 7 UU KUP",
+      "section": "Sanksi Denda Terlambat Lapor SPT",
       "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "TAX-BREVET-AB"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "Undergraduate Business Core & Quantitative Operations — VAT (PPN Keluaran vs Masukan) & e-Faktur Governance",
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 13 ayat (2) UU KUP",
+      "section": "Batas Maksimal Sanksi Bunga 24 Bulan",
       "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "TAX-BREVET-AB"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "Undergraduate Business Core & Quantitative Operations — PSAK Commercial Profit vs Fiscal Reconciliation",
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Batasan Pengusaha Kecil & PKP",
+      "section": "Batas Omzet PKP Rp 4,8 Miliar",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 25 Keberatan (UU HPP)",
+      "section": "Batas Waktu 3 Bulan & Sanksi 30%",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 13 & 28 UU KUP",
+      "section": "Daluwarsa Penetapan 5 Tahun vs Retensi 10 Tahun",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Tata Laksana SP2DK & Pasal 8 KUP",
+      "section": "Klarifikasi SP2DK vs Pemeriksaan Formal",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 9 ayat (4) UU KUP",
+      "section": "Permohonan Angsuran & Penundaan Utang Pajak",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 28 UU KUP",
+      "section": "Pembukuan Bahasa Inggris & Satuan Dolar AS",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 28 ayat (2) KUP & Pasal 14 PPh",
+      "section": "Pembukuan Badan vs Pencatatan NPPN OP",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Tata Cara SKF DJP / Coretax",
+      "section": "Syarat Penerbitan Surat Keterangan Fiskal",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 32 Kuasa Wajib Pajak",
+      "section": "Kewenangan Penandatanganan Kuasa Coretax",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PP 58/2023 & PMK 168/2023 PPh 21 TER",
+      "section": "Tarif Efektif Bulanan vs Masa Desember",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "UU HPP & PMK 66/2023 Natura",
+      "section": "Objek PPh 21 Natura vs Pengecualian",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 23 UU PPh & PMK 141/2015",
+      "section": "Tarif 2% Jasa & Pengecualian PPN dari DPP",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 23 & Pasal 4(2) UU PPh",
+      "section": "Sewa Harta Gerak 2% vs Sewa Properti 10%",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 26 UU PPh & PER-25/PJ/2018",
+      "section": "Tarif 20% vs Syarat SKD / Form DGT",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 17 & 31E UU PPh / HPP",
+      "section": "Perhitungan Fasilitas Pasal 31E (Omzet 4,8M–50M)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 17 ayat (1) UU HPP",
+      "section": "Lapisan Tarif Progresif OP (0–60 Juta @ 5%)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 25 UU PPh",
+      "section": "Angsuran PPh 25 Penghasilan Teratur",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 4(3)(f) UU PPh & PMK 18/2021",
+      "section": "Dividen PT Bebas Pajak vs Reinvestasi WP OP",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 24 UU PPh & PMK 192/2018",
+      "section": "Batas Maksimal Kredit Pajak Luar Negeri",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 22 UU PPh & PMK 34/2017 / PMK 58/2022",
+      "section": "Tarif Impor API 2,5% & Bendahara 1,5%",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 6 ayat (2) UU PPh",
+      "section": "Kompensasi Kerugian Fiskal 5 Tahun",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "UU HPP & PP 55/2022 UMKM",
+      "section": "Batas Waktu PT 3 Tahun & Batas Bebas Rp 500 Juta OP",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PMK No. 131 Tahun 2024",
+      "section": "Tarif 12% × DPP 11/12 Non-Mewah vs 12% Mewah",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PMK 11/2025 jo. PMK 53/2025",
+      "section": "DPP Nilai Lain & Penghapusan PPN Kripto",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 9 UU PPN / HPP",
+      "section": "Pengkreditan Pajak Masukan & Pengecualian",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 9 ayat (9) UU PPN",
+      "section": "Batas Waktu Pengkreditan 3 Masa Pajak",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PER-11/PJ/2025 & PER-03/PJ/2022",
+      "section": "Kode Transaksi Faktur Pajak (01–08)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 16C UU PPN & PMK 61/2022",
+      "section": "PPN Kegiatan Membangun Sendiri (KMS)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 7, 9 & 16B UU PPN",
+      "section": "Tarif Ekspor 0% vs Penyerahan Dibebaskan",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 11/13 UU PPN & Pasal 14(4) UU KUP",
+      "section": "Saat Pembuatan Faktur Uang Muka & Denda 1%",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 4A & 16B UU HPP / PP 49/2022",
+      "section": "Pergeseran Daftar Negatif ke Fasilitas Dibebaskan",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PER-12/PJ/2026 Saldo Kompensasi",
+      "section": "Penyesuaian Otomatis Kompensasi Coretax",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 1A UU PPN & PMK 11/2025",
+      "section": "DPP Nilai Lain Pemberian Cuma-Cuma",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 9(2a) & 9(6a) UU PPN/HPP",
+      "section": "Kredit Pajak Masukan Praproduksi & Gagal Berproduksi",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 6 & 9 UU PPh",
+      "section": "Koreksi Fiskal Positif Beda Tetap",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 4(2) & 4(3) UU PPh",
+      "section": "Koreksi Fiskal Negatif Atas PPh Final",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 11 UU PPh & PMK 72/2023",
+      "section": "Penyusutan Kelompok 2 (8 Tahun) vs PSAK",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "KEP-220/PJ/2002 & PMK 66/2023",
+      "section": "Pembebanan 50% Kendaraan Sedan Jabatan",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 6(1)(h) & 9(1)(c) UU PPh",
+      "section": "Penyisihan PSAK 71 vs Penghapusan Nyata",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 18(1) UU PPh & PMK 169/2015",
+      "section": "Pembatasan Biaya Pinjaman DER 4:1",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "PSAK 46 & Pasal 9 UU PPh",
+      "section": "Beda Waktu (Pajak Tangguhan) vs Beda Tetap",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 18(3) UU PPh & PMK 172/2023",
+      "section": "Ambang Batas Kewajiban TP Doc",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 27 PP 94/2010",
+      "section": "Pembagian Proporsional Biaya Bersama (Joint Cost)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 6 & 9 UU PPh jo. PP 93/2010",
+      "section": "Batas 5% Sumbangan Bencana Nasional & CSR",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 10 ayat (6) UU PPh",
+      "section": "Metode Persediaan FIFO / Rata-Rata (Taat Asas)",
+      "url": "https://www.pajak.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "TAX-BREVET-AB"
+    },
+    {
+      "title": "UU HPP, PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026",
+      "version": "Pasal 6 UU PPh & PMK 02/2010",
+      "section": "Daftar Nominatif Biaya Promosi",
       "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "TAX-BREVET-AB"
@@ -18004,26 +19020,10 @@
       "trackId": "K8S-TERRAFORM-DEVOPS"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CS2023 Core Computing Foundations & Engineering — Cluster Architecture, Installation & Terraform IaC State",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "K8S-TERRAFORM-DEVOPS"
-    },
-    {
       "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
       "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
       "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
       "url": "https://kubernetes.io/docs/home/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "K8S-TERRAFORM-DEVOPS"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "K8S-TERRAFORM-DEVOPS"
     },
@@ -18044,22 +19044,6 @@
       "trackId": "K8S-TERRAFORM-DEVOPS"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CS2023 Core Computing Foundations & Engineering — Services, Ingress, CoreDNS & NetworkPolicies",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "K8S-TERRAFORM-DEVOPS"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "K8S-TERRAFORM-DEVOPS"
-    },
-    {
       "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
       "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
       "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
@@ -18076,26 +19060,10 @@
       "trackId": "K8S-TERRAFORM-DEVOPS"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "CS2023 Core Computing Foundations & Engineering — Node/Pod Troubleshooting, Logging & Drift Remediation",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "K8S-TERRAFORM-DEVOPS"
-    },
-    {
       "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
       "version": "SQL:2023 / Modern Excel",
       "section": "DAMA Knowledge Areas & Data Quality Management — Dynamic Array Excel Formulas (XLOOKUP, SUMIFS, IFERROR)",
       "url": "https://www.postgresql.org/docs/current/sql.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "EXCEL-SQL-MODELING"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Dynamic Array Excel Formulas (XLOOKUP, SUMIFS, IFERROR)",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "EXCEL-SQL-MODELING"
     },
@@ -18108,26 +19076,10 @@
       "trackId": "EXCEL-SQL-MODELING"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Power Query ETL, Star Schema & Data Hygiene",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "EXCEL-SQL-MODELING"
-    },
-    {
       "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
       "version": "SQL:2023 / Modern Excel",
       "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
       "url": "https://www.postgresql.org/docs/current/sql.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "EXCEL-SQL-MODELING"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Relational SQL Joins, CTEs & Window Functions",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "EXCEL-SQL-MODELING"
     },
@@ -18140,66 +19092,50 @@
       "trackId": "EXCEL-SQL-MODELING"
     },
     {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-      "url": "https://www.pajak.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "EXCEL-SQL-MODELING"
-    },
-    {
       "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
       "version": "SQL:2023 / Modern Excel",
       "section": "DAMA Knowledge Areas & Data Quality Management — Pivot Sensitivity Modeling, Reconciliation & Indexing",
       "url": "https://www.postgresql.org/docs/current/sql.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "EXCEL-SQL-MODELING"
-    },
-    {
-      "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-      "version": "PMK 131/2024 & Coretax 2025",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Pivot Sensitivity Modeling, Reconciliation & Indexing",
-      "url": "https://www.pajak.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "EXCEL-SQL-MODELING"
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Structured Prompt Architecture, Few-Shot & Schemas",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROMPT-AI-WORKPLACE"
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — RAG Context Grounding, Citations & Hallucination Control",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROMPT-AI-WORKPLACE"
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROMPT-AI-WORKPLACE"
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Copilot Productivity & Human-in-the-Loop Automation",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROMPT-AI-WORKPLACE"
     },
     {
       "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 4, 2026)",
+      "version": "LLM Top 10:2026 (Aug 3, 2026)",
       "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Prompt Injection Defense, PII Redaction & AI Policy",
-      "url": "https://genai.owasp.org/llm-top-10/",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROMPT-AI-WORKPLACE"
     },

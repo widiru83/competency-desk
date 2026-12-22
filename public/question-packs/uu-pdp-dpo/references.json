@@ -1,40 +1,400 @@
 [
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "version": "UU 27/2022",
-    "section": "DAMA Knowledge Areas & Data Quality Management — General vs Specific Data & 6 Lawful Bases",
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 2 UU PDP & PP 33/2026",
+    "section": "Keberlakuan Ekstrateritorial & Masa Transisi PP",
     "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
     "verificationStatus": "Officially Verified",
     "trackId": "UU-PDP-DPO"
   },
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "version": "UU 27/2022",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Subject Rights, Consent & RoPA Registry",
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 4 Klasifikasi Data",
+    "section": "Data Pribadi Spesifik vs Umum",
     "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
     "verificationStatus": "Officially Verified",
     "trackId": "UU-PDP-DPO"
   },
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "version": "UU 27/2022",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 20 Dasar Pemrosesan",
+    "section": "Enam Dasar Pemrosesan Sah",
     "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
     "verificationStatus": "Officially Verified",
     "trackId": "UU-PDP-DPO"
   },
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "version": "UU 27/2022",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Security Safeguards, DPIA & 3x24h Breach Notice",
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 22 Persetujuan Sah",
+    "section": "Syarat Persetujuan Eksplisit",
     "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
     "verificationStatus": "Officially Verified",
     "trackId": "UU-PDP-DPO"
   },
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "version": "UU 27/2022",
-    "section": "DAMA Knowledge Areas & Data Quality Management — DPO (PPDP) Role, Cross-Border Transfer & Sanctions",
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 25 Data Anak",
+    "section": "Persetujuan Orang Tua dan Wali",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 16 Prinsip Pemrosesan",
+    "section": "Pembatasan Tujuan & Minimisasi Data",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 1 & 51 Pengendali vs Prosesor",
+    "section": "Tanggung Jawab Pengendali dan Prosesor",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 50 Pengendali Bersama",
+    "section": "Kesepakatan Pengendali Data Bersama",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 42-44 Retensi & Pemusnahan",
+    "section": "Batasan Penghapusan vs Kewajiban Hukum",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 31 Perekaman Pemrosesan",
+    "section": "Inventarisasi Aktivitas Pemrosesan (RoPA)",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 21 Informasi Transparan",
+    "section": "Unsur Wajib Pemberitahuan Privasi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 20 ayat (2) huruf f",
+    "section": "Uji Keseimbangan Kepentingan Sah",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 48 Aksi Korporasi",
+    "section": "Pemberitahuan Merger dan Akuisisi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 6 & 30 SLA Perbaikan",
+    "section": "Batas Waktu Perbaikan 3×24 Jam",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 7 & 32 Akses Salinan Data",
+    "section": "Verifikasi Identitas Pemohon DSAR",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 10 Keputusan Otomatis",
+    "section": "Keberatan atas Pemrofilan Otomatis",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 9 & 40 Penarikan Persetujuan",
+    "section": "Penghentian Pemrosesan 3×24 Jam",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 13 Portabilitas Data",
+    "section": "Format Terstruktur & Interoperabilitas",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 11 Pembatasan Pemrosesan",
+    "section": "Pembatasan Sementara vs Penghapusan",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 15 Pengecualian Hak",
+    "section": "Kepentingan Penegakan Hukum & Keuangan",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 12 Hak Gugat & Ganti Rugi",
+    "section": "Kompensasi Perdata Subjek Data",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 21 & 26 Disabilitas",
+    "section": "Keteraksesan Penyandang Disabilitas",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 29 & 30 Akurasi Mitra",
+    "section": "Sinkronisasi Pembaruan ke Prosesor/Mitra",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 1 Subjek Data Perseorangan",
+    "section": "Data Orang Perseorangan vs Badan Hukum",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 30, 32, 40 (SLA 3×24 Jam)",
+    "section": "Pengukuran Kepatuhan Waktu Layanan DSAR",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 1 & 35 Pseudonimisasi",
+    "section": "Data Pseudonim vs Data Anonim Sejati",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 46 Kegagalan Pelindungan Data",
+    "section": "Notifikasi Tertulis 3×24 Jam & Muatan Wajib",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 46 & 51 Alur Insiden Prosesor",
+    "section": "Kewajiban Eskalasi Prosesor ke Pengendali",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 35 Keamanan Data Pribadi",
+    "section": "Enkripsi & Penilaian Risiko Pencurian Aset",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 35-39 Pengawasan Internal",
+    "section": "Kontrol Akses Karyawan & RBAC",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 57 Sanksi Administratif",
+    "section": "Jenis Sanksi & Plafon Denda 2%",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 57 ayat (3)",
+    "section": "Perhitungan Plafon Denda 2%",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 67-70 Ketentuan Pidana",
+    "section": "Pidana Pencurian & Penjualan Data Pribadi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 46 Saat Diketahui",
+    "section": "Pemicu Awal Tenggat 3×24 Jam",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 35 & 46 Forensik Insiden",
+    "section": "Preservasi Bukti Digital Insiden",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 35 & 46 Penilaian Risiko Insiden",
+    "section": "Triage Dampak Kebocoran & Enkripsi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 16 & 35 Privacy by Design",
+    "section": "Data Uji Sintetis vs PII Produksi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 16 & 35 Minimisasi API",
+    "section": "Pengamanan Integrasi API Pihak Ketiga",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 53 Penunjukan PPDP/DPO",
+    "section": "Tiga Kriteria Wajib Penunjukan DPO",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 53-54 Independensi DPO",
+    "section": "Larangan Benturan Kepentingan Rangkap Jabatan",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 34 Kewajiban DPIA",
+    "section": "Pemicu Penilaian Dampak Risiko Tinggi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 56 Transfer Lintas Batas",
+    "section": "Skema Berjenjang Transfer Lintas Batas",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 54 Tugas PPDP/DPO",
+    "section": "Empat Fungsi Wajib DPO",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 53 ayat (3) Sumber DPO",
+    "section": "DPO Internal vs Eksternal",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 51 Pengawasan Prosesor",
+    "section": "Uji Tuntas Vendor & DPA",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 58-60 Lembaga Pengawas",
+    "section": "Kedudukan & Kewenangan Lembaga Pengawas",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "PP No. 33/2026 Masa Transisi",
+    "section": "Kesiapan Kepatuhan Menuju 16 Januari 2027",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 34 Penanganan Risiko Sisa DPIA",
+    "section": "Evaluasi Risiko Residual & Eskalasi",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 16, 21 & 42 CCTV",
+    "section": "Tata Kelola CCTV & Masa Simpan Rekaman",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UU-PDP-DPO"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP) jo. PP No. 33 Tahun 2026",
+    "version": "Pasal 56 Audit Kepatuhan Transfer",
+    "section": "Prioritas Mitigasi Vendor Lintas Batas",
     "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
     "verificationStatus": "Officially Verified",
     "trackId": "UU-PDP-DPO"

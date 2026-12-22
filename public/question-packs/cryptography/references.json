@@ -16,14 +16,6 @@
     "trackId": "CRYPTOGRAPHY"
   },
   {
-    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-    "version": "PMK 131/2024 & Coretax 2025",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
-    "url": "https://www.pajak.go.id/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
     "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
     "version": "2.0",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
@@ -36,14 +28,6 @@
     "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-    "version": "PMK 131/2024 & Coretax 2025",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
-    "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
@@ -60,14 +44,6 @@
     "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-    "version": "PMK 131/2024 & Coretax 2025",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
-    "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
@@ -92,14 +68,6 @@
     "version": "2023 Updated",
     "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
-    "version": "PMK 131/2024 & Coretax 2025",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },

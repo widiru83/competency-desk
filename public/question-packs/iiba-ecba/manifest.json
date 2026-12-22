@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-iiba-ecba",
   "trackId": "IIBA-ECBA",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33133,
   "uncompressedSizeBytes": 411343,
-  "sha256": "d076206cc3f91f9535938898f11d7670a37dcc5a1863c03e548036af06dff658",
-  "uncompressedSha256": "2722af11b62bef3890b4fe0aab87f1e7c16079f5dba1271df9ec6d4d7861f181",
+  "sha256": "f3a1c894ffc825150f61b222c5001381cae907b45428a2e733f1eab87b827f6e",
+  "uncompressedSha256": "0209350cb2c81ce2cae8f3910ee2113a7c653a8e2ca08f843781ab3967de95d6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/iiba-ecba/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/iiba-ecba/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

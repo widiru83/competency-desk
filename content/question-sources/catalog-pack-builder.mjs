@@ -591,15 +591,15 @@ const TIER_SPEC = [
 
 function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom) {
   let primaryId = safeRefId;
-  if (track.trackId === 'PBJ-LKPP-L1' || /lkpp|perpres|hps|jaminan pelaksanaan|e-katalog|pokja/i.test(conceptEn)) {
+  if (track.trackId === 'PBJ-LKPP-L1' || /\b(lkpp|perpres|hps|jaminan pelaksanaan|e-katalog|pokja)\b/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-LKPP-PBJ-ID')) primaryId = 'REF-LKPP-PBJ-ID';
-  } else if (track.trackId === 'UU-PDP-DPO' || /uu pdp|ppdp|3x24 jam|data pribadi|subjek data/i.test(conceptEn)) {
+  } else if (track.trackId === 'UU-PDP-DPO' || /\b(uu pdp|ppdp|3x24 jam|data pribadi|subjek data)\b/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-UU-PDP-27-2022')) primaryId = 'REF-UU-PDP-27-2022';
-  } else if (track.trackId === 'BNSP-PM' || track.trackId === 'BNSP-K3-HSE' || /bnsp|skkni|smk3|pp 50|hiradc|loto|p2k3/i.test(conceptEn)) {
+  } else if (track.trackId === 'BNSP-PM' || track.trackId === 'BNSP-K3-HSE' || /\b(bnsp|skkni|smk3|pp 50|hiradc|loto|p2k3)\b/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-BNSP-SKKNI-PM-K3')) primaryId = 'REF-BNSP-SKKNI-PM-K3';
-  } else if (track.trackId === 'BSMR-BANK-RISK' || /pojk|atmr|car |lcr|bsmr|bank umum/i.test(conceptEn)) {
+  } else if (track.trackId === 'BSMR-BANK-RISK' || /\b(pojk|atmr|car|lcr|bsmr|bank umum)\b/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-OJK-POJK18-RISK')) primaryId = 'REF-OJK-POJK18-RISK';
-  } else if (track.trackId === 'TAX-BREVET-AB' || /pph|ppn|kup|fiskal|brevet|faktur pajak/i.test(conceptEn)) {
+  } else if (track.trackId === 'TAX-BREVET-AB' || /\b(pph|ppn|kup|fiskal|brevet|faktur pajak)\b/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-DJP-TAX-HPP-ID')) primaryId = 'REF-DJP-TAX-HPP-ID';
   } else if (/chip|semiconductor|cmos|cpu pipelin|sram|silicon|tpm/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-IEEE-SEMICONDUCTOR-CHIP')) {
     primaryId = 'REF-IEEE-SEMICONDUCTOR-CHIP';
@@ -1856,7 +1856,7 @@ export function generateCurriculumQuestionsForTrack(track) {
           : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.5',
+        version: '1.0.6',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -1945,7 +1945,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.5',
+      version: '1.0.6',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-contract-mgmt",
   "trackId": "CONTRACT-MGMT",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34572,
   "uncompressedSizeBytes": 422664,
-  "sha256": "317486efd749b1bd00a2f18f3414f9b8f376953ef08e4e7a57b8d138dc163f97",
-  "uncompressedSha256": "bd9bd38b9968b7d187e721a50d016011e483a2efa7a47db3fdc64c166ab3ec2b",
+  "sha256": "892bb56d37686bfb3776825ecc90cb7054b5df849a9dcc91416381b809340625",
+  "uncompressedSha256": "e50b8438f2f07cb35d099550e5652b6f02b23e122d40152be9d3d119130a6cd1",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/contract-mgmt/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/contract-mgmt/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

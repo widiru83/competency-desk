@@ -37,6 +37,8 @@ export interface QuestionBankAuditReport {
   empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION';
   independentlyReviewedCount?: number;
   substantiveRefMappedCount?: number;
+  similarityCheckTruncated?: boolean;
+  similarityCheckCapWarning?: string;
 }
 
 export function normalizeQuestionText(text: string): string {
@@ -201,7 +203,12 @@ export function auditQuestionBank(
   }
 
   const nearDuplicates: SimilarityPair[] = [];
-  const maxPairsCheck = Math.min(items.length, 600);
+  const MAX_SIMILARITY_ITEMS = 600;
+  const similarityCheckTruncated = items.length > MAX_SIMILARITY_ITEMS;
+  const similarityCheckCapWarning = similarityCheckTruncated
+    ? `Pairwise 3-gram similarity cap reached (${MAX_SIMILARITY_ITEMS} of ${items.length} items checked); run chunked cross-pair audit beyond 600 items.`
+    : undefined;
+  const maxPairsCheck = Math.min(items.length, MAX_SIMILARITY_ITEMS);
   for (let i = 0; i < maxPairsCheck; i++) {
     for (let j = i + 1; j < maxPairsCheck; j++) {
       const simEn = jaccardSimilarity(enGrams[i]!.grams, enGrams[j]!.grams);
@@ -349,5 +356,7 @@ export function auditQuestionBank(
     substantiveRefMappedCount: items.filter((q) =>
       Boolean(q.referenceMappings?.some((m) => m.sourceRole !== 'BLUEPRINT_COVERAGE'))
     ).length,
+    similarityCheckTruncated,
+    similarityCheckCapWarning,
   };
 }

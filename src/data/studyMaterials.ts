@@ -310,8 +310,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Peran PA/KPA/PPK/Pokja, penyusunan HPS, e-Purchasing/e-Katalog, Jaminan Pelaksanaan 5%, dan denda 1 permil/hari.',
     },
     overview: {
-      en: 'Governs Indonesian central/regional government and ministry procurement transparency under Perpres No. 16/2018, Perpres No. 12/2021, and Second Amendment Perpres No. 46/2025 (enacted April 30, 2025).',
-      id: 'Mengatur tata kelola pengadaan pemerintah RI berdasarkan Perpres No. 16/2018, Perpres No. 12/2021, serta Perubahan Kedua Perpres No. 46 Tahun 2025 (berlaku 30 April 2025).',
+      en: 'Governs Indonesian public procurement transparency under Perpres 16/2018, Perpres 12/2021, and Second Amendment Perpres 46/2025 (eff. Apr 30, 2025: Pemerintah Desa Pasal 64A–64C, Rp400M direct construction threshold, e-purchasing priority, removal of Toko Daring statutory term into E-Marketplace/Katalog Elektronik).',
+      id: 'Mengatur tata kelola pengadaan pemerintah RI berdasar Perpres 16/2018, Perpres 12/2021, dan Perpres No. 46 Tahun 2025 (mencakup Pemerintah Desa Pasal 64A–64C, batas Konstruksi Pengadaan Langsung Rp400 juta, penghapusan frasa Toko Daring menjadi ekosistem e-purchasing Katalog Elektronik/lokapasar, serta penguatan PDN/UMK).',
     },
     sections: [
       {
@@ -365,8 +365,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Data pribadi umum vs spesifik, 6 dasar pemrosesan sah, notifikasi kebocoran 3×24 jam, transfer lintas batas, dan sanksi.',
     },
     overview: {
-      en: 'Enacted as Indonesia comprehensive privacy statute (fully enforced from October 2024), UU No. 27/2022 binds electronic and non-electronic Controllers and Processors handling resident data.',
-      id: 'UU No. 27 Tahun 2022 mewajibkan Pengendali maupun Prosesor Data Pribadi baik publik maupun swasta menerapkan kepatuhan pemrosesan, DPIA, dan pelaporan insiden.',
+      en: 'Enacted as Indonesia comprehensive privacy statute (UU No. 27/2022 eff. Oct 2024) and implemented by PP No. 33 Tahun 2026 (enacted Jul 16, 2026; 225 articles across 12 chapters; full operational transition ending Jan 16, 2027), binding Controllers and Processors.',
+      id: 'UU No. 27 Tahun 2022 beserta aturan pelaksananya PP No. 33 Tahun 2026 (disahkan 16 Juli 2026, 225 pasal / 12 bab, masa transisi 6 bulan s.d. 16 Jan 2027) mewajibkan Pengendali & Prosesor Data menjaga kepatuhan pemrosesan, DPIA, dan pelaporan insiden.',
     },
     sections: [
       {
@@ -496,8 +496,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Sistem self-assessment KUP, PPh 21 TER & PPh 23 (2%), pengkreditan PPN Keluaran-Masukan, dan Koreksi Fiskal PSAK.',
     },
     overview: {
-      en: 'Structured around UU HPP No. 7/2021, PMK 131/2024 (12% statutory VAT with 11/12 DPP nilai lain yielding 11% effective for non-luxury BKP/JKP vs full 12% for luxury PPnBM), and PER-11/PJ/2025 Coretax DJP reporting.',
-      id: 'Disusun merujuk UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (tarif PPN 12% × DPP Nilai Lain 11/12 = efektif 11% untuk BKP/JKP non-mewah vs 12% penuh barang mewah PPnBM), serta pelaporan Coretax DJP PER-11/PJ/2025.',
+      en: 'Structured around UU HPP No. 7/2021, PMK 131/2024 (12% × 11/12 DPP nilai lain = 11% effective non-luxury BKP/JKP vs 12% luxury PPnBM), PMK 11/2025 (consolidating DPP nilai lain/besaran tertentu, amended by PMK 53/2025 removing crypto trading VAT), and Coretax PER-11/PJ/2025 amended by PER-12/PJ/2026 (eff. Oct 1, 2026 replace-scheme SPT Masa PPN).',
+      id: 'Disusun merujuk UU HPP No. 7/2021, PMK 131/2024 (PPN 12% × DPP Nilai Lain 11/12 = efektif 11% non-mewah vs 12% mewah PPnBM), PMK 11/2025 jo. PMK 53/2025 (konsolidasi DPP Nilai Lain & pembebasan PPN kripto), serta PER-11/PJ/2025 yang diubah oleh PER-12/PJ/2026 (berlaku 1 Okt 2026: pembetulan SPT Masa PPN memakai skema replace penuh di Coretax).',
     },
     sections: [
       {
@@ -780,8 +780,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Prompt terstruktur JSON, sitasi RAG anti-halusinasi, pertahanan OWASP GenAI LLM Top 10 (2026) & proteksi PII.',
     },
     overview: {
-      en: 'Equips cross-functional professionals to ground, evaluate, and safely automate daily work aligned with the OWASP GenAI LLM Top 10 2026 release (Aug 2026) and NIST AI RMF.',
-      id: 'Membekali pekerja lintas fungsi menyusun prompt terverifikasi dan menerapkan kontrol keamanan OWASP GenAI LLM Top 10 edisi Agustus 2026.',
+      en: 'Equips cross-functional professionals to ground, evaluate, and safely automate daily work aligned with the OWASP GenAI LLM Top 10 2026 release (Aug 3, 2026) and NIST AI RMF.',
+      id: 'Membekali pekerja lintas fungsi menyusun prompt terverifikasi dan menerapkan kontrol keamanan OWASP GenAI LLM Top 10 edisi Agustus 2026 (dirilis 3 Agt 2026).',
     },
     sections: [
       {
@@ -894,8 +894,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: '6 Prinsip Inti, 7 Domain Kinerja, 40 Proses Non-Preskriptif, serta penguatan tata kelola AI, PMO & Keberlanjutan di PMP (33/41/26%).',
     },
     overview: {
-      en: 'PMI released PMBOK® Guide Eighth Edition (digital Nov 2025, print Jan 2026; Second Printing Errata Apr 2026 clarifying scope, estimation techniques, and fallback risk responses) aligned with July 2026 PMP ECO (~40% predictive / ~60% agile-hybrid + case studies).',
-      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026 / ralat Apr 2026) selaras dengan PMP ECO Juli 2026 (~40% prediktif / ~60% agile-hibrida & format studi kasus): People 33%, Process 41%, Business Environment 26%.',
+      en: 'PMI released PMBOK® Guide Eighth Edition (digital Nov 2025, print Jan 2026; Second Printing Errata Apr 2026 fixing Table 2-6 Scope Creep % = Unplanned Deliverables/Total Deliverables × 100 and Requirements Stability % = Unchanged/Total Requirements × 100 on p. 46, plus Start-to-finish (SF) successor/predecessor wording on p. 185) aligned with July 2026 PMP ECO (~40% predictive / ~60% agile-hybrid + case studies).',
+      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026 / Ralat Cetakan Kedua Apr 2026 yang meluruskan rumus Scope Creep % & Requirements Stability % hal. 46 Tabel 2-6 serta definisi Start-to-finish hal. 185) selaras PMP ECO Juli 2026 (~40% prediktif / ~60% agile-hibrida): People 33%, Process 41%, Business Environment 26%.',
     },
     sections: [
       {

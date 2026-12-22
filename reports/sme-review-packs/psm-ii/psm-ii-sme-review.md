@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PSM-II (v1.0.5)
+# SME Offline Review Sheet — PSM-II (v1.0.6)
 
-- **Generated**: `2026-12-21T23:54:38.500Z`
-- **Package Version**: `v1.0.5`
-- **Package SHA-256**: `0a05b83a1972a60e9f5d44be91e2ef6e05e3d7486ce74c553994e509afc5fa98`
+- **Generated**: `2026-12-22T00:35:30.544Z`
+- **Package Version**: `v1.0.6`
+- **Package SHA-256**: `a559594b8fa5833d7550efea64efcc75e929ee999dea5776ebcd7b4b1b7dc324`
 - **Items Count**: `62`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

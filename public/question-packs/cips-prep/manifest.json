@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-cips-prep",
   "trackId": "CIPS-PREP",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34644,
   "uncompressedSizeBytes": 429685,
-  "sha256": "cd57fc230b804cadb0cb5adcc6406c6fc1d40f5d3a42b10ce5a7a7ec16129013",
-  "uncompressedSha256": "acb49d53cbbb54bc044028013a6a6c30c81d06f3d108c37ecf781c870418cc9c",
+  "sha256": "a018bb93bd7e754ab1aaaa8c7c1fa6edc4eb2f7a8f3fb4f53d6e83bf990ce4c0",
+  "uncompressedSha256": "f8bd007a359975fe4e20ab2f5e78f9eb0d252604c21c1893a5a6459cf0c6fe1e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/cips-prep/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/cips-prep/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

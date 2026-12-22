@@ -1,40 +1,400 @@
 [
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Planning, RUP & HPS Estimation",
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Perpres 46/2025",
+    "section": "Ruang Lingkup Desa (Pasal 64A-64C)",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PBJ-LKPP-L1"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Selection, Tender, SPSE & e-Katalog",
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 26 Perpres PBJ",
+    "section": "Penyusunan & Penetapan HPS",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PBJ-LKPP-L1"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 26 Perpres PBJ & PMK 131/2024",
+    "section": "Komponen Keuntungan & PPN dalam HPS",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PBJ-LKPP-L1"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contract Execution, Bonds & Delay Penalties",
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 20 Pemaketan",
+    "section": "Larangan Pemecahan Paket",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PBJ-LKPP-L1"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — PA/KPA/PPK/Pokja Ethics, TKDN & Protests",
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 11-13 Pelaku PBJ",
+    "section": "Pemisahan Tugas PPK dan Pokja Pemilihan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 66 PDN & TKDN",
+    "section": "Kewajiban Penggunaan Produk Dalam Negeri",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 22 RUP / SIRUP",
+    "section": "Pengumuman Rencana Umum Pengadaan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 18 & 47 Swakelola",
+    "section": "Klasifikasi Penyelenggara Swakelola Tipe I-IV",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 19 Spesifikasi Teknis",
+    "section": "Aturan Penyebutan Merek Terbatas",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 3 Jenis Pengadaan",
+    "section": "Jasa Konsultansi vs Jasa Lainnya",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 65 Porsi UMK-K",
+    "section": "Alokasi 40% Usaha Mikro, Kecil & Koperasi",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 68 Pengadaan Berkelanjutan",
+    "section": "Aspek Ekonomi, Sosial & Lingkungan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 21 Konsolidasi Pengadaan",
+    "section": "Strategi Konsolidasi UKPBJ",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 38 Perpres 46/2025",
+    "section": "Batas Nilai Pengadaan Langsung Konstruksi Rp 400 Juta",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 1 & 38 Perpres 46/2025",
+    "section": "Transformasi E-Purchasing & Katalog Elektronik",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 38 & 50 e-Purchasing",
+    "section": "Prioritas E-Purchasing Katalog Elektronik",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 41 Pemilihan Konsultan",
+    "section": "Metode Seleksi Jasa Konsultansi",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 44 Kualifikasi",
+    "section": "Prakualifikasi vs Pascakualifikasi",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Evaluasi Kualitas dan Biaya",
+    "section": "Rumus Evaluasi Teknis dan Biaya Konsultansi",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 40 E-Reverse Auction",
+    "section": "Tata Cara Pemasukan Harga Berulang",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 33 & Evaluasi Harga",
+    "section": "Klarifikasi Penawaran di Bawah 80% HPS",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 50-51 Sanggah",
+    "section": "Perbedaan Sanggah dan Sanggah Banding",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 51 Tender/Seleksi Gagal",
+    "section": "Tindak Lanjut Tender Ulang",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 38 ayat (5)",
+    "section": "Kriteria Khusus Penunjukan Langsung",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 38 Tender Cepat & SIKaP",
+    "section": "Prasyarat Pelaksanaan Tender Cepat",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal KSO & Kemitraan",
+    "section": "Tanggung Jawab Renteng KSO",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 33 Jaminan Pelaksanaan",
+    "section": "Aturan Jaminan di Bawah 80% HPS",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 79 & Klausul SSKK",
+    "section": "Denda Keterlambatan 1 Permil & Dasar SSKK",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 54 Perubahan Kontrak",
+    "section": "Batas Penambahan Nilai Kontrak 10%",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 27 Jenis Kontrak",
+    "section": "Lumsum vs Harga Satuan vs Waktu Penugasan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 29 Uang Muka",
+    "section": "Batas Persentase Uang Muka",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 52 SPPBJ",
+    "section": "Prasyarat Penerbitan SPPBJ",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 55 Keadaan Kahar",
+    "section": "Prosedur Pemberitahuan 14 Hari Kalender",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 56 Pemberian Kesempatan",
+    "section": "Penyelesaian Kontrak Melampaui Tahun Anggaran",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 53 Penyesuaian Harga",
+    "section": "Syarat Kontrak Tahun Jamak Bulan Ke-13",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 35 & 57 Serah Terima",
+    "section": "Retensi 5% vs Jaminan Pemeliharaan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 78 Pemutusan & Sanksi",
+    "section": "Pemutusan Kontrak Sepihak & Pencairan Jaminan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 53 & Pengendalian Kontrak",
+    "section": "Larangan Pengalihan Pekerjaan Utama",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 7 Etika Pengadaan",
+    "section": "Pencegahan Benturan Kepentingan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 78 Sanksi Daftar Hitam",
+    "section": "Durasi Daftar Hitam 1 vs 2 Tahun",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 77 Pengawasan & Pengaduan",
+    "section": "Peran APIP dalam Penanganan Pengaduan",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 6 Prinsip Pengadaan",
+    "section": "Prinsip Transparan vs Terbuka",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 74-75 SDM & UKPBJ",
+    "section": "Kelembagaan UKPBJ & Jabatan Fungsional PBJ",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 70-71 Sistem Elektronik",
+    "section": "Keterbukaan Penjelasan & Jejak Audit SPSE",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 11-14 Tata Kelola Dokumen",
+    "section": "Penyimpanan Arsip Pemilihan & Kontrak",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 7 & 78 Anti-Persekongkolan",
+    "section": "Deteksi Indikasi Persekongkolan Horizontal",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 76 Pengawasan Internal",
+    "section": "Probity Audit Preventif APIP",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 67 Preferensi Harga",
+    "section": "Perhitungan Harga Evaluasi Akhir (HEA)",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 85 Penyelesaian Sengketa",
+    "section": "Musyawarah, Mediasi & LPS LKPP",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PBJ-LKPP-L1"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025",
+    "version": "Pasal 7 Anti-Gratifikasi & Korupsi",
+    "section": "Larangan Fasilitas Penyedia Saat Pemeriksaan",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PBJ-LKPP-L1"

@@ -140,12 +140,12 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
 
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.5 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.6 installed/i);
 
     await page.getByPlaceholder(/Search track ID/i).fill('KANBAN-PRO-PK1');
     const kanbanRow = page.getByTestId('pack-row-KANBAN-PRO-PK1');
     await kanbanRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.5 installed/i);
+    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.6 installed/i);
 
     // 3. Pre-Exam Transparency Notice (M-02) + Study Mode Complete 11-Field Learning Experience + BL-012 Report Issue + Save/Notes
     await page.goto('./#/exam-simulator?track=PSM-II&mode=study_mode');
@@ -206,7 +206,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.5 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.6 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

@@ -9,9 +9,9 @@
   },
   {
     "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-    "version": "LLM Top 10:2026 (Aug 4, 2026)",
+    "version": "LLM Top 10:2026 (Aug 3, 2026)",
     "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-    "url": "https://genai.owasp.org/llm-top-10/",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "NLP"
   },
@@ -33,9 +33,9 @@
   },
   {
     "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-    "version": "LLM Top 10:2026 (Aug 4, 2026)",
+    "version": "LLM Top 10:2026 (Aug 3, 2026)",
     "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-    "url": "https://genai.owasp.org/llm-top-10/",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "NLP"
   },
@@ -57,9 +57,9 @@
   },
   {
     "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-    "version": "LLM Top 10:2026 (Aug 4, 2026)",
+    "version": "LLM Top 10:2026 (Aug 3, 2026)",
     "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-    "url": "https://genai.owasp.org/llm-top-10/",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "NLP"
   }

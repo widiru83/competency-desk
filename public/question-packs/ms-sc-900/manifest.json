@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ms-sc-900",
   "trackId": "MS-SC-900",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 35711,
   "uncompressedSizeBytes": 429130,
-  "sha256": "582c75a7c1e990d8f8fd227451496a6c65f71c8a3f85392bb8dbba958370a39d",
-  "uncompressedSha256": "a2cc3ede7683feb49302ce5351982f790d69f3a11ff8717c9568fa7ff1e98681",
+  "sha256": "469e143c93b4171ddcbe552dd0969ce0d30c85c6999190eb9f9d89c36d7aa530",
+  "uncompressedSha256": "17c82e45fbf092e767ace00975a42cc1185cc7490c194b504a72f6013ccdce6d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ms-sc-900/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/ms-sc-900/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

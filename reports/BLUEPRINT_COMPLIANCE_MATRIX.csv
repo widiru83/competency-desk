@@ -813,9 +813,9 @@ ANTIVIRUS-EDR,CD-BP-1.0,100,50,sandbox_analysis,25,25,13,12,Scaled / Internal
 ANTIVIRUS-EDR,CD-BP-1.0,100,50,prevention_hardening,25,25,12,13,Scaled / Internal
 ANTIVIRUS-EDR,CD-BP-1.0,100,50,ransomware_ir,25,25,12,13,Scaled / Internal
 PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_planning,25,25,13,12,Scaled / Internal
-PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_selection,30,30,15,15,Scaled / Internal
+PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_selection,30,30,13,17,Scaled / Internal
 PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_contracts,25,25,12,13,Scaled / Internal
-PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_gov,20,20,10,10,Scaled / Internal
+PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_gov,20,20,12,8,Scaled / Internal
 UU-PDP-DPO,CD-BP-1.0,100,50,pdp_principles,25,25,13,12,Scaled / Internal
 UU-PDP-DPO,CD-BP-1.0,100,50,pdp_rights,25,25,13,12,Scaled / Internal
 UU-PDP-DPO,CD-BP-1.0,100,50,pdp_breach,25,25,12,13,Scaled / Internal
@@ -829,9 +829,9 @@ BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_liq_capital,30,30,15,15,Scaled / Internal
 BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_ops_gov,20,20,10,10,Scaled / Internal
 BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_comp_rep,20,20,10,10,Scaled / Internal
 TAX-BREVET-AB,CD-BP-1.0,100,50,tax_kup,25,25,13,12,Scaled / Internal
-TAX-BREVET-AB,CD-BP-1.0,100,50,tax_pph,30,30,15,15,Scaled / Internal
+TAX-BREVET-AB,CD-BP-1.0,100,50,tax_pph,30,30,13,17,Scaled / Internal
 TAX-BREVET-AB,CD-BP-1.0,100,50,tax_ppn,25,25,12,13,Scaled / Internal
-TAX-BREVET-AB,CD-BP-1.0,100,50,tax_fiscal_recon,20,20,10,10,Scaled / Internal
+TAX-BREVET-AB,CD-BP-1.0,100,50,tax_fiscal_recon,20,20,12,8,Scaled / Internal
 BNSP-K3-HSE,CD-BP-1.0,100,50,k3_law,25,25,13,12,Scaled / Internal
 BNSP-K3-HSE,CD-BP-1.0,100,50,k3_hazard,30,30,15,15,Scaled / Internal
 BNSP-K3-HSE,CD-BP-1.0,100,50,k3_ops,25,25,12,13,Scaled / Internal

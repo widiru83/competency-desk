@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-iso-27001-li",
   "trackId": "ISO-27001-LI",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 35299,
   "uncompressedSizeBytes": 425466,
-  "sha256": "adc4ed7db68b5b1625c1f9c3847c5bec55406e995071a2ce4069f7e513e9194d",
-  "uncompressedSha256": "00aa222a34a1ca8883af0caefc8e8e21e7d71d7e3c9696663e6459f2a2dcc111",
+  "sha256": "99ea2e3aff26981d1fba96822d659b42c5ba3e8787d81abe540ec55728ce528f",
+  "uncompressedSha256": "4c6a166fcf16363c929fca638eb35884f88c32433bf08e99bb7b36aeb6f6d5e0",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/iso-27001-li/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/iso-27001-li/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

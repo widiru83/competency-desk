@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ms-pl-300",
   "trackId": "MS-PL-300",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33538,
+  "compressedSizeBytes": 33539,
   "uncompressedSizeBytes": 431962,
-  "sha256": "5cac585762dc06e747bfabf30f47f3886612ec63fae3918ee11f2d004084fc1f",
-  "uncompressedSha256": "ae3aa18c2f0cbfc93f832d29d259b0f96974cf46b07e7f691b3890cc6bdb1a36",
+  "sha256": "ba9e7b95f950db3aeca908cc1f58ab6bc2b0ceb1e3c05195539666a7e5a4fe2f",
+  "uncompressedSha256": "11cfacfe8786f6465cb15d28b1d5b3920e6b556157450687953540b3bea82881",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ms-pl-300/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/ms-pl-300/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

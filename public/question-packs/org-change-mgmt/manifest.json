@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-org-change-mgmt",
   "trackId": "ORG-CHANGE-MGMT",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33439,
   "uncompressedSizeBytes": 428089,
-  "sha256": "0380db3c4259e5b29631055e436a35851288b7efab4395302a4f564160182283",
-  "uncompressedSha256": "e8da4d55142e665811ac127e398c85b1d0e1856e1f1138577eca3011e558a334",
+  "sha256": "e9b24b2608e63b87dab5ddfbc7033bf97b2a2b62b4617643fbdb90d3428b4053",
+  "uncompressedSha256": "bb17f57906735cec6f28429694b1ccb0c9adfa9109ff5395bc1d2563668093ce",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/org-change-mgmt/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/org-change-mgmt/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

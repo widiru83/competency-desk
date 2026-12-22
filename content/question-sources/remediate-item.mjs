@@ -84,10 +84,16 @@ function resolveSubstantiveReferences(q) {
     if (/integrated evaluation|outputs, outtakes|analytics|peso/i.test(title)) refs.push('REF-AMEC-IEF');
     if (/wcag|inclusive/i.test(title)) refs.push('REF-W3C-WCAG22');
     if (/crisis|cipr|prsa|misinformation|spokesperson/i.test(title)) refs.push('REF-CIPR-CRISIS');
-    if (/800-61/i.test(title)) refs.push('REF-NIST-SP800-61R2');
+    if (/nist/i.test(title) || /800-61/i.test(title)) refs.push('REF-NIST-SP800-61R2');
     if (refs.length === 0 || /iabc|ethics|grunig|global standard|gccc/i.test(title)) {
       refs.push('REF-IABC-GLOBAL-STD');
     }
+  } else if (track === 'PBJ-LKPP-L1') {
+    refs.push('REF-LKPP-PBJ-ID', 'REF-CIPS-ISO20400');
+  } else if (track === 'UU-PDP-DPO') {
+    refs.push('REF-UU-PDP-27-2022', 'REF-NIST-SP800-53R5');
+  } else if (track === 'TAX-BREVET-AB') {
+    refs.push('REF-DJP-TAX-HPP-ID', 'REF-AACSB-EXEC-CORP');
   }
 
   return [...new Set(refs)];

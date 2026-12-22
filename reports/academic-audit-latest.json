@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:00:38.165Z",
+  "generatedAt": "2026-12-22T00:41:27.887Z",
   "totalPilotTracks": 218,
   "totalPilotQuestions": 10934,
   "totalErrors": 0,
@@ -21020,14 +21020,14 @@
     {
       "trackId": "PBJ-LKPP-L1",
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 11,
-      "repeatedDecisionProblems": 39,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "distinctRationaleOpeners": 11,
-      "templateRepetitionWarning": true,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "distinctRationaleOpeners": 50,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
@@ -21062,23 +21062,23 @@
         },
         {
           "name": "Longest EN",
-          "hits": 1,
+          "hits": 0,
           "total": 50,
-          "pct": 2,
+          "pct": 0,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 1,
+          "hits": 0,
           "total": 50,
-          "pct": 2,
+          "pct": 0,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 2,
+          "hits": 11,
           "total": 50,
-          "pct": 4,
+          "pct": 22,
           "warn": false
         },
         {
@@ -21123,17 +21123,17 @@
     {
       "trackId": "UU-PDP-DPO",
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 11,
-      "repeatedDecisionProblems": 39,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "distinctRationaleOpeners": 10,
-      "templateRepetitionWarning": true,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "distinctRationaleOpeners": 50,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
@@ -21151,16 +21151,16 @@
         },
         {
           "name": "Always C",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Always D",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
@@ -21172,23 +21172,23 @@
         },
         {
           "name": "Longest ID",
-          "hits": 1,
+          "hits": 2,
           "total": 50,
-          "pct": 2,
+          "pct": 4,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 1,
+          "hits": 14,
           "total": 50,
-          "pct": 2,
+          "pct": 28,
           "warn": false
         },
         {
           "name": "Kw: Escalate",
-          "hits": 13,
+          "hits": 14,
           "total": 50,
-          "pct": 26,
+          "pct": 28,
           "warn": false
         },
         {
@@ -21432,14 +21432,14 @@
     {
       "trackId": "TAX-BREVET-AB",
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "distinctRationaleOpeners": 8,
-      "templateRepetitionWarning": true,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "distinctRationaleOpeners": 50,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
@@ -21481,16 +21481,16 @@
         },
         {
           "name": "Longest ID",
-          "hits": 2,
+          "hits": 4,
           "total": 50,
-          "pct": 4,
+          "pct": 8,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 2,
+          "hits": 10,
           "total": 50,
-          "pct": 4,
+          "pct": 20,
           "warn": false
         },
         {

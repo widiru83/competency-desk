@@ -1,5 +1,18 @@
 # Changelog — Competency Desk
 
+## [1.0.6] — 2026-12-22 (2026 Standards Polish, Wave 1B De-Templating, Human-Gated SME Importer & Benchmark Hardening)
+### Added & Remediated
+- **Wave 1B + Indonesian Tax De-Templating:** Rewrote `#205 PBJ-LKPP-L1` (50 items), `#206 UU-PDP-DPO` (50 items), and `#209 TAX-BREVET-AB` (50 items) into authentic, scenario-rich non-templated items (`repDec = 0`, `repOpener = 0`, `templateRepetitionWarning = false`, heuristic bias `<= 28%`, `0` `"retail omnichannel"` domain bleed), bringing non-templated native tracks to `8 / 218`.
+- **2026 External Standards & Citation Precision:**
+  - Verified and added **`PER-12/PJ/2026`** (eff. Oct 1, 2026 replacing delta with full-replace SPT Masa PPN Pembetulan in Coretax) and **`PMK 11/2025`** (jo. **`PMK 53/2025`** removing crypto asset VAT) to `REF-DJP-TAX-HPP-ID`, `formulaLabData.ts`, `studyMaterials.ts`, and `tax-brevet-ab.mjs`.
+  - Corrected `REF-OWASP-LLM-2026` release date to verified **`August 3, 2026`** (`2026-08-03`).
+  - Verified **`POJK 13/POJK.03/2021 Pasal 37 huruf c`** verbatim from `ojk.go.id` repealing Articles 20, 21, 22, and 24 of `POJK 18/POJK.03/2016`.
+  - Updated `REF-UU-PDP-27-2022` with enacted **`PP No. 33 Tahun 2026`** (Jul 16, 2026; transition ending Jan 16, 2027).
+  - Checked **PMBOK® Guide 8th Ed. April 2026 Errata** (Page 46 Table 2-6 Scope Creep/Stability formulas & Page 185 Section 5 Start-to-Finish) across all 72 PMP questions, formulas & Study Guides (`0` errors in codebase; documented in `REF-PMI-PMBOK-8ED-2025`).
+  - Fixed `/kup/` word-boundary regex in `catalog-pack-builder.mjs` eliminating stray `REF-DJP-TAX-HPP-ID` references on non-tax tracks (`0` leaks across all `218` packs).
+- **Human-Gated SME Review Import Pipeline (`pnpm import:sme-pack`):** Built fail-closed CLI importer rejecting missing reviewer credentials/dates, blocking AI/self-approval reviewer strings, requiring `--po-signoff YYYY-MM-DD:INITIALS`, emitting `REVISE`/`REJECT` remediation backlogs, recomputing SHA-256 checksums, and computing L1–L5 eligibility diffs (`0/10,934` live items promoted).
+- **Security, Similarity-Cap & Realistic Benchmark Hardening:** Added `similarityCheckTruncated` warning above `MAX_SIMILARITY_ITEMS = 600` (`questionValidator.ts`), expanded `src/` security scan (`0` unsafe sinks), and upgraded `tests/performance/browser-benchmark.mjs` to test full `~8.5 kB` payloads up to `100,000` records plus `390x844` mobile and WebKit IndexedDB (`106.85 MB` / `1,000 MB` quota at `10,934` records).
+
 ## [1.0.5] — 2026-12-22 (Standards Remediation, Quality Hardening & Sprint 2 Foundations)
 ### Added & Remediated
 - **2026 External Standards Alignment (`v1.0.5`):** Upgraded HashiCorp Terraform Associate `003` -> `004` (`eff. Jan 8, 2026`, `003` kept `SUPERSEDED`), updated `#205 PBJ-LKPP-L1` (`Perpres No. 46 Tahun 2025` + `1‰` SSKK calculation base note), `#209 TAX-BREVET-AB` (`PMK 131/2024` `12% × 11/12` vs `12%` PPnBM & `PER-11/PJ/2025` Coretax), `#208 BSMR-BANK-RISK` (`POJK 13/POJK.03/2021` Art. 37(c) partial repeal note for `POJK 18/2016`), `#216 PROMPT-AI-WORKPLACE` (`OWASP GenAI LLM Top 10 2026`, `2025` kept `SUPERSEDED`), and `#001 PMP` (`PMBOK® 8th Ed.` Apr 2026 Errata + Jul 2026 ECO notes).

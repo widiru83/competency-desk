@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ai-fund",
   "trackId": "AI-FUND",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34344,
-  "uncompressedSizeBytes": 428614,
-  "sha256": "a663681c1256fe390a8ae6c25199d7c903a3616562e6a405242baa83a9fc68cc",
-  "uncompressedSha256": "6729abff263d04110b2093baf92b9c16621e0a721e3e37757c5053eff33fd685",
+  "compressedSizeBytes": 34386,
+  "uncompressedSizeBytes": 428692,
+  "sha256": "3a718cd11712b897f758538786476c0d575f8c3733cecad8b2deaedd9826d03f",
+  "uncompressedSha256": "2d9da9e91873238e8e55240a9e597c7f19d37f6744ec138fc8055577ccf39443",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ai-fund/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/ai-fund/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

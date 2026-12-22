@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-cryptography",
   "trackId": "CRYPTOGRAPHY",
-  "version": "1.0.5",
-  "publishedAt": "2026-12-21T23:52:24.584Z",
+  "version": "1.0.6",
+  "publishedAt": "2026-12-22T00:35:23.094Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 36714,
-  "uncompressedSizeBytes": 453212,
-  "sha256": "1361e5ad8cc7cb8a5d6608ae61578443e99a3474b5b294b65bcdda883d160573",
-  "uncompressedSha256": "46b4b049fb9960c30c38ce0a065bba1b405be2701c586a291e91dd8ccdd3cba2",
+  "compressedSizeBytes": 35971,
+  "uncompressedSizeBytes": 452721,
+  "sha256": "17acd003d4f9d31d0c4fcb82fbc6f2782e575aee788856a72604b96c00d61df8",
+  "uncompressedSha256": "242101a3441030d8de3e661d95ff11c26a3387dfe89f9d6fc7f0d1d4003e7561",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/cryptography/questions-v1.0.5.json.gz",
+  "downloadPath": "question-packs/cryptography/questions-v1.0.6.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.5",
-      "date": "2026-12-21",
+      "version": "1.0.6",
+      "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]
