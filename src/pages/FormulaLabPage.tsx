@@ -59,7 +59,7 @@ export const FormulaLabPage: React.FC = () => {
     <div className="space-y-6">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-          <Calculator className="h-6 w-6 text-blue-700" />
+          <Calculator className="h-6 w-6 text-emerald-700" />
           Formula Lab
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
@@ -85,7 +85,7 @@ export const FormulaLabPage: React.FC = () => {
           <button
             type="button"
             onClick={() => setDomain('ALL')}
-            className={`rounded-lg px-3 py-1.5 text-xs font-semibold ${domain === 'ALL' ? 'bg-blue-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}`}
+            className={`rounded-lg px-3 py-1.5 text-xs font-semibold ${domain === 'ALL' ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}`}
           >
             All ({FORMULA_LAB_ITEMS.length})
           </button>
@@ -95,7 +95,7 @@ export const FormulaLabPage: React.FC = () => {
               type="button"
               onClick={() => setDomain(dk)}
               className={`rounded-lg px-3 py-1.5 text-xs font-semibold ${
-                domain === dk ? 'bg-blue-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
+                domain === dk ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
               }`}
             >
               {FORMULA_DOMAIN_LABELS[dk][lang]}
@@ -114,11 +114,11 @@ export const FormulaLabPage: React.FC = () => {
               onClick={() => setSelectedId(f.id)}
               className={`block w-full rounded-xl border p-3.5 text-left transition ${
                 f.id === active.id
-                  ? 'border-blue-700 bg-blue-50 dark:border-blue-500 dark:bg-blue-950/60'
+                  ? 'border-emerald-700 bg-emerald-50 dark:border-emerald-500 dark:bg-emerald-950/60'
                   : 'border-slate-200 bg-white hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800'
               }`}
             >
-              <div className="text-[11px] font-semibold text-blue-700 uppercase dark:text-blue-400">
+              <div className="text-[11px] font-semibold text-emerald-700 uppercase dark:text-emerald-400">
                 {FORMULA_DOMAIN_LABELS[f.domain][lang]}
               </div>
               <div className="text-sm font-bold text-slate-900 dark:text-white">{f.name[lang]}</div>
@@ -166,7 +166,7 @@ export const FormulaLabPage: React.FC = () => {
 
             <div className="flex flex-col justify-center rounded-xl bg-white p-4 sm:col-span-2 dark:bg-slate-900">
               <div className="text-xs font-semibold text-slate-500 uppercase">Computed Result</div>
-              <div className="tnum mt-1 text-2xl font-bold text-blue-700 dark:text-blue-400">
+              <div className="tnum mt-1 text-2xl font-bold text-emerald-700 dark:text-emerald-400">
                 {computed.formatted}
               </div>
               <div className="mt-1 font-mono text-xs text-slate-500">{computed.steps[lang]}</div>

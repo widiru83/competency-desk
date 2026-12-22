@@ -181,7 +181,7 @@ export const QuestionBankPage: React.FC = () => {
                     onClick={() => setExpandedId(open ? null : q.id)}
                     className="flex-1 text-left"
                   >
-                    <div className="mb-1 flex flex-wrap items-center gap-2 text-[11px] font-semibold text-blue-700 dark:text-blue-400">
+                    <div className="mb-1 flex flex-wrap items-center gap-2 text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
                       <span className="font-mono">{q.id}</span>
                       <span>· {q.domainKey}</span>
                       <span>· {q.bloomLevel}</span>
@@ -190,7 +190,7 @@ export const QuestionBankPage: React.FC = () => {
                     <p className="text-sm font-medium text-slate-900 dark:text-white">{q.stem[lang]}</p>
                     <div className="mt-2 flex flex-wrap items-center gap-2 text-[11px] text-slate-600 dark:text-slate-400">
                       <span className="inline-flex items-center gap-1 rounded-md bg-slate-100 px-2 py-0.5 font-medium dark:bg-slate-800">
-                        <BookOpen className="h-3 w-3 text-blue-600" />
+                        <BookOpen className="h-3 w-3 text-emerald-600" />
                         {primaryRef ? `${primaryRef.authorOrOrg} — ${primaryRef.exactTitle} (${primaryRef.publicationYear})` : `${q.referenceTitle} (${q.referenceVersion})`}
                       </span>
                       {primaryMap?.relevantSection && (
@@ -202,7 +202,7 @@ export const QuestionBankPage: React.FC = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={(e) => e.stopPropagation()}
-                          className="inline-flex items-center gap-1 font-semibold text-blue-700 hover:underline dark:text-blue-400"
+                          className="inline-flex items-center gap-1 font-semibold text-emerald-700 hover:underline dark:text-emerald-400"
                         >
                           <ExternalLink className="h-3 w-3" />
                           {lang === 'id' ? 'Sumber Resmi' : 'Official Source'}

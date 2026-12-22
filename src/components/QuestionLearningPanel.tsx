@@ -133,7 +133,7 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
       <div className="grid gap-3 md:grid-cols-2">
         {question.underlyingConcept && (
           <div className="rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900">
-            <div className="font-bold text-blue-800 dark:text-blue-300">
+            <div className="font-bold text-emerald-800 dark:text-emerald-300">
               {lang === 'id' ? 'Konsep Dasar' : 'Underlying Concept'}
             </div>
             <p className="mt-1 text-slate-700 dark:text-slate-300">{question.underlyingConcept[lang]}</p>
@@ -168,8 +168,8 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
 
       {/* Mathematical 10-Field Breakdown when applicable */}
       {question.isMath && question.mathBreakdown && (
-        <div className="space-y-2 rounded-lg border border-blue-200 bg-blue-50/60 p-3 dark:border-blue-900 dark:bg-blue-950/30">
-          <div className="flex items-center gap-1.5 font-bold text-blue-950 dark:text-blue-200">
+        <div className="space-y-2 rounded-lg border border-emerald-200 bg-emerald-50/60 p-3 dark:border-emerald-900 dark:bg-emerald-950/30">
+          <div className="flex items-center gap-1.5 font-bold text-emerald-950 dark:text-emerald-200">
             <Calculator className="h-4 w-4" />
             {lang === 'id' ? 'Rincian Penyelesaian Kuantitatif' : 'Structured Quantitative Breakdown'}
           </div>
@@ -206,7 +206,7 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
                       <span className="font-semibold text-slate-900 dark:text-white">
                         {entry?.exactTitle ?? rm.referenceId}
                       </span>
-                      <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-bold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
+                      <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
                         {rm.classification.toUpperCase()}
                       </span>
                       <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
@@ -229,7 +229,7 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
                         href={refHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-blue-700 hover:bg-blue-50 dark:bg-slate-800 dark:text-blue-300"
+                        className="inline-flex items-center gap-1 rounded bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-emerald-700 hover:bg-emerald-50 dark:bg-slate-800 dark:text-emerald-300"
                       >
                         <ExternalLink className="h-3 w-3" />
                         {lang === 'id' ? 'Buka Sumber' : 'Open Link'}
@@ -319,7 +319,7 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
               if (onPracticeRelated) onPracticeRelated(relatedIds);
               else navigate(`/exam-simulator?track=${encodeURIComponent(question.trackId)}&specific=${encodeURIComponent(relatedIds.join(','))}`);
             }}
-            className="inline-flex items-center gap-1 rounded-lg bg-blue-700 px-2.5 py-1.5 font-semibold text-white hover:bg-blue-800"
+            className="inline-flex items-center gap-1 rounded-lg bg-emerald-700 px-2.5 py-1.5 font-semibold text-white hover:bg-emerald-800"
           >
             <Play className="h-3.5 w-3.5" />
             Practice Related ({relatedIds.length})

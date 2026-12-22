@@ -88,11 +88,12 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      {/* Hero Banner */}
-      <section className="rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 p-6 text-white shadow-md sm:p-8 dark:border-slate-700">
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
-          <div className="space-y-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 px-3 py-1 text-xs font-semibold text-emerald-300">
+      {/* Sencha-Inspired Enterprise Hero Banner */}
+      <section className="sencha-hero relative overflow-hidden rounded-xl border border-emerald-900/60 p-6 text-white shadow-md sm:p-8 dark:border-emerald-800/50">
+        <div className="sencha-grid-bg pointer-events-none absolute inset-0" />
+        <div className="relative flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+          <div className="space-y-3">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#86bc40]/40 bg-[#86bc40]/15 px-3 py-1 text-xs font-semibold text-[#bef264]">
               <Sparkles className="h-3.5 w-3.5" />
               {lang === 'id'
                 ? '100% Gratis · Offline-First · Tanpa Login'
@@ -105,30 +106,56 @@ export const HomePage: React.FC = () => {
                   : `Welcome back, ${profile.displayName}`
                 : 'Competency Desk — Free Web Edition'}
             </h1>
-            <p className="max-w-2xl text-sm text-slate-300">
+            <p className="max-w-2xl text-sm leading-relaxed text-slate-300">
               {lang === 'id'
                 ? 'Pelajari konsep, simulasikan ujian profesional & akademik secara lokal, evaluasi kalibrasi keyakinan, dan terbitkan sertifikat pencapaian independen.'
                 : 'Practice structured professional and academic assessments locally, calibrate confidence against real evidence, and earn offline-ready achievement certificates.'}
             </p>
+            <div className="flex flex-wrap gap-3 pt-1">
+              <button
+                type="button"
+                onClick={() => navigate('/exam-simulator')}
+                className="inline-flex items-center gap-2 rounded-lg border border-[#86bc40]/50 bg-[#15803d] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166534]"
+              >
+                <Play className="h-4 w-4" />
+                {lang === 'id' ? 'Mulai Simulator Ujian' : 'Open Exam Simulator'}
+              </button>
+              <button
+                type="button"
+                onClick={() => navigate('/downloads')}
+                className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
+              >
+                <Download className="h-4 w-4" />
+                {lang === 'id' ? 'Pusat Unduhan' : 'Download Center'}
+              </button>
+            </div>
           </div>
 
-          <div className="flex flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={() => navigate('/exam-simulator')}
-              className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-500"
-            >
-              <Play className="h-4 w-4" />
-              {lang === 'id' ? 'Mulai Simulator Ujian' : 'Open Exam Simulator'}
-            </button>
-            <button
-              type="button"
-              onClick={() => navigate('/downloads')}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-500 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
-            >
-              <Download className="h-4 w-4" />
-              {lang === 'id' ? 'Pusat Unduhan' : 'Download Center'}
-            </button>
+          <div className="grid shrink-0 grid-cols-2 gap-2.5 rounded-xl border border-emerald-700/40 bg-black/30 p-3.5 backdrop-blur-xs sm:w-80">
+            <div className="rounded-lg border border-white/10 bg-white/5 p-2.5">
+              <div className="text-[11px] font-medium text-emerald-300/80 uppercase">
+                {lang === 'id' ? 'Katalog Resmi' : 'Master Tracks'}
+              </div>
+              <div className="tnum mt-0.5 text-lg font-bold text-white">{MASTER_CATALOG.length}</div>
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-2.5">
+              <div className="text-[11px] font-medium text-emerald-300/80 uppercase">
+                {lang === 'id' ? 'Tingkat Uji' : 'Mastery Tiers'}
+              </div>
+              <div className="tnum mt-0.5 text-lg font-bold text-[#a3e635]">L1 – L5</div>
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-2.5">
+              <div className="text-[11px] font-medium text-emerald-300/80 uppercase">
+                {lang === 'id' ? 'Arsitektur' : 'Runtime'}
+              </div>
+              <div className="mt-0.5 text-xs font-bold text-white">Local IndexedDB</div>
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-2.5">
+              <div className="text-[11px] font-medium text-emerald-300/80 uppercase">
+                {lang === 'id' ? 'Biaya Operasi' : 'Publisher OpEx'}
+              </div>
+              <div className="tnum mt-0.5 text-xs font-bold text-[#a3e635]">IDR 0 / USD 0</div>
+            </div>
           </div>
         </div>
       </section>
@@ -164,7 +191,7 @@ export const HomePage: React.FC = () => {
 
       {/* KPI Metrics Row */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <div className="sencha-panel rounded-xl border border-slate-200 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-[#0f1715]">
           <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
             {lang === 'id' ? 'Paket Terpasang' : 'Installed Learning Packs'}
           </p>
@@ -173,7 +200,7 @@ export const HomePage: React.FC = () => {
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <div className="rounded-xl border border-slate-200 border-t-[3px] border-t-[#78be20] bg-white p-4 shadow-xs dark:border-slate-800 dark:border-t-[#86bc40] dark:bg-[#0f1715]">
           <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
             {lang === 'id' ? 'Sesi Selesai' : 'Completed Assessments'}
           </p>
@@ -182,7 +209,7 @@ export const HomePage: React.FC = () => {
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <div className="rounded-xl border border-slate-200 border-t-[3px] border-t-emerald-700 bg-white p-4 shadow-xs dark:border-slate-800 dark:border-t-emerald-500 dark:bg-[#0f1715]">
           <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
             {lang === 'id' ? 'Sertifikat Lokal' : 'Issued Certificates'}
           </p>
@@ -191,9 +218,9 @@ export const HomePage: React.FC = () => {
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <div className="rounded-xl border border-slate-200 border-t-[3px] border-t-slate-600 bg-white p-4 shadow-xs dark:border-slate-800 dark:border-t-slate-500 dark:bg-[#0f1715]">
           <p className="flex items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
-            <HardDrive className="h-3.5 w-3.5" />
+            <HardDrive className="h-3.5 w-3.5 text-emerald-700 dark:text-emerald-400" />
             {lang === 'id' ? 'Penyimpanan Lokal' : 'IndexedDB Storage'}
           </p>
           <p className="tnum mt-1 text-lg font-bold text-slate-900 dark:text-white">
@@ -213,7 +240,7 @@ export const HomePage: React.FC = () => {
 
       {/* 5 Pilot Tracks Action Grid */}
       {/* New Dedicated Modules Spotlight: Basic Chip, Blockchain, Kripto & Antivirus */}
-      <section className="rounded-2xl border border-blue-200 bg-blue-50/60 p-5 dark:border-blue-900 dark:bg-blue-950/30">
+      <section className="rounded-xl border border-slate-200 border-t-[3px] border-t-[#78be20] bg-white p-5 shadow-xs dark:border-slate-800 dark:border-t-[#86bc40] dark:bg-[#0f1715]">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-base font-bold text-slate-900 dark:text-white">
@@ -230,7 +257,7 @@ export const HomePage: React.FC = () => {
           <button
             type="button"
             onClick={() => navigate('/knowledge-library?tab=guides')}
-            className="rounded-xl bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-800"
+            className="rounded-lg bg-emerald-700 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-800"
           >
             {lang === 'id' ? 'Buka Semua Materi Belajar' : 'Open Study Guides'}
           </button>
@@ -246,10 +273,10 @@ export const HomePage: React.FC = () => {
             return (
               <div
                 key={item.tid}
-                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-3.5 text-xs dark:border-slate-800 dark:bg-slate-900"
+                className="flex flex-col justify-between rounded-lg border border-slate-200 bg-slate-50/70 p-3.5 text-xs transition hover:border-emerald-500 dark:border-slate-800 dark:bg-slate-900/70"
               >
                 <div>
-                  <span className="font-mono text-[11px] font-bold text-blue-700 dark:text-blue-400">{item.tid}</span>
+                  <span className="font-mono text-[11px] font-bold text-emerald-700 dark:text-emerald-400">{item.tid}</span>
                   <div className="mt-0.5 font-bold text-slate-900 dark:text-white">
                     {lang === 'id' ? item.titleId : item.titleEn}
                   </div>
@@ -258,7 +285,7 @@ export const HomePage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => navigate(`/knowledge-library?tab=guides&topic=${item.mat}`)}
-                    className="flex-1 rounded-lg border border-slate-300 px-2 py-1 font-semibold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+                    className="flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-semibold hover:bg-emerald-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800"
                   >
                     {lang === 'id' ? 'Materi' : 'Guide'}
                   </button>
@@ -269,7 +296,7 @@ export const HomePage: React.FC = () => {
                         ? navigate(`/exam-simulator?track=${item.tid}`)
                         : void handleQuickInstall(item.tid)
                     }
-                    className="flex-1 rounded-lg bg-blue-700 px-2 py-1 font-semibold text-white hover:bg-blue-800"
+                    className="flex-1 rounded-lg bg-emerald-700 px-2 py-1 font-semibold text-white hover:bg-emerald-800"
                   >
                     {installed ? (lang === 'id' ? 'Ujian' : 'Exam') : lang === 'id' ? 'Unduh' : 'Install'}
                   </button>
@@ -279,7 +306,7 @@ export const HomePage: React.FC = () => {
           })}
         </div>
 
-        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-blue-200/70 pt-3 text-[11px] dark:border-blue-800/60">
+        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-3 text-[11px] dark:border-slate-800">
           <span className="font-bold text-slate-700 dark:text-slate-200">
             {lang === 'id' ? 'Regulasi & Standar Nasional RI:' : 'Indonesian National Tracks:'}
           </span>
@@ -295,14 +322,14 @@ export const HomePage: React.FC = () => {
               key={tid}
               type="button"
               onClick={() => navigate(`/knowledge-library?tab=guides&topic=${mat}`)}
-              className="rounded-full border border-blue-300 bg-white px-2.5 py-1 font-semibold text-blue-800 hover:bg-blue-100 dark:border-blue-700 dark:bg-slate-900 dark:text-blue-200 dark:hover:bg-slate-800"
+              className="rounded-full border border-emerald-300 bg-emerald-50/70 px-2.5 py-1 font-semibold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-200 dark:hover:bg-emerald-900/60"
             >
               {label}
             </button>
           ))}
         </div>
 
-        <div className="mt-2.5 flex flex-wrap items-center gap-2 border-t border-blue-200/70 pt-2.5 text-[11px] dark:border-blue-800/60">
+        <div className="mt-2.5 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-2.5 text-[11px] dark:border-slate-800">
           <span className="font-bold text-slate-700 dark:text-slate-200">
             {lang === 'id' ? 'Kanban Pro & Keterampilan Global:' : 'Kanban Pro & Global Market Tracks:'}
           </span>
@@ -345,7 +372,7 @@ export const HomePage: React.FC = () => {
           <button
             type="button"
             onClick={() => navigate('/certifications')}
-            className="text-xs font-semibold text-blue-700 hover:underline dark:text-blue-400"
+            className="text-xs font-semibold text-emerald-700 hover:underline dark:text-emerald-400"
           >
             {lang === 'id'
               ? `Lihat Seluruh ${MASTER_CATALOG.length} Jalur →`
@@ -359,11 +386,11 @@ export const HomePage: React.FC = () => {
             return (
               <div
                 key={tr.trackId}
-                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-blue-400 dark:border-slate-800 dark:bg-slate-900"
+                className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-2 border-t-emerald-600/70 bg-white p-5 shadow-xs transition hover:border-emerald-500 dark:border-slate-800 dark:bg-[#0f1715]"
               >
                 <div>
                   <div className="mb-2 flex items-center justify-between gap-2">
-                    <span className="rounded-md bg-blue-50 px-2 py-0.5 text-xs font-bold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
+                    <span className="rounded-md border border-emerald-200 bg-emerald-50 px-2 py-0.5 font-mono text-xs font-bold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
                       {tr.trackId}
                     </span>
                     <span
@@ -397,7 +424,7 @@ export const HomePage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(tr.trackId)}`)}
-                        className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-blue-700 px-3 py-2 text-xs font-semibold text-white hover:bg-blue-800"
+                        className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-emerald-700 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
                       >
                         <Play className="h-3.5 w-3.5" />
                         {lang === 'id' ? 'Mulai Ujian' : 'Launch Exam'}
@@ -405,7 +432,7 @@ export const HomePage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => navigate(`/question-bank?track=${encodeURIComponent(tr.trackId)}`)}
-                        className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                        className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-emerald-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
                       >
                         {lang === 'id' ? 'Bank Soal' : 'Explore'}
                       </button>
@@ -415,7 +442,7 @@ export const HomePage: React.FC = () => {
                       type="button"
                       disabled={installingId === tr.trackId}
                       onClick={() => void handleQuickInstall(tr.trackId)}
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-blue-600 bg-blue-50 px-3 py-2 text-xs font-semibold text-blue-800 hover:bg-blue-100 disabled:opacity-60 dark:border-blue-500 dark:bg-blue-950/60 dark:text-blue-200"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-emerald-600 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-900 hover:bg-emerald-100 disabled:opacity-60 dark:border-emerald-500 dark:bg-emerald-950/60 dark:text-emerald-200"
                     >
                       <Download className="h-3.5 w-3.5" />
                       {installingId === tr.trackId
@@ -435,7 +462,7 @@ export const HomePage: React.FC = () => {
       {/* Insights Row */}
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Weakest Competency / Priority */}
-        <section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-[#0f1715]">
           <h2 className="mb-3 flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
             <AlertTriangle className="h-4 w-4 text-amber-600" />
             {lang === 'id' ? 'Prioritas Belajar Hari Ini' : "Today's Learning Priority"}
@@ -472,17 +499,17 @@ export const HomePage: React.FC = () => {
         </section>
 
         {/* Recent Results */}
-        <section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-[#0f1715]">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
-              <Award className="h-4 w-4 text-blue-600" />
+              <Award className="h-4 w-4 text-emerald-700 dark:text-emerald-400" />
               {lang === 'id' ? 'Hasil Asesmen Terbaru' : 'Recent Assessment Results'}
             </h2>
             {recentResults.length > 0 && (
               <button
                 type="button"
                 onClick={() => navigate('/analytics')}
-                className="text-xs font-semibold text-blue-700 hover:underline dark:text-blue-400"
+                className="text-xs font-semibold text-emerald-700 hover:underline dark:text-emerald-400"
               >
                 {lang === 'id' ? 'Analitik Lengkap' : 'Full Analytics'}
               </button>

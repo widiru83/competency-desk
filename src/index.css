@@ -4,8 +4,9 @@
 
 @layer base {
   :root {
-    --cd-navy: #0f172a;
-    --cd-blue: #2563eb;
+    --cd-navy: #0d261e;
+    --cd-sencha-leaf: #86bc40;
+    --cd-green: #15803d;
     --cd-emerald: #059669;
     --cd-amber: #d97706;
     --cd-rose: #e11d48;
@@ -21,9 +22,29 @@
   }
 
   :focus-visible {
-    outline: 2px solid #3b82f6;
+    outline: 2px solid #16a34a;
     outline-offset: 2px;
   }
+}
+
+.sencha-hero {
+  background-color: #091814;
+  background-image:
+    radial-gradient(circle at 85% 15%, rgba(134, 188, 64, 0.20) 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(16, 185, 129, 0.14) 0%, transparent 40%),
+    linear-gradient(135deg, #071410 0%, #0d261e 55%, #123328 100%);
+}
+
+.sencha-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(134, 188, 64, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(134, 188, 64, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.sencha-panel {
+  border-top-width: 3px;
+  border-top-color: #16a34a;
 }
 
 @media (prefers-reduced-motion: reduce) {

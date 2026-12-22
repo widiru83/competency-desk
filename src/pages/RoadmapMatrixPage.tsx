@@ -91,7 +91,7 @@ export const RoadmapMatrixPage: React.FC<{ view: 'roadmap' | 'matrix' }> = ({ vi
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-              {view === 'roadmap' ? <MapIcon className="h-6 w-6 text-blue-700" /> : <RadarIcon className="h-6 w-6 text-blue-700" />}
+              {view === 'roadmap' ? <MapIcon className="h-6 w-6 text-emerald-700" /> : <RadarIcon className="h-6 w-6 text-emerald-700" />}
               {view === 'roadmap'
                 ? lang === 'id'
                   ? 'Peta Jalan Pengembangan Kompetensi & Karier'
@@ -125,7 +125,7 @@ export const RoadmapMatrixPage: React.FC<{ view: 'roadmap' | 'matrix' }> = ({ vi
         </div>
 
         <div className="mt-4 flex items-start gap-2 rounded-xl bg-slate-50 p-3 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-blue-600" />
+          <Info className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
           <span>
             {lang === 'id'
               ? 'Tingkat profisiensi berbasis bukti di sini mengukur kinerja asesmen pengetahuan lokal, bukan pengganti pengalaman kerja praktis.'
@@ -198,7 +198,7 @@ export const RoadmapMatrixPage: React.FC<{ view: 'roadmap' | 'matrix' }> = ({ vi
           </svg>
           <div className="mt-2 flex gap-4 text-xs">
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-xs bg-blue-600" />
+              <span className="h-2.5 w-2.5 rounded-xs bg-emerald-600" />
               Role Target
             </span>
             <span className="inline-flex items-center gap-1.5">
@@ -246,7 +246,7 @@ export const RoadmapMatrixPage: React.FC<{ view: 'roadmap' | 'matrix' }> = ({ vi
                     <button
                       type="button"
                       onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(d.dim.linkedTracks[0]!)}`)}
-                      className="inline-flex items-center gap-1 font-semibold text-blue-700 hover:underline dark:text-blue-400"
+                      className="inline-flex items-center gap-1 font-semibold text-emerald-700 hover:underline dark:text-emerald-400"
                     >
                       Train <ArrowRight className="h-3 w-3" />
                     </button>

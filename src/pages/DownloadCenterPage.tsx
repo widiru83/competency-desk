@@ -267,7 +267,7 @@ export const DownloadCenterPage: React.FC = () => {
                 type="button"
                 disabled={Boolean(busyId)}
                 onClick={() => void installSelected()}
-                className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800"
+                className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
               >
                 <Download className="h-4 w-4" />
                 Install Selected ({selectedIds.length})
@@ -291,7 +291,7 @@ export const DownloadCenterPage: React.FC = () => {
           <div className="mt-4 space-y-2">
             <div className="flex flex-wrap items-center gap-4 rounded-xl bg-slate-50 px-4 py-2.5 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
               <span className="inline-flex items-center gap-1.5 font-semibold">
-                <HardDrive className="h-4 w-4 text-blue-600" />
+                <HardDrive className="h-4 w-4 text-emerald-600" />
                 Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
                 {storage.quotaBytes > 0 ? ` (${storageBudget.usagePct.toFixed(1)}%)` : ''}
               </span>
@@ -301,7 +301,7 @@ export const DownloadCenterPage: React.FC = () => {
                   ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB (${((storage.quotaBytes - storage.usageBytes) / (1024 * 1024)).toFixed(0)} MB free)`
                   : 'Auto'}
               </span>
-              <span className="tnum font-semibold text-blue-700 dark:text-blue-400">
+              <span className="tnum font-semibold text-emerald-700 dark:text-emerald-400">
                 {lang === 'id'
                   ? `Katalog Tersedia: ${manifests.length} / ${totalCatalogCapacity} Paket (Maks ${totalCatalogCapacity})`
                   : `Catalog Packages: ${manifests.length} / ${totalCatalogCapacity} Ready (Max ${totalCatalogCapacity})`}
@@ -360,7 +360,7 @@ export const DownloadCenterPage: React.FC = () => {
                 type="button"
                 onClick={() => setScopeFilter(k)}
                 className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
-                  scopeFilter === k ? 'bg-blue-700 text-white' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                  scopeFilter === k ? 'bg-emerald-700 text-white' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
                 }`}
               >
                 {lbl}
@@ -387,7 +387,7 @@ export const DownloadCenterPage: React.FC = () => {
               type="button"
               disabled={Boolean(busyId)}
               onClick={() => void installAllVisible()}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-blue-300 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 hover:bg-blue-100 disabled:opacity-60 dark:border-blue-800 dark:bg-blue-950/60 dark:text-blue-200"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 disabled:opacity-60 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200"
             >
               <Download className="h-3.5 w-3.5" />
               {lang === 'id'
@@ -458,7 +458,7 @@ export const DownloadCenterPage: React.FC = () => {
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
                     {trMeta && (
-                      <span className="tnum rounded bg-blue-50 px-2 py-0.5 font-mono text-[11px] font-bold text-blue-700 dark:bg-blue-950/60 dark:text-blue-300">
+                      <span className="tnum rounded bg-emerald-50 px-2 py-0.5 font-mono text-[11px] font-bold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
                         #{String(trMeta.number).padStart(3, '0')}/{totalCatalogCapacity}
                       </span>
                     )}
@@ -526,7 +526,7 @@ export const DownloadCenterPage: React.FC = () => {
                     type="button"
                     disabled={isBusy}
                     onClick={() => void installOne(m)}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800 disabled:opacity-60"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
                   >
                     <Download className="h-3.5 w-3.5" />
                     {isBusy ? 'Installing...' : `Download (${(m.compressedSizeBytes / 1024).toFixed(0)} KB)`}

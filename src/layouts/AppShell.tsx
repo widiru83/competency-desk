@@ -151,10 +151,10 @@ export const AppShell: React.FC = () => {
         end
         onClick={() => isMobile && setMobileOpen(false)}
         className={({ isActive }) =>
-          `flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition ${
+          `flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition ${
             isActive
-              ? 'bg-blue-700 text-white shadow-xs'
-              : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/80'
+              ? 'border-l-[3px] border-[#86bc40] bg-emerald-700 font-semibold text-white shadow-xs'
+              : 'text-slate-700 hover:bg-emerald-50/70 hover:text-emerald-900 dark:text-slate-200 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200'
           }`
         }
       >
@@ -187,10 +187,10 @@ export const AppShell: React.FC = () => {
                       onClick={() => isMobile && setMobileOpen(false)}
                       title={collapsed && !isMobile ? item.label : undefined}
                       className={({ isActive }) =>
-                        `flex items-center justify-between gap-2.5 rounded-xl px-3 py-2 text-sm transition ${
+                        `flex items-center justify-between gap-2.5 rounded-lg px-3 py-2 text-sm transition ${
                           isActive
-                            ? 'bg-blue-700 font-semibold text-white shadow-xs'
-                            : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/75'
+                            ? 'border-l-[3px] border-[#86bc40] bg-emerald-700 font-semibold text-white shadow-xs'
+                            : 'text-slate-700 hover:bg-emerald-50/70 hover:text-emerald-900 dark:text-slate-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200'
                         }`
                       }
                     >
@@ -216,20 +216,20 @@ export const AppShell: React.FC = () => {
 
   return (
     <div
-      className="flex min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100"
+      className="flex min-h-screen bg-[#f6f9f7] text-slate-900 dark:bg-[#090f0d] dark:text-slate-100"
       style={{ ['--q-font-scale' as string]: settings.questionFontSize === 'sm' ? '0.92' : settings.questionFontSize === 'lg' ? '1.18' : '1' }}
     >
       {/* Skip link for WCAG keyboard navigation */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-blue-700 focus:px-4 focus:py-2 focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-emerald-700 focus:px-4 focus:py-2 focus:text-white"
       >
         Skip to main content
       </a>
 
       {/* Desktop Collapsible Sidebar */}
       <aside
-        className={`hidden border-r border-slate-200 bg-white transition-all lg:flex lg:flex-col dark:border-slate-800 dark:bg-slate-900 ${
+        className={`hidden border-t-[3px] border-t-[#78be20] border-r border-slate-200 bg-white transition-all lg:flex lg:flex-col dark:border-slate-800 dark:bg-[#0f1715] ${
           collapsed ? 'w-[72px]' : 'w-64'
         }`}
       >
@@ -240,7 +240,7 @@ export const AppShell: React.FC = () => {
               onClick={() => navigate('/')}
               className="flex min-w-0 items-center gap-2.5 text-left"
             >
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-900 text-white">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#0d261e] to-[#15803d] text-[#a3e635] ring-1 ring-[#86bc40]/40">
                 <Award className="h-5 w-5" />
               </div>
               <div className="min-w-0">
@@ -293,13 +293,13 @@ export const AppShell: React.FC = () => {
 
       {/* Main Content Area */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-b border-slate-200 bg-white/95 px-4 backdrop-blur-xs dark:border-slate-800 dark:bg-slate-900/95">
+        <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-t-[3px] border-t-[#78be20] border-b border-slate-200 bg-white/95 px-4 backdrop-blur-xs dark:border-slate-800 dark:bg-[#0f1715]/95">
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
-              className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 lg:hidden dark:text-slate-300 dark:hover:bg-slate-800"
+              className="rounded-lg p-2 text-slate-600 hover:bg-emerald-50 lg:hidden dark:text-slate-300 dark:hover:bg-slate-800"
             >
               <Menu className="h-5 w-5" />
             </button>
@@ -307,11 +307,16 @@ export const AppShell: React.FC = () => {
             <button
               type="button"
               onClick={() => setCommandPaletteOpen(true)}
-              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-blue-400 hover:text-slate-800 sm:w-72 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400 dark:hover:text-slate-200"
+              className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-emerald-500 hover:text-slate-800 sm:w-80 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-slate-200"
             >
-              <Search className="h-3.5 w-3.5 shrink-0" />
-              <span className="hidden truncate sm:inline">{t.common.searchPlaceholder}</span>
-              <span className="sm:hidden">Search (Ctrl+K)</span>
+              <span className="flex min-w-0 items-center gap-2">
+                <Search className="h-3.5 w-3.5 shrink-0 text-emerald-700 dark:text-emerald-400" />
+                <span className="hidden truncate sm:inline">{t.common.searchPlaceholder}</span>
+                <span className="sm:hidden">Search (Ctrl+K)</span>
+              </span>
+              <kbd className="hidden rounded border border-slate-300 bg-white px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-500 sm:inline dark:border-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                ⌘K
+              </kbd>
             </button>
           </div>
 

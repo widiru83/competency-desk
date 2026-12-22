@@ -155,10 +155,10 @@ export const CommandPalette: React.FC = () => {
                     setOpen(false);
                     setQuery('');
                   }}
-                  className="flex w-full items-center gap-3 px-4 py-2.5 text-left transition hover:bg-blue-50 dark:hover:bg-slate-800"
+                  className="flex w-full items-center gap-3 px-4 py-2.5 text-left transition hover:bg-emerald-50 dark:hover:bg-slate-800"
                 >
-                  {item.kind === 'route' && <Compass className="h-4 w-4 shrink-0 text-blue-600" />}
-                  {item.kind === 'guide' && <BookMarked className="h-4 w-4 shrink-0 text-indigo-600" />}
+                  {item.kind === 'route' && <Compass className="h-4 w-4 shrink-0 text-emerald-600" />}
+                  {item.kind === 'guide' && <BookMarked className="h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />}
                   {item.kind === 'track' && <BookOpen className="h-4 w-4 shrink-0 text-emerald-600" />}
                   {item.kind === 'formula' && <Calculator className="h-4 w-4 shrink-0 text-amber-600" />}
                   {item.kind === 'reference' && <FileText className="h-4 w-4 shrink-0 text-slate-500" />}

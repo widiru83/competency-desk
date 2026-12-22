@@ -59,7 +59,7 @@ export const CaseStudyLabPage: React.FC = () => {
     <div className="space-y-6">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-          <FileSpreadsheet className="h-6 w-6 text-blue-700" />
+          <FileSpreadsheet className="h-6 w-6 text-emerald-700" />
           Case Study Lab
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
@@ -76,7 +76,7 @@ export const CaseStudyLabPage: React.FC = () => {
               onClick={() => resetCase(cs.id)}
               className={`rounded-xl border px-4 py-2 text-left text-xs font-semibold transition ${
                 cs.id === activeCase.id
-                  ? 'border-blue-700 bg-blue-50 text-blue-900 dark:border-blue-500 dark:bg-blue-950/60 dark:text-blue-100'
+                  ? 'border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950/60 dark:text-emerald-100'
                   : 'border-slate-200 text-slate-700 dark:border-slate-800 dark:text-slate-300'
               }`}
             >
@@ -90,7 +90,7 @@ export const CaseStudyLabPage: React.FC = () => {
         {/* Scenario Panel */}
         <div className="space-y-4 lg:col-span-2">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-            <div className="text-xs font-bold text-blue-700 uppercase dark:text-blue-400">
+            <div className="text-xs font-bold text-emerald-700 uppercase dark:text-emerald-400">
               {activeCase.sector[lang]} · {activeCase.trackTags.join(', ')}
             </div>
             <h2 className="mt-1 text-xl font-bold text-slate-900 dark:text-white">{activeCase.title[lang]}</h2>
@@ -120,7 +120,7 @@ export const CaseStudyLabPage: React.FC = () => {
                       key={opt.id}
                       type="button"
                       onClick={() => void chooseOption(opt)}
-                      className="block w-full rounded-xl border border-slate-300 p-4 text-left text-sm font-medium text-slate-900 transition hover:border-blue-600 hover:bg-blue-50 dark:border-slate-700 dark:text-slate-100 dark:hover:bg-blue-950/40"
+                      className="block w-full rounded-xl border border-slate-300 p-4 text-left text-sm font-medium text-slate-900 transition hover:border-emerald-600 hover:bg-emerald-50 dark:border-slate-700 dark:text-slate-100 dark:hover:bg-emerald-950/40"
                     >
                       {opt.label[lang]}
                     </button>
@@ -144,7 +144,7 @@ export const CaseStudyLabPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => resetCase(activeCase.id)}
-                  className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white"
+                  className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                   Replay Scenario Branch
@@ -170,7 +170,7 @@ export const CaseStudyLabPage: React.FC = () => {
                   </div>
                   <div className="h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                     <div
-                      className={`h-full transition-all ${val >= 65 ? 'bg-emerald-600' : val >= 40 ? 'bg-blue-600' : 'bg-red-600'}`}
+                      className={`h-full transition-all ${val >= 65 ? 'bg-emerald-600' : val >= 40 ? 'bg-emerald-600' : 'bg-red-600'}`}
                       style={{ width: `${val}%` }}
                     />
                   </div>

@@ -25,8 +25,8 @@ export default defineConfig({
         short_name: 'Competency Desk',
         description:
           'Offline-first PWA for professional certification preparation, academic assessment, and cross-domain competency development by Widiru Studio.',
-        theme_color: '#0f172a',
-        background_color: '#070b14',
+        theme_color: '#0d261e',
+        background_color: '#090f0d',
         display: 'standalone',
         orientation: 'any',
         scope: basePath,

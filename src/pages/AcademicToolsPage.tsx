@@ -81,7 +81,7 @@ export const AcademicToolsPage: React.FC<{ view: 'references' | 'audit' }> = ({ 
       <div className="space-y-6">
         <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
           <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-            <BookMarked className="h-6 w-6 text-blue-700" />
+            <BookMarked className="h-6 w-6 text-emerald-700" />
             {lang === 'id' ? 'Registri Referensi Akademik & Standar' : 'Academic Reference Registry'}
           </h1>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
@@ -105,7 +105,7 @@ export const AcademicToolsPage: React.FC<{ view: 'references' | 'audit' }> = ({ 
             <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
               {refs.map((r, i) => (
                 <tr key={`${r.trackId}-${i}`}>
-                  <td className="py-2.5 pr-3 font-mono font-bold text-blue-700 dark:text-blue-400">{r.trackId}</td>
+                  <td className="py-2.5 pr-3 font-mono font-bold text-emerald-700 dark:text-emerald-400">{r.trackId}</td>
                   <td className="py-2.5 pr-3 font-semibold text-slate-900 dark:text-white">{r.title}</td>
                   <td className="py-2.5 pr-3 text-slate-600 dark:text-slate-300">{r.version}</td>
                   <td className="py-2.5 pr-3 text-slate-500">{r.section}</td>
@@ -136,7 +136,7 @@ export const AcademicToolsPage: React.FC<{ view: 'references' | 'audit' }> = ({ 
     <div className="space-y-6">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-          <ShieldAlert className="h-6 w-6 text-blue-700" />
+          <ShieldAlert className="h-6 w-6 text-emerald-700" />
           {lang === 'id' ? 'Workspace QA Akademik & Rubrik Esai/Lisan' : 'Academic QA & Rubric Workspace'}
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">

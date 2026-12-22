@@ -484,18 +484,18 @@ export const ExamSimulatorPage: React.FC = () => {
               </div>
 
               {bank.length === 0 ? (
-                <div className="rounded-2xl border border-blue-200 bg-blue-50 p-5 dark:border-blue-800 dark:bg-blue-950/40">
-                  <h2 className="text-sm font-bold text-blue-950 dark:text-blue-100">
+                <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 dark:border-emerald-800 dark:bg-emerald-950/40">
+                  <h2 className="text-sm font-bold text-emerald-950 dark:text-emerald-100">
                     {trackId} Package Not Yet Installed Offline
                   </h2>
-                  <p className="mt-1 text-xs text-blue-800 dark:text-blue-300">
+                  <p className="mt-1 text-xs text-emerald-800 dark:text-emerald-300">
                     Install the compressed `.json.gz` package into IndexedDB (~50 KB) to launch assessments offline.
                   </p>
                   <button
                     type="button"
                     disabled={installing}
                     onClick={() => void handleInstallPilotNow()}
-                    className="mt-3 inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800 disabled:opacity-60"
+                    className="mt-3 inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
                   >
                     <Download className="h-4 w-4" />
                     {installing ? 'Installing...' : `Download & Install ${trackId} Now`}
@@ -528,7 +528,7 @@ export const ExamSimulatorPage: React.FC = () => {
                           onClick={() => setMode(mKey)}
                           className={`rounded-xl border px-3 py-2 text-left text-xs font-semibold transition ${
                             mode === mKey
-                              ? 'border-blue-700 bg-blue-50 text-blue-900 dark:border-blue-500 dark:bg-blue-950/70 dark:text-blue-100'
+                              ? 'border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950/70 dark:text-emerald-100'
                               : 'border-slate-200 text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800'
                           }`}
                         >
@@ -559,7 +559,7 @@ export const ExamSimulatorPage: React.FC = () => {
                               onClick={() => setLevel(lvl)}
                               className={`rounded-xl border p-2.5 text-left text-xs transition ${
                                 level === lvl
-                                  ? 'border-blue-700 bg-blue-700 text-white'
+                                  ? 'border-emerald-700 bg-emerald-700 text-white'
                                   : disabled
                                     ? 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400'
                                     : 'border-emerald-300 bg-emerald-50 text-emerald-950 dark:border-emerald-700'
@@ -615,7 +615,7 @@ export const ExamSimulatorPage: React.FC = () => {
                           setMode('custom_exam');
                           setQuestionCount(Math.min(30, bank.length));
                         }}
-                        className="mt-2 rounded-lg bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white"
+                        className="mt-2 rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white"
                       >
                         Practice Proportionally in Custom Preview ({Math.min(30, bank.length)} Qs)
                       </button>
@@ -726,7 +726,7 @@ export const ExamSimulatorPage: React.FC = () => {
                       (mode === 'level_assessment' && !levelEligibilityMap[level].compliant)
                     }
                     onClick={() => void handleStartExam()}
-                    className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-800 disabled:opacity-50"
+                    className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-emerald-800 disabled:opacity-50"
                   >
                     <Play className="h-4 w-4" />
                     {t.exam.startExam} ({specificQuestionIds.length > 0 ? specificQuestionIds.length : mode === 'full_bank' ? filteredCandidateCount : questionCount} Qs)
@@ -747,7 +747,7 @@ export const ExamSimulatorPage: React.FC = () => {
                 {domainPreview.map((dp) => (
                   <li key={dp.domain} className="flex items-center justify-between gap-2 border-b border-slate-200 pb-1.5 dark:border-slate-800">
                     <span className="truncate">{dp.domain}</span>
-                    <span className="tnum shrink-0 font-bold text-blue-700 dark:text-blue-400">
+                    <span className="tnum shrink-0 font-bold text-emerald-700 dark:text-emerald-400">
                       ~{dp.allocated} Qs ({dp.pct > 0 ? `${dp.pct}%` : 'equal'})
                     </span>
                   </li>
@@ -788,7 +788,7 @@ export const ExamSimulatorPage: React.FC = () => {
         {/* Top CBT Exam Header */}
         <div className="sticky top-16 z-20 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
           <div className="flex items-center gap-3">
-            <span className="rounded-lg bg-blue-900 px-2.5 py-1 text-xs font-bold text-white">
+            <span className="rounded-lg bg-emerald-900 px-2.5 py-1 text-xs font-bold text-white">
               {activeSession.trackId}
             </span>
             <span className="tnum text-sm font-bold">
@@ -845,7 +845,7 @@ export const ExamSimulatorPage: React.FC = () => {
         {calcOpen && (
           <div className="rounded-2xl border border-slate-300 bg-white p-4 shadow-sm dark:border-slate-700 dark:bg-slate-900">
             <div className="flex flex-wrap items-center gap-2">
-              <CalcIcon className="h-4 w-4 text-blue-600" />
+              <CalcIcon className="h-4 w-4 text-emerald-600" />
               <input
                 type="text"
                 value={calcInput}
@@ -871,7 +871,7 @@ export const ExamSimulatorPage: React.FC = () => {
                     setCalcOutput(err instanceof Error ? err.message : 'Invalid');
                   }
                 }}
-                className="rounded-lg bg-blue-700 px-3 py-1.5 text-xs font-semibold text-white"
+                className="rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white"
               >
                 = Compute
               </button>
@@ -891,7 +891,7 @@ export const ExamSimulatorPage: React.FC = () => {
             <button
               type="button"
               onClick={() => updateSession((p) => ({ ...p, paused: false }))}
-              className="mt-4 rounded-xl bg-blue-700 px-5 py-2 text-sm font-semibold text-white"
+              className="mt-4 rounded-xl bg-emerald-700 px-5 py-2 text-sm font-semibold text-white"
             >
               {t.exam.resume}
             </button>
@@ -902,7 +902,7 @@ export const ExamSimulatorPage: React.FC = () => {
             <div className="space-y-4 lg:col-span-3">
               <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
                 <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-                  <span className="font-semibold text-blue-700 dark:text-blue-400">
+                  <span className="font-semibold text-emerald-700 dark:text-emerald-400">
                     {currentQ.domainKey} · {currentQ.bloomLevel} · {currentQ.id}
                   </span>
                   <button
@@ -949,7 +949,7 @@ export const ExamSimulatorPage: React.FC = () => {
                       }
                       className={`rounded-md px-2.5 py-1 font-semibold transition ${
                         currentConfidence === cf
-                          ? 'bg-blue-700 text-white'
+                          ? 'bg-emerald-700 text-white'
                           : 'bg-white text-slate-600 hover:bg-slate-200 dark:bg-slate-900 dark:text-slate-300'
                       }`}
                     >
@@ -994,14 +994,14 @@ export const ExamSimulatorPage: React.FC = () => {
                               : showStudyRationale && isSelected && !isKey
                                 ? 'border-red-500 bg-red-50 dark:border-red-600 dark:bg-red-950/40'
                                 : isSelected
-                                  ? 'border-blue-700 bg-blue-50 ring-1 ring-blue-700 dark:border-blue-400 dark:bg-blue-950/60'
+                                  ? 'border-emerald-700 bg-emerald-50 ring-1 ring-emerald-700 dark:border-emerald-400 dark:bg-emerald-950/60'
                                   : 'border-slate-200 hover:border-slate-400 dark:border-slate-700 dark:hover:border-slate-500'
                           }`}
                         >
                           <span
                             className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-bold ${
                               isSelected
-                                ? 'bg-blue-700 text-white'
+                                ? 'bg-emerald-700 text-white'
                                 : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
                             }`}
                           >
@@ -1076,7 +1076,7 @@ export const ExamSimulatorPage: React.FC = () => {
                         currentIndex: Math.min(p.questionIds.length - 1, p.currentIndex + 1),
                       }))
                     }
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white disabled:opacity-40"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white disabled:opacity-40"
                   >
                     {t.exam.next}
                     <ArrowRight className="h-3.5 w-3.5" />
@@ -1102,7 +1102,7 @@ export const ExamSimulatorPage: React.FC = () => {
                       onClick={() => updateSession((p) => ({ ...p, currentIndex: idx }))}
                       className={`tnum relative rounded-lg py-1.5 text-xs font-bold transition ${
                         isCurr
-                          ? 'bg-blue-700 text-white ring-2 ring-blue-400'
+                          ? 'bg-emerald-700 text-white ring-2 ring-emerald-400'
                           : isAns
                             ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'
                             : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
@@ -1171,7 +1171,7 @@ export const ExamSimulatorPage: React.FC = () => {
       <div className="space-y-6">
         {/* Certificate Awarded Banner */}
         {issuedCert && (
-          <div className="rounded-2xl border-2 border-emerald-500 bg-gradient-to-r from-emerald-900 to-blue-950 p-6 text-white shadow-lg">
+          <div className="rounded-2xl border-2 border-emerald-500 bg-gradient-to-r from-emerald-900 to-emerald-950 p-6 text-white shadow-lg">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="flex items-start gap-3">
                 <Award className="mt-1 h-8 w-8 text-amber-300" />
@@ -1235,7 +1235,7 @@ export const ExamSimulatorPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setStage('setup')}
-                className="rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white"
+                className="rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white"
               >
                 New Session
               </button>
@@ -1245,7 +1245,7 @@ export const ExamSimulatorPage: React.FC = () => {
           <div className="mt-5 grid gap-4 sm:grid-cols-4">
             <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
               <div className="text-xs text-slate-500">Scored Accuracy</div>
-              <div className="tnum text-3xl font-bold text-blue-700 dark:text-blue-400">
+              <div className="tnum text-3xl font-bold text-emerald-700 dark:text-emerald-400">
                 {result.scoredPct.toFixed(1)}%
               </div>
               <div className="text-xs text-slate-500">
@@ -1353,7 +1353,7 @@ export const ExamSimulatorPage: React.FC = () => {
                         setMode('domain_focus');
                         setStage('setup');
                       }}
-                      className="rounded-lg bg-blue-700 px-3 py-1.5 font-semibold text-white"
+                      className="rounded-lg bg-emerald-700 px-3 py-1.5 font-semibold text-white"
                     >
                       {rec.reassessmentAction[lang]}
                     </button>
@@ -1392,7 +1392,7 @@ export const ExamSimulatorPage: React.FC = () => {
                   type="button"
                   onClick={() => setReviewFilter(fk)}
                   className={`rounded-lg px-3 py-1 text-xs font-semibold ${
-                    reviewFilter === fk ? 'bg-blue-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
+                    reviewFilter === fk ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
                   }`}
                 >
                   {fl}

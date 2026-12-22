@@ -111,7 +111,7 @@ export const PaginationControls: React.FC<PaginationControlsProps> = ({
                 aria-current={p === safePage ? 'page' : undefined}
                 className={`tnum min-w-[28px] rounded-lg border px-2 py-1 text-xs font-semibold transition ${
                   p === safePage
-                    ? 'border-blue-700 bg-blue-700 text-white'
+                    ? 'border-emerald-700 bg-emerald-700 text-white'
                     : 'border-slate-200 hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800'
                 }`}
               >

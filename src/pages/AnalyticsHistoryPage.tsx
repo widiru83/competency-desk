@@ -73,7 +73,7 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
       <div className="space-y-6">
         <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
           <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-            <HistoryIcon className="h-6 w-6 text-blue-700" />
+            <HistoryIcon className="h-6 w-6 text-emerald-700 dark:text-emerald-400" />
             {lang === 'id' ? 'Riwayat Belajar & Jejak Ujian' : 'Learning History & Activity Log'}
           </h1>
           <p className="mt-1 text-xs text-slate-500">
@@ -180,7 +180,7 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
     <div className="space-y-6">
       <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <h1 className="flex items-center gap-2 text-2xl font-bold text-slate-900 dark:text-white">
-          <BarChart3 className="h-6 w-6 text-blue-700" />
+          <BarChart3 className="h-6 w-6 text-emerald-700 dark:text-emerald-400" />
           {lang === 'id' ? 'Analitik Performa & Kecerdasan Belajar' : 'Performance Analytics & Learning Intelligence'}
         </h1>
         <p className="mt-1 text-xs text-slate-500">
@@ -192,7 +192,7 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
         <div className="mt-5 grid gap-4 sm:grid-cols-4">
           <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
             <div className="text-xs text-slate-500">Average Exam Score</div>
-            <div className="tnum text-2xl font-bold text-blue-700 dark:text-blue-400">{avgScore.toFixed(1)}%</div>
+            <div className="tnum text-2xl font-bold text-emerald-700 dark:text-emerald-400">{avgScore.toFixed(1)}%</div>
           </div>
           <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
             <div className="text-xs text-slate-500">First-Attempt Accuracy</div>
@@ -221,12 +221,12 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
               </div>
               <div className="text-[11px] text-emerald-800 dark:text-emerald-300">Verified conceptual mastery</div>
             </div>
-            <div className="rounded-xl bg-blue-50 p-4 dark:bg-blue-950/40">
-              <div className="font-bold text-blue-900 dark:text-blue-200">2. Correct but Uncertain</div>
-              <div className="tnum mt-1 text-2xl font-bold text-blue-700 dark:text-blue-400">
+            <div className="rounded-xl bg-sky-50 p-4 dark:bg-sky-950/40">
+              <div className="font-bold text-sky-900 dark:text-sky-200">2. Correct but Uncertain</div>
+              <div className="tnum mt-1 text-2xl font-bold text-emerald-700 dark:text-emerald-400">
                 {calibration.correctUncertain}
               </div>
-              <div className="text-[11px] text-blue-800 dark:text-blue-300">Fragile recall; schedule reinforcement</div>
+              <div className="text-[11px] text-sky-800 dark:text-sky-300">Fragile recall; schedule reinforcement</div>
             </div>
             <div className="rounded-xl bg-amber-50 p-4 dark:bg-amber-950/40">
               <div className="font-bold text-amber-900 dark:text-amber-200">3. Incorrect & Uncertain</div>
@@ -265,7 +265,7 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
                     <div key={r.resultId} className="flex flex-1 flex-col items-center gap-1">
                       <span className="tnum text-[10px] font-bold">{Math.round(r.scoredPct)}%</span>
                       <div
-                        className={`w-full rounded-t-md ${r.scoredPct >= 75 ? 'bg-emerald-600' : 'bg-blue-600'}`}
+                        className={`w-full rounded-t-md ${r.scoredPct >= 75 ? 'bg-emerald-600' : 'bg-teal-600'}`}
                         style={{ height: `${Math.max(8, r.scoredPct)}%` }}
                       />
                       <span className="truncate text-[9px] text-slate-500">{r.trackId}</span>
@@ -285,7 +285,7 @@ export const AnalyticsHistoryPage: React.FC<{ view: 'analytics' | 'history' }> =
             <button
               type="button"
               onClick={() => navigate('/exam-simulator?mode=retake_incorrect')}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-3.5 py-2 font-semibold text-white"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 font-semibold text-white hover:bg-emerald-800"
             >
               <RefreshCw className="h-3.5 w-3.5" />
               Train Now

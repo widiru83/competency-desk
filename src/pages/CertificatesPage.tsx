@@ -226,7 +226,7 @@ export const CertificatesPage: React.FC = () => {
                   onClick={() => setSelectedCertId(c.certificateId)}
                   className={`block w-full rounded-xl border p-3.5 text-left text-xs transition ${
                     selectedCert?.certificateId === c.certificateId
-                      ? 'border-blue-700 bg-blue-50 dark:border-blue-500 dark:bg-blue-950/60'
+                      ? 'border-emerald-700 bg-emerald-50 dark:border-emerald-500 dark:bg-emerald-950/60'
                       : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900'
                   }`}
                 >
@@ -314,7 +314,7 @@ export const CertificatesPage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => void handleDownloadPdf()}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
                   >
                     <Download className="h-3.5 w-3.5" />
                     Download PDF (A4)
@@ -341,7 +341,7 @@ export const CertificatesPage: React.FC = () => {
               {/* Social Media Card Designer & Privacy Controls */}
               <section className="rounded-2xl border border-slate-200 bg-white p-5 print:hidden dark:border-slate-800 dark:bg-slate-900">
                 <h2 className="mb-3 flex items-center gap-2 text-base font-bold">
-                  <Share2 className="h-4 w-4 text-blue-600" />
+                  <Share2 className="h-4 w-4 text-emerald-600" />
                   Social Media Achievement Card Studio
                 </h2>
 
@@ -390,7 +390,7 @@ export const CertificatesPage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => void handleSocialDownload('png')}
-                        className="rounded-xl bg-blue-700 px-3.5 py-2 font-semibold text-white"
+                        className="rounded-xl bg-emerald-700 px-3.5 py-2 font-semibold text-white"
                       >
                         Export PNG
                       </button>
