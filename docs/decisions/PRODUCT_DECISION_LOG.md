@@ -1,0 +1,10 @@
+# Product & Architecture Decision Log — Competency Desk
+
+| Decision ID | Date | Title | Decision | Rationale |
+|---|---|---|---|---|
+| `ADR-001` | 2026-12-20 | Local-First IndexedDB & Offline PWA Architecture | Use Dexie v4 over IndexedDB + Vite Workbox SW + external `.json.gz` packs under `public/question-packs/`. Reject SQLite WASM / OPFS / cloud backend. | Satisfies `IDR 0 / USD 0` OPEX, offline exams, instant startup (`~159 kB` initial JS gz), and transactional updates. |
+| `ADR-002` | 2026-12-20 | Strict Separation of Review Status & Structural Validation | Never auto-promote `PENDING_REVIEW` or `STRUCTURALLY_VALIDATED` items to `INDEPENDENTLY_REVIEWED` or `assessment_eligible`. | Prevents unvetted content from unlocking certificates (`certificateEligibilityService.ts`). |
+| `ADR-003` | 2026-12-20 | Deterministic Safe Arithmetic Without `eval` | Parse calculator & formula inputs via Shunting-yard RPN (`src/security/safeArithmetic.ts`). | Zero `eval()` / `new Function()` attack surface across all builds. |
+| `ADR-004` | 2026-12-21 | Non-Destructive PMBOK 7 vs PMBOK 8 Edition Separation | Mark `REF-PMI-PMBOK-7ED-2021` as `SUPERSEDED` instead of deleting it, while setting `REF-PMI-PMBOK-8ED-2025` & `REF-PMI-PMP-ECO-2026` as `CURRENT`. | Preserves historical traceability for older question mappings and audit logs. |
+| `ADR-005` | 2026-12-22 | `v1.0.5` Standards Supersession & Anti-Bias Hardening | Retain retired HashiCorp Terraform `003` (`REF-HASHICORP-TF003-2022`) and `OWASP LLM Top 10 v2.0 2025` (`REF-OWASP-LLM-V2-2025`) as `SUPERSEDED`; publish Terraform `004`, OWASP LLM `2026`, Perpres `46/2025`, PMK `131/2024`, POJK `13/2021` repeal, and Apr 2026 PMBOK 8 Errata cleanly; enforce `min >= 2` refs/track and `< 30%` heuristic bias. | Ensures technical currency and removes wording/length clues without distorting technical terminology. |
+| `ADR-006` | 2026-12-22 | Offline SME Review Packs Isolated From Production Bundle | Generate Wave 1 SME CSV/MD sheets strictly under `reports/sme-review-packs/` (never `public/` or `dist/`). | Zero bundle bloat and zero accidental leakage of unfinished review sheets into Workbox precache. |

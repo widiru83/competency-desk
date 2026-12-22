@@ -247,6 +247,41 @@ export const SettingsGuidePage: React.FC<{ view: 'settings' | 'guide' }> = ({ vi
             <Shield className="h-4 w-4 text-emerald-600" />
             Export & Restore Local Data (AES-256-GCM Encrypted Option)
           </h2>
+          <div
+            data-testid="privacy-backup-safeguards"
+            className="grid gap-2.5 rounded-xl border border-amber-300 bg-amber-50 p-3.5 text-xs text-amber-950 md:grid-cols-3 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-200"
+          >
+            <div>
+              <div className="font-bold">
+                {lang === 'id' ? 'Peringatan Kata Sandi Backup' : 'Passphrase Loss Warning'}
+              </div>
+              <p className="mt-0.5 text-[11px] leading-relaxed">
+                {lang === 'id'
+                  ? 'Kata sandi AES-256-GCM tidak pernah disimpan atau dikirim ke server. Jika kata sandi hilang, backup terenkripsi tidak dapat dipulihkan selamanya.'
+                  : 'AES-256-GCM passphrases are never stored or escrowed. Forgotten passphrases result in irreversible data loss for that backup file.'}
+              </p>
+            </div>
+            <div>
+              <div className="font-bold">
+                {lang === 'id' ? 'Penyimpanan Tunggal Perangkat' : 'Single-Device Local Storage'}
+              </div>
+              <p className="mt-0.5 text-[11px] leading-relaxed">
+                {lang === 'id'
+                  ? 'Seluruh riwayat belajar tersimpan secara lokal di IndexedDB browser ini tanpa sinkronisasi cloud otomatis. Ekspor backup sebelum berpindah perangkat.'
+                  : 'Progress is stored locally in this browser’s IndexedDB with zero automatic cloud sync. Export a backup before switching devices or clearing browser storage.'}
+              </p>
+            </div>
+            <div>
+              <div className="font-bold">
+                {lang === 'id' ? 'Status Sertifikat Internal' : 'Internal Certificate Disclaimer'}
+              </div>
+              <p className="mt-0.5 text-[11px] leading-relaxed">
+                {lang === 'id'
+                  ? 'Sertifikat Competency Desk bersifat internal (Widiru Studio Certificate of Achievement) dan bukan kredensial resmi lembaga eksternal.'
+                  : 'Competency Desk certificates are internal Widiru Studio Certificates of Achievement and do not represent official third-party accreditation.'}
+              </p>
+            </div>
+          </div>
           <div className="grid gap-4 md:grid-cols-2">
             <div className="space-y-2 rounded-xl border border-slate-200 p-4 text-xs dark:border-slate-800">
               <div className="font-bold">Export Backup</div>

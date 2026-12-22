@@ -5,6 +5,7 @@ import { db } from '../database/db';
 import { getReferenceEntry } from '../data/referenceCatalog';
 import { PaginationControls } from '../components/PaginationControls';
 import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
+import { ReportQuestionButton } from '../components/ReportQuestionButton';
 import { useAppStore } from '../stores/appStore';
 import type { QuestionItem } from '../types/domain';
 
@@ -220,7 +221,10 @@ export const QuestionBankPage: React.FC = () => {
                 </div>
 
                 {open && (
-                  <QuestionLearningPanel question={q} />
+                  <div>
+                    <QuestionLearningPanel question={q} />
+                    <ReportQuestionButton question={q} language={lang} />
+                  </div>
                 )}
               </div>
             );

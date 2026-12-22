@@ -1,87 +1,87 @@
 [
   {
-    "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
-    "version": "CKA / Terraform 003",
+    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
+    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
     "section": "CS2023 Core Computing Foundations & Engineering — Cluster Architecture, Installation & Terraform IaC State",
     "url": "https://kubernetes.io/docs/home/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
-    "version": "UU HPP / Brevet A-B",
+    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
+    "version": "PMK 131/2024 & Coretax 2025",
     "section": "CS2023 Core Computing Foundations & Engineering — Cluster Architecture, Installation & Terraform IaC State",
     "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
-    "version": "CKA / Terraform 003",
+    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
+    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
     "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
     "url": "https://kubernetes.io/docs/home/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
-    "version": "UU HPP / Brevet A-B",
+    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
+    "version": "PMK 131/2024 & Coretax 2025",
     "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
     "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
-    "version": "CKA / Terraform 003",
+    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
+    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
     "section": "CS2023 Core Computing Foundations & Engineering — Services, Ingress, CoreDNS & NetworkPolicies",
     "url": "https://kubernetes.io/docs/home/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
-    "version": "CKA / Terraform 003",
+    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
+    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
     "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
     "url": "https://kubernetes.io/docs/home/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
-    "version": "UU HPP / Brevet A-B",
+    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
+    "version": "PMK 131/2024 & Coretax 2025",
     "section": "CS2023 Core Computing Foundations & Engineering — Services, Ingress, CoreDNS & NetworkPolicies",
     "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
-    "version": "UU HPP / Brevet A-B",
+    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
+    "version": "PMK 131/2024 & Coretax 2025",
     "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
     "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
-    "version": "CKA / Terraform 003",
+    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
+    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
     "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
     "url": "https://kubernetes.io/docs/home/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation, CNCF CKA Curriculum & HashiCorp Terraform Associate Objectives",
-    "version": "CKA / Terraform 003",
+    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
+    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
     "section": "CS2023 Core Computing Foundations & Engineering — Node/Pod Troubleshooting, Logging & Drift Remediation",
     "url": "https://kubernetes.io/docs/home/",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "UU Ketentuan Umum Perpajakan (KUP), UU PPh, UU PPN & UU Harmonisasi Peraturan Perpajakan (UU No. 7 Tahun 2021)",
-    "version": "UU HPP / Brevet A-B",
+    "title": "UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (Tarif PPN 12% & DPP Nilai Lain 11/12) & PER-11/PJ/2025 (Coretax DJP)",
+    "version": "PMK 131/2024 & Coretax 2025",
     "section": "CS2023 Core Computing Foundations & Engineering — Node/Pod Troubleshooting, Logging & Drift Remediation",
     "url": "https://www.pajak.go.id/",
     "verificationStatus": "Officially Verified",

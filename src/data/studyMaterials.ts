@@ -310,8 +310,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Peran PA/KPA/PPK/Pokja, penyusunan HPS, e-Purchasing/e-Katalog, Jaminan Pelaksanaan 5%, dan denda 1 permil/hari.',
     },
     overview: {
-      en: 'Governs Indonesian central/regional government and ministry procurement transparency from RUP planning, HPS verification, and SPSE electronic bidding to contract execution and handover.',
-      id: 'Mengatur tata kelola pengadaan pemerintah RI mulai dari perencanaan RUP, penetapan HPS berbasis bukti, pemilihan via SPSE/e-Katalog, hingga pengendalian kontrak serta serah terima.',
+      en: 'Governs Indonesian central/regional government and ministry procurement transparency under Perpres No. 16/2018, Perpres No. 12/2021, and Second Amendment Perpres No. 46/2025 (enacted April 30, 2025).',
+      id: 'Mengatur tata kelola pengadaan pemerintah RI berdasarkan Perpres No. 16/2018, Perpres No. 12/2021, serta Perubahan Kedua Perpres No. 46 Tahun 2025 (berlaku 30 April 2025).',
     },
     sections: [
       {
@@ -340,11 +340,11 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         keyPoints: {
           en: [
             'Standard Performance Bond = 5% of contract value; if winning bid is < 80% of HPS, bond rises to 5% of total HPS.',
-            'Delay penalty = 1 per-mille (1‰ = 0.001) per day of the delayed contract part or total contract value.',
+            'Delay penalty = 1 per-mille (1‰ = 0.001) per day; whether the base is the delayed contract portion or total contract value follows the governing contract clauses / SSKK.',
           ],
           id: [
             'Bila harga penawaran terkoreksi < 80% dari HPS, Jaminan Pelaksanaan dinaikkan menjadi 5% dari nilai total HPS.',
-            'Denda keterlambatan dikenakan 1‰ (0,001) per hari dari nilai bagian kontrak atau nilai kontrak keseluruhan sesuai kontrak.',
+            'Denda keterlambatan sebesar 1‰ (0,001) per hari; dasar pengenaannya (bagian terlambat atau total nilai kontrak) mengikuti klausul kontrak / SSKK.',
           ],
         },
       },
@@ -458,8 +458,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: '4 Pilar Manajemen Risiko, 8 Jenis Risiko Perbankan OJK, Rasio Modal CAR/ATMR, Likuiditas LCR, serta NPL Kredit.',
     },
     overview: {
-      en: 'Under OJK Regulation No. 18/POJK.03/2016, every Indonesian commercial bank board, risk unit, and business line must manage 8 standardized risk categories backed by quantitative capital and liquidity buffers.',
-      id: 'Sesuai POJK No. 18/POJK.03/2016, seluruh bank umum di Indonesia wajib menerapkan 4 pilar pengawasan atas 8 profil risiko bank secara terintegrasi dengan kecukupan modal KPMM/CAR.',
+      en: 'Under POJK No. 18/POJK.03/2016, every Indonesian commercial bank board and risk unit must manage 8 standardized risk categories. Note: Articles 20, 21, 22, and 24 were repealed by POJK 13/POJK.03/2021 (Bank Product Implementation).',
+      id: 'Sesuai POJK No. 18/POJK.03/2016, bank umum wajib menerapkan 4 pilar pengawasan atas 8 profil risiko bank. Catatan regulasi: Pasal 20, 21, 22, dan 24 tentang penyelenggaraan produk dicabut sebagian oleh POJK 13/POJK.03/2021.',
     },
     sections: [
       {
@@ -496,8 +496,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Sistem self-assessment KUP, PPh 21 TER & PPh 23 (2%), pengkreditan PPN Keluaran-Masukan, dan Koreksi Fiskal PSAK.',
     },
     overview: {
-      en: 'Structured around Indonesian Tax Law Harmonization (UU No. 7/2021 — HPP) for finance staff, tax practitioners, and accounting students preparing for Brevet A/B competence.',
-      id: 'Disusun merujuk UU Ketentuan Umum Perpajakan (KUP), PPh, PPN, serta UU HPP No. 7 Tahun 2021 bagi staf keuangan, akuntan, dan peserta Brevet A/B.',
+      en: 'Structured around UU HPP No. 7/2021, PMK 131/2024 (12% statutory VAT with 11/12 DPP nilai lain yielding 11% effective for non-luxury BKP/JKP vs full 12% for luxury PPnBM), and PER-11/PJ/2025 Coretax DJP reporting.',
+      id: 'Disusun merujuk UU HPP No. 7/2021, PMK No. 131 Tahun 2024 (tarif PPN 12% × DPP Nilai Lain 11/12 = efektif 11% untuk BKP/JKP non-mewah vs 12% penuh barang mewah PPnBM), serta pelaporan Coretax DJP PER-11/PJ/2025.',
     },
     sections: [
       {
@@ -696,16 +696,16 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     trackId: 'K8S-TERRAFORM-DEVOPS',
     categoryBadge: { en: 'Kubernetes & Terraform DevOps', id: 'DevOps Kubernetes (CKA) & Terraform IaC' },
     title: {
-      en: 'Cloud-Native Kubernetes (CKA) & HashiCorp Terraform IaC Operations',
-      id: 'Operasi Klaster Kubernetes (CKA) & Infrastructure-as-Code Terraform',
+      en: 'Cloud-Native Kubernetes (CKA) & HashiCorp Terraform Associate (004 — Terraform 1.12)',
+      id: 'Operasi Klaster Kubernetes (CKA) & Terraform Associate 004 (Terraform 1.12)',
     },
     subtitle: {
-      en: 'etcd snapshots, Pod scheduling & HPA, Ingress/NetworkPolicy isolation, remote state locking, and drift remediation.',
-      id: 'Snapshot etcd, penjadwalan Pod & HPA, NetworkPolicy, state locking jarak jauh Terraform & perbaikan drift.',
+      en: 'etcd snapshots, HPA & NetworkPolicy, Terraform 004 (replacing retired 003): lifecycle rules, custom variable validate blocks, ephemeral/write-only secrets & HCP state.',
+      id: 'Snapshot etcd & NetworkPolicy, plus Terraform 004 (pengganti 003 sejak 8 Jan 2026): lifecycle, validasi variabel, nilai ephemeral/write-only & HCP remote state.',
     },
     overview: {
-      en: 'Bridges CNCF CKA production troubleshooting (30% weight) with declarative HashiCorp Terraform workflows (plan -> apply, modules, remote state lock).',
-      id: 'Menyatukan keterampilan troubleshooting klaster Kubernetes CNCF dengan praktik deklaratif modul, state locking, dan drift check Terraform.',
+      en: 'Bridges CNCF CKA production troubleshooting with HashiCorp Terraform Associate (004) effective Jan 8, 2026 (Terraform 1.12 baseline replacing retired 003).',
+      id: 'Menyatukan troubleshooting klaster Kubernetes CNCF dengan materi HashiCorp Terraform Associate 004 (efektif 8 Jan 2026, Terraform 1.12; menggantikan ujian 003).',
     },
     sections: [
       {
@@ -776,12 +776,12 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Prompt Engineering Terapan, Landasan RAG & Keamanan Alur Copilot',
     },
     subtitle: {
-      en: 'Structured JSON schemas, retrieval grounding citations, prompt injection defense (OWASP LLM Top 10) & PII minimization.',
-      id: 'Prompt terstruktur JSON, sitasi RAG anti-halusinasi, pertahanan Prompt Injection (OWASP LLM) & proteksi PII.',
+      en: 'Structured JSON schemas, retrieval grounding citations, OWASP GenAI LLM Top 10 (2026) prompt injection / hidden context / excessive agency defenses & PII redaction.',
+      id: 'Prompt terstruktur JSON, sitasi RAG anti-halusinasi, pertahanan OWASP GenAI LLM Top 10 (2026) & proteksi PII.',
     },
     overview: {
-      en: 'Equips cross-functional professionals to evaluate, ground, and safely automate daily work with AI copilots without leaking sensitive records.',
-      id: 'Membekali pekerja non-programmer maupun analis agar mampu menyusun prompt terverifikasi, memvalidasi sitasi RAG, dan mencegah kebocoran data rahasia.',
+      en: 'Equips cross-functional professionals to ground, evaluate, and safely automate daily work aligned with the OWASP GenAI LLM Top 10 2026 release (Aug 2026) and NIST AI RMF.',
+      id: 'Membekali pekerja lintas fungsi menyusun prompt terverifikasi dan menerapkan kontrol keamanan OWASP GenAI LLM Top 10 edisi Agustus 2026.',
     },
     sections: [
       {
@@ -802,7 +802,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         },
       },
     ],
-    referenceIds: ['REF-W3C-UX-SEO-OWASP', 'REF-NIST-AI-RMF'],
+    referenceIds: ['REF-OWASP-LLM-2026', 'REF-NIST-AI-RMF', 'REF-OWASP-LLM-V2-2025'],
     estimatedMinutes: 12,
   },
   {
@@ -894,8 +894,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: '6 Prinsip Inti, 7 Domain Kinerja, 40 Proses Non-Preskriptif, serta penguatan tata kelola AI, PMO & Keberlanjutan di PMP (33/41/26%).',
     },
     overview: {
-      en: 'PMI released PMBOK® Guide Eighth Edition in late 2025/Jan 2026, streamlining PMBOK 7th Edition while restoring structured process guidance alongside July 2026 PMP ECO People (33%), Process (41%), and Business Environment (26%).',
-      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026) yang menyederhanakan Edisi ke-7 sambil mengembalikan 40 panduan proses non-preskriptif selaras dengan PMP ECO Juli 2026.',
+      en: 'PMI released PMBOK® Guide Eighth Edition (digital Nov 2025, print Jan 2026; Second Printing Errata Apr 2026 clarifying scope, estimation techniques, and fallback risk responses) aligned with July 2026 PMP ECO (~40% predictive / ~60% agile-hybrid + case studies).',
+      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026 / ralat Apr 2026) selaras dengan PMP ECO Juli 2026 (~40% prediktif / ~60% agile-hibrida & format studi kasus): People 33%, Process 41%, Business Environment 26%.',
     },
     sections: [
       {

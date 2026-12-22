@@ -8,10 +8,10 @@
     "trackId": "AGENTIC-AI"
   },
   {
-    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
-    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
+    "version": "LLM Top 10:2026 (Aug 4, 2026)",
     "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "url": "https://genai.owasp.org/llm-top-10/",
     "verificationStatus": "Officially Verified",
     "trackId": "AGENTIC-AI"
   },
@@ -24,10 +24,10 @@
     "trackId": "AGENTIC-AI"
   },
   {
-    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
-    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
+    "version": "LLM Top 10:2026 (Aug 4, 2026)",
     "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "url": "https://genai.owasp.org/llm-top-10/",
     "verificationStatus": "Officially Verified",
     "trackId": "AGENTIC-AI"
   },
@@ -48,10 +48,10 @@
     "trackId": "AGENTIC-AI"
   },
   {
-    "title": "W3C WCAG 2.2 Standard, Google Search Central Documentation & OWASP Top 10 for LLM/GenAI Applications",
-    "version": "WCAG 2.2 / OWASP LLM 2.0",
+    "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
+    "version": "LLM Top 10:2026 (Aug 4, 2026)",
     "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "url": "https://genai.owasp.org/llm-top-10/",
     "verificationStatus": "Officially Verified",
     "trackId": "AGENTIC-AI"
   },

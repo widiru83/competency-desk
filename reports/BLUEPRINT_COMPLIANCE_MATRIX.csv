@@ -2,9 +2,132 @@ track_id,blueprint_version,official_question_count,available_questions,domain_ke
 PMP,ECO-2026-07,180,72,People,33,59,25,34,Scaled / Internal
 PMP,ECO-2026-07,180,72,Process,41,74,33,41,Scaled / Internal
 PMP,ECO-2026-07,180,72,Business Environment,26,47,14,33,Scaled / Internal
+CAPM,ECO-2023,150,50,PM Fundamentals,36,54,18,36,Scaled / Internal
+CAPM,ECO-2023,150,50,Predictive,17,26,9,17,Scaled / Internal
+CAPM,ECO-2023,150,50,Agile,20,30,10,20,Scaled / Internal
+CAPM,ECO-2023,150,50,Business Analysis,27,40,13,27,Scaled / Internal
+PgMP,ECO-PgMP,170,50,Strategic Program Management,15,25,8,17,Scaled / Internal
+PgMP,ECO-PgMP,170,50,Program Life Cycle,44,75,22,53,Scaled / Internal
+PgMP,ECO-PgMP,170,50,Benefits Management,11,19,5,14,Scaled / Internal
+PgMP,ECO-PgMP,170,50,Stakeholder Engagement,16,27,8,19,Scaled / Internal
+PgMP,ECO-PgMP,170,50,Governance,14,24,7,17,Scaled / Internal
+PfMP,ECO-PfMP,170,50,Strategic Alignment,25,43,13,30,Scaled / Internal
+PfMP,ECO-PfMP,170,50,Governance,20,34,10,24,Scaled / Internal
+PfMP,ECO-PfMP,170,50,Portfolio Performance,25,43,13,30,Scaled / Internal
+PfMP,ECO-PfMP,170,50,Portfolio Risk Management,15,25,7,18,Scaled / Internal
+PfMP,ECO-PfMP,170,50,Communications Management,15,25,7,18,Scaled / Internal
+PMI-ACP,ECO-2024-ACP,120,50,Mindset,28,34,14,20,Scaled / Internal
+PMI-ACP,ECO-2024-ACP,120,50,Leadership,25,30,13,17,Scaled / Internal
+PMI-ACP,ECO-2024-ACP,120,50,Product,19,23,9,14,Scaled / Internal
+PMI-ACP,ECO-2024-ACP,120,50,Delivery,28,33,14,19,Scaled / Internal
+PMI-RMP,CD-BP-1.0,115,50,Risk Strategy,22,25,11,14,Scaled / Internal
+PMI-RMP,CD-BP-1.0,115,50,Risk Identification,23,27,12,15,Scaled / Internal
+PMI-RMP,CD-BP-1.0,115,50,Risk Analysis,23,26,12,14,Scaled / Internal
+PMI-RMP,CD-BP-1.0,115,50,Risk Response,13,15,6,9,Scaled / Internal
+PMI-RMP,CD-BP-1.0,115,50,Monitor and Close,19,22,9,13,Scaled / Internal
+PMI-SP,CD-BP-1.0,170,50,Schedule Strategy,14,24,7,17,Scaled / Internal
+PMI-SP,CD-BP-1.0,170,50,Schedule Planning,31,53,16,37,Scaled / Internal
+PMI-SP,CD-BP-1.0,170,50,Schedule Monitoring,35,59,17,42,Scaled / Internal
+PMI-SP,CD-BP-1.0,170,50,Schedule Closeout,6,10,3,7,Scaled / Internal
+PMI-SP,CD-BP-1.0,170,50,Stakeholder Comms,14,24,7,17,Scaled / Internal
+PMI-PBA,CD-BP-1.0,200,50,Needs Assessment,18,36,9,27,Scaled / Internal
+PMI-PBA,CD-BP-1.0,200,50,Planning,22,44,11,33,Scaled / Internal
+PMI-PBA,CD-BP-1.0,200,50,Analysis,35,70,18,52,Scaled / Internal
+PMI-PBA,CD-BP-1.0,200,50,Traceability,15,30,7,23,Scaled / Internal
+PMI-PBA,CD-BP-1.0,200,50,Evaluation,10,20,5,15,Scaled / Internal
+PMI-CP,CD-BP-1.0,120,50,Contracts Management,50,60,25,35,Scaled / Internal
+PMI-CP,CD-BP-1.0,120,50,Strategy and Scope,30,36,15,21,Scaled / Internal
+PMI-CP,CD-BP-1.0,120,50,Stakeholder Engagement,15,18,8,10,Scaled / Internal
+PMI-CP,CD-BP-1.0,120,50,Project Governance,5,6,2,4,Scaled / Internal
+PMI-PMOCP,ECO-2025-PMOCP,120,50,Org Alignment,16,19,8,11,Scaled / Internal
+PMI-PMOCP,ECO-2025-PMOCP,120,50,PMO Strategy,18,22,9,13,Scaled / Internal
+PMI-PMOCP,ECO-2025-PMOCP,120,50,PMO Design,18,22,9,13,Scaled / Internal
+PMI-PMOCP,ECO-2025-PMOCP,120,50,PMO Operation,15,18,8,10,Scaled / Internal
+PMI-PMOCP,ECO-2025-PMOCP,120,50,PMO Enhancement,18,21,9,12,Scaled / Internal
+PMI-PMOCP,ECO-2025-PMOCP,120,50,People,15,18,7,11,Scaled / Internal
+PMI-CPMAI,ECO-CPMAI,120,50,Responsible AI,15,18,8,10,Scaled / Internal
+PMI-CPMAI,ECO-CPMAI,120,50,Business Needs,26,31,13,18,Scaled / Internal
+PMI-CPMAI,ECO-CPMAI,120,50,Data Needs,26,31,13,18,Scaled / Internal
+PMI-CPMAI,ECO-CPMAI,120,50,Model Dev,16,19,8,11,Scaled / Internal
+PMI-CPMAI,ECO-CPMAI,120,50,Operationalize AI,17,21,8,13,Scaled / Internal
+DASM,CD-BP-1.0,50,50,core,35,18,18,0,Scaled / Internal
+DASM,CD-BP-1.0,50,50,execution,40,20,20,0,Scaled / Internal
+DASM,CD-BP-1.0,50,50,value,25,12,12,0,Scaled / Internal
+DASSM,CD-BP-1.0,50,50,core,35,18,18,0,Scaled / Internal
+DASSM,CD-BP-1.0,50,50,execution,40,20,20,0,Scaled / Internal
+DASSM,CD-BP-1.0,50,50,value,25,12,12,0,Scaled / Internal
+DAC,CD-BP-1.0,50,50,core,35,18,18,0,Scaled / Internal
+DAC,CD-BP-1.0,50,50,execution,40,20,20,0,Scaled / Internal
+DAC,CD-BP-1.0,50,50,value,25,12,12,0,Scaled / Internal
+DAVSC,CD-BP-1.0,50,50,core,35,18,18,0,Scaled / Internal
+DAVSC,CD-BP-1.0,50,50,execution,40,20,20,0,Scaled / Internal
+DAVSC,CD-BP-1.0,50,50,value,25,12,12,0,Scaled / Internal
+PSM-I,ScrumGuide-2020,80,50,empiricism,0,27,17,10,Official Practice Threshold 85%
+PSM-I,ScrumGuide-2020,80,50,accountabilities,0,27,17,10,Official Practice Threshold 85%
+PSM-I,ScrumGuide-2020,80,50,value_delivery,0,26,16,10,Official Practice Threshold 85%
 PSM-II,ScrumGuide-2020,30,62,empiricism,0,10,19,0,Official Practice Threshold 85%
 PSM-II,ScrumGuide-2020,30,62,accountabilities,0,10,22,0,Official Practice Threshold 85%
 PSM-II,ScrumGuide-2020,30,62,value_delivery,0,10,21,0,Official Practice Threshold 85%
+PSM-III,ScrumGuide-2020,24,50,empiricism,0,8,17,0,Official Practice Threshold 85%
+PSM-III,ScrumGuide-2020,24,50,accountabilities,0,8,17,0,Official Practice Threshold 85%
+PSM-III,ScrumGuide-2020,24,50,value_delivery,0,8,16,0,Official Practice Threshold 85%
+PSPO-I,ScrumGuide-2020,80,50,empiricism,0,27,17,10,Official Practice Threshold 85%
+PSPO-I,ScrumGuide-2020,80,50,accountabilities,0,27,17,10,Official Practice Threshold 85%
+PSPO-I,ScrumGuide-2020,80,50,value_delivery,0,26,16,10,Official Practice Threshold 85%
+PSPO-II,ScrumGuide-2020,40,50,empiricism,0,14,17,0,Official Practice Threshold 85%
+PSPO-II,ScrumGuide-2020,40,50,accountabilities,0,13,17,0,Official Practice Threshold 85%
+PSPO-II,ScrumGuide-2020,40,50,value_delivery,0,13,16,0,Official Practice Threshold 85%
+PSPO-III,ScrumGuide-2020,24,50,empiricism,0,8,17,0,Official Practice Threshold 85%
+PSPO-III,ScrumGuide-2020,24,50,accountabilities,0,8,17,0,Official Practice Threshold 85%
+PSPO-III,ScrumGuide-2020,24,50,value_delivery,0,8,16,0,Official Practice Threshold 85%
+PSD,ScrumGuide-2020,80,50,empiricism,0,27,17,10,Official Practice Threshold 85%
+PSD,ScrumGuide-2020,80,50,accountabilities,0,27,17,10,Official Practice Threshold 85%
+PSD,ScrumGuide-2020,80,50,value_delivery,0,26,16,10,Official Practice Threshold 85%
+SPS,ScrumGuide-2020,40,50,empiricism,0,14,17,0,Official Practice Threshold 85%
+SPS,ScrumGuide-2020,40,50,accountabilities,0,13,17,0,Official Practice Threshold 85%
+SPS,ScrumGuide-2020,40,50,value_delivery,0,13,16,0,Official Practice Threshold 85%
+PSK,ScrumGuide-2020,45,50,empiricism,0,15,17,0,Official Practice Threshold 85%
+PSK,ScrumGuide-2020,45,50,accountabilities,0,15,17,0,Official Practice Threshold 85%
+PSK,ScrumGuide-2020,45,50,value_delivery,0,15,16,0,Official Practice Threshold 85%
+PAL-I,ScrumGuide-2020,36,50,empiricism,0,12,17,0,Official Practice Threshold 85%
+PAL-I,ScrumGuide-2020,36,50,accountabilities,0,12,17,0,Official Practice Threshold 85%
+PAL-I,ScrumGuide-2020,36,50,value_delivery,0,12,16,0,Official Practice Threshold 85%
+PAL-EBM,ScrumGuide-2020,40,50,empiricism,0,14,17,0,Official Practice Threshold 85%
+PAL-EBM,ScrumGuide-2020,40,50,accountabilities,0,13,17,0,Official Practice Threshold 85%
+PAL-EBM,ScrumGuide-2020,40,50,value_delivery,0,13,16,0,Official Practice Threshold 85%
+PSU,ScrumGuide-2020,60,50,empiricism,0,20,17,3,Official Practice Threshold 85%
+PSU,ScrumGuide-2020,60,50,accountabilities,0,20,17,3,Official Practice Threshold 85%
+PSU,ScrumGuide-2020,60,50,value_delivery,0,20,16,4,Official Practice Threshold 85%
+PRINCE2-FOUNDATION,PRINCE2-v7,60,50,Key Concepts,3,2,2,0,Official Practice Threshold 60%
+PRINCE2-FOUNDATION,PRINCE2-v7,60,50,Principles,8,5,4,1,Official Practice Threshold 60%
+PRINCE2-FOUNDATION,PRINCE2-v7,60,50,People,14,8,7,1,Official Practice Threshold 60%
+PRINCE2-FOUNDATION,PRINCE2-v7,60,50,Practices,60,36,30,6,Official Practice Threshold 60%
+PRINCE2-FOUNDATION,PRINCE2-v7,60,50,Processes,15,9,7,2,Official Practice Threshold 60%
+PRINCE2-PRACTITIONER,PRINCE2-v7,70,50,Principles,10,7,5,2,Official Practice Threshold 60%
+PRINCE2-PRACTITIONER,PRINCE2-v7,70,50,People,9,6,5,1,Official Practice Threshold 60%
+PRINCE2-PRACTITIONER,PRINCE2-v7,70,50,Practices,51,36,25,11,Official Practice Threshold 60%
+PRINCE2-PRACTITIONER,PRINCE2-v7,70,50,Processes,30,21,15,6,Official Practice Threshold 60%
+PMO-PRACTITIONER,CD-BP-1.0,100,50,core,35,35,18,17,Scaled / Internal
+PMO-PRACTITIONER,CD-BP-1.0,100,50,execution,40,40,20,20,Scaled / Internal
+PMO-PRACTITIONER,CD-BP-1.0,100,50,value,25,25,12,13,Scaled / Internal
+PMO-CONSULTANT,CD-BP-1.0,100,50,core,35,35,18,17,Scaled / Internal
+PMO-CONSULTANT,CD-BP-1.0,100,50,execution,40,40,20,20,Scaled / Internal
+PMO-CONSULTANT,CD-BP-1.0,100,50,value,25,25,12,13,Scaled / Internal
+PMO-STRATEGIST,CD-BP-1.0,100,50,core,35,35,18,17,Scaled / Internal
+PMO-STRATEGIST,CD-BP-1.0,100,50,execution,40,40,20,20,Scaled / Internal
+PMO-STRATEGIST,CD-BP-1.0,100,50,value,25,25,12,13,Scaled / Internal
+ISC2-CC,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISC2-CC,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISC2-CC,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISC2-CC,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+COMPTIA-SEC-PLUS,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+COMPTIA-SEC-PLUS,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+COMPTIA-SEC-PLUS,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+COMPTIA-SEC-PLUS,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISC2-SSCP,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISC2-SSCP,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISC2-SSCP,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISC2-SSCP,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
 CISSP,CISSP-2024-04,125,50,Security & Risk Mgmt,16,20,8,12,Scaled / Internal
 CISSP,CISSP-2024-04,125,50,Asset Security,10,13,5,8,Scaled / Internal
 CISSP,CISSP-2024-04,125,50,Security Arch & Eng,13,16,7,9,Scaled / Internal
@@ -13,15 +136,736 @@ CISSP,CISSP-2024-04,125,50,IAM,13,16,7,9,Scaled / Internal
 CISSP,CISSP-2024-04,125,50,Security Assessment,12,15,6,9,Scaled / Internal
 CISSP,CISSP-2024-04,125,50,Security Operations,13,16,6,10,Scaled / Internal
 CISSP,CISSP-2024-04,125,50,Software Dev Sec,10,13,5,8,Scaled / Internal
+ISC2-CCSP,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISC2-CCSP,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISC2-CCSP,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISC2-CCSP,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISACA-CISM,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISACA-CISM,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISACA-CISM,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISACA-CISM,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISACA-CISA,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISACA-CISA,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISACA-CISA,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISACA-CISA,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISACA-CRISC,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISACA-CRISC,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISACA-CRISC,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISACA-CRISC,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+COMPTIA-CYSA-PLUS,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+COMPTIA-CYSA-PLUS,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+COMPTIA-CYSA-PLUS,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+COMPTIA-CYSA-PLUS,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+GOOGLE-CYBERSEC,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+GOOGLE-CYBERSEC,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+GOOGLE-CYBERSEC,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+GOOGLE-CYBERSEC,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+MS-SC-900,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+MS-SC-900,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+MS-SC-900,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+MS-SC-900,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISO-27001-FOUND,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISO-27001-FOUND,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISO-27001-FOUND,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISO-27001-FOUND,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISO-27001-LI,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISO-27001-LI,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISO-27001-LI,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISO-27001-LI,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ISO-27001-LA,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ISO-27001-LA,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ISO-27001-LA,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ISO-27001-LA,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+CYBERSEC-MGR,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+CYBERSEC-MGR,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+CYBERSEC-MGR,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+CYBERSEC-MGR,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+ENT-INFOSEC,CD-BP-1.0,100,50,governance_risk,25,25,13,12,Scaled / Internal
+ENT-INFOSEC,CD-BP-1.0,100,50,architecture_eng,25,25,13,12,Scaled / Internal
+ENT-INFOSEC,CD-BP-1.0,100,50,iam_network,25,25,12,13,Scaled / Internal
+ENT-INFOSEC,CD-BP-1.0,100,50,secops_testing,25,25,12,13,Scaled / Internal
+IIBA-ECBA,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+IIBA-ECBA,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+IIBA-ECBA,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+IIBA-ECBA,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+IIBA-CCBA,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+IIBA-CCBA,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+IIBA-CCBA,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+IIBA-CCBA,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+IIBA-CBAP,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+IIBA-CBAP,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+IIBA-CBAP,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+IIBA-CBAP,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+IIBA-AAC,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+IIBA-AAC,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+IIBA-AAC,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+IIBA-AAC,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+MS-BA-CERT,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+MS-BA-CERT,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+MS-BA-CERT,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+MS-BA-CERT,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+MS-PL-300,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+MS-PL-300,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+MS-PL-300,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+MS-PL-300,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+GOOGLE-DA,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+GOOGLE-DA,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+GOOGLE-DA,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+GOOGLE-DA,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+GOOGLE-BI,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+GOOGLE-BI,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+GOOGLE-BI,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+GOOGLE-BI,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+GOOGLE-ADA,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+GOOGLE-ADA,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+GOOGLE-ADA,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+GOOGLE-ADA,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+ENT-BA,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+ENT-BA,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+ENT-BA,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+ENT-BA,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
+IT-BA,CD-BP-1.0,100,50,strategy_needs,25,25,13,12,Scaled / Internal
+IT-BA,CD-BP-1.0,100,50,elicitation,20,20,10,10,Scaled / Internal
+IT-BA,CD-BP-1.0,100,50,analysis_design,35,35,17,18,Scaled / Internal
+IT-BA,CD-BP-1.0,100,50,evaluation,20,20,10,10,Scaled / Internal
 SENIOR-BA,BABOK-v3-Aligned,120,50,BA Planning & Monitoring,14,17,7,10,Scaled / Internal
 SENIOR-BA,BABOK-v3-Aligned,120,50,Elicitation & Collab,12,14,6,8,Scaled / Internal
 SENIOR-BA,BABOK-v3-Aligned,120,50,Req Lifecycle Mgmt,15,18,8,10,Scaled / Internal
 SENIOR-BA,BABOK-v3-Aligned,120,50,Strategy Analysis,15,18,7,11,Scaled / Internal
 SENIOR-BA,BABOK-v3-Aligned,120,50,RADD,30,36,15,21,Scaled / Internal
 SENIOR-BA,BABOK-v3-Aligned,120,50,Solution Evaluation,14,17,7,10,Scaled / Internal
+GCCC-CMP,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+GCCC-CMP,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+GCCC-CMP,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+GCCC-CMP,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
+GCCC-SCMP,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+GCCC-SCMP,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+GCCC-SCMP,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+GCCC-SCMP,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
+CORP-COMM-MGR,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+CORP-COMM-MGR,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+CORP-COMM-MGR,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+CORP-COMM-MGR,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
 STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Advising & Leading,23,23,12,11,Scaled / Internal
 STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Comm Management,20,20,10,10,Scaled / Internal
 STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Strategy Dev,19,19,9,10,Scaled / Internal
 STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Reputation & Crisis,18,18,9,9,Scaled / Internal
 STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Innovation & Measurement,10,10,5,5,Scaled / Internal
 STRATEGIC-COMM,IABC-GCCC-Aligned,100,50,Comm Ethics,10,10,5,5,Scaled / Internal
+PROJ-PROG-COMM,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+PROJ-PROG-COMM,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+PROJ-PROG-COMM,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+PROJ-PROG-COMM,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
+GOV-COMM-MGR,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+GOV-COMM-MGR,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+GOV-COMM-MGR,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+GOV-COMM-MGR,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
+CRISIS-COMM-MGR,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+CRISIS-COMM-MGR,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+CRISIS-COMM-MGR,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+CRISIS-COMM-MGR,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
+EXEC-STAKE-COMM,CD-BP-1.0,100,50,strategy,25,25,13,12,Scaled / Internal
+EXEC-STAKE-COMM,CD-BP-1.0,100,50,stakeholders,25,25,13,12,Scaled / Internal
+EXEC-STAKE-COMM,CD-BP-1.0,100,50,reputation,25,25,12,13,Scaled / Internal
+EXEC-STAKE-COMM,CD-BP-1.0,100,50,measurement,25,25,12,13,Scaled / Internal
+ERM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+ERM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+ERM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+ERM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+ORM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+ORM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+ORM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+ORM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+FRM-GEN,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+FRM-GEN,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+FRM-GEN,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+FRM-GEN,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+SRM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+SRM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+SRM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+SRM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+PRRM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+PRRM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+PRRM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+PRRM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+ITRM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+ITRM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+ITRM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+ITRM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+CSRM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+CSRM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+CSRM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+CSRM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+TPRM,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+TPRM,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+TPRM,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+TPRM,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+BCOR,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+BCOR,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+BCOR,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+BCOR,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+GRC,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+GRC,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+GRC,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+GRC,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+CRO,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+CRO,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+CRO,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+CRO,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+GARP-FRM-PREP,CD-BP-1.0,100,50,risk_gov,25,25,13,12,Scaled / Internal
+GARP-FRM-PREP,CD-BP-1.0,100,50,risk_id_analysis,30,30,15,15,Scaled / Internal
+GARP-FRM-PREP,CD-BP-1.0,100,50,risk_treatment,25,25,12,13,Scaled / Internal
+GARP-FRM-PREP,CD-BP-1.0,100,50,resilience,20,20,10,10,Scaled / Internal
+PROC-FUND,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+PROC-FUND,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+PROC-FUND,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+PROC-FUND,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+STRAT-PROC,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+STRAT-PROC,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+STRAT-PROC,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+STRAT-PROC,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+CONTRACT-MGMT,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+CONTRACT-MGMT,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+CONTRACT-MGMT,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+CONTRACT-MGMT,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+COMMERCIAL-MGMT,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+COMMERCIAL-MGMT,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+COMMERCIAL-MGMT,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+COMMERCIAL-MGMT,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+VENDOR-SUPPLIER,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+VENDOR-SUPPLIER,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+VENDOR-SUPPLIER,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+VENDOR-SUPPLIER,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+IT-PROCUREMENT,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+IT-PROCUREMENT,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+IT-PROCUREMENT,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+IT-PROCUREMENT,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+SCM,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+SCM,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+SCM,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+SCM,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+PUBLIC-PROC,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+PUBLIC-PROC,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+PUBLIC-PROC,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+PUBLIC-PROC,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+PROC-RISK-COMP,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+PROC-RISK-COMP,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+PROC-RISK-COMP,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+PROC-RISK-COMP,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+PROC-MGR,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+PROC-MGR,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+PROC-MGR,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+PROC-MGR,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+CIPS-PREP,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+CIPS-PREP,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+CIPS-PREP,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+CIPS-PREP,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+CPO,CD-BP-1.0,100,50,sourcing,25,25,13,12,Scaled / Internal
+CPO,CD-BP-1.0,100,50,contracts,30,30,15,15,Scaled / Internal
+CPO,CD-BP-1.0,100,50,supplier_ops,25,25,12,13,Scaled / Internal
+CPO,CD-BP-1.0,100,50,compliance,20,20,10,10,Scaled / Internal
+STAKE-FUND,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+STAKE-FUND,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+STAKE-FUND,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+STAKE-FUND,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+ADV-STAKE-ENG,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+ADV-STAKE-ENG,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+ADV-STAKE-ENG,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+ADV-STAKE-ENG,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+STRAT-NEGOT,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+STRAT-NEGOT,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+STRAT-NEGOT,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+STRAT-NEGOT,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+CONFLICT-MED,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+CONFLICT-MED,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+CONFLICT-MED,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+CONFLICT-MED,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+ORG-CHANGE-MGMT,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+ORG-CHANGE-MGMT,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+ORG-CHANGE-MGMT,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+ORG-CHANGE-MGMT,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+EXEC-STAKE-MGMT,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+EXEC-STAKE-MGMT,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+EXEC-STAKE-MGMT,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+EXEC-STAKE-MGMT,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+GOV-RELATIONS,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+GOV-RELATIONS,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+GOV-RELATIONS,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+GOV-RELATIONS,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+ORG-LEAD-INF,CD-BP-1.0,100,50,mapping,25,25,13,12,Scaled / Internal
+ORG-LEAD-INF,CD-BP-1.0,100,50,negotiation,25,25,13,12,Scaled / Internal
+ORG-LEAD-INF,CD-BP-1.0,100,50,change,25,25,12,13,Scaled / Internal
+ORG-LEAD-INF,CD-BP-1.0,100,50,influence,25,25,12,13,Scaled / Internal
+DATA-LITERACY,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-LITERACY,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-LITERACY,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-LITERACY,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-MGMT-PRO,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-MGMT-PRO,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-MGMT-PRO,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-MGMT-PRO,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DAMA-CDMP,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DAMA-CDMP,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DAMA-CDMP,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DAMA-CDMP,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-GOV,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-GOV,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-GOV,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-GOV,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-ARCH,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-ARCH,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-ARCH,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-ARCH,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-ENG,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-ENG,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-ENG,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-ENG,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-ANALYTICS,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-ANALYTICS,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-ANALYTICS,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-ANALYTICS,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+BUS-INTEL,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+BUS-INTEL,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+BUS-INTEL,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+BUS-INTEL,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-SCIENCE-PRO,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-SCIENCE-PRO,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-SCIENCE-PRO,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-SCIENCE-PRO,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DB-MGMT,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DB-MGMT,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DB-MGMT,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DB-MGMT,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+BIG-DATA,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+BIG-DATA,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+BIG-DATA,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+BIG-DATA,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+DATA-PRIVACY,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+DATA-PRIVACY,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+DATA-PRIVACY,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+DATA-PRIVACY,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+CDO,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+CDO,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+CDO,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+CDO,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+ENT-DATA-STRAT,CD-BP-1.0,100,50,governance,25,25,13,12,Scaled / Internal
+ENT-DATA-STRAT,CD-BP-1.0,100,50,architecture,25,25,12,13,Scaled / Internal
+ENT-DATA-STRAT,CD-BP-1.0,100,50,engineering,30,30,15,15,Scaled / Internal
+ENT-DATA-STRAT,CD-BP-1.0,100,50,privacy,20,20,10,10,Scaled / Internal
+AI-FUND,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AI-FUND,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AI-FUND,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AI-FUND,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+ML-FUND,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+ML-FUND,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+ML-FUND,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+ML-FUND,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+ADV-ML,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+ADV-ML,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+ADV-ML,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+ADV-ML,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+DEEP-LEARNING,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+DEEP-LEARNING,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+DEEP-LEARNING,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+DEEP-LEARNING,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+GEN-AI,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+GEN-AI,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+GEN-AI,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+GEN-AI,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+LLM,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+LLM,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+LLM,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+LLM,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+NLP,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+NLP,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+NLP,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+NLP,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+COMP-VISION,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+COMP-VISION,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+COMP-VISION,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+COMP-VISION,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+AI-ENG,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AI-ENG,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AI-ENG,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AI-ENG,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+MLOPS-LLMOPS,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+MLOPS-LLMOPS,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+MLOPS-LLMOPS,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+MLOPS-LLMOPS,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+AI-PRODUCT,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AI-PRODUCT,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AI-PRODUCT,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AI-PRODUCT,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+AI-PROJECT,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AI-PROJECT,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AI-PROJECT,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AI-PROJECT,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+AI-GOV,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AI-GOV,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AI-GOV,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AI-GOV,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+ETHICAL-AI,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+ETHICAL-AI,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+ETHICAL-AI,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+ETHICAL-AI,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+AI-RISK,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AI-RISK,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AI-RISK,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AI-RISK,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+ENT-AI-TRANS,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+ENT-AI-TRANS,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+ENT-AI-TRANS,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+ENT-AI-TRANS,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+AGENTIC-AI,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+AGENTIC-AI,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+AGENTIC-AI,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+AGENTIC-AI,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+CAIO,CD-BP-1.0,100,50,foundations,30,30,15,15,Scaled / Internal
+CAIO,CD-BP-1.0,100,50,engineering,25,25,13,12,Scaled / Internal
+CAIO,CD-BP-1.0,100,50,governance,25,25,12,13,Scaled / Internal
+CAIO,CD-BP-1.0,100,50,strategy,20,20,10,10,Scaled / Internal
+BIT-CS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-CS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-CS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-CS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-IT,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-IT,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-IT,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-IT,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-IS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-IS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-IS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-IS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-SE,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-SE,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-SE,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-SE,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-CE,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-CE,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-CE,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-CE,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-CYBER,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-CYBER,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-CYBER,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-CYBER,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-DS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-DS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-DS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-DS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BIT-AI,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+BIT-AI,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+BIT-AI,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+BIT-AI,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-CS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-CS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-CS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-CS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-IT,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-IT,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-IT,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-IT,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-IS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-IS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-IS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-IS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-SE,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-SE,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-SE,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-SE,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-CYBER,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-CYBER,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-CYBER,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-CYBER,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-DS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-DS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-DS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-DS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-AI,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-AI,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-AI,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-AI,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+MIT-DT-ITM,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+MIT-DT-ITM,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+MIT-DT-ITM,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+MIT-DT-ITM,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+DIT-CS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+DIT-CS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+DIT-CS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+DIT-CS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+DIT-IT,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+DIT-IT,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+DIT-IT,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+DIT-IT,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+DIT-IS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+DIT-IS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+DIT-IS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+DIT-IS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+DIT-AIDS,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+DIT-AIDS,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+DIT-AIDS,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+DIT-AIDS,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+DIT-DITM,CD-BP-1.0,100,50,theory,25,25,13,12,Scaled / Internal
+DIT-DITM,CD-BP-1.0,100,50,systems,30,30,15,15,Scaled / Internal
+DIT-DITM,CD-BP-1.0,100,50,data_ai,25,25,12,13,Scaled / Internal
+DIT-DITM,CD-BP-1.0,100,50,research_gov,20,20,10,10,Scaled / Internal
+BBM-MGMT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-MGMT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-MGMT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-MGMT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-BA,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-BA,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-BA,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-BA,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-ACC,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-ACC,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-ACC,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-ACC,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-FIN,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-FIN,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-FIN,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-FIN,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-MKT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-MKT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-MKT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-MKT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-HRM,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-HRM,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-HRM,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-HRM,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-OSCM,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-OSCM,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-OSCM,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-OSCM,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-DB,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-DB,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-DB,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-DB,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-IB,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-IB,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-IB,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-IB,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+BBM-ENT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+BBM-ENT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+BBM-ENT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+BBM-ENT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-MM,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-MM,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-MM,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-MM,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-MBA,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-MBA,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-MBA,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-MBA,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-STRAT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-STRAT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-STRAT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-STRAT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-FIN,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-FIN,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-FIN,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-FIN,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-MKT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-MKT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-MKT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-MKT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-HCM,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-HCM,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-HCM,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-HCM,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-OSCM,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-OSCM,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-OSCM,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-OSCM,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-RISK,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-RISK,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-RISK,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-RISK,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-DB,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-DB,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-DB,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-DB,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+MBM-EMBA,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+MBM-EMBA,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+MBM-EMBA,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+MBM-EMBA,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+DBM-MS,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+DBM-MS,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+DBM-MS,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+DBM-MS,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+DBM-DBA,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+DBM-DBA,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+DBM-DBA,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+DBM-DBA,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+DBM-STRAT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+DBM-STRAT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+DBM-STRAT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+DBM-STRAT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+DBM-OB,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+DBM-OB,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+DBM-OB,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+DBM-OB,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+DBM-FBE,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+DBM-FBE,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+DBM-FBE,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+DBM-FBE,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+DBM-IDT,CD-BP-1.0,100,50,economics_fin,25,25,13,12,Scaled / Internal
+DBM-IDT,CD-BP-1.0,100,50,strategy_ops,30,30,15,15,Scaled / Internal
+DBM-IDT,CD-BP-1.0,100,50,org_mkt,25,25,12,13,Scaled / Internal
+DBM-IDT,CD-BP-1.0,100,50,governance_res,20,20,10,10,Scaled / Internal
+EXEC-CEO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CEO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CEO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CEO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CIO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CIO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CIO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CIO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CTO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CTO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CTO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CTO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CISO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CISO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CISO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CISO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CFO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CFO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CFO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CFO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-COO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-COO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-COO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-COO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CTO-TRANS,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CTO-TRANS,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CTO-TRANS,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CTO-TRANS,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CSO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CSO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CSO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CSO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-HEAD-PMO,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-HEAD-PMO,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-HEAD-PMO,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-HEAD-PMO,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-PROG-DIR,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-PROG-DIR,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-PROG-DIR,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-PROG-DIR,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-EA,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-EA,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-EA,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-EA,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-TECH-BIZ-CONS,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-TECH-BIZ-CONS,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-TECH-BIZ-CONS,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-TECH-BIZ-CONS,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-DT-DIR,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-DT-DIR,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-DT-DIR,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-DT-DIR,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-SBP,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-SBP,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-SBP,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-SBP,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CORP-GOV,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CORP-GOV,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CORP-GOV,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CORP-GOV,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-PUB-TRANS,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-PUB-TRANS,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-PUB-TRANS,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-PUB-TRANS,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-TECH-PROD-DIR,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-TECH-PROD-DIR,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-TECH-PROD-DIR,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-TECH-PROD-DIR,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-BTI,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-BTI,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-BTI,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-BTI,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-EDI,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-EDI,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-EDI,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-EDI,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-CDSM,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-CDSM,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-CDSM,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-CDSM,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+EXEC-ELGM,CD-BP-1.0,100,50,strategy_gov,30,30,15,15,Scaled / Internal
+EXEC-ELGM,CD-BP-1.0,100,50,value_fin,25,25,13,12,Scaled / Internal
+EXEC-ELGM,CD-BP-1.0,100,50,tech_risk,25,25,12,13,Scaled / Internal
+EXEC-ELGM,CD-BP-1.0,100,50,leadership,20,20,10,10,Scaled / Internal
+BASIC-CHIP,CD-BP-1.0,100,50,semiconductor_cmos,25,25,13,12,Scaled / Internal
+BASIC-CHIP,CD-BP-1.0,100,50,digital_logic,25,25,13,12,Scaled / Internal
+BASIC-CHIP,CD-BP-1.0,100,50,cpu_pipeline,25,25,12,13,Scaled / Internal
+BASIC-CHIP,CD-BP-1.0,100,50,soc_tpm,25,25,12,13,Scaled / Internal
+BLOCKCHAIN,CD-BP-1.0,100,50,ledger_crypto,25,25,13,12,Scaled / Internal
+BLOCKCHAIN,CD-BP-1.0,100,50,consensus,25,25,13,12,Scaled / Internal
+BLOCKCHAIN,CD-BP-1.0,100,50,smart_contracts,25,25,12,13,Scaled / Internal
+BLOCKCHAIN,CD-BP-1.0,100,50,enterprise_fit,25,25,12,13,Scaled / Internal
+CRYPTOGRAPHY,CD-BP-1.0,100,50,symmetric_aead,25,25,13,12,Scaled / Internal
+CRYPTOGRAPHY,CD-BP-1.0,100,50,asymmetric_pki,25,25,13,12,Scaled / Internal
+CRYPTOGRAPHY,CD-BP-1.0,100,50,hashing_kdf,25,25,12,13,Scaled / Internal
+CRYPTOGRAPHY,CD-BP-1.0,100,50,crypto_custody,25,25,12,13,Scaled / Internal
+ANTIVIRUS-EDR,CD-BP-1.0,100,50,av_detection,25,25,13,12,Scaled / Internal
+ANTIVIRUS-EDR,CD-BP-1.0,100,50,sandbox_analysis,25,25,13,12,Scaled / Internal
+ANTIVIRUS-EDR,CD-BP-1.0,100,50,prevention_hardening,25,25,12,13,Scaled / Internal
+ANTIVIRUS-EDR,CD-BP-1.0,100,50,ransomware_ir,25,25,12,13,Scaled / Internal
+PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_planning,25,25,13,12,Scaled / Internal
+PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_selection,30,30,15,15,Scaled / Internal
+PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_contracts,25,25,12,13,Scaled / Internal
+PBJ-LKPP-L1,CD-BP-1.0,100,50,pbj_gov,20,20,10,10,Scaled / Internal
+UU-PDP-DPO,CD-BP-1.0,100,50,pdp_principles,25,25,13,12,Scaled / Internal
+UU-PDP-DPO,CD-BP-1.0,100,50,pdp_rights,25,25,13,12,Scaled / Internal
+UU-PDP-DPO,CD-BP-1.0,100,50,pdp_breach,25,25,12,13,Scaled / Internal
+UU-PDP-DPO,CD-BP-1.0,100,50,pdp_dpo,25,25,12,13,Scaled / Internal
+BNSP-PM,CD-BP-1.0,100,50,bnsp_initiation,25,25,13,12,Scaled / Internal
+BNSP-PM,CD-BP-1.0,100,50,bnsp_schedule_cost,30,30,15,15,Scaled / Internal
+BNSP-PM,CD-BP-1.0,100,50,bnsp_risk_proc,25,25,12,13,Scaled / Internal
+BNSP-PM,CD-BP-1.0,100,50,bnsp_assessment,20,20,10,10,Scaled / Internal
+BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_credit_market,30,30,15,15,Scaled / Internal
+BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_liq_capital,30,30,15,15,Scaled / Internal
+BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_ops_gov,20,20,10,10,Scaled / Internal
+BSMR-BANK-RISK,CD-BP-1.0,100,50,bank_comp_rep,20,20,10,10,Scaled / Internal
+TAX-BREVET-AB,CD-BP-1.0,100,50,tax_kup,25,25,13,12,Scaled / Internal
+TAX-BREVET-AB,CD-BP-1.0,100,50,tax_pph,30,30,15,15,Scaled / Internal
+TAX-BREVET-AB,CD-BP-1.0,100,50,tax_ppn,25,25,12,13,Scaled / Internal
+TAX-BREVET-AB,CD-BP-1.0,100,50,tax_fiscal_recon,20,20,10,10,Scaled / Internal
+BNSP-K3-HSE,CD-BP-1.0,100,50,k3_law,25,25,13,12,Scaled / Internal
+BNSP-K3-HSE,CD-BP-1.0,100,50,k3_hazard,30,30,15,15,Scaled / Internal
+BNSP-K3-HSE,CD-BP-1.0,100,50,k3_ops,25,25,12,13,Scaled / Internal
+BNSP-K3-HSE,CD-BP-1.0,100,50,k3_metrics,20,20,10,10,Scaled / Internal
+KANBAN-PRO-PK1,KanbanGuide-2020,80,50,pk_principles,30,24,15,9,Official Practice Threshold 85%
+KANBAN-PRO-PK1,KanbanGuide-2020,80,50,pk_system_design,40,32,20,12,Official Practice Threshold 85%
+KANBAN-PRO-PK1,KanbanGuide-2020,80,50,pk_flow_metrics,30,24,15,9,Official Practice Threshold 85%
+AWS-SAA-C03,SAA-C03-2025,65,50,aws_secure,30,19,15,4,Scaled / Internal
+AWS-SAA-C03,SAA-C03-2025,65,50,aws_resilient,26,17,13,4,Scaled / Internal
+AWS-SAA-C03,SAA-C03-2025,65,50,aws_perf,24,16,12,4,Scaled / Internal
+AWS-SAA-C03,SAA-C03-2025,65,50,aws_cost,20,13,10,3,Scaled / Internal
+AZURE-AZ-104,AZ-104-2025,60,50,az_identity_gov,22,13,11,2,Scaled / Internal
+AZURE-AZ-104,AZ-104-2025,60,50,az_storage,18,11,9,2,Scaled / Internal
+AZURE-AZ-104,AZ-104-2025,60,50,az_compute,23,14,12,2,Scaled / Internal
+AZURE-AZ-104,AZ-104-2025,60,50,az_networking,20,12,10,2,Scaled / Internal
+AZURE-AZ-104,AZ-104-2025,60,50,az_monitoring,17,10,8,2,Scaled / Internal
+K8S-TERRAFORM-DEVOPS,CKA-TF-2025,60,50,k8s_arch_iac,25,15,13,2,Scaled / Internal
+K8S-TERRAFORM-DEVOPS,CKA-TF-2025,60,50,k8s_workloads,15,9,7,2,Scaled / Internal
+K8S-TERRAFORM-DEVOPS,CKA-TF-2025,60,50,k8s_network,20,12,10,2,Scaled / Internal
+K8S-TERRAFORM-DEVOPS,CKA-TF-2025,60,50,k8s_storage_tf,10,6,5,1,Scaled / Internal
+K8S-TERRAFORM-DEVOPS,CKA-TF-2025,60,50,k8s_troubleshoot,30,18,15,3,Scaled / Internal
+EXCEL-SQL-MODELING,CD-BP-1.0,100,50,ex_formulas,25,25,13,12,Scaled / Internal
+EXCEL-SQL-MODELING,CD-BP-1.0,100,50,ex_powerquery,20,20,10,10,Scaled / Internal
+EXCEL-SQL-MODELING,CD-BP-1.0,100,50,sql_joins_cte,30,30,15,15,Scaled / Internal
+EXCEL-SQL-MODELING,CD-BP-1.0,100,50,bi_recon_perf,25,25,12,13,Scaled / Internal
+PROMPT-AI-WORKPLACE,CD-BP-1.0,100,50,ai_prompt_design,30,30,15,15,Scaled / Internal
+PROMPT-AI-WORKPLACE,CD-BP-1.0,100,50,ai_rag_grounding,25,25,13,12,Scaled / Internal
+PROMPT-AI-WORKPLACE,CD-BP-1.0,100,50,ai_no_code_auto,25,25,12,13,Scaled / Internal
+PROMPT-AI-WORKPLACE,CD-BP-1.0,100,50,ai_safety_owasp,20,20,10,10,Scaled / Internal
+UIUX-PRODUCT-DESIGN,CD-BP-1.0,100,50,ux_research_ia,25,25,13,12,Scaled / Internal
+UIUX-PRODUCT-DESIGN,CD-BP-1.0,100,50,ui_design_sys,25,25,13,12,Scaled / Internal
+UIUX-PRODUCT-DESIGN,CD-BP-1.0,100,50,ux_a11y_wcag,25,25,12,13,Scaled / Internal
+UIUX-PRODUCT-DESIGN,CD-BP-1.0,100,50,ux_validation,25,25,12,13,Scaled / Internal
+DIGITAL-MKT-ANALYTICS,CD-BP-1.0,100,50,mkt_tech_seo,30,30,15,15,Scaled / Internal
+DIGITAL-MKT-ANALYTICS,CD-BP-1.0,100,50,mkt_funnel_roas,30,30,15,15,Scaled / Internal
+DIGITAL-MKT-ANALYTICS,CD-BP-1.0,100,50,mkt_cro_ab,20,20,10,10,Scaled / Internal
+DIGITAL-MKT-ANALYTICS,CD-BP-1.0,100,50,mkt_ga4_privacy,20,20,10,10,Scaled / Internal

@@ -1130,7 +1130,7 @@ const RAW_CISSP = [
     stemId: 'Jaringan Wi-Fi kantor saat ini memakai satu kata sandi bersama WPA2-PSK untuk 300 karyawan sehingga TI harus mengganti sandi di setiap printer tiap kali ada karyawan berhenti. Pembaruan mana yang menyelesaikan masalah ini secara aman?',
     choices: [
       {
-        en: 'Deploy WPA3-Enterprise using IEEE 802.1X and EAP-TLS certificates.',
+        en: 'Deploy WPA3-Enterprise using IEEE 802.1X, EAP-TLS certificates, and instant per-user revocation.',
         id: 'Terapkan WPA3-Enterprise dengan sertifikat IEEE 802.1X dan EAP-TLS.',
         rationaleEn: 'Correct: Individual per-user/device credentials allow instant single-user revocation without touching shared keys.',
         rationaleId: 'Benar: Kredensial individual memungkinkan pencabutan akses per pengguna secara instan tanpa mengganti sandi massal.',
@@ -1226,7 +1226,7 @@ const RAW_CISSP = [
     stemId: 'Sebuah organisasi mengandalkan firewall perimeter kuat untuk trafik North-South internet, tetapi ketika satu laptop karyawan terkompromi, penyerang bebas memindai dan berpindah lintas server internal. Kontrol defensif mana yang menutup celah ini?',
     choices: [
       {
-        en: 'Internal East-West microsegmentation, host firewalls, and workload mTLS.',
+        en: 'Enforce internal East-West microsegmentation, host firewalls, and workload mTLS policies.',
         id: 'Mikrosegmentasi internal East-West, firewall host, dan mTLS antar layanan.',
         rationaleEn: 'Correct: Limits internal lateral movement and enforces least-privilege workload communication.',
         rationaleId: 'Benar: Membatasi pergerakan lateral internal dan mewajibkan komunikasi antar layanan dengan hak minimal.',
@@ -1468,7 +1468,7 @@ const RAW_CISSP = [
     stemId: 'Tinjauan akses menemukan 27 mantan kontraktor yang akun SaaS dan VPN-nya tetap aktif berbulan-bulan setelah kontrak berakhir karena email offboarding manual ke TI terlewat. Kontrol mana yang mengatasi akar masalah?',
     choices: [
       {
-        en: 'Automated HR-to-IdP SCIM deprovisioning and periodic access reviews.',
+        en: 'Enforce automated HR-to-IdP SCIM deprovisioning paired with periodic access reviews.',
         id: 'Deprovisioning SCIM otomatis dari HR ke IdP dan tinjauan akses berkala.',
         rationaleEn: 'Correct: Event-driven HR-to-IdP automation revokes access immediately upon termination.',
         rationaleId: 'Benar: Otomasi dari sistem sumber HR ke IdP mencabut akses secara seketika saat kontrak berakhir.',
@@ -1904,7 +1904,7 @@ const RAW_CISSP = [
     stemId: 'Seorang analis SOC mengonfirmasi adanya suar malware pencuri kredensial aktif di server berkas kritis. Pimpinan infrastruktur TI mengusulkan memformat ulang server segera dalam 10 menit. Apa yang harus diinstruksikan Komandan Insiden terlebih dahulu?',
     choices: [
       {
-        en: 'Network-isolate the host and capture RAM/disk forensics before wiping.',
+        en: 'Network-isolate the affected host and capture volatile RAM/disk forensics before re-imaging.',
         id: 'Isolasi jaringan host dan ambil bukti forensik RAM/disk sebelum format ulang.',
         rationaleEn: 'Correct: Immediate wiping destroys volatile memory artifacts and prevents identifying initial entry vector and lateral scope.',
         rationaleId: 'Benar: Pemformatan langsung menghancurkan bukti memori volatil dan menyembunyikan jalur masuk penyerang.',
@@ -2194,7 +2194,7 @@ const RAW_CISSP = [
     stemId: 'Audit kode menemukan endpoint API yang menggabungkan langsung input pencarian pengguna ke dalam string SQL. Kontrol pengkodean defensif mana yang memberikan perlindungan primer terkuat terhadap SQL Injection?',
     choices: [
       {
-        en: 'Parameterized queries (prepared statements) separating code from data.',
+        en: 'Use parameterized queries (prepared statements) to structurally separate SQL syntax from user data.',
         id: 'Parameterized queries (prepared statements) pemisah perintah dan data.',
         rationaleEn: 'Correct: Prepared statements structurally prevent user input from altering SQL command parsing.',
         rationaleId: 'Benar: Prepared statements memisahkan data dari struktur perintah SQL secara mendasar.',

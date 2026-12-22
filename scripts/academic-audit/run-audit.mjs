@@ -8,15 +8,35 @@ const ROOT = path.resolve(__dirname, '../..');
 const REPORTS_DIR = path.join(ROOT, 'reports');
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
 
+function openerKey(text) {
+  return String(text || '')
+    .replace(/^\[[A-Z0-9-]+\]\s*/i, '')
+    .toLowerCase()
+    .split(/\s+/)
+    .slice(0, 6)
+    .join(' ');
+}
+
 const results = ALL_PACKS.map((p) => {
   const res = validatePack(p.trackId, p.questions);
   const loSet = new Set(p.questions.map((q) => q.learningObjective));
   const famSet = new Set(p.questions.map((q) => q.scenarioFamily));
+  const decisionSet = new Set(p.questions.map((q) => String(q.decisionProblem || '').trim().toLowerCase()));
+  const stemOpeners = new Set(p.questions.map((q) => openerKey(q.stem?.en)));
+  const rationalePatterns = new Set(p.questions.map((q) => openerKey(q.options?.[0]?.distractorRationale?.en)));
+  const repeatedDecisionProblems = res.count - decisionSet.size;
+  const repeatedStemOpeners = res.count - stemOpeners.size;
   return {
     trackId: p.trackId,
     authoredCount: res.count,
     distinctLearningObjectives: loSet.size,
     distinctScenarioFamilies: famSet.size,
+    distinctDecisionProblems: decisionSet.size,
+    repeatedDecisionProblems,
+    distinctStemOpeners: stemOpeners.size,
+    repeatedStemOpeners,
+    distinctRationaleOpeners: rationalePatterns.size,
+    templateRepetitionWarning: repeatedDecisionProblems > Math.floor(res.count * 0.5) || repeatedStemOpeners > Math.floor(res.count * 0.75),
     structuralErrorCount: res.errors.length,
     nearDuplicateCount: res.nearDuplicates.length,
     maxBiasPct: Math.max(...res.biasReport.map((b) => b.pct)),

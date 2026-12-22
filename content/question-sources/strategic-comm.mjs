@@ -651,7 +651,7 @@ const RAW_STRAT_COMM = [
       },
       {
         en: 'Double the monthly retainer so the agency promises 10 million impressions.',
-        id: 'Menggandakan biaya retainer bulanan agar agensi menjanjikan 10 juta impresi.',
+        id: 'Menggandakan biaya retainer bulanan agar agensi menjanjikan 10 juta impresi media massa.',
         rationaleEn: 'Doubles spend on an invalid vanity metric.',
         rationaleId: 'Menggandakan biaya pada metrik semu yang tidak berdampak.',
         isCorrect: false,
@@ -740,7 +740,7 @@ const RAW_STRAT_COMM = [
     stemId: 'Dua belas anak usaha regional menerbitkan klaim keberlanjutan yang saling bertentangan dan templat presentasi yang tidak seragam. Perangkat operasional mana yang menjaga kecepatan lokal sekaligus keutuhan merek dan pesan?',
     choices: [
       {
-        en: 'Centralized brand hub with verified ESG proof points and adaptable templates.',
+        en: 'Centralized brand hub with verified proof points and adaptable templates.',
         id: 'Pusat merek terpusat berisi bukti ESG terverifikasi dan templat adaptif.',
         rationaleEn: 'Correct: Shared validated assets empower local teams without sacrificing consistency or compliance.',
         rationaleId: 'Benar: Aset pesan tervalidasi mempercepat kerja regional tanpa mengorbankan konsistensi atau kepatuhan klaim.',
@@ -1279,7 +1279,7 @@ const RAW_STRAT_COMM = [
       },
       {
         en: 'More hyperbolic superlatives such as "100% eco-miracle".',
-        id: 'Lebih banyak kata sifat hiperbolis seperti "100% keajaiban hijau".',
+        id: 'Lebih banyak kata sifat hiperbolis seperti "100% keajaiban hijau" dalam kampanye publik.',
         rationaleEn: 'Exaggerated superlatives increase regulatory and reputational liability.',
         rationaleId: 'Hiperbola justru memperbesar risiko hukum dan skeptisisme publik.',
         isCorrect: false,
@@ -1319,7 +1319,7 @@ const RAW_STRAT_COMM = [
     stemId: 'Sebelum meluncurkan kampanye pembaruan tarif layanan konsumen, tim melakukan pemindaian PESTLE yang mengungkap lonjakan inflasi rumah tangga serta pengawasan parlemen terhadap biaya tersembunyi digital. Bagaimana temuan ini seharusnya membentuk strategi?',
     choices: [
       {
-        en: 'Adjust launch timing, show transparent fee breakdowns, and protect basic tiers.',
+        en: 'Adjust timing, clarify transparent fee breakdowns, and protect basic tiers.',
         id: 'Sesuaikan waktu rilis, tampilkan rincian biaya transparan, dan jaga paket dasar.',
         rationaleEn: 'Correct: Adapts strategic positioning directly to economic and regulatory realities.',
         rationaleId: 'Benar: Menyesuaikan narasi strategis dengan realitas ekonomi dan sensitivitas regulasi.',
@@ -2156,7 +2156,7 @@ const RAW_STRAT_COMM = [
       },
       {
         en: 'Expand the annual survey to 200 mandatory questions once every two years.',
-        id: 'Memperpanjang survei tahunan menjadi 200 pertanyaan wajib setiap dua tahun sekali.',
+        id: 'Memperpanjang survei tahunan menjadi 200 pertanyaan wajib setiap dua tahun sekali tanpa evaluasi cepat.',
         rationaleEn: 'Worsens survey fatigue and insight lag.',
         rationaleId: 'Memperparah kelelahan survei dan keterlambatan wawasan.',
         isCorrect: false,
@@ -2254,7 +2254,7 @@ const RAW_STRAT_COMM = [
       },
       {
         en: 'Permit omitting disclosures as long as analysts genuinely like one feature.',
-        id: 'Mengizinkan tanpa label sponsor asalkan analis memang menyukai satu fitur.',
+        id: 'Mengizinkan tanpa label sponsor asalkan analis memang menyukai satu fitur produk klien.',
         rationaleEn: 'Paid compensation creates material bias that must be disclosed.',
         rationaleId: 'Kompensasi berbayar wajib diungkap secara terbuka.',
         isCorrect: false,

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmp",
   "trackId": "PMP",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "ECO-2026-07",
   "effectiveDate": "2026-07-01",
   "learningObjectivesCount": 72,
@@ -36,19 +36,19 @@
   },
   "compressedSizeBytes": 92821,
   "uncompressedSizeBytes": 584166,
-  "sha256": "495998f0de8a35f732dca1c07897bd84d2d4f8165a69bedf35a55b906b09e82d",
-  "uncompressedSha256": "2f4d775fde53ccd43c168f02f7951de1c6e3ad0e89ba87bff7dd768bb5e81676",
+  "sha256": "427f214d0ea39d8f87bc439ff304b88057eccb72e722af1bd91e6b1e9962ce8f",
+  "uncompressedSha256": "542ece32a5dffd4827a5173f7d7775928866bbc37d943f7bce150fa5eb418e67",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmp/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/pmp/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (72 independent bilingual items, SHA-256 verified)."
     }
   ]

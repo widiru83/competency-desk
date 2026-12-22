@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmi-acp",
   "trackId": "PMI-ACP",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "ECO-2024-ACP",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 30926,
-  "uncompressedSizeBytes": 363948,
-  "sha256": "dc0ca806054519f64d648efb8ab621bea3785c845a73b3a2af632159963985f9",
-  "uncompressedSha256": "b89a02dfef55a6a862e2adb135421d7d4d4138bfcc3533f95fe529fb7d19738e",
+  "compressedSizeBytes": 32377,
+  "uncompressedSizeBytes": 407103,
+  "sha256": "c51f1ff611aa39b3ec4c4bbc1e02a98b0401f2375eabb60869adb5fa94eb7647",
+  "uncompressedSha256": "d9814571724e9d98461e0dc2f473ca8e8c611744f6a7cccf5a23055476a42d09",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmi-acp/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/pmi-acp/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,5 +1,9 @@
-# Next Session Handover — Competency Desk
+# Next Session Handover — Competency Desk (`v1.0.5 -> Sprint 2`)
 
-1. **Immediate Priority (Phase 4 Expansion)**: Incrementally author batches of 25–50 independent bilingual items per pilot track (`PMP`, `PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`) toward 500 items each (`L2–L5` competency tiers will unlock automatically once item counts cross `75`, `100`, `125`, and `150`!). Always gate batches with `pnpm validate:content && pnpm build:packs && pnpm test`.
-2. **Phase 6+ Catalog Authoring**: Select next priority tracks from `src/data/masterCatalog.ts` (e.g., `CAPM`, `PRINCE2-FOUNDATION`, `SEC-PLUS`), author distinct bilingual modules under `content/question-sources/`, add them to `build-packs.mjs`, and mark `isPilot: true` / `status: 'AVAILABLE'` in `masterCatalog.ts`.
-3. **Never Compromise Independence**: Reject template cloning or longest-option rationale tails; maintain max bias heuristic `<= 35%` and keep `empiricalStatus` honest until field statistics justify upgrading it.
+1. **Wave 1 Independent Human SME Review (`SP2-02`)**:
+   - Distribute offline review packs already exported in `reports/sme-review-packs/` (`pmp`, `pbj-lkpp-l1`, `psm-ii`, `uu-pdp-dpo`) to credentialed independent SMEs.
+   - Collect signed CSV/MD sheets with explicit `APPROVE` / `REVISE` / `REJECT` decisions, reviewer credentials, conflict-of-interest attestation, and verified clause/page notes. Do NOT batch-promote without authentic signed review records.
+2. **Template-Repetition Remediation (`SP2-03`)**:
+   - Prioritize native scenario & distractor rewriting on high-demand non-pilot tracks (`PBJ-LKPP-L1`, `UU-PDP-DPO`, `TAX-BREVET-AB`, `BSMR-BANK-RISK`, `K8S-TERRAFORM-DEVOPS`, `KANBAN-PRO-PK1`) where `run-audit.mjs` flags `templateRepetitionWarning = true`.
+3. **Optional Landing Page Screenshot Sync (`BL-MKT`)**:
+   - Refresh `landing.html` visuals in `project-desk-web-publish` (`257c8e2`) so screenshots show the `v1.0.5` Pre-Exam Practice Preview notice (`data-testid="pre-exam-preview-notice"`) and PII-free Question Issue reporter (`BL-012`).

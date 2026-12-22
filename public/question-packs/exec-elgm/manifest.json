@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-elgm",
   "trackId": "EXEC-ELGM",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32020,
-  "uncompressedSizeBytes": 402737,
-  "sha256": "d4f80e21f14f5b2108e555a287165e36dd715b44ccc59592bb7f5df862598453",
-  "uncompressedSha256": "5ffbf4ee7f5de828eb22c1ef06b53aa5089ca2812a4821baa5dd397f17015bbd",
+  "compressedSizeBytes": 33963,
+  "uncompressedSizeBytes": 445493,
+  "sha256": "04f1e273d1545293e4f1fb6623316690a6d72656d9f57978e1f3afc97696a0c7",
+  "uncompressedSha256": "b2b826a527d00c480707374b894308addff18f5a0799ae401b604ad62bb89c48",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-elgm/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/exec-elgm/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

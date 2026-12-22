@@ -1,20 +1,19 @@
 # Product Requirements — Competency Desk (Free Web Edition)
 
-- **Product Name**: Competency Desk (`v1.0.0-rc.1`)
+- **Product Name**: Competency Desk (`v1.0.5` Baseline Target)
 - **Tagline**: Learn. Practice. Master.
 - **Publisher**: Widiru Studio (Product Owner: Widi Raspito Utomo)
-- **Edition Strategy**: Free Web Edition — merges Community and Professional capabilities into a single permanently free, ad-free, passwordless offline-first PWA (`IDR 0 / USD 0` mandatory publisher OPEX). Enterprise features remain strictly out of scope on a separate future roadmap.
+- **Edition Strategy**: Free Web Edition — offline-first, local-first, privacy-first PWA (`IDR 0 / USD 0` mandatory publisher OPEX). Enterprise features remain strictly separated for future standalone development.
 
-## Core Functional Mandates
-1. **Passwordless Local Onboarding**: Requires only a user display name (validated non-blank in IndexedDB); zero logins, passwords, emails, or external telemetry.
-2. **200-Track Master Catalog & Modular Packages**:
-   - All 200 planned certification, professional, academic IT/Business, and executive tracks defined cleanly with category labels and blueprint verification notes.
-   - Question packs load lazily via gzipped JSON (`.json.gz`) verified with SHA-256 checksums and committed transactionally into IndexedDB.
-3. **Exam Engine**:
-   - Official Blueprint Simulation (with verified weights, pretest exclusion, and Hamilton Largest Remainder domain allocation), Competency Level Assessments (L1–L5), Study Mode (instant rationale), Custom, Weak-Domain, Retake Incorrect, Unseen Only, Formula Practice.
-   - Drift-proof timer, pause curtain, question navigator, confidence calibration, option strikethrough, built-in safe calculator (no `eval`/`Function`), refresh session recovery.
-4. **Learning Intelligence, Case Studies, Formulas & Competency Matrix**:
-   - Offline SM-2 spaced repetition, 2×2 confidence calibration matrix highlighting high-confidence misconceptions, interactive branching Case Study Lab, verified Formula Lab, 19-role Competency Matrix with SVG radar & gap table.
-5. **Certificates & Social Cards**:
-   - Free local Certificates of Achievement (5 themes, 5 non-color-reliant emblems L1–L5, A4 Landscape/Portrait PDF & PNG export, Web Crypto `CD-...` ID & SHA-256 snapshot integrity, mandatory non-accreditation disclaimer).
-   - Local Canvas Social Achievement Cards (1080×1080, 1080×1350, 1080×1920, 1200×627), conservative privacy toggles, offline EN/ID caption generator.
+## Functional & Integrity Requirements
+1. **Zero-Login Local Ownership**: Requires only a non-blank local learner display name stored in IndexedDB (`competency_desk_db`); no account creation, OAuth, cloud sync, or telemetry.
+2. **218-Track Master Catalog & Compressed Offline Packages**:
+   - Tracks `001–218` organized into 21+ domain groups (core certifications, cybersecurity, BA, risk, procurement, data, AI, academic IT/Business degrees, executive tracks, emerging tech `#201–#204`, Indonesian domestic standards `#205–#210`, and ProKanban/cloud/analytics global tracks `#211–#218`).
+   - Lazy `.json.gz` downloads verified with SHA-256 checksums and transactional IndexedDB installation.
+3. **Exam Engine & Blueprint Compliance (`P0-02`, `P0-03`, `P1-01`)**:
+   - Enforces Hamilton Largest Remainder allocation without silent cross-domain borrowing in Official Blueprint Simulation and Competency Level Assessments (`L1: 50 / 70%`, `L2: 75 / 75%`, `L3: 100 / 80%`, `L4: 125 / 85%`, `L5: 150 / 90%`).
+   - Pre-exam Practice Preview / Certificate Locked bilingual notice (`M-02`) on unreviewed tracks; strict certificate eligibility validation at submission.
+4. **Learning Experience, Knowledge Library & Issue Reporting (`BL-012`)**:
+   - Complete 11-field Study & Review panel, `67`-entry normalized reference catalog (`public/catalog/reference-registry.json`), personal bookmarks/notes/reading lists in IndexedDB, Formula Lab, Case Study Lab, and manually triggered PII-free Question Issue Reporting (`ReportQuestionButton`).
+5. **Security & Encrypted Backup Safeguards**:
+   - Zero `eval()`, `new Function()`, or unsafe `innerHTML`; deterministic RPN math parser; Web Crypto AES-256-GCM optional `.enc.cdbackup` export with explicit bilingual warnings for passphrase loss, single-device storage, and internal non-accredited certificates.

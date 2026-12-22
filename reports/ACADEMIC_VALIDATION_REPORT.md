@@ -1,16 +1,23 @@
-# Academic Validation Report (`v1.0.0-rc.2`)
+# Academic Validation Report (`v1.0.5` Baseline — 218 Tracks / 10,934 Items)
 
-| Track | Stored Items | Unique Normalized Stems (EN/ID) | Substantive Ref Mapped | Complete Pedagogy + Misconceptions | Math Breakdown (20 Items) | Independently Reviewed | Eligible for Certified Exam | Preview Practice Only | Quarantined | Empirical Status |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| `PMP` | 72 | 72 / 72 | 72 (100%) | 72 (100%) | 12 / 12 | 0 | 0 | 72 | 0 | `PENDING_EMPIRICAL_VALIDATION` |
-| `PSM-II` | 62 | 62 / 62 | 62 (100%) | 62 (100%) | 1 / 1 | 0 | 0 | 62 | 0 | `PENDING_EMPIRICAL_VALIDATION` |
-| `CISSP` | 50 | 50 / 50 | 50 (100%) | 50 (100%) | 1 / 1 | 0 | 0 | 50 | 0 | `PENDING_EMPIRICAL_VALIDATION` |
-| `SENIOR-BA` | 50 | 50 / 50 | 50 (100%) | 50 (100%) | 4 / 4 | 0 | 0 | 50 | 0 | `PENDING_EMPIRICAL_VALIDATION` |
-| `STRATEGIC-COMM` | 50 | 50 / 50 | 50 (100%) | 50 (100%) | 2 / 2 | 0 | 0 | 50 | 0 | `PENDING_EMPIRICAL_VALIDATION` |
-| **TOTAL** | **284** | **284 / 284** | **284** | **284** | **20 / 20** | **0** | **0** | **284** | **0** | **PENDING** |
+> **Governance Distinction**: Structural validation & anti-bias heuristics (`10,934 / 10,934 PASS`) are strictly separated from **Independent Human SME Review (`0 / 10,934`)** and **Empirical Psychometrics (`0 / 10,934 PENDING_EMPIRICAL_VALIDATION`)**.
 
-- **Representative Before/After Corrections Applied Across Pilot Tracks:**
-  - *Reference Ambiguity & Blueprint-Only Citation (PMP/CISSP/SENIOR-BA/STRATEGIC-COMM):* Prior items referenced `"PMBOK Guide (7th/8th Ed.)"` or mixed `"NIST SP 800-115 & ISC2 CISSP"`; remediated to distinct catalog entries separating `REF-PMI-PMBOK-7ED-2021`, `REF-PMI-PROCESS-PG-2022`, `REF-PMI-PMP-ECO-2026`, `REF-ISC2-CISSP-OUTLINE-2024`, `REF-NIST-GENERAL-800`, etc., with `verifiedPage: null` on restricted commercial publications.
-  - *Cognitive Tier Correction (All 5 Tracks):* `helpers.mjs` previously defaulted all 284 questions to `level: 1`. Re-audited per item against authored Bloom levels & scenario complexity so `L1=82, L2=113, L3=61, L4=24, L5=4` accurately reflect cognitive demand.
-  - *Quantitative Assumptions & Breakdown (`19` math items):* Added explicit currency/time unit invariance assumptions and 10-field `mathBreakdown` (`PMP-0020..0063`, `PSM2-0003`, `CISSP-0001`, `SBA-0015..0040`, `SCOM-0042..0043`).
-  - *Blueprint Domain Key Mismatch (`PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`):* Synchronized `build-packs.mjs` `blueprint.json` emission directly from `MASTER_CATALOG_MAP` so pack domain keys align 100% with question domain keys.
+## 1. Five Pilot Tracks + Ecosystem Totals (`v1.0.5`)
+
+| Scope / Track | Stored Items | Unique Normalized Stems | Substantive Ref Mapped | Independently Reviewed | Eligible for Certified Exam | Preview Practice Only | Quarantined | Worst Heuristic Bias | Template Repetition Warning |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `PMP` | 72 | 72 / 72 | 72 (100%) | 0 | 0 | 72 | 0 | 27.78% (`Longest ID`) | `false` (`repDec=0`, `repOpen=0`) |
+| `PSM-II` | 62 | 62 / 62 | 62 (100%) | 0 | 0 | 62 | 0 | 27.87% (`Longest EN`) | `false` (`repDec=0`, `repOpen=0`) |
+| `CISSP` | 50 | 50 / 50 | 50 (100%) | 0 | 0 | 50 | 0 | 28.00% (`Longest EN`) | `false` (`repDec=0`, `repOpen=0`) |
+| `SENIOR-BA` | 50 | 50 / 50 | 50 (100%) | 0 | 0 | 50 | 0 | 28.00% (`Kw: Escalate`) | `false` (`repDec=0`, `repOpen=0`) |
+| `STRATEGIC-COMM` | 50 | 50 / 50 | 50 (100%) | 0 | 0 | 50 | 0 | 26.00% (`Always A/C/D`) | `false` (`repDec=0`, `repOpen=0`) |
+| **Non-Pilot Catalog (`213` Tracks)** | **10,650** | **10,650 / 10,650** | **10,650 (100%)** | **0** | **0** | **10,650** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=37–41`, `repOpen=15`) |
+| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **10,934 (100%)** | **0** | **0** | **10,934** | **0** | **28.00%** (`0` tracks `>=30%`) | **`213 / 218`** flagged |
+
+## 2. Anti-Bias Remediation (`v1.0.4 -> v1.0.5`)
+- **Pre-remediation (`v1.0.4`)**: `54` tracks scored `>= 30%` bias (worst `34%` on `SENIOR-BA`, `GCCC-SCMP`, `CPO`).
+- **Post-remediation (`v1.0.5`)**: **`0` tracks `>= 30%`**, worst case **`28.00%`** (`0` structural errors, `0` near-duplicates at Jaccard 3-gram `>= 0.78`).
+
+## 3. Manual Semantic Spot-Check Log (Top 10 Highest-Bias Tracks + All 5 Pilot Tracks)
+- **5 Pilot Tracks (`PMP`, `PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`)**: Spot-checked 3 items each (`first`, `middle`, `last` per pack). Scenario framing is distinct per item, option lengths stay balanced (`e.g. CISSP-0001: 16 vs avg 17 chars`, `CISSP-0026: 89 vs avg 78`, `PMP-0001: 98 vs avg 106`), and distractors target concrete methodology/timing errors.
+- **Top Generated Tracks Spot-Checked (`BNSP-PM`, `BSMR-BANK-RISK`, `TAX-BREVET-AB`, `BNSP-K3-HSE`, `KANBAN-PRO-PK1`, `AWS-SAA-C03`)**: Items carry valid 2026 standards (PMK `131/2024`, Perpres `46/2025`, POJK `13/2021` note, Terraform `004`) and `<= 26%` bias, **HOWEVER** spot inspection confirms structural template repetition (`"When balancing cost, timeline, and compliance across..."`), intra-track concept recycling (`e.g. BSMR-BANK-RISK-0026` vs `0050`), and occasional mismatched domain/industry wording (`e.g. retail omnichannel` frame in `TAX-BREVET-AB`). These are flagged honestly by `templateRepetitionWarning = true` and locked in `Practice Preview` (`PENDING_REVIEW`) until Sprint 2 SME review & native rewriting.

@@ -16,7 +16,7 @@ const RAW_PSM2 = [
     stemId: 'Di akhir Sprint 6, Developers menyelesaikan pengkodean fitur checkout baru, namun pengujian integrasi otomatis dan pemeriksaan aksesibilitas dalam Definition of Done (DoD) belum selesai sebelum Sprint Review. VP Pemasaran mendesak agar Inkremen didemokan sebagai "Done" dan dirilis besok. Apa yang sebaiknya dilakukan Scrum Master?',
     choices: [
       {
-        en: 'Coach the team and VP that undone items cannot be released as an Increment, and review scope options with the PO.',
+        en: 'Coach the team and VP that undone items cannot be released as an Increment, and review Backlog scope options with the Product Owner.',
         id: 'Bimbing tim dan VP bahwa pekerjaan yang belum memenuhi DoD bukan Inkremen siap rilis, lalu tinjau opsi bersama PO.',
         rationaleEn: 'Correct: The DoD defines transparency of the Increment; undone work returns to the Product Backlog.',
         rationaleId: 'Benar: DoD menjaga transparansi kualitas Inkremen; pekerjaan yang belum selesai kembali ke Product Backlog.',
@@ -113,7 +113,7 @@ const RAW_PSM2 = [
     stemId: 'Sebuah Tim Scrum yang menerapkan praktik Kanban mengamati rata-rata Work in Progress (WIP) sebanyak 16 item dan throughput rata-rata 4 item per minggu. Dalam kondisi stabil (Hukum Little), jika tim menurunkan batas WIP dari 16 menjadi 8 item dengan throughput tetap 4 item/minggu, apa yang terjadi pada rata-rata Cycle Time?',
     choices: [
       {
-        en: 'Average Cycle Time drops from 4 weeks to 2 weeks.',
+        en: 'Average Cycle Time drops cleanly by half from 4 weeks down to 2 weeks.',
         id: 'Rata-rata Cycle Time turun dari 4 minggu menjadi 2 minggu.',
         rationaleEn: 'Correct: Cycle Time = WIP / Throughput; 16/4 = 4 weeks -> 8/4 = 2 weeks.',
         rationaleId: 'Benar: Cycle Time = WIP / Throughput; 16/4 = 4 minggu -> 8/4 = 2 minggu.',
@@ -2684,7 +2684,7 @@ const MORE_PSM2 = [
     stemId: 'Seorang spesialis backend senior menolak membantu verifikasi integrasi kritis pada Hari ke-9 Sprint dengan alasan "pengujian berada di bawah level jabatan Principal Architect." Prinsip Scrum mana yang secara langsung menjawab situasi ini?',
     choices: [
       {
-        en: 'Scrum Teams have no hierarchies or sub-teams; all Developers share quality.',
+        en: 'Scrum Teams contain no internal hierarchies or sub-teams; all Developers share Increment quality.',
         id: 'Tim Scrum tanpa hierarki atau sub-tim; seluruh Developers berbagi tanggung jawab mutu.',
         rationaleEn: 'Correct: Scrum recognizes only PO, SM, and Developers with no internal sub-ranks.',
         rationaleId: 'Benar: Scrum hanya mengenal PO, SM, dan Developers tanpa sekat hierarki internal.',

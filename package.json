@@ -17,7 +17,8 @@
     "test:e2e": "playwright test",
     "validate:content": "node scripts/content-validation/validate-all.mjs",
     "build:packs": "node scripts/content-build/build-packs.mjs",
-    "audit:academic": "node scripts/academic-audit/run-audit.mjs"
+    "audit:academic": "node scripts/academic-audit/run-audit.mjs",
+    "export:sme-pack": "node scripts/academic-audit/export-sme-pack.mjs"
   },
   "dependencies": {
     "dexie": "^4.0.11",

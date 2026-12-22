@@ -710,16 +710,16 @@ export const FORMULA_LAB_ITEMS: FormulaItem[] = [
     name: { en: 'PBJ LKPP Performance Bond (5%) & Delay Fine (1‰/day)', id: 'Jaminan Pelaksanaan (5%) & Denda Keterlambatan PBJ (1‰/hari)' },
     equation: 'Jaminan = 5% × Nilai Dasar ; Denda = 1‰ × Nilai Kontrak/Bagian × Hari Keterlambatan',
     definition: {
-      en: 'Computes mandatory Indonesian government procurement performance guarantee and daily delay penalty under Perpres 16/2018.',
-      id: 'Menghitung Jaminan Pelaksanaan 5% dan denda keterlambatan harian 1 permil sesuai Perpres 16/2018 jo. Perpres 12/2021 (LKPP).',
+      en: 'Computes mandatory Indonesian government procurement performance guarantee (5%) and daily delay penalty (1‰/day) under Perpres 16/2018 jo. Perpres 12/2021 & Perpres 46/2025.',
+      id: 'Menghitung Jaminan Pelaksanaan 5% dan denda keterlambatan harian 1 permil sesuai Perpres 16/2018 jo. Perpres 12/2021 & Perpres No. 46 Tahun 2025 (LKPP).',
     },
     applicability: {
-      en: 'PPK contract administration, bid-below-80% HPS verification, and vendor delay settlement in Indonesia.',
-      id: 'Pengendalian kontrak oleh PPK pada PBJ LKPP (catatan: bila penawaran < 80% HPS, Jaminan Pelaksanaan dihitung 5% dari nilai total HPS).',
+      en: 'PPK contract administration, bid-below-80% HPS verification, and delay settlement (note: whether 1‰ applies to delayed part or total contract value follows specific contract clauses / SSKK).',
+      id: 'Pengendalian kontrak oleh PPK (catatan: bila penawaran < 80% HPS jaminan = 5% total HPS; pengenaan dasar denda 1‰ atas bagian terlambat vs total nilai kontrak wajib mengacu pada klausul kontrak / SSKK).',
     },
     assumptions: {
-      en: 'Uses base value >= 80% HPS where contract price serves as the guarantee base and single-part delay applies.',
-      id: 'Mengasumsikan penawaran >= 80% HPS sehingga dasar jaminan adalah nilai kontrak, dan keterlambatan dikenakan dari total kontrak.',
+      en: 'Uses base value >= 80% HPS for 5% bond, and assumes the specific contract clauses (SSKK) stipulate total contract value as the 1‰ delay base in this example.',
+      id: 'Mengasumsikan penawaran >= 80% HPS untuk dasar jaminan, serta mengasumsikan klausul SSKK pada kontrak ini menetapkan total kontrak sebagai dasar denda 1‰.',
     },
     commonMistakes: {
       en: 'Applying 1% (0.01) per day instead of 1 per-mille (0.001 = 1/1000) per day, or forgetting 5% of HPS when bid < 80% HPS.',
@@ -803,20 +803,20 @@ export const FORMULA_LAB_ITEMS: FormulaItem[] = [
     name: { en: 'Indonesian VAT Net Payable (PPN) & PPh Pasal 23 Withholding', id: 'PPN Kurang/Lebih Bayar & PPh Pasal 23 (2%) Indonesia' },
     equation: 'PPN Net = (DPP × Tarif PPN) - PPN Masukan ; PPh23 = DPP Jasa × 2%',
     definition: {
-      en: 'Calculates net monthly VAT payable (Pajak Keluaran minus creditable Pajak Masukan) and 2% corporate service withholding tax.',
-      id: 'Menghitung PPN kurang/lebih bayar bulanan (Pajak Keluaran dikurangi Pajak Masukan dapat dikreditkan) dan pemotongan PPh Pasal 23 sebesar 2%.',
+      en: 'Calculates net monthly VAT payable (Pajak Keluaran minus Pajak Masukan) under PMK 131/2024 (12% statutory rate × 11/12 DPP nilai lain = 11% effective for non-luxury BKP/JKP; full 12% for luxury PPnBM goods) alongside 2% PPh 23 withholding (PER-11/PJ/2025 Coretax).',
+      id: 'Menghitung PPN kurang/lebih bayar bulanan sesuai PMK 131/2024 (tarif 12% × DPP Nilai Lain 11/12 = efektif 11% bagi BKP/JKP umum non-mewah; 12% penuh bagi BKP mewah/PPnBM) serta pemotongan PPh 23 sebesar 2% di era Coretax PER-11/PJ/2025.',
     },
     applicability: {
-      en: 'Indonesian Brevet A & B tax compliance, PKP monthly SPT Masa PPN, and corporate vendor invoice settlement.',
-      id: 'Kepatuhan SPT Masa PPN Pengusaha Kena Pajak (PKP) dan pemotongan PPh Pasal 23 jasa teknik/manajemen/konsultasi.',
+      en: 'Indonesian Brevet A & B tax compliance, PMK 131/2024 non-luxury 11/12 DPP calculation vs 12% luxury PPnBM, and Coretax SPT Masa reporting.',
+      id: 'Kepatuhan SPT Masa PPN (PMK 131/2024 & PER-11/PJ/2025 Coretax DJP) serta pemotongan PPh Pasal 23 jasa.',
     },
     assumptions: {
-      en: 'Assumes supplier/taxpayer holds valid NPWP (normal 2% PPh 23 rate) and creditable e-Faktur invoices.',
-      id: 'Mengasumsikan vendor ber-NPWP (tarif normal PPh 23 = 2%) dan Faktur Pajak Masukan sah untuk dikreditkan.',
+      en: 'Default 11% represents effective non-luxury BKP/JKP (12% × 11/12 DPP nilai lain); adjust rate to 12% directly for luxury PPnBM goods. Supplier holds valid NPWP (2% PPh 23).',
+      id: 'Tarif default 11% merepresentasikan BKP/JKP non-mewah (12% × DPP Nilai Lain 11/12); ubah menjadi 12% untuk barang mewah (PPnBM). Rekanan ber-NPWP.',
     },
     commonMistakes: {
-      en: 'Deducting PPh 23 from VAT-inclusive total invoice instead of DPP (Tax Base) excluding VAT.',
-      id: 'Memotong PPh 23 dari total tagihan yang sudah termasuk PPN, padahal seharusnya dari DPP sebelum PPN.',
+      en: 'Charging flat 12% directly on non-luxury BKP/JKP without 11/12 DPP nilai lain (PMK 131/2024), or deducting PPh 23 from VAT-inclusive invoices.',
+      id: 'Mengalikan langsung 12% pada BKP/JKP non-mewah tanpa DPP Nilai Lain 11/12 (PMK 131/2024), atau memotong PPh 23 dari total bruto termasuk PPN.',
     },
     variables: [
       { key: 'dpp', symbol: 'DPP', label: { en: 'Tax Base Sales DPP (Rp Millions)', id: 'DPP Penyerahan (Rp Juta)' }, defaultValue: 100, min: 0, step: 10 },

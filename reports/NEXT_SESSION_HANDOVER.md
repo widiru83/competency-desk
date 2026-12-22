@@ -1,6 +1,5 @@
-# Next Session Handover — Post-Remediation (`v1.0.0-rc.2`)
+# Next Session Handover — Competency Desk (`v1.0.5`)
 
-1. **Product Owner Approval & Merge (`Phase A.7`):** After approving `v1.0.0-rc.2` on `feat/academic-integrity-remediation`, merge into `main` / `feat/web-edition` and deploy to GitHub Pages.
-2. **Recommended Pilot Content Expansion Workflow (Batch-Controlled):**
-   - For each pilot track (`PMP`, `PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`), author new batches targeting the exact deficits in `CONTENT_GAP_ANALYSIS.md`: prioritize L1 (`29–37` missing items per track) to unlock full 50-item L1 pools while simultaneously building substantive SME peer review logs before marking any batch `publicationState: 'assessment_eligible'`.
-   - Maintain normalized `referenceMappings` (`SUBSTANTIVE_JUSTIFICATION` + `BLUEPRINT_COVERAGE`), complete 11-field bilingual learning metadata, zero duplicates, and heuristic bias `<= 35%`.
+1. **Assign & Execute Wave 1 Human SME Reviews (`SP2-02`)**: Offline CSV/MD review sheets and rubrics are pre-generated under `reports/sme-review-packs/` for `PMP`, `PBJ-LKPP-L1`, `PSM-II`, and `UU-PDP-DPO`. Collect authentic signed reviews (`APPROVE`/`REVISE`/`REJECT`) without fabricating reviewer sign-offs.
+2. **Remediate Template-Generated Tracks (`SP2-03`)**: Prioritized rewriting of the `213` non-pilot packs flagged with `templateRepetitionWarning = true` (`repDec = 37–41`, `repOpener = 15`), starting with top Indonesian & DevOps tracks (`PBJ-LKPP-L1`, `UU-PDP-DPO`, `TAX-BREVET-AB`, `BSMR-BANK-RISK`, `K8S-TERRAFORM-DEVOPS`).
+3. **Optional Marketing Screenshot Refresh (`BL-MKT`)**: Refresh `landing.html` screenshots inside `project-desk-web-publish` (`257c8e2`) to show the `M-02` Practice Preview banner after `v1.0.5` goes live.

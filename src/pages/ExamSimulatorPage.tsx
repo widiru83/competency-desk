@@ -33,6 +33,7 @@ import {
 } from '../services/certificateEligibilityService';
 import { buildPostExamRecommendations } from '../services/recommendationService';
 import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
+import { ReportQuestionButton } from '../components/ReportQuestionButton';
 import { evaluateArithmeticExpression } from '../security/safeArithmetic';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
@@ -693,6 +694,29 @@ export const ExamSimulatorPage: React.FC = () => {
                     )}
                   </div>
 
+                  {bank.some((q) => q.reviewStatus !== 'INDEPENDENTLY_REVIEWED') && (
+                    <div
+                      data-testid="pre-exam-preview-notice"
+                      className="rounded-xl border border-amber-300 bg-amber-50 p-3.5 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
+                    >
+                      <div className="flex items-start gap-2">
+                        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+                        <div>
+                          <div className="font-bold">
+                            {lang === 'id'
+                              ? 'Practice Preview — Tinjauan SME Independen Tertunda (Sertifikat Terkunci)'
+                              : 'Practice Preview — Independent SME Review Pending (Certificate Locked)'}
+                          </div>
+                          <p className="mt-1 text-[11px] leading-relaxed">
+                            {lang === 'id'
+                              ? `Track ${trackId} saat ini berstatus Practice Preview (${bank.filter((q) => q.reviewStatus === 'INDEPENDENTLY_REVIEWED').length}/${bank.length} soal ditinjau SME independen). Latihan dan simulasi belajar berjalan penuh secara offline, namun penerbitan sertifikat tetap terkunci sampai tinjauan SME independen selesai.`
+                              : `${trackId} is currently in Practice Preview (${bank.filter((q) => q.reviewStatus === 'INDEPENDENTLY_REVIEWED').length}/${bank.length} items independently SME-reviewed). Offline study and practice run normally, while certificate issuance remains strictly locked until independent SME review is complete.`}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
                   <button
                     type="button"
                     disabled={
@@ -1027,6 +1051,9 @@ export const ExamSimulatorPage: React.FC = () => {
                     question={currentQ}
                     onPracticeRelated={(ids) => void handleStartExam(ids, 'study_mode')}
                   />
+                )}
+                {activeSession.mode === 'study_mode' && (
+                  <ReportQuestionButton question={currentQ} language={lang} />
                 )}
 
                 {/* Prev / Next Footer */}
@@ -1433,6 +1460,7 @@ export const ExamSimulatorPage: React.FC = () => {
                     question={q}
                     onPracticeRelated={(ids) => void handleStartExam(ids, 'study_mode')}
                   />
+                  <ReportQuestionButton question={q} language={lang} />
                 </div>
               );
             })}

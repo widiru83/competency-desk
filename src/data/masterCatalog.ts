@@ -1367,7 +1367,7 @@ const SEEDS: RawTrackSeed[] = [
         ['k8s_storage_tf', 'Persistent Storage (PV/PVC) & Remote State Locking', 'Penyimpanan Persisten & Penguncian State IaC', 10, false],
         ['k8s_troubleshoot', 'Node/Pod Troubleshooting, Logging & Drift Remediation', 'Troubleshooting Klaster, Log & Perbaikan Drift IaC', 30, false],
       ]),
-      sourceTitle: 'Kubernetes CNCF CKA Curriculum & HashiCorp Terraform 003 Objectives',
+      sourceTitle: 'Kubernetes CNCF CKA Curriculum & HashiCorp Terraform Associate 004 (Terraform 1.12)',
       sourceUrl: 'https://kubernetes.io/docs/home/',
       verificationStatus: 'Officially Verified',
     },
@@ -1409,8 +1409,8 @@ const SEEDS: RawTrackSeed[] = [
         ['ai_no_code_auto', 'Copilot Productivity & Human-in-the-Loop Automation', 'Produktivitas Copilot & Otomatisasi Alur Kerja Manusia', 25, false],
         ['ai_safety_owasp', 'Prompt Injection Defense, PII Redaction & AI Policy', 'Pertahanan Prompt Injection, Privasi PII & Kepatuhan', 20, false],
       ]),
-      sourceTitle: 'NIST AI RMF Playbook & OWASP Top 10 for LLM Applications',
-      sourceUrl: 'https://genai.owasp.org/',
+      sourceTitle: 'NIST AI RMF Playbook & OWASP GenAI LLM Top 10 (2026 Release)',
+      sourceUrl: 'https://genai.owasp.org/llm-top-10/',
       verificationStatus: 'Officially Verified',
     },
   },
@@ -1509,7 +1509,7 @@ const PACK_QUESTION_COUNTS: Record<string, number> = {
     reviewStatus: 'STRUCTURALLY_VERIFIED',
     empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION',
     packageId: `pkg-${seed.trackId.toLowerCase()}`,
-    packageVersion: '1.0.4',
+    packageVersion: '1.0.5',
   };
 });
 

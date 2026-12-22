@@ -1,0 +1,219 @@
+number,track_id,group_code,track_name_en,provider,category,status,is_pilot,domain_count,official_question_count,blueprint_version,blueprint_verification_status
+1,PMP,A,PMP — Project Management Professional,PMI,Official Certification Preparation,AVAILABLE,true,3,180,ECO-2026-07,Officially Verified
+2,CAPM,A,CAPM — Certified Associate in Project Management,PMI,Official Certification Preparation,AVAILABLE,false,4,150,ECO-2023,Officially Verified
+3,PgMP,A,PgMP — Program Management Professional,PMI,Official Certification Preparation,AVAILABLE,false,5,170,ECO-PgMP,Officially Verified
+4,PfMP,A,PfMP — Portfolio Management Professional,PMI,Official Certification Preparation,AVAILABLE,false,5,170,ECO-PfMP,Officially Verified
+5,PMI-ACP,B,PMI-ACP — Agile Certified Practitioner,PMI,Official Certification Preparation,AVAILABLE,false,4,120,ECO-2024-ACP,Officially Verified
+6,PMI-RMP,B,PMI-RMP — Risk Management Professional,PMI,Official Certification Preparation,AVAILABLE,false,5,115,CD-BP-1.0,Officially Verified
+7,PMI-SP,B,PMI-SP — Scheduling Professional,PMI,Official Certification Preparation,AVAILABLE,false,5,170,CD-BP-1.0,Officially Verified
+8,PMI-PBA,B,PMI-PBA — Professional in Business Analysis,PMI,Official Certification Preparation,AVAILABLE,false,5,200,CD-BP-1.0,Officially Verified
+9,PMI-CP,B,PMI-CP — Construction Professional,PMI,Official Certification Preparation,AVAILABLE,false,4,120,CD-BP-1.0,Officially Verified
+10,PMI-PMOCP,B,PMI-PMOCP — PMO Certified Professional,PMI,Official Certification Preparation,AVAILABLE,false,6,120,ECO-2025-PMOCP,Officially Verified
+11,PMI-CPMAI,B,PMI-CPMAI — Cognitive Project Management for AI,PMI,Official Certification Preparation,AVAILABLE,false,5,120,ECO-CPMAI,Officially Verified
+12,DASM,C,DASM — Disciplined Agile Scrum Master (Legacy Retired),PMI (Retired Credential),Legacy Certification Learning,LEGACY_RETIRED,false,3,50,CD-BP-1.0,Retired
+13,DASSM,C,DASSM — Disciplined Agile Senior Scrum Master (Legacy Retired),PMI (Retired Credential),Legacy Certification Learning,LEGACY_RETIRED,false,3,50,CD-BP-1.0,Retired
+14,DAC,C,DAC — Disciplined Agile Coach (Legacy Retired),PMI (Retired Credential),Legacy Certification Learning,LEGACY_RETIRED,false,3,50,CD-BP-1.0,Retired
+15,DAVSC,C,DAVSC — Disciplined Agile Value Stream Consultant (Legacy Retired),PMI (Retired Credential),Legacy Certification Learning,LEGACY_RETIRED,false,3,50,CD-BP-1.0,Retired
+16,PSM-I,D,PSM I — Professional Scrum Master I,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,80,ScrumGuide-2020,Officially Verified
+17,PSM-II,D,PSM II — Professional Scrum Master II,Scrum.org,Official Certification Preparation,AVAILABLE,true,3,30,ScrumGuide-2020,Officially Verified
+18,PSM-III,D,PSM III — Professional Scrum Master III,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,24,ScrumGuide-2020,Officially Verified
+19,PSPO-I,D,PSPO I — Professional Scrum Product Owner I,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,80,ScrumGuide-2020,Officially Verified
+20,PSPO-II,D,PSPO II — Professional Scrum Product Owner II,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,40,ScrumGuide-2020,Officially Verified
+21,PSPO-III,D,PSPO III — Professional Scrum Product Owner III,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,24,ScrumGuide-2020,Officially Verified
+22,PSD,D,PSD — Professional Scrum Developer,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,80,ScrumGuide-2020,Officially Verified
+23,SPS,D,SPS — Scaled Professional Scrum (Nexus),Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,40,ScrumGuide-2020,Officially Verified
+24,PSK,D,PSK — Professional Scrum with Kanban,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,45,ScrumGuide-2020,Officially Verified
+25,PAL-I,D,PAL I — Professional Agile Leadership,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,36,ScrumGuide-2020,Officially Verified
+26,PAL-EBM,D,PAL-EBM — Evidence-Based Management,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,40,ScrumGuide-2020,Officially Verified
+27,PSU,D,PSU — Professional Scrum with UX,Scrum.org,Official Certification Preparation,IN_DEVELOPMENT,false,3,60,ScrumGuide-2020,Officially Verified
+28,PRINCE2-FOUNDATION,E,PRINCE2 Foundation (Version 7),PeopleCert,Official Certification Preparation,AVAILABLE,false,5,60,PRINCE2-v7,Officially Verified
+29,PRINCE2-PRACTITIONER,E,PRINCE2 Practitioner (Version 7),PeopleCert,Official Certification Preparation,AVAILABLE,false,4,70,PRINCE2-v7,Officially Verified
+30,PMO-PRACTITIONER,F,PMO Practitioner,Competency Desk / PMO Frameworks,Independent Professional Assessment,AVAILABLE,false,3,100,CD-BP-1.0,Pending Verification
+31,PMO-CONSULTANT,F,PMO Consultant,Competency Desk / PMO Frameworks,Independent Professional Assessment,AVAILABLE,false,3,100,CD-BP-1.0,Pending Verification
+32,PMO-STRATEGIST,F,PMO Strategist,Competency Desk / PMO Frameworks,Independent Professional Assessment,AVAILABLE,false,3,100,CD-BP-1.0,Pending Verification
+33,ISC2-CC,G,ISC2 Certified in Cybersecurity,ISC2,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+34,COMPTIA-SEC-PLUS,G,CompTIA Security+,CompTIA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+35,ISC2-SSCP,G,ISC2 SSCP,ISC2,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+36,CISSP,G,ISC2 CISSP,ISC2,Official Certification Preparation,AVAILABLE,true,8,125,CISSP-2024-04,Officially Verified
+37,ISC2-CCSP,G,ISC2 CCSP,ISC2,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+38,ISACA-CISM,G,ISACA CISM,ISACA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+39,ISACA-CISA,G,ISACA CISA,ISACA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+40,ISACA-CRISC,G,ISACA CRISC,ISACA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+41,COMPTIA-CYSA-PLUS,G,CompTIA CySA+,CompTIA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+42,GOOGLE-CYBERSEC,G,Google Cybersecurity Professional Certificate,Google Career Certificates,Professional Certificate Curriculum,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+43,MS-SC-900,G,Microsoft Security Fundamentals SC-900,Microsoft,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+44,ISO-27001-FOUND,G,ISO/IEC 27001 Foundation,ISO/IEC Standards Curriculum,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+45,ISO-27001-LI,G,ISO/IEC 27001 Lead Implementer,ISO/IEC Standards Curriculum,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+46,ISO-27001-LA,G,ISO/IEC 27001 Lead Auditor,ISO/IEC Standards Curriculum,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+47,CYBERSEC-MGR,G,Cybersecurity Manager,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+48,ENT-INFOSEC,G,Enterprise Information Security,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+49,IIBA-ECBA,H,IIBA ECBA,IIBA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+50,IIBA-CCBA,H,IIBA CCBA,IIBA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+51,IIBA-CBAP,H,IIBA CBAP,IIBA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+52,IIBA-AAC,H,IIBA Agile Analysis Certification,IIBA,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+53,MS-BA-CERT,H,Microsoft Business Analyst Professional Certificate,Microsoft,Professional Certificate Curriculum,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+54,MS-PL-300,H,Microsoft Power BI Data Analyst PL-300,Microsoft,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+55,GOOGLE-DA,H,Google Data Analytics,Google Career Certificates,Professional Certificate Curriculum,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+56,GOOGLE-BI,H,Google Business Intelligence,Google Career Certificates,Professional Certificate Curriculum,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+57,GOOGLE-ADA,H,Google Advanced Data Analytics,Google Career Certificates,Professional Certificate Curriculum,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+58,ENT-BA,H,Enterprise Business Analyst,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+59,IT-BA,H,IT Business Analyst,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+60,SENIOR-BA,H,Senior Business Analyst,Competency Desk (BABOK v3 Aligned),Independent Professional Assessment,AVAILABLE,true,6,120,BABOK-v3-Aligned,Academically Supported
+61,GCCC-CMP,I,GCCC Communication Management Professional,GCCC / IABC,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+62,GCCC-SCMP,I,GCCC Strategic Communication Management Professional,GCCC / IABC,Official Certification Preparation,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+63,CORP-COMM-MGR,I,Corporate Communication Manager,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+64,STRATEGIC-COMM,I,Strategic Communication Manager,Competency Desk (GCCC/IABC Aligned),Independent Professional Assessment,AVAILABLE,true,6,100,IABC-GCCC-Aligned,Academically Supported
+65,PROJ-PROG-COMM,I,Project and Program Communication Manager,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+66,GOV-COMM-MGR,I,Government and Public Sector Communication Manager,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+67,CRISIS-COMM-MGR,I,Crisis and Reputation Communication Manager,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+68,EXEC-STAKE-COMM,I,Executive and Stakeholder Communication Manager,Competency Desk,Independent Professional Assessment,IN_DEVELOPMENT,false,4,100,CD-BP-1.0,Pending Verification
+69,ERM,J,Enterprise Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+70,ORM,J,Operational Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+71,FRM-GEN,J,Financial Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+72,SRM,J,Strategic Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+73,PRRM,J,Project and Program Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+74,ITRM,J,IT Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+75,CSRM,J,Cybersecurity Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+76,TPRM,J,Third-Party and Vendor Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+77,BCOR,J,Business Continuity and Operational Resilience,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+78,GRC,J,"Governance, Risk and Compliance",Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+79,CRO,J,Chief Risk Officer,Competency Desk,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+80,GARP-FRM-PREP,J,Financial Risk Manager Preparation,GARP (Prep),Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+81,PROC-FUND,K,Procurement Management Fundamentals,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+82,STRAT-PROC,K,Strategic Procurement Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+83,CONTRACT-MGMT,K,Contract Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+84,COMMERCIAL-MGMT,K,Commercial Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+85,VENDOR-SUPPLIER,K,Vendor and Supplier Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+86,IT-PROCUREMENT,K,IT and Technology Procurement,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+87,SCM,K,Supply Chain Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+88,PUBLIC-PROC,K,Public Procurement Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+89,PROC-RISK-COMP,K,Procurement Risk and Compliance,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+90,PROC-MGR,K,Procurement Manager,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+91,CIPS-PREP,K,CIPS Qualification Preparation,CIPS (Prep),Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+92,CPO,K,Chief Procurement Officer,Competency Desk,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+93,STAKE-FUND,L,Stakeholder Management Fundamentals,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+94,ADV-STAKE-ENG,L,Advanced Stakeholder Engagement,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+95,STRAT-NEGOT,L,Strategic Negotiation,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+96,CONFLICT-MED,L,Conflict Resolution and Mediation,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+97,ORG-CHANGE-MGMT,L,Organizational Change Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+98,EXEC-STAKE-MGMT,L,Executive Stakeholder Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+99,GOV-RELATIONS,L,Government Relations and Public Affairs,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+100,ORG-LEAD-INF,L,Organizational Leadership and Influence,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+101,DATA-LITERACY,M,Data Literacy Fundamentals,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+102,DATA-MGMT-PRO,M,Data Management Professional,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+103,DAMA-CDMP,M,DAMA CDMP Preparation,DAMA International (Prep),Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+104,DATA-GOV,M,Data Governance,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+105,DATA-ARCH,M,Data Architecture,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+106,DATA-ENG,M,Data Engineering,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+107,DATA-ANALYTICS,M,Data Analytics,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+108,BUS-INTEL,M,Business Intelligence,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+109,DATA-SCIENCE-PRO,M,Data Science,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+110,DB-MGMT,M,Database Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+111,BIG-DATA,M,Big Data and Distributed Data Systems,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+112,DATA-PRIVACY,M,Data Privacy and Data Protection,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+113,CDO,M,Chief Data Officer,Competency Desk,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+114,ENT-DATA-STRAT,M,Enterprise Data Strategy,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+115,AI-FUND,N,Artificial Intelligence Fundamentals,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+116,ML-FUND,N,Machine Learning Fundamentals,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+117,ADV-ML,N,Advanced Machine Learning,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+118,DEEP-LEARNING,N,Deep Learning,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+119,GEN-AI,N,Generative Artificial Intelligence,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+120,LLM,N,Large Language Models,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+121,NLP,N,Natural Language Processing,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+122,COMP-VISION,N,Computer Vision,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+123,AI-ENG,N,AI Engineering,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+124,MLOPS-LLMOPS,N,MLOps and LLMOps,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+125,AI-PRODUCT,N,AI Product Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+126,AI-PROJECT,N,AI Project Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+127,AI-GOV,N,AI Governance,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+128,ETHICAL-AI,N,Responsible and Ethical AI,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+129,AI-RISK,N,AI Risk Management,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+130,ENT-AI-TRANS,N,Enterprise AI Transformation,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+131,AGENTIC-AI,N,AI Agents and Agentic Systems,Competency Desk,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+132,CAIO,N,Chief AI Officer,Competency Desk,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+133,BIT-CS,O,Bachelor of IT — Computer Science,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+134,BIT-IT,O,Bachelor of IT — Information Technology,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+135,BIT-IS,O,Bachelor of IT — Information Systems,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+136,BIT-SE,O,Bachelor of IT — Software Engineering,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+137,BIT-CE,O,Bachelor of IT — Computer Engineering,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+138,BIT-CYBER,O,Bachelor of IT — Cybersecurity,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+139,BIT-DS,O,Bachelor of IT — Data Science,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+140,BIT-AI,O,Bachelor of IT — Artificial Intelligence,ACM / IEEE / ABET / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+141,MIT-CS,P,Master of IT — Computer Science,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+142,MIT-IT,P,Master of IT — Information Technology,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+143,MIT-IS,P,Master of IT — Information Systems,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+144,MIT-SE,P,Master of IT — Software Engineering,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+145,MIT-CYBER,P,Master of IT — Cybersecurity,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+146,MIT-DS,P,Master of IT — Data Science,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+147,MIT-AI,P,Master of IT — Artificial Intelligence,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+148,MIT-DT-ITM,P,Master of IT — Digital Transformation and IT Management,ACM / IEEE / KKNI Graduate Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+149,DIT-CS,Q,Doctoral IT — Computer Science,Doctoral Research Standards / KKNI Level 9,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+150,DIT-IT,Q,Doctoral IT — Information Technology,Doctoral Research Standards / KKNI Level 9,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+151,DIT-IS,Q,Doctoral IT — Information Systems,Doctoral Research Standards / KKNI Level 9,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+152,DIT-AIDS,Q,Doctoral IT — Artificial Intelligence and Data Science,Doctoral Research Standards / KKNI Level 9,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+153,DIT-DITM,Q,Doctoral IT — Digital Innovation and Technology Management,Doctoral Research Standards / KKNI Level 9,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+154,BBM-MGMT,R,Bachelor of Business — Management,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+155,BBM-BA,R,Bachelor of Business — Business Administration,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+156,BBM-ACC,R,Bachelor of Business — Accounting,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+157,BBM-FIN,R,Bachelor of Business — Finance,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+158,BBM-MKT,R,Bachelor of Business — Marketing Management,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+159,BBM-HRM,R,Bachelor of Business — Human Resource Management,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+160,BBM-OSCM,R,Bachelor of Business — Operations and Supply Chain Management,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+161,BBM-DB,R,Bachelor of Business — Digital Business,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+162,BBM-IB,R,Bachelor of Business — International Business,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+163,BBM-ENT,R,Bachelor of Business — Entrepreneurship,AACSB / KKNI Business Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+164,MBM-MM,S,Master of Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+165,MBM-MBA,S,Master of Business Administration,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+166,MBM-STRAT,S,Master of Business — Strategic Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+167,MBM-FIN,S,Master of Business — Financial Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+168,MBM-MKT,S,Master of Business — Marketing Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+169,MBM-HCM,S,Master of Business — Human Capital Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+170,MBM-OSCM,S,Master of Business — Operations and Supply Chain Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+171,MBM-RISK,S,Master of Business — Risk Management,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+172,MBM-DB,S,Master of Business — Digital Business,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+173,MBM-EMBA,S,Executive MBA,AACSB / EQUIS / AMBA / KKNI Curriculum,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+174,DBM-MS,T,Doctoral Business — Management Science,Doctoral Research Standards / AACSB,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+175,DBM-DBA,T,Doctor of Business Administration,Doctoral Research Standards / AACSB,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+176,DBM-STRAT,T,Doctoral Business — Strategic Management,Doctoral Research Standards / AACSB,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+177,DBM-OB,T,Doctoral Business — Organizational Behavior,Doctoral Research Standards / AACSB,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+178,DBM-FBE,T,Doctoral Business — Finance and Business Economics,Doctoral Research Standards / AACSB,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+179,DBM-IDT,T,Doctoral Business — Innovation and Digital Transformation,Doctoral Research Standards / AACSB,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+180,EXEC-CEO,U,Chief Executive Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+181,EXEC-CIO,U,Chief Information Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+182,EXEC-CTO,U,Chief Technology Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+183,EXEC-CISO,U,Chief Information Security Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+184,EXEC-CFO,U,Chief Financial Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+185,EXEC-COO,U,Chief Operating Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+186,EXEC-CTO-TRANS,U,Chief Transformation Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+187,EXEC-CSO,U,Chief Strategy Officer,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+188,EXEC-HEAD-PMO,U,Head of Project Management Office,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+189,EXEC-PROG-DIR,U,Program Director,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+190,EXEC-EA,U,Enterprise Architect,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+191,EXEC-TECH-BIZ-CONS,U,Technology and Business Consultant,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+192,EXEC-DT-DIR,U,Digital Transformation Director,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+193,EXEC-SBP,U,Strategic Business Partner,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+194,EXEC-CORP-GOV,U,Corporate Governance Executive,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+195,EXEC-PUB-TRANS,U,Public Sector Transformation Leader,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+196,EXEC-TECH-PROD-DIR,U,Technology Product Director,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+197,EXEC-BTI,U,Business and Technology Integration,Widiru Studio Executive Curriculum,Cross-Domain Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+198,EXEC-EDI,U,Enterprise Decision Intelligence,Widiru Studio Executive Curriculum,Cross-Domain Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+199,EXEC-CDSM,U,Cross-Domain Strategic Management,Widiru Studio Executive Curriculum,Cross-Domain Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+200,EXEC-ELGM,U,Executive Leadership and General Management,Widiru Studio Executive Curriculum,Executive Competency Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Pending Verification
+201,BASIC-CHIP,O,Basic Chip & Semiconductor Architecture,ACM/IEEE CS2023 & Semiconductor Core,Academic Curriculum Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Academically Supported
+202,BLOCKCHAIN,M,Blockchain & Distributed Ledger Systems,NISTIR 8202 & Distributed Systems Curriculum,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+203,CRYPTOGRAPHY,G,Kripto: Applied Cryptography & Crypto-Asset Security,NIST FIPS Cryptographic Standards,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+204,ANTIVIRUS-EDR,G,"Antivirus, Endpoint Detection (EDR) & Malware Defense",NIST SP 800-83 Rev. 1 & CIS Control 10,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+205,PBJ-LKPP-L1,K,Government Procurement Level-1 (PBJ LKPP Indonesia),LKPP / Perpres No. 16 Tahun 2018 & Perpres 12/2021,Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+206,UU-PDP-DPO,M,Indonesia Personal Data Protection (UU PDP) & DPO,UU No. 27 Tahun 2022 (Republik Indonesia),Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+207,BNSP-PM,A,National Project Management Competency (SKKNI & BNSP RI),BNSP & SKKNI Kemnaker Republik Indonesia,Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+208,BSMR-BANK-RISK,J,Indonesia Banking Risk Management (POJK OJK / BSMR),OJK POJK No. 18/POJK.03/2016 & BSMR/LSPP,Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+209,TAX-BREVET-AB,R,Indonesian Taxation (Brevet A & B) & PSAK Accounting,DJP Kementerian Keuangan RI (UU HPP No. 7/2021),Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+210,BNSP-K3-HSE,J,Indonesia Occupational Safety & Health (SMK3 & BNSP K3),"Kemnaker RI (UU 1/1970, PP 50/2012) & BNSP",Official Certification Preparation,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+211,KANBAN-PRO-PK1,D,ProKanban.org Professional Kanban I (PK I) & Flow Metrics,ProKanban.org / The Kanban Guide,Official Certification Preparation,AVAILABLE,false,3,80,KanbanGuide-2020,Officially Verified
+212,AWS-SAA-C03,O,AWS Certified Solutions Architect – Associate (SAA-C03),Amazon Web Services (AWS),Official Certification Preparation,AVAILABLE,false,4,65,SAA-C03-2025,Officially Verified
+213,AZURE-AZ-104,O,Microsoft Azure Administrator (AZ-104) & Cloud Governance,Microsoft Learn,Official Certification Preparation,AVAILABLE,false,5,60,AZ-104-2025,Officially Verified
+214,K8S-TERRAFORM-DEVOPS,O,Cloud-Native Kubernetes (CKA) & Terraform IaC DevOps,CNCF Curriculum & HashiCorp Developer Docs,Official Certification Preparation,AVAILABLE,false,5,60,CKA-TF-2025,Officially Verified
+215,EXCEL-SQL-MODELING,M,"Business Excel Modeling, Power Query & Practical SQL Analytics",ISO/IEC 9075 SQL & Modern Business Analytics Standards,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+216,PROMPT-AI-WORKPLACE,N,Applied Prompt Engineering & Workplace Copilot Automation,NIST AI RMF & OWASP GenAI Security Standards,Professional Certificate Curriculum,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+217,UIUX-PRODUCT-DESIGN,O,"UI/UX Product Design, Figma Design Systems & WCAG 2.2 Accessibility",W3C WAI WCAG 2.2 & Product Design Standards,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified
+218,DIGITAL-MKT-ANALYTICS,R,"Performance Digital Marketing, Technical SEO & Web Analytics (GA4)",Google Search Central & Digital Analytics Standards,Independent Professional Assessment,AVAILABLE,false,4,100,CD-BP-1.0,Officially Verified

@@ -67,7 +67,7 @@ const GROUP_CONCEPTS = {
     ['Risk Register vs Issue Log', 'Daftar Risiko vs Log Isu', 'distinguish uncertain future threats from realized present issues needing immediate corrective action', 'membedakan ancaman masa depan yang tidak pasti dari isu aktual yang memerlukan tindakan langsung'],
     ['Adaptive Iteration Planning', 'Perencanaan Iterasi Adaptif', 'limit work in progress, slice backlog by value, and inspect working increments each sprint', 'membatasi kerja berjalan, memecah backlog berdasar nilai, dan memeriksa inkremen tiap sprint'],
     ['Stakeholder Engagement Matrix', 'Matriks Keterlibatan Pemangku Kepentingan', 'close gaps between current and desired stakeholder support using tailored communication plans', 'menutup selisih dukungan pemangku kepentingan saat ini dan target melalui komunikasi terarah'],
-    ['Quality Assurance vs Quality Control', 'Penjaminan vs Pengendalian Mutu', 'audit repeatable engineering processes systematically rather than only inspecting defects at completion', 'mengaudit proses rekayasa secara berkala alih-alih hanya memeriksa cacat pada akhir proyek'],
+    ['Quality Assurance vs Quality Control', 'Penjaminan vs Pengendalian Mutu', 'audit repeatable engineering processes systematically rather than inspecting defects late at completion', 'mengaudit proses rekayasa secara berkala alih-alih memeriksa cacat di akhir proyek'],
     ['Resource Leveling & Smoothing', 'Penyeimbangan & Perataan Sumber Daya', 'resolve resource overallocation constraints without falsely claiming schedule duration stayed zero-impact', 'menyelesaikan beban berlebih sumber daya tanpa mengklaim durasi jadwal tidak terdampak'],
     ['Benefits Realization Alignment', 'Penyelarasan Realisasi Manfaat', 'verify project outputs actually produce measurable organizational outcomes post-transition', 'memastikan keluaran proyek benar-benar menghasilkan manfaat organisasi yang terukur pasca-transisi'],
     ['Hybrid Tailoring Governance', 'Penyesuaian Tata Kelola Hibrida', 'combine stage-gate financial oversight with iterative technical delivery feedback loops', 'menggabungkan pengawasan finansial bertahap dengan umpan balik pengiriman teknis yang iteratif'],
@@ -147,7 +147,7 @@ function getGroupConcepts(groupCode) {
     B: GROUP_CONCEPTS.A,
     C: [...GROUP_CONCEPTS.D.slice(0, 8), ...GROUP_CONCEPTS.A.slice(0, 8)],
     E: [
-      ['Continued Business Justification', 'Justifikasi Bisnis Berkelanjutan', 'verify project viability remains valid in every stage tolerance review rather than only at startup', 'memverifikasi kelayakan bisnis tetap sah pada setiap tinjauan tahap bukan sekadar di awal proyek'],
+      ['Continued Business Justification', 'Justifikasi Bisnis Berkelanjutan', 'verify project viability remains valid in every stage tolerance review beyond initial kickoff', 'memverifikasi kelayakan bisnis tetap sah pada setiap tinjauan tahap bukan sekadar di awal proyek'],
       ['Learn from Experience', 'Belajar dari Pengalaman', 'review historical lessons logs prior to initiating stages and capture team insights continuously', 'meninjau log pengalaman historis sebelum memulai tahap serta mencatat pembelajaran tim berkelanjutan'],
       ['Defined Roles & Responsibilities', 'Peran & Tanggung Jawab Jelas', 'align Executive, Senior User, and Senior Supplier representation cleanly on the Project Board', 'menyelaraskan perwakilan Executive, Senior User, dan Senior Supplier di Dewan Proyek'],
       ['Manage by Stages Governance', 'Pengelolaan Bertahap', 'approve detailed Stage Plans sequentially rather than committing total budget upfront blindly', 'menyetujui Rencana Tahap rinci secara bertahap alih-alih mengunci seluruh komitmen anggaran di awal'],
@@ -180,7 +180,7 @@ function getGroupConcepts(groupCode) {
       ['Change Impact Assessment', 'Asesmen Dampak Perubahan Kebutuhan', 'evaluate downstream system, compliance, training, and budget effects before approving changes', 'mengevaluasi dampak sistem, kepatuhan, pelatihan, dan anggaran sebelum menyetujui perubahan'],
       ['Organizational Readiness Assessment', 'Asesmen Kesiapan Organisasi', 'verify cultural, operational, and technical readiness prior to enterprise transition go-live', 'memverifikasi kesiapan budaya, operasional, dan teknis sebelum peluncuran solusi ke produksi'],
       ['Data Storytelling & Executive Dashboards', 'Narasi Data & Dasbor Eksekutif', 'present variance context, uncertainty bounds, and actionable next decisions without visual distortion', 'menyajikan konteks varians, batas ketidakpastian, dan opsi keputusan tanpa distorsi visual'],
-      ['Business Rules & Decision Tables', 'Aturan Bisnis & Tabel Keputusan', 'formalize mutually exclusive eligibility combinations cleanly so edge policies never conflict', 'merumuskan kombinasi aturan kelayakan yang saling eksklusif agar kebijakan tidak saling bertentangan'],
+      ['Business Rules & Decision Tables', 'Aturan Bisnis & Tabel Keputusan', 'formalize mutually exclusive eligibility combinations cleanly so edge policies avoid conflict', 'merumuskan kombinasi aturan kelayakan yang saling eksklusif agar kebijakan tetap selaras'],
       ['Post-Implementation Benefit Audit', 'Audit Manfaat Pasca-Implementasi', 'compare live operational KPIs against business case baselines to diagnose realization shortfalls', 'membandingkan KPI operasional aktual terhadap baseline kasus bisnis untuk mendiagnosis selisih manfaat'],
     ],
     I: [
@@ -198,7 +198,7 @@ function getGroupConcepts(groupCode) {
       ['Communication Ethics & Disclosure', 'Etika Komunikasi & Keterbukaan', 'disclose material conflicts of interest and avoid greenwashing or selective statistical framing', 'mengungkapkan benturan kepentingan secara jujur serta menghindari manipulasi framing statistik'],
       ['Investor & Board Narrative Consistency', 'Konsistensi Narasi Dewan & Investor', 'align financial guidance disclosures rigorously with operational reality and legal governance limits', 'menyelaraskan narasi kinerja keuangan secara ketat dengan realitas operasional dan aturan tata kelola'],
       ['Brand Purpose & Culture Alignment', 'Penyelarasan Tujuan Merek & Budaya', 'close gaps between external brand promises and internal employee behaviors before campaigning', 'menutup kesenjangan antara janji merek eksternal dan praktik internal sebelum berkampanye'],
-      ['Crisis Simulation & Table-Top Exercises', 'Simulasi & Latihan Krisis', 'rehearse multi-agency escalation paths and blackout fallback channels before incidents strike', 'melatih alur eskalasi lintas divisi dan kanal cadangan sebelum insiden krisis benar terjadi'],
+      ['Crisis Simulation & Table-Top Exercises', 'Simulasi & Latihan Krisis', 'rehearse multi-agency response paths and blackout fallback channels before incidents strike', 'melatih alur tanggap lintas divisi dan kanal cadangan sebelum insiden krisis benar terjadi'],
       ['WCAG Accessible Public Reporting', 'Pelaporan Publik Aksesibel WCAG', 'ensure public advisories include alt-text, readable contrast, captions, and screen-reader hierarchy', 'memastikan publikasi digital dilengkapi teks alternatif, kontras memadai, dan struktur aksesibel'],
     ],
     J: [
@@ -217,13 +217,13 @@ function getGroupConcepts(groupCode) {
       ['Cyber-Financial Risk Quantification', 'Kuantifikasi Risiko Siber-Finansial', 'translate technical control gaps into annualized loss expectancy ranges for board decisions', 'menerjemahkan celah kontrol teknis menjadi kisaran ekspektasi kerugian tahunan bagi direksi'],
       ['Liquidity vs Solvency Risk Controls', 'Pengendalian Risiko Likuiditas vs Solvabilitas', 'monitor short-term cashflow coverage separately from long-term capital structure ratios', 'memantau kecukupan kas jangka pendek secara terpisah dari rasio solvabilitas jangka panjang'],
       ['GRC Unified Obligation Mapping', 'Pemetaan Kewajiban Terpadu GRC', 'harmonize overlapping regulatory, audit, and policy controls to avoid duplicated testing burden', 'menyelaraskan kontrol regulasi dan audit yang tumpang tindih agar pengujian lebih efisien'],
-      ['Risk Culture & Escalation Safety', 'Budaya Risiko & Keamanan Eskalasi', 'reward early whistleblowing of near-misses rather than penalizing bad news delivery', 'mendorong pelaporan dini potensi masalah tanpa menghukum pembawa berita risiko'],
+      ['Risk Culture & Safe Reporting', 'Budaya Risiko & Pelaporan Dini Aman', 'reward early whistleblowing of near-misses rather than penalizing bad news delivery', 'mendorong pelaporan dini potensi masalah tanpa menghukum pembawa berita risiko'],
     ],
     K: [
       ['Kraljic Portfolio Matrix Positioning', 'Matriks Portofolio Kraljic', 'segment categories into strategic, bottleneck, leverage, and routine based on supply risk and spend', 'memetakan kategori strategis, bottleneck, leverage, dan rutin berdasar risiko pasok dan nilai belanja'],
       ['Total Cost of Ownership (TCO)', 'Total Biaya Kepemilikan (TCO)', 'factor acquisition price alongside logistics, switching, maintenance, energy, and disposal costs', 'menghitung biaya pembelian bersama logistik, perawatan, transisi, dan pembuangan akhir'],
       ['Competitive Tendering & Fairness', 'Tender Kompetitif & Keadilan', 'publish transparent evaluation weights prior to bid opening and guard specification neutrality', 'mengumumkan bobot evaluasi secara transparan sebelum pembukaan penawaran dan menjaga netralitas spesifikasi'],
-      ['Contract SLA, KPI & Cure Periods', 'SLA Kontrak, KPI & Masa Perbaikan', 'define objective remedies, service credits, and termination triggers before disputes escalate', 'menetapkan indikator kinerja objektif, penalti layanan, dan mekanisme terminasi secara jelas'],
+      ['Contract SLA, KPI & Cure Periods', 'SLA Kontrak, KPI & Masa Perbaikan', 'define objective remedies, service credits, and termination triggers before disputes worsen', 'menetapkan indikator kinerja objektif, penalti layanan, dan mekanisme terminasi secara jelas'],
       ['ISO 20400 Sustainable Procurement', 'Pengadaan Berkelanjutan ISO 20400', 'evaluate lifecycle carbon, labor ethics, and circular economy criteria across tier-1 and tier-2 suppliers', 'menilai jejak emisi siklus hidup dan kepatuhan tenaga kerja lintas rantai pasok pemasok'],
       ['ISO 37001 Anti-Bribery Controls', 'Pengendalian Anti-Suap ISO 37001', 'enforce segregation of duties, gift disclosures, and beneficial-ownership screening in awards', 'menerapkan pemisahan tugas, pelaporan gratifikasi, dan pemeriksaan pemilik manfaat vendor'],
       ['Incoterms 2020 Risk Transfer Boundaries', 'Batas Transfer Risiko Incoterms 2020', 'clarify exact delivery point where freight insurance and damage risk pass from seller to buyer', 'memastikan titik serah tempat risiko kerusakan dan biaya asuransi berpindah dari penjual ke pembeli'],
@@ -233,7 +233,7 @@ function getGroupConcepts(groupCode) {
       ['Supplier Financial Health Monitoring', 'Pemantauan Kesehatan Keuangan Pemasok', 'screen credit liquidity, litigation flags, and single-customer concentration on critical vendors', 'memeriksa rasio likuiditas, risiko litigasi, dan ketergantungan pemasok kritis secara berkala'],
       ['Commercial Contract Indemnification & Cap', 'Ganti Rugi & Batas Liabilitas Kontrak', 'calibrate liability caps, IP indemnity carve-outs, and force majeure clauses proportionally to risk', 'menyesuaikan batas tanggung jawab, ganti rugi HKI, dan klausul kahar secara seimbang'],
       ['Inventory Optimization (EOQ & Safety Stock)', 'Optimasi Persediaan (EOQ & Safety Stock)', 'balance ordering setup costs against holding capital and demand lead-time variability cleanly', 'menyeimbangkan biaya pemesanan, biaya simpan, dan variabilitas waktu tunggu permintaan'],
-      ['Dispute Escalation & Mediation Tiers', 'Eskalasi Sengketa & Mediasi Bertahap', 'mandate structured executive negotiation and neutral mediation before costly arbitration filings', 'mewajibkan negosiasi eksekutif terstruktur dan mediasi netral sebelum arbitrase mahal'],
+      ['Tiered Dispute Resolution & Mediation', 'Resolusi Sengketa & Mediasi Bertahap', 'mandate structured executive negotiation and neutral mediation before costly arbitration filings', 'mewajibkan negosiasi eksekutif terstruktur dan mediasi netral sebelum arbitrase mahal'],
       ['Value Engineering Without Quality Loss', 'Rekayasa Nilai Tanpa Mengorbankan Mutu', 'eliminate over-specified features that add supplier cost without enhancing functional outcomes', 'menghapus spesifikasi berlebih yang menaikkan biaya vendor tanpa menambah fungsi bagi pengguna'],
       ['Contract Closeout & Deliverable Verification', 'Penutupan Kontrak & Verifikasi Akhir', 'reconcile final invoices, warranty holdbacks, and IP handover prior to releasing retention funds', 'merekonsiliasi tagihan akhir, jaminan garansi, dan serah terima HKI sebelum mencairkan retensi'],
     ],
@@ -253,7 +253,7 @@ function getGroupConcepts(groupCode) {
       ['Semantic Layer & Self-Service BI Governance', 'Lapisan Semantik & Tata Kelola BI', 'publish certified datasets and row-level security policies to eliminate conflicting spreadsheet silos', 'menyediakan himpunan data tersertifikasi beserta kebijakan keamanan baris lintas unit'],
       ['Synthetic & Anonymized Test Data Safety', 'Keamanan Anonimisasi Data Uji', 'protect production PII by generating realistic synthetic or k-anonymous test sets outside prod', 'melindungi data pribadi produksi menggunakan data sintetis atau k-anonim di lingkungan uji'],
       ['Statistical Sampling & Hypothesis Rigor', 'Sampling Statistik & Pengujian Hipotesis', 'check sample size power, confidence intervals, and confounding bias before claiming causal lift', 'memastikan kecukupan ukuran sampel, interval kepercayaan, dan variabel pengganggu sebelum menyimpulkan'],
-      ['Data Contract Enforcement Between Producers', 'Kontrak Data Antar Produsen & Konsumen', 'enforce schema evolution checks at CI/CD boundaries so upstream changes never silently break dashboards', 'memvalidasi evolusi skema di CI/CD agar perubahan hulu tidak merusak dasbor hilir secara diam-diam'],
+      ['Data Contract Enforcement Between Producers', 'Kontrak Data Antar Produsen & Konsumen', 'enforce schema evolution checks at CI/CD boundaries so upstream changes avoid silent dashboard failures', 'memvalidasi evolusi skema di CI/CD agar perubahan hulu menjaga keutuhan dasbor hilir'],
       ['Data Monetization & Enterprise Value Strategy', 'Strategi Nilai Data Perusahaan', 'prioritize data products anchored in measurable decision velocity and cost reduction outcomes', 'memprioritaskan produk data yang berdampak nyata pada kecepatan keputusan dan efisiensi biaya'],
       ['Blockchain Merkle Proofs & Immutable Audit Logs', 'Bukti Merkle Blockchain & Log Audit Tak Terubah', 'evaluate permissioned distributed ledgers versus ACID relational warehouses before persisting audit trails', 'membandingkan distributed ledger berizin terhadap gudang data ACID sebelum menyimpan jejak audit'],
     ],
@@ -617,7 +617,9 @@ function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom
     if (REFERENCE_CATALOG_MAP.has('REF-CNCF-CKA-TF')) primaryId = 'REF-CNCF-CKA-TF';
   } else if (track.trackId === 'EXCEL-SQL-MODELING' || /xlookup|power query|window function|cte|join cardinality/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-EXCEL-SQL-PG')) primaryId = 'REF-EXCEL-SQL-PG';
-  } else if (['PROMPT-AI-WORKPLACE', 'UIUX-PRODUCT-DESIGN', 'DIGITAL-MKT-ANALYTICS'].includes(track.trackId) || /wcag|prompt injection|canonical|roas|ga4/i.test(conceptEn)) {
+  } else if (['PROMPT-AI-WORKPLACE'].includes(track.trackId) || /llm0[1-9]|llm10|owasp genai|prompt injection|hidden context/i.test(conceptEn)) {
+    if (REFERENCE_CATALOG_MAP.has('REF-OWASP-LLM-2026')) primaryId = 'REF-OWASP-LLM-2026';
+  } else if (['UIUX-PRODUCT-DESIGN', 'DIGITAL-MKT-ANALYTICS'].includes(track.trackId) || /wcag|canonical|roas|ga4/i.test(conceptEn)) {
     if (REFERENCE_CATALOG_MAP.has('REF-W3C-UX-SEO-OWASP')) primaryId = 'REF-W3C-UX-SEO-OWASP';
   } else if (/antivirus|malware|edr|ransomware|allowlist/i.test(conceptEn) && REFERENCE_CATALOG_MAP.has('REF-NIST-SP800-83-MALWARE')) {
     primaryId = 'REF-NIST-SP800-83-MALWARE';
@@ -625,8 +627,35 @@ function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom
     primaryId = 'REF-PMI-PMBOK-8ED-2025';
   }
 
-  const primaryMeta = REFERENCE_CATALOG_MAP.get(primaryId) || REFERENCE_CATALOG_MAP.get(safeRefId);
+  const SECONDARY_GROUP_REF = {
+    A: 'REF-PMI-AGILE-PG-2017',
+    B: 'REF-PMI-PMBOK-8ED-2025',
+    C: 'REF-PMI-AGILE-PG-2017',
+    D: 'REF-SCRUM-EBM-2024',
+    E: 'REF-PMI-PMBOK-8ED-2025',
+    F: 'REF-PMI-PMBOK-8ED-2025',
+    G: 'REF-NIST-SP800-53R5',
+    H: 'REF-ISO-29148-2018',
+    I: 'REF-AMEC-IEF',
+    J: 'REF-PMI-RISK-2009',
+    K: 'REF-ISO-31000-2018',
+    L: 'REF-IABC-GLOBAL-STD',
+    M: 'REF-ISO-29148-2018',
+    N: 'REF-OWASP-LLM-2026',
+    O: 'REF-NIST-SSDF-218',
+    P: 'REF-DAMA-DMBOK2',
+    Q: 'REF-NIST-AI-RMF-ISO42001',
+    R: 'REF-ISO-31000-2018',
+    S: 'REF-CIPS-ISO20400',
+    T: 'REF-ISO-31000-2018',
+    U: 'REF-NIST-CSF-20',
+  };
+  const fallbackSecondaryId = SECONDARY_GROUP_REF[track.groupCode] || 'REF-PMI-PMBOK-8ED-2025';
   const suppMeta = REFERENCE_CATALOG_MAP.get(safeRefId);
+  const secondaryCandidateId = suppMeta && suppMeta.referenceId !== primaryId ? suppMeta.referenceId : fallbackSecondaryId;
+
+  const primaryMeta = REFERENCE_CATALOG_MAP.get(primaryId) || suppMeta;
+  const suppMetaResolved = REFERENCE_CATALOG_MAP.get(secondaryCandidateId);
 
   const mappings = [
     {
@@ -650,23 +679,23 @@ function resolveAuthenticRefs(track, conceptEn, groupRef, safeRefId, loCode, dom
   ];
 
   const furtherIds = [primaryMeta.referenceId];
-  if (suppMeta && suppMeta.referenceId !== primaryMeta.referenceId) {
-    furtherIds.push(suppMeta.referenceId);
+  if (suppMetaResolved && suppMetaResolved.referenceId !== primaryMeta.referenceId) {
+    furtherIds.push(suppMetaResolved.referenceId);
     mappings.push({
-      referenceId: suppMeta.referenceId,
+      referenceId: suppMetaResolved.referenceId,
       classification: 'supplementary',
       sourceRole: 'METHODOLOGY_STANDARD',
-      relevantChapter: groupRef.sec,
-      relevantSection: track.name.en,
+      relevantChapter: suppMetaResolved.framework,
+      relevantSection: dom.label.en,
       verifiedClause: null,
       verifiedPage: null,
       supportedClaim: {
-        en: `Connects ${dom.label.en} competencies to overall ${track.name.en} track curriculum.`,
-        id: `Menghubungkan kompetensi ${dom.label.id} dengan kerangka jalur ${track.name.id}.`,
+        en: `Cross-framework alignment from ${suppMetaResolved.exactTitle} supporting ${track.name.en}.`,
+        id: `Penyelarasan lintas standar dari ${suppMetaResolved.framework} untuk mendukung ${track.name.id}.`,
       },
       relevanceExplanation: {
-        en: `Provides overarching framework context from ${suppMeta.authorOrOrg} (${suppMeta.publicationYear}).`,
-        id: `Memberikan konteks kerangka kurikulum menyeluruh dari ${suppMeta.authorOrOrg} (${suppMeta.publicationYear}).`,
+        en: `Provides complementary international standard context (${suppMetaResolved.authorOrOrg}, ${suppMetaResolved.publicationYear}).`,
+        id: `Memberikan konteks standar pelengkap dari ${suppMetaResolved.authorOrOrg} (${suppMetaResolved.publicationYear}).`,
       },
       learningObjectiveAlignment: loCode,
     });
@@ -685,7 +714,7 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['CPU Fetch-Decode-Execute-Writeback Pipeline', 'Siklus Pipeline Instruksi CPU', 'resolve data and structural hazards via forwarding paths rather than stalling entire clock cycles', 'mengatasi hazard data melalui jalur forwarding tanpa menghentikan seluruh siklus clock'],
     ['Speculative Branch Prediction Flushing', 'Prediksi Cabang & Pipeline Flush', 'balance branch predictor table capacity against misprediction rollback energy penalties cleanly', 'menyeimbangkan akurasi tabel prediktor cabang terhadap penalti energi rollback saat meleset'],
     ['On-Die SRAM L1 Cache vs Off-Chip DRAM', 'Cache SRAM L1 On-Die vs DRAM Utama', 'keep hot working data spatially local inside L1/L2 SRAM caches rather than hammering slow DRAM buses', 'menjaga data kerja aktif tetap lokal di cache SRAM L1/L2 dibanding sering mengakses DRAM lambat'],
-    ['MESI Cache Coherence Across Cores', 'Koherensi Cache MESI Multi-Core', 'invalidate stale shared cache lines cleanly across CPU cores so atomic variables never diverge', 'menyinkronkan invalidasi baris cache lintas inti prosesor agar nilai variabel atomik tetap konsisten'],
+    ['MESI Cache Coherence Across Cores', 'Koherensi Cache MESI Multi-Core', 'invalidate stale shared cache lines cleanly across CPU cores so atomic variables stay coherent', 'menyinkronkan invalidasi baris cache lintas inti prosesor agar nilai variabel atomik tetap konsisten'],
     ['System-on-Chip (SoC) AMBA/AXI Interconnect', 'Interkoneksi Bus SoC (AMBA/AXI)', 'arbitrate DMA bandwidth priorities between CPU, GPU, NPU, and memory controllers without starvation', 'mengatur prioritas bandwidth DMA antara CPU, GPU, NPU, dan pengendali memori secara adil'],
     ['Instruction Set Architecture (RISC-V vs x86)', 'Arsitektur Set Instruksi (RISC-V vs x86)', 'match load-store simplicity or SIMD vector width to embedded power budgets and compiler targets', 'menyesuaikan kesederhanaan set instruksi load-store atau lebar vektor SIMD dengan anggaran daya'],
     ['Hardware Root of Trust (TPM 2.0 Silicon)', 'Modul Chip Keamanan TPM 2.0', 'seal disk encryption keys inside isolated non-volatile silicon rather than plain OS filesystems', 'menyegel kunci enkripsi disk di dalam silikon TPM terisolasi bukan pada berkas sistem operasi'],
@@ -741,7 +770,7 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['General RUP & Consolidation Planning', 'Rencana Umum Pengadaan (RUP) & Konsolidasi', 'publish validated RUP packages across SiRUP transparently prior to initiating supplier selection', 'mengumumkan RUP secara transparan melalui SiRUP sebelum memulai proses pemilihan penyedia'],
     ['Technical Specification Brand Neutrality', 'Netralitas Merek pada Spesifikasi Teknis', 'write performance-based functional specs rather than naming proprietary single brands without LKPP exemption', 'menyusun spesifikasi teknis berbasis fungsi/kinerja tanpa menunjuk merek tunggal kecuali kondisi khusus e-Katalog'],
     ['Bid Evaluation & Post-Qualification Verification', 'Evaluasi Penawaran & Pembuktian Kualifikasi', 'check arithmetic corrections, technical responsiveness, and authentic legal/tax credentials before award', 'memverifikasi koreksi aritmetika, kesesuaian teknis, serta keabsahan legalitas dalam pembuktian kualifikasi'],
-    ['Sanggah & Sanggah Banding Dispute Rights', 'Mekanisme Sanggah & Sanggah Banding PBJ', 'answer documented tender protests within Perpres timelines prior to issuing SPPBJ contract award letters', 'menjawab sanggahan peserta berdasar fakta evaluasi sebelum menerbitkan surat penunjukan penyedia (SPPBJ)'],
+    ['Sanggah & Sanggah Banding (Perpres 16/2018 & 46/2025)', 'Mekanisme Sanggah & Sanggah Banding PBJ (Perpres 46/2025)', 'answer documented tender protests within Perpres 16/2018 jo. 46/2025 timelines prior to issuing SPPBJ award letters', 'menjawab sanggahan peserta berdasar fakta evaluasi sesuai Perpres 16/2018 jo. Perpres 46/2025 sebelum menerbitkan SPPBJ'],
     ['BAST Handover & Retention Maintenance Holdback', 'Serah Terima Pekerjaan (BAST) & Masa Pemeliharaan', 'reconcile inspection tests via PHO/FHO reports and hold 5% retention guarantee until defects clear', 'memeriksa kesesuaian keluaran pada PHO/FHO serta menahan jaminan pemeliharaan 5% selama masa garansi'],
   ],
   'UU-PDP-DPO': [
@@ -759,7 +788,7 @@ const TRACK_CONCEPT_OVERRIDES = {
   'BNSP-PM': [
     ['SKKNI Competency Unit & KUK Mapping', 'Pemetaan Unit Kompetensi SKKNI & KUK BNSP', 'align project deliverables cleanly against Kriteria Unjuk Kerja (KUK) criteria prior to LSP assessment', 'memetakan keluaran proyek secara rinci terhadap Kriteria Unjuk Kerja (KUK) sebelum uji kompetensi LSP'],
     ['Portfolio Evidence VATM Verification (APL-02)', 'Verifikasi Bukti Portofolio VATM (Formulir APL-02)', 'ensure submitted charters, S-Curves, and logs prove Valid, Authentic, Current, and Sufficient (VATM) skill', 'memastikan charter, Kurva-S, dan laporan proyek memenuhi prinsip bukti Valid, Asli, Terkini, dan Memadai'],
-    ['Project Charter & Stakeholder Authorization', 'Piagam Proyek & Penetapan Wewenang Pemangku Kepentingan', 'confirm formal sponsor mandate, scope boundaries, and escalation authorities at project initiation', 'mengesahkan mandat sponsor, batasan ruang lingkup, serta jalur eskalasi wewenang pada fase inisiasi'],
+    ['Project Charter & Sponsor Authorization', 'Piagam Proyek & Penetapan Wewenang Sponsor', 'confirm formal sponsor mandate, scope boundaries, and delegation authorities at project initiation', 'mengesahkan mandat sponsor, batasan ruang lingkup, serta pelimpahan wewenang pada fase inisiasi'],
     ['S-Curve Schedule & EVM Variance Tracking', 'Pemantauan Kurva-S & Varians Biaya EVM', 'reconcile planned S-Curve weightings against earned physical progress and CPI/SPI indices weekly', 'membandingkan rencana bobot Kurva-S dengan progres fisik EV serta indeks CPI/SPI secara berkala'],
     ['Work Breakdown Structure & Activity Network', 'Pembuatan WBS & Jaringan Kerja Kritis Proyek', 'decompose project deliverables hierarchically down to controllable work packages with logical dependencies', 'memecah keluaran proyek secara hierarkis ke paket kerja terukur beserta logika ketergantungan jadwal'],
     ['Domestic Quality & BAST Inspection Acceptance', 'Pengendalian Mutu & Serah Terima Resmi (BAST)', 'execute documented quality checklists and obtain formal written BAST handover from project owners', 'menjalankan daftar periksa mutu terdokumentasi dan memperoleh BAST tertulis dari pemilik proyek'],
@@ -767,7 +796,7 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['BNSP Competency Knowledge-Skill-Attitude Triad', 'Aspek Pengetahuan, Keterampilan & Sikap Kerja', 'demonstrate factual methodology, analytical execution, and ethical leadership integrity during LSP interviews', 'menunjukkan keselarasan pengetahuan metode, keterampilan eksekusi, dan integritas sikap kerja di hadapan asesor'],
   ],
   'BSMR-BANK-RISK': [
-    ['8 Banking Risk Categories (POJK 18/2016)', '8 Jenis Risiko Bank Umum (POJK 18/POJK.03/2016)', 'classify exposures systematically across Credit, Market, Liquidity, Operational, Legal, Reputation, Strategic, and Compliance', 'mengklasifikasikan paparan pada Risiko Kredit, Pasar, Likuiditas, Operasional, Hukum, Reputasi, Stratejik, dan Kepatuhan'],
+    ['8 Banking Risk Categories (POJK 18/2016 & POJK 13/2021)', '8 Jenis Risiko Bank (POJK 18/2016 jo. POJK 13/2021)', 'classify exposures systematically across 8 bank risk categories while applying POJK 13/2021 for new product governance', 'mengklasifikasikan 8 jenis risiko bank sesuai POJK 18/2016 serta mengikuti POJK 13/2021 untuk tata kelola produk baru (pengganti Pasal 20-24)'],
     ['4 Risk Governance Pillars in Indonesian Banks', '4 Pilar Tata Kelola Risiko Perbankan OJK', 'balance Active Board/BOC Oversight, Policies & Limits, Risk Measurement/MIS, and Internal Controls', 'menjaga Pengawasan Aktif Direksi/Komisaris, Kebijakan & Limit, Sistem Pengukuran/MIS, serta Pengendalian Internal'],
     ['Capital Adequacy Ratio (CAR / KPMM vs ATMR)', 'Rasio Kecukupan Modal KPMM (CAR = Modal / ATMR)', 'calculate Tier 1 + Tier 2 capital divided by Risk-Weighted Assets (ATMR) against OJK risk-profile floors', 'menghitung perbandingan Modal Inti + Pelengkap terhadap ATMR kredit, pasar, dan operasional sesuai batas OJK'],
     ['Liquidity Coverage Ratio (LCR) & NSFR Buffers', 'Rasio Likuiditas LCR & NSFR Perbankan', 'maintain sufficient High-Quality Liquid Assets (HQLA) exceeding 100% of 30-day stressed cash outflows', 'menjaga kecukupan aset likuid HQLA di atas 100% proyeksi arus kas keluar bersih 30 hari kondisi stres'],
@@ -832,7 +861,7 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['Horizontal Pod Autoscaler (HPA) & Rolling Zero-Downtime', 'Penskalaan Otomatis HPA, ReadinessProbe & Rolling Update', 'configure readinessProbes and PodDisruptionBudgets alongside HPA so traffic routes to verified ready containers', 'memasang readinessProbe dan PodDisruptionBudget agar pembaruan rilis berjalan menuju kontainer yang terverifikasi siap'],
     ['Services (ClusterIP/LoadBalancer), Ingress & NetworkPolicy', 'Service Kubernetes, Ingress TLS & Isolasi NetworkPolicy', 'apply default-deny Ingress/Egress NetworkPolicies per namespace restricting database access to authorized API pods', 'menerapkan NetworkPolicy default-deny per namespace yang membatasi akses basis data bagi pod API terotorisasi'],
     ['PersistentVolumes (PV/PVC) & StorageClass Binding', 'Manajemen PersistentVolume (PV/PVC) & StorageClass Dinamis', 'specify Retain reclaim policies cleanly for stateful workloads requiring survival past pod deletion', 'memilih kebijakan Retain pada StorageClass beban kerja stateful agar data aman saat pod dihapus'],
-    ['Declarative Terraform State Locking & Remote Backends', 'Manajemen Remote State Terraform & Penguncian (State Locking)', 'store terraform.tfstate encrypted in remote locking backends rather than sharing local state files in Git', 'menyimpan berkas state secara terenkripsi di backend jarak jauh dengan mekanisme penguncian tim'],
+    ['Terraform 1.12 Validation, Lifecycle & Ephemeral State (004)', 'Terraform 1.12 Validasi Variabel, Lifecycle & Nilai Ephemeral (004)', 'apply Terraform 004 custom variable validation blocks, lifecycle rules, ephemeral inputs, and remote state locking', 'menerapkan blok validasi variabel Terraform 1.12 (004), aturan lifecycle, nilai ephemeral, serta state locking HCP'],
     ['Terraform Modules, Plan Reviews & Drift Remediation', 'Penggunaan Modul Terraform, Tinjauan Plan & Penanganan Drift', 'run terraform plan inside CI pull requests to inspect destructive replacements and detect manual drift', 'menjalankan terraform plan dalam CI PR untuk meninjau perubahan sebelum apply serta mendeteksi drift'],
     ['Node/Pod Log Diagnostics & CrashLoopBackOff Triage', 'Troubleshooting CrashLoopBackOff, CoreDNS & Event Klaster', 'inspect kubectl describe events, container previous logs, and probe timing instead of blind restarts', 'memeriksa kubectl describe, log kontainer sebelumnya, dan konfigurasi probe untuk mendiagnosis CrashLoopBackOff'],
   ],
@@ -851,7 +880,7 @@ const TRACK_CONCEPT_OVERRIDES = {
     ['Few-Shot Calibration & Chain-of-Thought Verification', 'Kalibrasi Contoh Few-Shot & Penalaran Bertahap Terverifikasi', 'supply representative boundary examples for classification tasks before enforcing structured confidence checks', 'menyediakan contoh klasifikasi kasus batas agar keluaran model patuh pada taksonomi internal'],
     ['Retrieval-Augmented Generation (RAG) & Citation Checks', 'Landasan RAG Berbasis Dokumen & Kewajiban Verifikasi Sitasi', 'constrain answers to verified retrieved policy passages and inspect primary links prior to executive circulation', 'mendasarkan jawaban pada dokumen sumber terambil serta memverifikasi kutipan sebelum disebarluaskan'],
     ['Hallucination Refusal Design ("Insufficient Evidence")', 'Pencegahan Halusinasi Melalui Opsi Penolakan Eksplisit', 'instruct prompts explicitly to declare insufficient data when context omits exact dates, rates, or figures', 'memerintahkan sistem AI menyatakan bukti belum cukup daripada mengarang angka atau pasal hukum'],
-    ['OWASP LLM01 Indirect Prompt Injection Mitigation', 'Mitigasi Injeksi Prompt Tidak Langsung (OWASP LLM Top 10)', 'isolate untrusted web/email text from privileged system instructions and forbid unconfirmed external sends', 'memisahkan teks eksternal dari instruksi sistem utama serta menolak aksi otomatis tanpa izin pengguna'],
+    ['OWASP GenAI LLM Top 10 (2026) Injection & Agency Controls', 'Mitigasi OWASP GenAI LLM Top 10 (2026): Injeksi & Agensi Berlebih', 'isolate untrusted retrieved text from privileged system instructions and curb LLM03 excessive agency via human approval', 'memisahkan teks eksternal dari instruksi sistem utama serta membatasi LLM03 agensi berlebih dengan persetujuan manusia'],
     ['Workplace PII Redaction & Tenant Data Privacy', 'Penyaringan Data Pribadi (PII) & Kepatuhan Privasi AI Kerja', 'redact customer identities, salaries, and contracts prior to invoking unapproved public consumer AI tools', 'menyembunyikan data pribadi, gaji, dan kontrak rahasia sebelum memproses ringkasan pada model publik'],
     ['No-Code Copilot Workflow Automation & Human Gate', 'Otomatisasi Copilot Kerja dengan Titik Persetujuan Manusia', 'place mandatory human review gates before AI workflows commit financial updates, customer emails, or tickets', 'menempatkan persetujuan manusia sebelum otomatisasi Copilot mengirim email eksternal atau mengubah catatan keuangan'],
     ['Measuring Output Accuracy, Cost & Latency Trade-offs', 'Evaluasi Akurasi, Biaya Token & Kelayakan Model untuk Tugas', 'benchmark prompt iterations on curated test rubrics instead of relying on single anecdotal chat impressions', 'menguji perubahan prompt memakai set evaluasi terkurasi agar peningkatan akurasi benar-benar terukur'],
@@ -944,17 +973,17 @@ function buildIndonesianMath(trackId, domainKey, refId, itemIndex) {
         })),
         correctOptionIds: ['opt_2'],
         explanation: {
-          en: `Under Perpres 16/2018, delay penalty = 1‰ (0.001) × Rp 800M × 10 days = Rp ${fine}M.`,
-          id: `Berdasarkan Perpres 16/2018, denda = 1‰ (0,001) × Rp 800 juta × 10 hari = Rp ${fine} juta.`,
+          en: `Under Perpres 16/2018 jo. 12/2021 & 46/2025, delay penalty = 1‰ (0.001) × Rp 800M × 10 days = Rp ${fine}M (applying total contract vs delayed portion per governing SSKK clauses).`,
+          id: `Berdasarkan Perpres 16/2018 jo. 12/2021 & 46/2025, denda = 1‰ (0,001) × Rp 800 juta × 10 hari = Rp ${fine} juta (basis kontrak total vs bagian terlambat mengikuti klausul SSKK).`,
         },
         mathBreakdown: {
           knownVariables: { en: 'Contract = Rp 800M, Late = 10 days', id: 'Kontrak = Rp 800 jt, Terlambat = 10 hari' },
           requiredResult: { en: 'Total Delay Penalty', id: 'Total Denda Keterlambatan' },
-          formula: 'Denda = 0.001 × Contract × Days',
-          variableDefinitions: { en: '1‰ = 1 per-mille = 0.001', id: '1‰ = 1 per seribu = 0,001' },
+          formula: 'Denda = 0.001 × Base × Days',
+          variableDefinitions: { en: '1‰ = 0.001; Base follows SSKK (total contract vs delayed part)', id: '1‰ = 0,001; dasar denda mengikuti SSKK kontrak' },
           calculationSteps: { en: `0.001 × 800 × 10 = Rp ${fine}M.`, id: `0,001 × 800 × 10 = Rp ${fine} juta.` },
           unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
-          assumptions: { en: 'Applied against total contract base per contract terms.', id: 'Dikenakan dari nilai kontrak sesuai klausul.' },
+          assumptions: { en: 'Governing SSKK stipulates total contract value as the penalty base.', id: 'Klausul SSKK menetapkan nilai kontrak total sebagai dasar denda.' },
           finalResult: { en: `Rp ${fine}M`, id: `Rp ${fine} juta` },
           interpretation: { en: 'Deducted cleanly upon contract invoice settlement.', id: 'Dipotong pada saat pembayaran tagihan kontrak.' },
           formulaReferenceId: refId,
@@ -1101,32 +1130,32 @@ function buildIndonesianMath(trackId, domainKey, refId, itemIndex) {
       const vals = [14, 22, 30, 8];
       return {
         isMath: true,
-        formula: 'PPN Kurang Bayar = (DPP × 11%) - PPN Masukan',
-        stemEn: `[${trackId}] A PKP records taxable sales DPP of Rp 200M (11% Output VAT = Rp 22M) and valid Input VAT of Rp 8M. What is the monthly Net VAT Payable (PPN Kurang Bayar)?`,
-        stemId: `[${trackId}] PKP mencatat DPP penyerahan kena pajak Rp 200 juta (PPN Keluaran 11% = Rp 22 juta) serta PPN Masukan dapat dikreditkan Rp 8 juta. Berapa PPN Kurang Bayar?`,
+        formula: 'PPN Kurang Bayar = (DPP × 12% × 11/12) − PPN Masukan [PMK 131/2024]',
+        stemEn: `[${trackId}] Under PMK 131/2024 (12% VAT × 11/12 DPP nilai lain = 11% effective for non-luxury BKP/JKP), a PKP records Rp 200M commercial sales (Output VAT = Rp 22M) and Rp 8M creditable Input VAT. What is the monthly Net VAT Payable?`,
+        stemId: `[${trackId}] Berdasarkan PMK 131/2024 (tarif PPN 12% × DPP Nilai Lain 11/12 = efektif 11% untuk BKP/JKP non-mewah), PKP mencatat penyerahan Rp 200 juta (PPN Keluaran Rp 22 juta) serta PPN Masukan Rp 8 juta. Berapa PPN Kurang Bayar?`,
         options: vals.map((v, sIdx) => ({
           id: `opt_${sIdx + 1}`,
           text: { en: `Rp ${v} million Net VAT payable`, id: `Rp ${v} juta PPN Kurang Bayar` },
           distractorRationale: {
-            en: sIdx === 0 ? 'Correct: Rp 22M Output VAT minus Rp 8M Input VAT = Rp 14M.' : 'Incorrect crediting: Output VAT (22M) minus Input VAT (8M) = Rp 14M.',
-            id: sIdx === 0 ? 'Benar: PPN Keluaran Rp 22 juta dikurangi PPN Masukan Rp 8 juta = Rp 14 juta.' : 'Keliru: Kurang Bayar = PPN Keluaran (22 jt) - PPN Masukan (8 jt) = Rp 14 juta.',
+            en: sIdx === 0 ? 'Correct: Non-luxury BKP/JKP uses DPP 11/12 × 200M × 12% = Rp 22M Output VAT, minus Rp 8M Input VAT = Rp 14M.' : 'Incorrect PMK 131/2024 calculation: Effective Output VAT (22M) minus Input VAT (8M) = Rp 14M.',
+            id: sIdx === 0 ? 'Benar: DPP Nilai Lain (11/12 × 200 jt) × 12% = PPN Keluaran Rp 22 juta, dikurangi PPN Masukan Rp 8 juta = Rp 14 juta.' : 'Keliru: PPN Keluaran (22 jt) dikurangi PPN Masukan (8 jt) = Rp 14 juta.',
           },
         })),
         correctOptionIds: ['opt_1'],
         explanation: {
-          en: 'PPN Kurang Bayar = Rp 22M − Rp 8M = Rp 14M.',
-          id: 'PPN Kurang Bayar = Rp 22 juta − Rp 8 juta = Rp 14 juta.',
+          en: 'Per PMK 131/2024, non-luxury BKP/JKP applies 12% statutory VAT against 11/12 DPP nilai lain (effective 11% -> Rp 22M; full 12% applies only to luxury PPnBM goods). PPN Kurang Bayar = Rp 22M − Rp 8M = Rp 14M.',
+          id: 'Sesuai PMK 131/2024 (era Coretax PER-11/PJ/2025), BKP/JKP non-mewah dikenai 12% × (11/12 × Harga) = efektif 11% (Rp 22 juta; 12% penuh khusus BKP mewah/PPnBM). PPN Kurang Bayar = Rp 22 juta − Rp 8 juta = Rp 14 juta.',
         },
         mathBreakdown: {
-          knownVariables: { en: 'PK = Rp 22M, PM = Rp 8M', id: 'PK = Rp 22 jt, PM = Rp 8 jt' },
-          requiredResult: { en: 'Monthly Net VAT', id: 'PPN Kurang Bayar' },
-          formula: 'PPN Net = PK - PM',
-          variableDefinitions: { en: 'PK = Pajak Keluaran, PM = Pajak Masukan', id: 'PK = Pajak Keluaran, PM = Pajak Masukan' },
-          calculationSteps: { en: '22 - 8 = Rp 14M.', id: '22 - 8 = Rp 14 juta.' },
+          knownVariables: { en: 'Sales = Rp 200M, Non-Luxury DPP = 11/12, Rate = 12%, PM = Rp 8M', id: 'Harga = Rp 200 jt, DPP = 11/12, Tarif = 12%, PM = Rp 8 jt' },
+          requiredResult: { en: 'Monthly Net VAT (PMK 131/2024)', id: 'PPN Kurang Bayar (PMK 131/2024)' },
+          formula: 'PPN Net = (Sales × 11/12 × 12%) − PM',
+          variableDefinitions: { en: '11/12 × 12% = 11% effective for non-luxury BKP/JKP', id: '11/12 × 12% = efektif 11% bagi barang/jasa non-mewah' },
+          calculationSteps: { en: 'PK = 200 × (11/12) × 12% = Rp 22M; Net = 22 − 8 = Rp 14M.', id: 'PK = 200 × 11/12 × 12% = Rp 22 juta; Kurang Bayar = 22 − 8 = Rp 14 juta.' },
           unitConversions: { en: 'In Rp millions.', id: 'Dalam juta Rupiah.' },
-          assumptions: { en: 'Valid e-Faktur invoices.', id: 'Faktur pajak sah.' },
+          assumptions: { en: 'Non-luxury taxable goods/services with valid Coretax e-Faktur.', id: 'BKP/JKP umum non-mewah dengan faktur pajak sah Coretax PER-11/PJ/2025.' },
           finalResult: { en: 'Rp 14M', id: 'Rp 14 juta' },
-          interpretation: { en: 'Payable before filing SPT Masa PPN.', id: 'Disetor sebelum lapor SPT Masa PPN.' },
+          interpretation: { en: 'Remitted before filing SPT Masa PPN.', id: 'Disetor sebelum pelaporan SPT Masa PPN.' },
           formulaReferenceId: refId,
         },
       };
@@ -1827,7 +1856,7 @@ export function generateCurriculumQuestionsForTrack(track) {
           : mFn(track.trackId, dom.key, primaryMeta.referenceId, i + track.number);
       items.push({
         id: qId,
-        version: '1.0.4',
+        version: '1.0.5',
         trackId: track.trackId,
         domainKey: dom.key,
         subdomain: dom.label.en,
@@ -1916,7 +1945,7 @@ export function generateCurriculumQuestionsForTrack(track) {
 
     items.push({
       id: qId,
-      version: '1.0.4',
+      version: '1.0.5',
       trackId: track.trackId,
       domainKey: dom.key,
       subdomain: dom.label.en,
@@ -1972,6 +2001,27 @@ export function generateCurriculumQuestionsForTrack(track) {
       independentReviewStatus: 'PENDING_INDEPENDENT_REVIEW',
       empiricalValidationStatus: 'PENDING_EMPIRICAL_VALIDATION',
     });
+  }
+
+  // Guarantee uniform 24%–26% answer-slot distribution by routing the 3 math items to least-used option slots
+  const nonMathCounts = [0, 0, 0, 0];
+  for (const q of items) {
+    if (!q.isMath) {
+      const slot = q.options.findIndex((o) => o.id === q.correctOptionIds[0]);
+      if (slot >= 0) nonMathCounts[slot]++;
+    }
+  }
+  for (const q of items) {
+    if (!q.isMath || q.options.length !== 4) continue;
+    const minSlot = nonMathCounts.indexOf(Math.min(...nonMathCounts));
+    const curSlot = q.options.findIndex((o) => o.id === q.correctOptionIds[0]);
+    if (curSlot >= 0 && curSlot !== minSlot) {
+      const delta = (minSlot - curSlot + 4) % 4;
+      const reordered = [0, 1, 2, 3].map((k) => q.options[(k - delta + 4) % 4]);
+      q.options = reordered.map((o, k) => ({ ...o, id: `opt_${k + 1}` }));
+      q.correctOptionIds = [`opt_${minSlot + 1}`];
+    }
+    nonMathCounts[minSlot]++;
   }
 
   return items;

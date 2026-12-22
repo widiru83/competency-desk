@@ -256,7 +256,7 @@ const RAW_SENIOR_BA = [
     stemId: 'Saat mengestimasi upaya analisis bisnis untuk inisiatif baru, faktor mana yang paling signifikan meningkatkan beban kerja BA?',
     choices: [
       {
-        en: 'Conflicting stakeholder groups, regulatory rules, and unclear scope.',
+        en: 'Conflicting stakeholders, regulations, and unclear scope.',
         id: 'Kelompok pemangku kepentingan beragam, aturan regulasi, dan lingkup kabur.',
         rationaleEn: 'Correct: Complexity of stakeholder alignment and regulatory ambiguity multiply elicitation, modeling, and reconciliation effort.',
         rationaleId: 'Benar: Kompleksitas penyelarasan pemangku kepentingan dan ketidakjelasan regulasi memperbesar beban elisitas dan analisis.',
@@ -304,7 +304,7 @@ const RAW_SENIOR_BA = [
     stemId: 'Seorang BA senior mewarisi proyek bermasalah di mana lokakarya kebutuhan 20 orang sebelumnya berakhir debat tanpa hasil. Sebelum menjadwalkan sesi berikutnya, apa yang harus dilakukan BA terlebih dahulu?',
     choices: [
       {
-        en: 'Prepare for elicitation by clarifying scope and pre-aligning small groups.',
+        en: 'Prepare elicitation scope and pre-align small groups.',
         id: 'Siapkan elisitas dengan memperjelas cakupan dan menyelaraskan kelompok kecil.',
         rationaleEn: 'Correct: Proper Preparation prevents chaotic workshops and wasted executive time.',
         rationaleId: 'Benar: Persiapan matang mencegah lokakarya kacau dan pemborosan waktu peserta.',
@@ -498,7 +498,7 @@ const RAW_SENIOR_BA = [
     stemId: 'Sebuah bank ritel perlu memprioritaskan kendala kerja di antara 4.000 teller cabang di 18 provinsi dalam 10 hari kerja. Teknik elisitas mana yang paling efektif menghimpun masukan kuantitatif terstruktur pada skala ini?',
     choices: [
       {
-        en: 'A structured digital Survey/Questionnaire with targeted follow-up interviews.',
+        en: 'Structured digital survey plus targeted interviews.',
         id: 'Survei/Kuesioner digital terstruktur dengan wawancara lanjutan terarah.',
         rationaleEn: 'Correct: Surveys efficiently gather standardized data from thousands of dispersed users.',
         rationaleId: 'Benar: Survei efisien mengumpulkan data terstandardisasi dari ribuan pengguna tersebar.',
@@ -546,7 +546,7 @@ const RAW_SENIOR_BA = [
     stemId: 'Saat menganalisis manual SOP tahun 2019 untuk persetujuan pengadaan, seorang BA melihat dokumen tersebut masih menyebut mesin faks dan stempel kertas. Risiko utama apa yang muncul jika hanya mengandalkan Analisis Dokumen?',
     choices: [
       {
-        en: 'Old SOPs may lag actual practice and require validation with active staff.',
+        en: 'Legacy SOPs can lag practice and need staff checks.',
         id: 'SOP lama bisa tertinggal dari praktik nyata dan perlu validasi pelaksana aktif.',
         rationaleEn: 'Correct: Document Analysis gives baseline context, not guaranteed current truth.',
         rationaleId: 'Benar: Analisis dokumen memberi konteks awal, namun harus diverifikasi terhadap praktik aktual.',

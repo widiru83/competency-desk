@@ -3,13 +3,19 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { REFERENCE_CATALOG } from '../../src/data/referenceCatalog.ts';
+import { MASTER_CATALOG } from '../../src/data/masterCatalog.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
 const REPORTS = path.join(ROOT, 'reports');
+const DOCS_ACAD = path.join(ROOT, 'docs/academic');
 fs.mkdirSync(REPORTS, { recursive: true });
+fs.mkdirSync(DOCS_ACAD, { recursive: true });
 
 const refMap = new Map(REFERENCE_CATALOG.map((r) => [r.referenceId, r]));
+const trackMetaMap = new Map(MASTER_CATALOG.map((t) => [t.trackId, t]));
+const auditLatest = JSON.parse(fs.readFileSync(path.join(REPORTS, 'academic-audit-latest.json'), 'utf8'));
+const auditMap = new Map((auditLatest.tracks ?? []).map((t) => [t.trackId, t]));
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/catalog/package-manifest.json'), 'utf8'));
 
 function csvEscape(val) {
@@ -28,6 +34,12 @@ const blueprintMatrixRows = [
 ];
 const qualityAuditRows = [
   'track_id,question_id,bloom_level,question_type,assigned_level,difficulty,is_math,has_substantive_ref,has_concept_and_misconceptions,structural_status,content_alignment,independent_review,empirical_validation,publication_state',
+];
+const curriculumCoverageRows = [
+  'number,track_id,group_code,track_name_en,provider,category,status,is_pilot,domain_count,official_question_count,blueprint_version,blueprint_verification_status',
+];
+const questionBankProgressRows = [
+  'track_id,package_version,stored_questions,target_questions,pct_of_target,l1_count,l2_count,l3_count,l4_count,l5_count,distinct_refs,max_bias_pct,near_duplicates,template_rep_warning,independently_reviewed,empirically_validated,publication_state',
 ];
 
 const LEVEL_REQ = { 1: 50, 2: 75, 3: 100, 4: 125, 5: 150 };
@@ -142,10 +154,64 @@ for (const pkg of manifest.packages) {
         .join(',')
     );
   });
+
+  const tMeta = trackMetaMap.get(pkg.trackId);
+  const tAudit = auditMap.get(pkg.trackId);
+  const distinctRefs = new Set();
+  for (const q of qs) {
+    for (const m of q.referenceMappings ?? []) {
+      if (m.referenceId) distinctRefs.add(m.referenceId);
+    }
+  }
+  if (tMeta) {
+    curriculumCoverageRows.push(
+      [
+        tMeta.number,
+        tMeta.trackId,
+        tMeta.groupCode,
+        tMeta.name.en,
+        tMeta.provider,
+        tMeta.category,
+        tMeta.status,
+        tMeta.isPilot,
+        tMeta.blueprint.domains.length,
+        tMeta.blueprint.officialQuestionCount,
+        tMeta.blueprint.blueprintVersion,
+        tMeta.blueprint.verificationStatus,
+      ]
+        .map(csvEscape)
+        .join(',')
+    );
+  }
+  questionBankProgressRows.push(
+    [
+      pkg.trackId,
+      pkg.version,
+      qs.length,
+      500,
+      Number(((qs.length / 500) * 100).toFixed(1)),
+      qs.filter((q) => q.level === 1).length,
+      qs.filter((q) => q.level === 2).length,
+      qs.filter((q) => q.level === 3).length,
+      qs.filter((q) => q.level === 4).length,
+      qs.filter((q) => q.level === 5).length,
+      distinctRefs.size,
+      tAudit?.maxBiasPct ?? '',
+      tAudit?.nearDuplicateCount ?? 0,
+      Boolean(tAudit?.templateRepetitionWarning),
+      qs.filter((q) => q.independentReviewStatus === 'INDEPENDENTLY_REVIEWED').length,
+      qs.filter((q) => q.empiricalValidationStatus === 'EMPIRICALLY_VALIDATED').length,
+      'practice_preview',
+    ]
+      .map(csvEscape)
+      .join(',')
+  );
 }
 
 fs.writeFileSync(path.join(REPORTS, 'QUESTION_REFERENCE_MAPPING.csv'), refMappingRows.join('\n') + '\n');
 fs.writeFileSync(path.join(REPORTS, 'COMPETENCY_LEVEL_MATRIX.csv'), levelMatrixRows.join('\n') + '\n');
 fs.writeFileSync(path.join(REPORTS, 'BLUEPRINT_COMPLIANCE_MATRIX.csv'), blueprintMatrixRows.join('\n') + '\n');
 fs.writeFileSync(path.join(REPORTS, 'QUESTION_QUALITY_AUDIT.csv'), qualityAuditRows.join('\n') + '\n');
-console.log('Generated all 4 CSV audit matrices in reports/.');
+fs.writeFileSync(path.join(DOCS_ACAD, 'CURRICULUM_COVERAGE_MATRIX.csv'), curriculumCoverageRows.join('\n') + '\n');
+fs.writeFileSync(path.join(DOCS_ACAD, 'QUESTION_BANK_PROGRESS.csv'), questionBankProgressRows.join('\n') + '\n');
+console.log('Generated all 4 CSV audit matrices in reports/ and 2 canonical PM CSVs in docs/academic/.');

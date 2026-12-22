@@ -187,10 +187,25 @@ export const CertificatesPage: React.FC = () => {
       </div>
 
       {certs.length === 0 ? (
-        <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
-          {lang === 'id'
-            ? 'Belum ada sertifikat diterbitkan. Selesaikan Level 1 (50 soal, ≥70%) di Simulator Ujian untuk memperoleh Sertifikat Pencapaian pertama Anda.'
-            : 'No certificates earned yet. Complete a Level 1 Competency Assessment (50 questions, ≥70%) in Exam Simulator to unlock your first Certificate of Achievement.'}
+        <div
+          data-testid="certificate-locked-notice"
+          className="space-y-3 rounded-2xl border border-amber-300 bg-amber-50 p-6 text-left text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-200"
+        >
+          <div className="text-sm font-bold">
+            {lang === 'id'
+              ? 'Practice Preview — Penerbitan Sertifikat Saat Ini Terkunci (Tinjauan SME Independen Tertunda)'
+              : 'Practice Preview — Certificate Issuance Currently Locked (Independent SME Review Pending)'}
+          </div>
+          <p className="leading-relaxed">
+            {lang === 'id'
+              ? 'Belum ada sertifikat diterbitkan. Seluruh paket soal saat ini berstatus Practice Preview (menunggu tinjauan Subject Matter Expert independen), sehingga gerbang kelayakan sertifikat mengunci penerbitan sampai soal lulus tinjauan independen serta memenuhi syarat Level Kompetensi (L1–L5) dengan ujian berdurasi penuh dan seluruh soal terjawab.'
+              : 'No certificates earned yet. All active tracks are currently in Practice Preview (awaiting independent Subject Matter Expert review), so the strict Certificate Eligibility Gate locks issuance until questions pass independent review and you pass a timed, fully answered Competency Level Assessment (L1–L5).'}
+          </p>
+          <p className="text-[11px] font-medium text-amber-900 dark:text-amber-300">
+            {lang === 'id'
+              ? 'Disclaimer: Bila terbuka, sertifikat Competency Desk adalah Widiru Studio Certificate of Achievement internal — bukan sertifikasi resmi vendor maupun akreditasi eksternal independen.'
+              : 'Disclaimer: Once unlocked, Competency Desk certificates are internal Widiru Studio Certificates of Achievement — not official provider certifications or externally accredited credentials.'}
+          </p>
         </div>
       ) : (
         <div className="grid gap-6 xl:grid-cols-3">

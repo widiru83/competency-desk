@@ -49,7 +49,7 @@
       "officialWeightPublished": false
     }
   ],
-  "sourceTitle": "NIST AI RMF Playbook & OWASP Top 10 for LLM Applications",
-  "sourceUrl": "https://genai.owasp.org/",
+  "sourceTitle": "NIST AI RMF Playbook & OWASP GenAI LLM Top 10 (2026 Release)",
+  "sourceUrl": "https://genai.owasp.org/llm-top-10/",
   "verificationStatus": "Officially Verified"
 }

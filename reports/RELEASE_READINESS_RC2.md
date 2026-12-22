@@ -1,6 +1,9 @@
-# Release Readiness Assessment (`v1.0.0-rc.2`)
+# Release Readiness Assessment (`v1.0.5` — Replaces `v1.0.0-rc.2` Header for Continuity)
 
-- **Target Release Status:** **READY FOR PRODUCT OWNER REVIEW** on local branch `feat/academic-integrity-remediation` (hold deployment until formal sign-off).
-- **Engineering & Quality Architecture:** `RELEASE READY` — Strict Certificate Eligibility Service, non-borrowing Exam Blueprint quotas, multi-dimensional publication workflow, Dexie v2 Knowledge Library migration, full Study/Review pedagogy, offline recommendations, and real browser benchmarks verified green across Vitest (`14/14`) and 4-browser Playwright E2E (`8/8`).
-- **Pilot Question Banks (`284` items across 5 tracks):** `PRACTICE_PREVIEW` (structurally verified, substantively reference-mapped, cognitively leveled, `0` bias warnings; **honestly withheld from certified assessments** pending independent external SME review & tier quota completion).
+- **Target Release Status:** **GO FOR `v1.0.5` PRODUCTION DEPLOYMENT** (subject to final post-doc Hard Gate check & Live Post-Deploy E2E).
+- **Engineering & Security Architecture:** `RELEASE READY` — Strict `CertificateEligibilityService`, non-borrowing Exam Blueprints, Dexie v2 Knowledge Library (`67` normalized references), `M-02` Pre-Exam & Certificate notices, backup passphrase / single-device warnings, `BL-012` PII-free issue reporter, Workbox PWA (`158.91 kB` initial JS gz), and `reports/sme-review-packs/` strictly excluded from `dist/`.
+- **Academic & Psychometric Reality:**
+  - `10,934 / 10,934` bilingual items across `218` tracks are structurally verified (`0` errors, `0` near-dups, max heuristic bias `28%`, min `2` distinct refs/track).
+  - **`0 / 10,934`** items independently SME-reviewed (`PENDING_REVIEW` / `Practice Preview`; Certificate Issuance 100% locked).
+  - **`0 / 10,934`** items empirically validated (`PENDING_EMPIRICAL_VALIDATION`).
 - **Mandatory Publisher OPEX:** `IDR 0 / USD 0`.

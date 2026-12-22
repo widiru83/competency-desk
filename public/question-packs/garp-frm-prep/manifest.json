@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-garp-frm-prep",
   "trackId": "GARP-FRM-PREP",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31260,
-  "uncompressedSizeBytes": 386263,
-  "sha256": "bd4b42e88270790b5886aaef1aff4271a9b7266d4b388384ed1b64b8ecb6c3b7",
-  "uncompressedSha256": "932d07f0d038361cf9cb668ff0c987a64dc635c0d8635db809c0f75a9d055a1b",
+  "compressedSizeBytes": 33402,
+  "uncompressedSizeBytes": 425978,
+  "sha256": "50f62c5a5e67f36f155702b1502c761f7067026f4c09f50d08cb91de2f8cb4be",
+  "uncompressedSha256": "de304b85aea3d536bc72f9afa5c80e68a2aa772b562f2bbeafa97ee3c2ea4900",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/garp-frm-prep/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/garp-frm-prep/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

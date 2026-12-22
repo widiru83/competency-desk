@@ -24,7 +24,7 @@ Competency Desk is an offline-first, local-first, privacy-first Progressive Web 
 - `src/services/` — Package manager, Web Crypto integrity, backup/restore, PDF/PNG exports
 - `src/workers/` — Web Worker for non-blocking package validation and duplicate/bias QA
 - `src/i18n/` — Complete English (`en`) and Indonesian (`id`) translations
-- `public/catalog/` — Master 200-track catalog & reference registry
+- `public/catalog/` — Master 218-track catalog & 67-entry normalized reference registry
 - `public/question-packs/` — Gzipped modular question packages + manifests + blueprints
 - `scripts/` — Automated content validation, pack building, and academic audit scripts
 - `tests/` — Unit, integration, academic QA, security, performance, and Playwright E2E tests
@@ -40,6 +40,8 @@ pnpm lint               # ESLint
 pnpm test               # Vitest unit, integration & academic tests
 pnpm validate:content   # Structural, duplicate & answer-bias QA across question packs
 pnpm build:packs        # Build compressed .json.gz packs & SHA-256 manifests
+pnpm audit:academic     # Academic repetition & bias audit report
+pnpm export:sme-pack    # Export offline SME review CSV/MD sheets to reports/sme-review-packs/
 pnpm build              # Production static build (dist/)
 pnpm test:e2e           # Playwright cross-browser & offline PWA tests
 ```

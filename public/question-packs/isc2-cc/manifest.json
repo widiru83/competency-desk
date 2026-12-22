@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-isc2-cc",
   "trackId": "ISC2-CC",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33659,
-  "uncompressedSizeBytes": 392174,
-  "sha256": "40ffabaf8c0a09ced36f842e528b97e43fd2e83361fa25ad4619131ec91b8ee1",
-  "uncompressedSha256": "90f4f0aaf40bb28aaa7b7728ddc563644237ede0d584453d55b530081f9c3ba0",
+  "compressedSizeBytes": 35188,
+  "uncompressedSizeBytes": 423357,
+  "sha256": "9b79ce2fbebe08a28e26788d82b0a715574ef2ce000d6df7854d6ac97c43d8e5",
+  "uncompressedSha256": "9cbb220e3fd16c7caee3836fd39e17eda23c8143fdcbcef63701647ae6962f2c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isc2-cc/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/isc2-cc/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

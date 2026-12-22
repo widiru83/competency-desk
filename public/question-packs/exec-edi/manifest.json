@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-edi",
   "trackId": "EXEC-EDI",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 31771,
-  "uncompressedSizeBytes": 397622,
-  "sha256": "5fa59381b0950e6580d8c40aec84bd5629e3042330d17707896467cf287a0f5f",
-  "uncompressedSha256": "e6a44ac903ad4328ecb02165dae8461b856fb3b643ce8e12e5b0d45b0ff0d95a",
+  "compressedSizeBytes": 33880,
+  "uncompressedSizeBytes": 439228,
+  "sha256": "cd9156fe25d56a78be014008e3a5862b5d4ff230caee2d96247f548142fac5e3",
+  "uncompressedSha256": "0f0f3f29f0b546314e47a6f47ca56c57653457afa6ecf6ecdaab184a430613a8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-edi/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/exec-edi/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

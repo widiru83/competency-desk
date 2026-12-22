@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-strategic-comm",
   "trackId": "STRATEGIC-COMM",
-  "version": "1.0.4",
-  "publishedAt": "2026-12-20T23:34:40.554Z",
+  "version": "1.0.5",
+  "publishedAt": "2026-12-21T23:52:24.584Z",
   "blueprintVersion": "IABC-GCCC-Aligned",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -36,21 +36,21 @@
     "4": 3,
     "5": 1
   },
-  "compressedSizeBytes": 60851,
-  "uncompressedSizeBytes": 375030,
-  "sha256": "db9b23fc5174d00fec15672502b356f5d90d3110f9b6f7ef4731b4ec13beb1e9",
-  "uncompressedSha256": "9e24da8711412690055995639b84ec572ece39a6b8e5787af4c256d3d049d820",
+  "compressedSizeBytes": 60873,
+  "uncompressedSizeBytes": 375090,
+  "sha256": "191801ea54a53b737f6c18e8d0edc1129cc2c0ff38c11bb62f53a21e108f000a",
+  "uncompressedSha256": "405c790cd0ca1555e815ddbbd17a056f5435497abc918a6edce4ee1a37b001a9",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/strategic-comm/questions-v1.0.4.json.gz",
+  "downloadPath": "question-packs/strategic-comm/questions-v1.0.5.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.4",
-      "date": "2026-12-20",
+      "version": "1.0.5",
+      "date": "2026-12-21",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

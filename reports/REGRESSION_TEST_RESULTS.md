@@ -1,15 +1,15 @@
-# Regression Test Results (`v1.0.0-rc.2`)
+# Regression Test Results (`v1.0.5`)
 
-Every test suite below ran directly against final `v1.0.0-rc.2` source & rebuilt `.json.gz` / `dist/` outputs with **zero failures**:
+All verification gates ran against final `v1.0.5` source code, `.json.gz` packages, and production `dist/` artifacts with **zero failures**:
 
-- **`pnpm validate:content`:** PASS (`PMP` `72`, `PSM-II` `62`, `CISSP` `50`, `SENIOR-BA` `50`, `STRATEGIC-COMM` `50`; `0` errors, `0` near-dups, max heuristic bias `34%` across 12 checks including Absolute Wording).
-- **`pnpm build:packs`:** PASS — All 5 packs rebuilt cleanly (`368eb49acf711274...` `PMP`, `8efe803819f9c5c0...` `PSM-II`, `bc659ef6545cfde4...` `CISSP`, `af84dc095b2db28b...` `SENIOR-BA`, `d70378f4e5cf42c0...` `STRATEGIC-COMM`) plus `reference-registry.json` (`27` normalized entries).
+- **`pnpm validate:content`:** PASS — All `218` tracks (`10,934` bilingual items), `structuralErrors = 0`, `nearDuplicates = 0`, valid SHA-256 checksums across all `218` `.json.gz` files, worst heuristic bias **`28%`** (`0` tracks `>= 30%`, well below `< 35%`).
+- **`pnpm audit:academic`:** PASS — `errors = 0`, `nearDups = 0`; honestly reports `213` template-repetition warnings (`repDec = 37–41`, `repOpener = 15`) on generated non-pilot packs and `0` warnings on all `5` hand-authored pilot tracks.
 - **`pnpm typecheck` (`tsc --noEmit`) & `pnpm lint` (`eslint src scripts tests`):** PASS (`0` errors, `0` warnings).
-- **`pnpm test` (`vitest run`):** **4 files, 14/14 tests PASSED** (`749 ms`):
-  - `tests/unit/examEngine.test.ts` (`6/6`): 200-track catalog integrity, strict no-borrowing domain quota test, wrong-level & unreviewed pool certificate refusal, exact L1–L5 boundary tests (`34/50` FAIL vs `35/50` PASS, `56/75` vs `57/75`, `79/100` vs `80/100`, `106/125` vs `107/125`, `134/150` vs `135/150`), `35 correct + 15 unanswered` incomplete refusal, PMP `165/205/130` allocation, rule-based weak-domain recommendations with small-sample caution, and Formula Lab baseline checks.
-  - `tests/unit/remediationAndMigration.test.ts` (`3/3`): Separated framework editions, rejection of blueprint-only justification, and non-destructive Dexie `v1 → v2` migration preserving user profile & legacy `rc.1` certificates while initializing Knowledge Library tables.
-  - `tests/security/cryptoAndSafety.test.ts` (`4/4`): Safe arithmetic injection rejection, prototype pollution stripping, AES-256-GCM encrypted backup export/restore & wrong password rejection, social privacy defaults & offline captions.
-  - `tests/academic/pilotPacks.test.ts` (`1/1`): SHA-256 integrity, substantive reference mapping (`284/284`), `0` fake independent reviews, genuine multi-level cognitive diversity, and 10-field quantitative breakdown on all `20` math items across all `.json.gz` packages.
-- **`pnpm build`:** PASS (`index-*.js` `325.48 kB` raw / `99.66 kB` gzipped; `58` precache entries).
-- **`pnpm test:e2e` (`playwright test`):** **8/8 PASSED (`50.5 s`)** across `chromium`, `firefox`, `webkit`, and `mobile-chrome` (`Pixel 7`), verifying onboarding rejection, Knowledge Library offline notes & reading list, Study Mode 11-field panel, truthful `Level 1 Certificate Assessment Locked` on unreviewed pilot packs, reviewed L1 fixture certification + PDF/PNG export, and AES-256-GCM encrypted backup export.
-- **`node tests/performance/browser-benchmark.mjs` (Chromium headless):** Cold load `619.9 ms`, Warm offline reload `19.9 ms`, `9.5 MB` JS heap & `6.4 ms` indexed retrieval up to `100,000` stored Chromium IndexedDB rows.
+- **`pnpm test` (`vitest run`):** **5 test files, 19/19 tests PASSED**:
+  - `tests/unit/examEngine.test.ts` (`6/6`): catalog taxonomy (`218` tracks), strict no-borrowing quotas, unreviewed pool refusal, exact `L1–L5` passing boundaries (`34/50` FAIL vs `35/50` PASS, `56/75`, `79/100`, `106/125`, `134/150`), and `35 correct + 15 unanswered` incomplete refusal.
+  - `tests/unit/v105Hardening.test.ts` (`5/5`): `P0-02` L2–L5 lock on 50-item tracks, `P1-01` official simulation quota refusal, `src/` zero `eval`/`new Function`/`dangerouslySetInnerHTML` + `evaluateArithmeticExpression` safety, all 6 external 2026 standards & `PMK 131/2024` math, `v1.0.4 -> v1.0.5` profile/bookmark/note/certificate preservation, `BL-012` PII-free issue markdown/URL, and `export-sme-pack.mjs` verification.
+  - `tests/unit/remediationAndMigration.test.ts` (`3/3`): edition separation, blueprint-only rejection, `v1 -> v2` Dexie migration.
+  - `tests/security/cryptoAndSafety.test.ts` (`4/4`): RPN safety, prototype-pollution protection, AES-256-GCM encryption/decryption & wrong-password rejection, social privacy defaults.
+  - `tests/academic/pilotPacks.test.ts` (`1/1`): SHA-256, cognitive tier integrity, substantive reference mapping, and zero fabricated reviews across all `218` `.json.gz` packs (`10,934` items).
+- **`pnpm test:e2e` (`playwright test --reporter=list`):** **8/8 PASSED** across Chromium, Firefox, WebKit, and Mobile Chrome (including `M-02` Pre-Exam Practice Preview banner, Certificate Gallery lock notice, Settings privacy/backup warnings, and `BL-012` PII-free issue reporting).
+- **`node tests/performance/browser-benchmark.mjs`:** Real Chromium IndexedDB ingestion & queries across all `10,934` actual records (`3,282.2 ms` ingest, `6.0 ms` Command Palette multi-word search, `244.6 MB` JS heap).

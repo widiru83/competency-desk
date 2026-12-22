@@ -1,9 +1,9 @@
-# Development Status — Competency Desk (`v1.0.0-rc.1`)
+# Development Status — Competency Desk (`v1.0.5`)
 
 | Workstream | Status | Progress Measure | Details |
 |---|---|---|---|
-| Software Engineering (Free Web Edition PWA) | RELEASE READY (Pilot RC) | 100% of Phase 0–3 & 5 core | All 18 nav routes, QA workspace, offline PWA, CBT exam, certificates, social cards, encrypted backups |
-| Curriculum Research & Blueprints | IMPLEMENTED (200 Tracks) | 100% catalog / Pilot verified | 200 tracks structured; verified ECO weights enforced; DA retirement notices active |
-| Question Authoring (Pilot Target: 2,500; Long-Term: 100,000) | IN PROGRESS | 284 / 2,500 Pilot (11.36%) · 0.28% long-term | PMP 72, PSM-II 62, CISSP 50, SENIOR-BA 50, STRATEGIC-COMM 50 |
-| Academic Content Review | STRUCTURALLY VERIFIED | 284 / 284 automated QA | 0 errors, 0 duplicates, max heuristic bias 34%; SME peer sign-off ongoing |
-| Empirical Psychometric Validation | EMPIRICAL VALIDATION PENDING | 0 / 284 | Awaits opt-in field response telemetry per AERA/APA/NCME standards |
+| Software Engineering (Free Web Edition PWA) | RELEASE READY (`v1.0.5`) | 100% core & hardening gates | Offline PWA, CBT exam engine, Formula Lab, Case Study Lab, Knowledge Library (`67` refs), PII-free issue reporter, encrypted backups |
+| Curriculum Research & Blueprints | IMPLEMENTED (`218` Tracks) | 100% catalog (`001–218`) | 2026 standards aligned (Terraform `004`, Perpres `46/2025`, PMK `131/2024`, POJK `13/2021`, OWASP LLM `2026`, PMBOK 8 Apr 2026 Errata); `DASM..DAVSC` retired |
+| Question Packs (`218` Offline `.json.gz` Packs) | STRUCTURALLY VALIDATED | `10,934` items (`10.03%` of 500/track target) | `0` structural errors, `0` near-dups, worst bias `28%`, `min = 2` refs/track; `213` non-pilot packs flagged `templateRepetitionWarning` |
+| Independent Human SME Review | **PENDING** | `0 / 10,934` (`Practice Preview`) | Certificate Eligibility Gate remains 100% locked; Wave 1 SME packs exported (`PMP`, `PBJ-LKPP-L1`, `PSM-II`, `UU-PDP-DPO`) |
+| Empirical Psychometric Validation | **PENDING** | `0 / 10,934` | `PENDING_EMPIRICAL_VALIDATION` — zero fabricated psychometrics or telemetry |
