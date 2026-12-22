@@ -1137,8 +1137,9 @@ export const ExamSimulatorPage: React.FC = () => {
 
         {/* Submit confirmation modal */}
         {confirmSubmitOpen && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4" role="dialog" aria-modal="true">
-            <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+          <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-slate-950/60 p-3 sm:p-4" role="dialog" aria-modal="true">
+            <div className="mx-auto flex min-h-full w-full max-w-md flex-col">
+              <div className="my-auto w-full rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6 dark:border-slate-700 dark:bg-slate-900">
               <h2 className="text-base font-bold">{t.exam.confirmSubmitTitle}</h2>
               <p className="mt-2 text-xs text-slate-600 dark:text-slate-300">
                 Answered {answeredCount} of {activeSession.questionIds.length} items. Unanswered items score 0.
@@ -1158,6 +1159,7 @@ export const ExamSimulatorPage: React.FC = () => {
                 >
                   {t.exam.submit}
                 </button>
+              </div>
               </div>
             </div>
           </div>

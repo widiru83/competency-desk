@@ -119,7 +119,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-3">
-          <div className="relative flex-1 min-w-[220px]">
+          <div className="relative min-w-0 basis-full sm:basis-auto sm:flex-1 sm:min-w-[220px]">
             <Search className="absolute top-2.5 left-3 h-4 w-4 text-slate-400" />
             <input
               type="search"
@@ -309,15 +309,16 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
       {/* Blueprint Modal */}
       {selectedBlueprint && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4"
+          className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-slate-950/60 px-3 py-4 pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(1rem+env(safe-area-inset-bottom))] sm:p-6"
           role="dialog"
           aria-modal="true"
           onClick={() => setSelectedBlueprint(null)}
         >
-          <div
-            className="max-h-[85vh] w-full max-w-xl overflow-y-auto rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-700 dark:bg-slate-900"
-            onClick={(e) => e.stopPropagation()}
-          >
+          <div className="mx-auto flex min-h-full w-full max-w-xl flex-col">
+            <div
+              className="my-auto max-h-[85dvh] w-full overflow-y-auto rounded-2xl border border-slate-200 bg-white p-4 shadow-2xl sm:p-6 dark:border-slate-700 dark:bg-slate-900"
+              onClick={(e) => e.stopPropagation()}
+            >
             <div className="mb-4 flex items-start justify-between gap-2">
               <div>
                 <span className="text-xs font-bold text-emerald-700 dark:text-emerald-400">
@@ -338,7 +339,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
             </div>
 
             <div className="space-y-3 text-xs">
-              <div className="grid grid-cols-3 gap-2 rounded-xl bg-slate-50 p-3 dark:bg-slate-800">
+              <div className="grid grid-cols-1 gap-2 rounded-xl bg-slate-50 p-3 sm:grid-cols-3 dark:bg-slate-800">
                 <div>
                   <div className="text-slate-500">Official Qs</div>
                   <div className="tnum font-bold">{selectedBlueprint.blueprint.officialQuestionCount}</div>
@@ -373,6 +374,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
               <p className="text-slate-500">
                 <strong>Source:</strong> {selectedBlueprint.blueprint.sourceTitle}
               </p>
+            </div>
             </div>
           </div>
         </div>

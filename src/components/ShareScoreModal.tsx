@@ -88,16 +88,17 @@ export const ShareScoreModal: React.FC<ShareScoreModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/70 p-4 backdrop-blur-xs"
+      className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-slate-950/70 px-3 py-4 pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-xs sm:p-6"
       role="dialog"
       aria-modal="true"
       aria-labelledby="share-score-title"
       onClick={onClose}
     >
-      <div
-        className="w-full max-w-xl rounded-xl border border-slate-200 border-t-[3px] border-t-[#78be20] bg-white p-6 shadow-2xl dark:border-slate-800 dark:bg-[#0f1715]"
-        onClick={(e) => e.stopPropagation()}
-      >
+      <div className="mx-auto flex min-h-full w-full max-w-xl flex-col">
+        <div
+          className="my-auto w-full rounded-xl border border-slate-200 border-t-[3px] border-t-[#78be20] bg-white p-4 shadow-2xl sm:p-6 dark:border-slate-800 dark:bg-[#0f1715]"
+          onClick={(e) => e.stopPropagation()}
+        >
         <div className="mb-4 flex items-start justify-between gap-3">
           <div>
             <span className="inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-[10px] font-bold tracking-wide text-amber-900 uppercase dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-200">
@@ -273,6 +274,7 @@ export const ShareScoreModal: React.FC<ShareScoreModalProps> = ({
             </div>
           </div>
         </form>
+        </div>
       </div>
     </div>
   );

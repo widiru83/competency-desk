@@ -55,7 +55,7 @@ class AppErrorBoundary extends React.Component<
   render() {
     if (this.state.hasError) {
       return (
-        <div className="flex min-h-screen flex-col items-center justify-center bg-slate-950 p-6 text-center text-white">
+        <div className="flex min-h-[100dvh] flex-col items-center justify-center bg-slate-950 p-6 text-center text-white">
           <h1 className="text-xl font-bold">Competency Desk Recovery Mode</h1>
           <p className="mt-2 max-w-md text-xs text-slate-300">{this.state.message}</p>
           <button

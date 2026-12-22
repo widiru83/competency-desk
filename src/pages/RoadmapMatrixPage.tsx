@@ -105,7 +105,7 @@ export const RoadmapMatrixPage: React.FC<{ view: 'roadmap' | 'matrix' }> = ({ vi
             </p>
           </div>
 
-          <div className="min-w-[240px]">
+          <div className="w-full sm:w-auto sm:min-w-[240px]">
             <label htmlFor="target-role-select" className="mb-1 block text-xs font-semibold text-slate-500">
               Target Career Role
             </label>

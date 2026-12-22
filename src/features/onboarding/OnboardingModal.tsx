@@ -60,34 +60,38 @@ export const OnboardingModal: React.FC = () => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/85 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-slate-950/85 px-3 py-4 pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm sm:p-6"
       role="dialog"
       aria-modal="true"
       aria-labelledby="onboarding-title"
     >
-      <div className="my-8 w-full max-w-2xl rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-8 dark:border-slate-700 dark:bg-slate-900">
-        <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-br from-[#0d261e] to-[#15803d] text-[#a3e635] ring-1 ring-[#86bc40]/40 shadow-sm">
-              <Award className="h-6 w-6" />
+      <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col">
+        <div
+          data-testid="onboarding-card"
+          className="my-auto w-full rounded-2xl border border-slate-200 bg-white p-4 shadow-2xl sm:p-8 dark:border-slate-700 dark:bg-slate-900"
+        >
+        <div className="mb-4 flex flex-wrap items-start justify-between gap-3 sm:mb-6 sm:gap-4">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#0d261e] to-[#15803d] text-[#a3e635] ring-1 ring-[#86bc40]/40 shadow-sm sm:h-12 sm:w-12">
+              <Award className="h-5 w-5 sm:h-6 sm:w-6" />
             </div>
-            <div>
-              <p className="text-xs font-semibold tracking-wider text-emerald-700 uppercase dark:text-emerald-400">
+            <div className="min-w-0">
+              <p className="text-[11px] font-semibold tracking-wider text-emerald-700 uppercase sm:text-xs dark:text-emerald-400">
                 Widiru Studio · {t.editionBadge}
               </p>
               <h1
                 id="onboarding-title"
-                className="text-2xl font-bold text-slate-900 dark:text-white"
+                className="text-xl font-bold text-slate-900 sm:text-2xl dark:text-white"
               >
                 {t.onboarding.welcome}
               </h1>
-              <p className="text-sm font-medium text-emerald-700 dark:text-emerald-400">
+              <p className="text-xs font-medium text-emerald-700 sm:text-sm dark:text-emerald-400">
                 {t.onboarding.tagline}
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-1 rounded-lg border border-slate-200 p-1 dark:border-slate-700">
+          <div className="flex shrink-0 items-center gap-1 rounded-lg border border-slate-200 p-1 dark:border-slate-700">
             <Globe className="ml-1.5 h-4 w-4 text-slate-500" />
             {(['en', 'id'] as const).map((code) => (
               <button
@@ -106,7 +110,7 @@ export const OnboardingModal: React.FC = () => {
           </div>
         </div>
 
-        <p className="mb-6 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+        <p className="mb-4 text-sm leading-relaxed text-slate-600 sm:mb-6 dark:text-slate-300">
           {t.onboarding.subtitle}
         </p>
 
@@ -122,14 +126,13 @@ export const OnboardingModal: React.FC = () => {
               id="onboarding-name"
               type="text"
               required
-              autoFocus
               value={displayName}
               onChange={(e) => {
                 setDisplayName(e.target.value);
                 if (error) setError('');
               }}
               placeholder={t.onboarding.namePlaceholder}
-              className="w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-emerald-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+              className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-base text-slate-900 shadow-xs focus:border-emerald-600 focus:outline-none sm:px-4 sm:text-sm dark:border-slate-700 dark:bg-slate-950 dark:text-white"
             />
             <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
               {t.onboarding.nameHelp}
@@ -211,12 +214,13 @@ export const OnboardingModal: React.FC = () => {
             <button
               type="submit"
               disabled={submitting}
-              className="rounded-lg bg-emerald-700 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800 disabled:opacity-60"
+              className="min-h-[44px] w-full rounded-lg bg-emerald-700 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800 disabled:opacity-60 sm:w-auto"
             >
               {t.onboarding.startButton}
             </button>
           </div>
         </form>
+        </div>
       </div>
     </div>
   );

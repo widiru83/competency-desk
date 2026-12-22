@@ -107,7 +107,7 @@ export const CommandPalette: React.FC = () => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-slate-950/60 p-4 pt-20 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto overscroll-contain bg-slate-950/60 p-3 pt-[calc(1rem+env(safe-area-inset-top))] backdrop-blur-xs sm:p-4 sm:pt-20"
       role="dialog"
       aria-modal="true"
       aria-label="Command Palette"
@@ -140,7 +140,7 @@ export const CommandPalette: React.FC = () => {
           </button>
         </div>
 
-        <ul className="max-h-96 divide-y divide-slate-100 overflow-y-auto dark:divide-slate-800">
+        <ul className="max-h-[min(24rem,60dvh)] divide-y divide-slate-100 overflow-y-auto dark:divide-slate-800">
           {filtered.length === 0 ? (
             <li className="px-4 py-6 text-center text-sm text-slate-500">
               {lang === 'id' ? 'Tidak ada hasil yang cocok.' : 'No matching destinations.'}

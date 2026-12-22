@@ -120,7 +120,7 @@ export const QuestionBankPage: React.FC = () => {
             ))}
           </select>
 
-          <div className="relative flex-1 min-w-[200px]">
+          <div className="relative min-w-0 basis-full sm:basis-auto sm:flex-1 sm:min-w-[200px]">
             <Search className="absolute top-2.5 left-3 h-4 w-4 text-slate-400" />
             <input
               type="search"

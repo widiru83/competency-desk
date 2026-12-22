@@ -69,7 +69,7 @@ export const FormulaLabPage: React.FC = () => {
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-3">
-          <div className="relative min-w-[220px] flex-1">
+          <div className="relative min-w-0 w-full sm:flex-1 sm:min-w-[220px]">
             <Search className="absolute top-2.5 left-3 h-4 w-4 text-slate-400" />
             <input
               type="search"

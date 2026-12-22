@@ -216,7 +216,7 @@ export const AppShell: React.FC = () => {
 
   return (
     <div
-      className="flex min-h-screen bg-[#f6f9f7] text-slate-900 dark:bg-[#090f0d] dark:text-slate-100"
+      className="flex min-h-[100dvh] w-full overflow-x-clip bg-[#f6f9f7] text-slate-900 dark:bg-[#090f0d] dark:text-slate-100"
       style={{ ['--q-font-scale' as string]: settings.questionFontSize === 'sm' ? '0.92' : settings.questionFontSize === 'lg' ? '1.18' : '1' }}
     >
       {/* Skip link for WCAG keyboard navigation */}
@@ -272,7 +272,7 @@ export const AppShell: React.FC = () => {
           onClick={() => setMobileOpen(false)}
         >
           <aside
-            className="flex h-full w-72 flex-col bg-white shadow-xl dark:bg-slate-900"
+            className="flex h-[100dvh] w-72 max-w-[85vw] flex-col overflow-y-auto bg-white pb-[env(safe-area-inset-bottom)] shadow-xl dark:bg-slate-900"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex h-16 items-center justify-between border-b border-slate-200 px-4 dark:border-slate-800">
@@ -293,13 +293,13 @@ export const AppShell: React.FC = () => {
 
       {/* Main Content Area */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-t-[3px] border-t-[#78be20] border-b border-slate-200 bg-white/95 px-4 backdrop-blur-xs dark:border-slate-800 dark:bg-[#0f1715]/95">
-          <div className="flex items-center gap-2">
+        <header className="sticky top-0 z-30 flex min-h-14 items-center justify-between gap-2 border-t-[3px] border-t-[#78be20] border-b border-slate-200 bg-white/95 px-2.5 pt-[env(safe-area-inset-top)] backdrop-blur-xs sm:h-16 sm:px-4 dark:border-slate-800 dark:bg-[#0f1715]/95">
+          <div className="flex min-w-0 flex-1 items-center gap-1.5 sm:flex-initial sm:gap-2">
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
-              className="rounded-lg p-2 text-slate-600 hover:bg-emerald-50 lg:hidden dark:text-slate-300 dark:hover:bg-slate-800"
+              className="shrink-0 rounded-lg p-2 text-slate-600 hover:bg-emerald-50 lg:hidden dark:text-slate-300 dark:hover:bg-slate-800"
             >
               <Menu className="h-5 w-5" />
             </button>
@@ -307,12 +307,12 @@ export const AppShell: React.FC = () => {
             <button
               type="button"
               onClick={() => setCommandPaletteOpen(true)}
-              className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-emerald-500 hover:text-slate-800 sm:w-80 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-slate-200"
+              className="flex min-w-0 flex-1 items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs text-slate-500 hover:border-emerald-500 hover:text-slate-800 sm:w-80 sm:flex-initial sm:px-3 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-slate-200"
             >
-              <span className="flex min-w-0 items-center gap-2">
+              <span className="flex min-w-0 items-center gap-1.5 sm:gap-2">
                 <Search className="h-3.5 w-3.5 shrink-0 text-emerald-700 dark:text-emerald-400" />
                 <span className="hidden truncate sm:inline">{t.common.searchPlaceholder}</span>
-                <span className="sm:hidden">Search (Ctrl+K)</span>
+                <span className="truncate sm:hidden">Search (Ctrl+K)</span>
               </span>
               <kbd className="hidden rounded border border-slate-300 bg-white px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-500 sm:inline dark:border-slate-600 dark:bg-slate-800 dark:text-slate-300">
                 ⌘K
@@ -320,7 +320,7 @@ export const AppShell: React.FC = () => {
             </button>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             {installPrompt && (
               <button
                 type="button"
@@ -404,11 +404,11 @@ export const AppShell: React.FC = () => {
           </div>
         )}
 
-        <main id="main-content" className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6 lg:p-8">
+        <main id="main-content" className="mx-auto w-full min-w-0 max-w-7xl flex-1 px-3 py-4 sm:p-6 lg:p-8">
           <Outlet />
         </main>
 
-        <footer className="border-t border-slate-200 px-6 py-4 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+        <footer className="border-t border-slate-200 px-4 py-4 pb-[calc(1rem+env(safe-area-inset-bottom))] text-xs text-slate-500 sm:px-6 dark:border-slate-800 dark:text-slate-400">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
             <span>
               Competency Desk · {t.editionBadge} · {t.publisher} — Learn. Practice. Master.
