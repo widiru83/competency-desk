@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PMP (v1.0.8)
+# SME Offline Review Sheet — PMP (v1.0.9)
 
-- **Generated**: `2026-12-22T10:31:58.227Z`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `fb68533f4404e346f252d17af3429a66336126467c30f4b3c7ab3831aafe92fc`
+- **Generated**: `2026-12-22T14:37:15.227Z`
+- **Package Version**: `v1.0.9`
+- **Package SHA-256**: `eab4f634a2acaa7f4fb7cefe50a3f058a5cb22bf6584bef659c7f50a46971a21`
 - **Items Count**: `72`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -402,9 +402,9 @@
 - [   ] `opt_2`: **EN:** Allow any developer to alter production billing and compliance schemas without peer review to maximize speed. | **ID:** Mengizinkan pengembang mana pun mengubah skema penagihan dan kepatuhan produksi tanpa tinjauan demi kecepatan.
   - _Rationale EN_: Unbounded autonomy without guardrails risks compliance and production incidents.
   - _Rationale ID_: Otonomi tanpa batasan berisiko menimbulkan pelanggaran kepatuhan dan insiden produksi.
-- [   ] `opt_3`: **EN:** Freeze all API schema adjustments for the remainder of the year so no authorization decisions are required. | **ID:** Membekukan seluruh penyesuaian skema API hingga akhir tahun agar tidak ada keputusan otorisasi yang dibutuhkan.
-  - _Rationale EN_: Freezing valid technical evolution stalls delivery value.
-  - _Rationale ID_: Membekukan evolusi teknis menghambat penyampaian nilai bisnis.
+- [   ] `opt_3`: **EN:** Delegate final API schema sign-off permanently to whichever senior developer opens the pull request without recording decisions. | **ID:** Mendelegasikan persetujuan akhir skema API secara permanen kepada pengembang senior mana pun yang membuka pull request tanpa mencatat keputusan.
+  - _Rationale EN_: Informal delegation without recorded boundaries creates inconsistent governance and compliance gaps.
+  - _Rationale ID_: Delegasi informal tanpa batas terdokumentasi memicu ketidakkonsistenan tata kelola dan celah kepatuhan.
 
 - **Explanation (EN)**: Clear delegation boundaries empower teams to decide reversible, bounded technical matters quickly while escalating material scope, budget, or compliance impacts.
 - **Explanation (ID)**: Batas delegasi yang jelas memberdayakan tim mengambil keputusan teknis terbatas secara cepat sambil mengeskalasi dampak strategis atau kepatuhan.
@@ -982,9 +982,9 @@
 - [   ] `opt_2`: **EN:** Hire temporary call-center staff using the software development budget without changing the release plan. | **ID:** Merekrut staf call center sementara menggunakan anggaran pengembangan perangkat lunak tanpa mengubah rencana rilis.
   - _Rationale EN_: Misuses software capital budget without accelerating product value.
   - _Rationale ID_: Menyalahgunakan anggaran pengembangan tanpa mempercepat nilai produk.
-- [   ] `opt_3`: **EN:** Launch unauthenticated prototype screens to the public immediately to reduce call volume regardless of data privacy. | **ID:** Meluncurkan layar prototipe tanpa autentikasi ke publik segera demi menurunkan antrean tanpa memperhatikan privasi data.
-  - _Rationale EN_: Exposing unauthenticated systems creates severe security and privacy breaches.
-  - _Rationale ID_: Merilis sistem tanpa autentikasi melanggar keamanan dan privasi data.
+- [   ] `opt_3`: **EN:** Replace the full Phase 1 backlog with custom ad-hoc CSV exports requested by call-center supervisors without Product Owner prioritization. | **ID:** Mengganti backlog Fase 1 dengan ekspor CSV ad-hoc permintaan supervisor call center tanpa prioritas ulang bersama Product Owner.
+  - _Rationale EN_: Swapping baselined backlog priorities informally bypasses Product Owner value ordering and scope governance.
+  - _Rationale ID_: Mengganti prioritas backlog secara sepihak mengabaikan tata kelola nilai bisnis bersama Product Owner.
 
 - **Explanation (EN)**: Delivering incremental MVPs prioritizes highest-value workflows first, accelerating ROI and enabling validated learning.
 - **Explanation (ID)**: Penyampaian MVP secara inkremental memprioritaskan alur kerja bernilai tertinggi lebih awal, mempercepat ROI dan validasi pengguna.
@@ -1124,9 +1124,9 @@
 - [KEY] `opt_1`: **EN:** Meet the compliance officer to surface objections, co-design evidence gates, and update control plans. | **ID:** Temui pejabat tersebut untuk menggali keberatan, rancang titik bukti, dan perbarui rencana.
   - _Rationale EN_: Correct: Targets the exact gap between current and desired engagement with substantive mitigation.
   - _Rationale ID_: Benar: Menjembatani kesenjangan antara tingkat keterlibatan saat ini dan yang diharapkan secara substantif.
-- [   ] `opt_2`: **EN:** Reclassify the officer as "Neutral" in the matrix so the monthly governance dashboard shows fewer red indicators. | **ID:** Mengubah status pejabat menjadi "Neutral" pada matriks agar dasbor tata kelola bulanan menampilkan lebih sedikit indikator merah.
-  - _Rationale EN_: Falsifying stakeholder status hides genuine approval risk.
-  - _Rationale ID_: Mengubah status secara artifisial menyembunyikan risiko persetujuan yang nyata.
+- [   ] `opt_2`: **EN:** Downgrade the engagement target in the matrix from "Supportive" to "Neutral" so the compliance officer no longer flags a red gap. | **ID:** Menurunkan target keterlibatan pada matriks dari "Supportive" menjadi "Neutral" agar pejabat kepatuhan tidak lagi memicu indikator merah.
+  - _Rationale EN_: Lowering the required engagement threshold masks genuine regulatory sign-off risk rather than resolving objections.
+  - _Rationale ID_: Menurunkan target keterlibatan menutupi risiko persetujuan regulasi tanpa menyelesaikan keberatan substantif.
 - [   ] `opt_3`: **EN:** Submit the regulatory filing anyway and copy the CEO so compliance feels pressured to endorse it. | **ID:** Tetap mengajukan dokumen regulasi sambil menembuskan CEO agar pihak kepatuhan tertekan untuk menyetujuinya.
   - _Rationale EN_: Bypassing compliance triggers formal rejection and damages executive credibility.
   - _Rationale ID_: Memotong jalur kepatuhan berisiko ditolak dan merusak kredibilitas tim.
@@ -1327,9 +1327,9 @@
 - [   ] `opt_1`: **EN:** Deploy the model as built because overall predictive accuracy already exceeds the target KPI in the original charter. | **ID:** Meluncurkan model apa adanya karena akurasi prediksi keseluruhan sudah melampaui KPI target di piagam awal.
   - _Rationale EN_: Ignoring disparate-impact bias exposes the enterprise to severe regulatory and ethical harm.
   - _Rationale ID_: Mengabaikan bias diskriminatif menimbulkan risiko hukum dan etika yang serius.
-- [   ] `opt_2`: **EN:** Delete postal-code data from audit logs after scoring so external reviewers cannot detect regional disparities. | **ID:** Menghapus data kode pos dari log audit setelah penilaian agar auditor eksternal tidak mendeteksi ketimpangan wilayah.
-  - _Rationale EN_: Deleting audit trails violates compliance and ethical transparency.
-  - _Rationale ID_: Menghapus jejak audit melanggar hukum dan etika tata kelola.
+- [   ] `opt_2`: **EN:** Drop the explicit postal-code column from training data while leaving correlated proxy features and GPU cluster usage unchanged. | **ID:** Menghapus kolom kode pos eksplisit dari data latih tanpa memeriksa fitur proksi berkorelasi maupun konsumsi energi kluster GPU.
+  - _Rationale EN_: Removing only the sensitive field fails to eliminate indirect proxy bias and overlooks sustainability metrics.
+  - _Rationale ID_: Menghapus satu kolom saja tidak menghilangkan bias fitur proksi maupun dampak konsumsi energi model.
 - [   ] `opt_3`: **EN:** Treat environmental energy impact solely as an IT facilities concern outside project evaluation. | **ID:** Memperlakukan dampak energi lingkungan semata urusan fasilitas TI di luar evaluasi proyek.
   - _Rationale EN_: Sustainability/ESG considerations are explicit Business Environment responsibilities.
   - _Rationale ID_: Pertimbangan keberlanjutan/ESG merupakan bagian eksplisit domain Business Environment.
@@ -1440,15 +1440,15 @@
 - [KEY] `opt_0`: **EN:** Direct/Force an immediate failover decision per the incident runbook to restore service, then review diagnostics post-incident. | **ID:** Mengarahkan/memutuskan failover segera sesuai buku pedoman insiden demi memulihkan layanan, lalu meninjau diagnostik pasca-insiden.
   - _Rationale EN_: Correct: In active production emergencies, decisive directing protects customers first.
   - _Rationale ID_: Benar: Pada situasi darurat aktif, keputusan cepat yang tegas melindungi kelangsungan layanan pelanggan.
-- [   ] `opt_1`: **EN:** Schedule a 90-minute consensus workshop tomorrow morning before touching production systems. | **ID:** Menjadwalkan lokakarya konsensus 90 menit besok pagi sebelum menyentuh sistem produksi.
-  - _Rationale EN_: Deferring an active outage worsens customer and financial damage.
-  - _Rationale ID_: Menunda penanganan gangguan aktif memperbesar kerugian pelanggan dan bisnis.
-- [   ] `opt_2`: **EN:** Smooth over the disagreement by thanking both engineers and letting each apply half of their preferred script. | **ID:** Meredam perbedaan dengan berterima kasih kepada keduanya dan membiarkan masing-masing menjalankan separuh skripnya.
-  - _Rationale EN_: Splitting conflicting emergency actions risks data corruption.
-  - _Rationale ID_: Menggabungkan tindakan darurat yang bertentangan berisiko merusak integritas data.
-- [   ] `opt_3`: **EN:** Withdraw from the incident bridge so the engineers learn self-management under high customer pressure. | **ID:** Keluar dari panggilan insiden agar para insinyur belajar mengelola diri di bawah tekanan pelanggan.
-  - _Rationale EN_: Abandoning an active crisis abdicates leadership accountability.
-  - _Rationale ID_: Menghindar saat krisis aktif mengabaikan tanggung jawab kepemimpinan.
+- [   ] `opt_1`: **EN:** Allow the 20-minute deep diagnostic trace in production first so root cause is captured before failing over. | **ID:** Mengizinkan pelacakan diagnostik 20 menit di produksi terlebih dahulu agar akar masalah terekam sebelum failover.
+  - _Rationale EN_: Prioritizing pre-failover root-cause capture extends the live customer outage instead of restoring service first.
+  - _Rationale ID_: Memprioritaskan pelacakan akar masalah memperpanjang gangguan pelanggan alih-alih memulihkan layanan dahulu.
+- [   ] `opt_2`: **EN:** Escalate to the Change Control Board (CCB) for formal authorization before executing the pre-approved failover runbook. | **ID:** Mengeskalasi ke Change Control Board (CCB) untuk otorisasi resmi sebelum menjalankan buku pedoman failover yang telah disetujui.
+  - _Rationale EN_: Pre-authorized emergency incident runbooks permit immediate failover without delaying recovery for standard CCB meetings.
+  - _Rationale ID_: Buku pedoman insiden darurat yang telah disetujui memberi wewenang failover langsung tanpa menunggu rapat CCB.
+- [   ] `opt_3`: **EN:** Instruct both engineers to apply a temporary manual traffic-throttling workaround outside the runbook until consensus emerges. | **ID:** Meminta kedua insinyur menerapkan pembatasan trafik manual sementara di luar pedoman sampai konsensus tim tercapai.
+  - _Rationale EN_: Ad-hoc unvalidated throttling avoids decisive runbook execution and introduces additional operational risk.
+  - _Rationale ID_: Penanganan manual di luar pedoman menunda pemulihan tegas dan menambah risiko stabilitas operasional.
 
 - **Explanation (EN)**: While Collaborating/Problem-Solving is preferred for lasting consensus, Directing/Forcing is appropriate when immediate safety or critical outage recovery demands fast action.
 - **Explanation (ID)**: Meski kolaborasi adalah standar utama, pendekatan tegas/langsung diperlukan saat keadaan darurat menuntut pemulihan layanan segera.
@@ -1591,9 +1591,9 @@
 - [   ] `opt_2`: **EN:** Mark the status Green on the board slide while keeping the true Red metrics only in private team notes. | **ID:** Mencantumkan status Hijau di slide direksi sambil menyimpan metrik Merah sebenarnya hanya di catatan pribadi tim.
   - _Rationale EN_: Watermelon reporting deceives executives and violates ethical integrity.
   - _Rationale ID_: Pelaporan semu (watermelon reporting) menyesatkan pimpinan dan melanggar integritas etika.
-- [   ] `opt_3`: **EN:** Refuse to attend the board review and email raw timesheets to the board chair directly. | **ID:** Menolak menghadiri rapat direksi dan mengirim lembar waktu mentah langsung ke ketua dewan direksi.
-  - _Rationale EN_: Disruptive bypass rather than constructive, factual governance reporting.
-  - _Rationale ID_: Tindakan konfrontatif yang tidak membangun dibanding pelaporan faktual yang profesional.
+- [   ] `opt_3`: **EN:** Report status as Amber-Conditional assuming unapproved recovery actions succeed without disclosing active critical-path slippage. | **ID:** Melaporkan status Kuning-Kondisional dengan asumsi rencana pemulihan yang belum disetujui berhasil tanpa mengungkap keterlambatan jalur kritis aktif.
+  - _Rationale EN_: Softening status around unapproved assumptions still obscures actual schedule variance from executive governance.
+  - _Rationale ID_: Melunakkan status berbasis asumsi sepihak tetap menutupi deviasi jadwal aktual dari tinjauan direksi.
 
 - **Explanation (EN)**: Under the PMI Code of Ethics (Honesty & Responsibility), project managers never falsify RAG status; they report facts candidly paired with recovery alternatives.
 - **Explanation (ID)**: Kode Etik PMI menuntut pelaporan status yang jujur dan faktual, dilengkapi rencana mitigasi agar pimpinan dapat mengambil keputusan tepat.

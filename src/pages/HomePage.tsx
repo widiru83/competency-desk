@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import {
   Play,
   Download,
+  BookOpen,
   Award,
   AlertTriangle,
   HardDrive,
@@ -107,28 +108,65 @@ export const HomePage: React.FC = () => {
                   : `Welcome back, ${profile.displayName}`
                 : 'Competency Desk — Free Web Edition'}
             </h1>
-            <p className="max-w-2xl text-sm leading-relaxed text-slate-300">
+            <p data-testid="home-hero-subtitle" className="max-w-2xl text-sm leading-relaxed text-slate-300">
               {lang === 'id'
-                ? 'Pelajari konsep, simulasikan ujian profesional & akademik secara lokal, evaluasi kalibrasi keyakinan, dan terbitkan sertifikat pencapaian independen.'
-                : 'Practice structured professional and academic assessments locally, calibrate confidence against real evidence, and earn offline-ready achievement certificates.'}
+                ? 'Pelajari konsep lintas disiplin secara lokal, berlatih soal terstruktur & kalibrasi keyakinan, serta raih sertifikat pencapaian internal setelah jalur lulus tinjauan pakar.'
+                : 'Learn cross-disciplinary concepts locally, practice structured questions with confidence calibration, and earn internal achievement certificates once tracks pass independent SME review.'}
             </p>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <button
-                type="button"
-                onClick={() => navigate('/exam-simulator')}
-                className="inline-flex items-center gap-2 rounded-lg border border-[#86bc40]/50 bg-[#15803d] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166534]"
-              >
-                <Play className="h-4 w-4" />
-                {lang === 'id' ? 'Mulai Simulator Ujian' : 'Open Exam Simulator'}
-              </button>
-              <button
-                type="button"
-                onClick={() => navigate('/downloads')}
-                className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
-              >
-                <Download className="h-4 w-4" />
-                {lang === 'id' ? 'Pusat Unduhan' : 'Download Center'}
-              </button>
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              {installedPackIds.length === 0 ? (
+                <>
+                  <button
+                    type="button"
+                    data-testid="home-hero-primary-cta"
+                    onClick={() => navigate('/downloads')}
+                    className="inline-flex items-center gap-2 rounded-lg border border-[#86bc40]/50 bg-[#15803d] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166534]"
+                  >
+                    <Download className="h-4 w-4" />
+                    {lang === 'id' ? 'Pilih & Unduh Paket' : 'Browse & Download Packs'}
+                  </button>
+                  <button
+                    type="button"
+                    data-testid="home-hero-secondary-cta"
+                    onClick={() => navigate('/knowledge-library?tab=guides')}
+                    className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
+                  >
+                    <BookOpen className="h-4 w-4" />
+                    {lang === 'id' ? 'Jelajahi Materi' : 'Explore Guides'}
+                  </button>
+                </>
+              ) : (
+                <>
+                  <button
+                    type="button"
+                    data-testid="home-hero-primary-cta"
+                    onClick={() =>
+                      navigate(`/exam-simulator?track=${encodeURIComponent(installedPackIds[0]!)}`)
+                    }
+                    className="inline-flex items-center gap-2 rounded-lg border border-[#86bc40]/50 bg-[#15803d] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166534]"
+                  >
+                    <Play className="h-4 w-4" />
+                    {lang === 'id' ? 'Mulai Latihan' : 'Start Practice'}
+                  </button>
+                  <button
+                    type="button"
+                    data-testid="home-hero-secondary-cta"
+                    onClick={() => navigate('/downloads')}
+                    className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
+                  >
+                    <Download className="h-4 w-4" />
+                    {lang === 'id' ? 'Pusat Unduhan' : 'Download Center'}
+                  </button>
+                  <span
+                    data-testid="home-hero-offline-ready"
+                    className="text-xs font-medium text-emerald-200"
+                  >
+                    {lang === 'id'
+                      ? `${installedPackIds.length} paket siap digunakan secara offline`
+                      : `${installedPackIds.length} pack${installedPackIds.length === 1 ? '' : 's'} ready offline`}
+                  </span>
+                </>
+              )}
             </div>
           </div>
 

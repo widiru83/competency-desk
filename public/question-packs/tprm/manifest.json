@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-tprm",
   "trackId": "TPRM",
-  "version": "1.0.8",
-  "publishedAt": "2026-12-22T10:31:55.904Z",
+  "version": "1.0.9",
+  "publishedAt": "2026-12-22T14:37:13.682Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33365,
+  "compressedSizeBytes": 33366,
   "uncompressedSizeBytes": 425257,
-  "sha256": "12f4300efface2a7d93ff2f675d4d596728e58f53981c2a091d0fb4e01d30ae9",
-  "uncompressedSha256": "64775160f738c37fe82f8ab10d903239075489fc09f6116845cbe104f6b6c9b1",
+  "sha256": "4f99185a1a5fcc56cb1eccd5bb193367d6117daf8cf650fd43053b961b12d841",
+  "uncompressedSha256": "046a7b7f60501470a231b195ab9644b9aef1bb7117e41b0a65e03d105eb8cde2",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/tprm/questions-v1.0.8.json.gz",
+  "downloadPath": "question-packs/tprm/questions-v1.0.9.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.8",
+      "version": "1.0.9",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -101,7 +101,10 @@ export const DownloadCenterPage: React.FC = () => {
       await reload();
       setStatusMessage({
         kind: 'ok',
-        text: `${manifest.trackId} v${rec.version} installed (${rec.questionCount} validated questions, SHA-256 verified).`,
+        text:
+          lang === 'id'
+            ? `${manifest.trackId} v${rec.version} installed (${rec.questionCount} soal · siap untuk latihan (Practice Preview), SHA-256 terverifikasi).`
+            : `${manifest.trackId} v${rec.version} installed (${rec.questionCount} items · ready for practice (Practice Preview), SHA-256 verified).`,
       });
       if (!suppressBanner) {
         const meta = MASTER_CATALOG_MAP.get(manifest.trackId);
@@ -501,15 +504,28 @@ export const DownloadCenterPage: React.FC = () => {
               </div>
               <div className="flex shrink-0 flex-wrap items-center gap-2">
                 {lastDownloadedNotice.mode === 'single' ? (
-                  <button
-                    type="button"
-                    data-testid="post-download-start-cta"
-                    onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(lastDownloadedNotice.trackId)}`)}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-emerald-800"
-                  >
-                    <Play className="h-3.5 w-3.5" />
-                    {lang === 'id' ? 'Mulai Latihan Sekarang' : 'Start Practicing Now'}
-                  </button>
+                  <>
+                    <button
+                      type="button"
+                      data-testid="post-download-start-cta"
+                      onClick={() => navigate(`/exam-simulator?track=${encodeURIComponent(lastDownloadedNotice.trackId)}`)}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-emerald-800"
+                    >
+                      <Play className="h-3.5 w-3.5" />
+                      {lang === 'id' ? 'Mulai Latihan Sekarang' : 'Start Practicing Now'}
+                    </button>
+                    <button
+                      type="button"
+                      data-testid="post-download-study-cta"
+                      onClick={() =>
+                        navigate(`/exam-simulator?track=${encodeURIComponent(lastDownloadedNotice.trackId)}&mode=study_mode`)
+                      }
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400 bg-white px-3.5 py-2 text-xs font-semibold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-200"
+                    >
+                      <BookOpen className="h-3.5 w-3.5" />
+                      {lang === 'id' ? 'Mode Belajar' : 'Study Mode'}
+                    </button>
+                  </>
                 ) : (
                   <button
                     type="button"
@@ -521,7 +537,7 @@ export const DownloadCenterPage: React.FC = () => {
                     className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-emerald-800"
                   >
                     <Play className="h-3.5 w-3.5" />
-                    {lang === 'id' ? 'Pilih Paket Terunduh' : 'Browse Downloaded Packs'}
+                    {lang === 'id' ? 'Lihat Paket Terunduh' : 'View Installed Packs'}
                   </button>
                 )}
                 <button

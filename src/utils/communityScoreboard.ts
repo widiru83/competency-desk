@@ -1,4 +1,4 @@
-export const APP_COMMUNITY_VERSION = '1.0.8';
+export const APP_COMMUNITY_VERSION = '1.0.9';
 const CACHE_KEY = 'cd_community_feed_cache_v1';
 const SHARED_IDS_KEY = 'cd_shared_score_ids_v1';
 const CACHE_TTL_MS = 10 * 60 * 1000;
@@ -202,7 +202,7 @@ function sanitizeFeedItem(raw: unknown): CommunityScoreFeedItem | null {
     totalQuestions,
     accuracyPct: computeAccuratePct(score, totalQuestions),
     completedAt: String(r.completedAt ?? '').slice(0, 32),
-    appVersion: String(r.appVersion ?? '1.0.8').slice(0, 20),
+    appVersion: String(r.appVersion ?? '1.0.9').slice(0, 20),
     sourceTag: 'self_reported_practice',
   };
 }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmo-strategist",
   "trackId": "PMO-STRATEGIST",
-  "version": "1.0.8",
-  "publishedAt": "2026-12-22T10:31:55.904Z",
+  "version": "1.0.9",
+  "publishedAt": "2026-12-22T14:37:13.682Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32489,
+  "compressedSizeBytes": 32490,
   "uncompressedSizeBytes": 406741,
-  "sha256": "e2c9a0e18ce203c1a7a2ade45132d012018bc3054a8ab2f0949acc9f5d67ef8a",
-  "uncompressedSha256": "920b2afef88a26a5b56c4f13d1b1623706f02b75aa2273d77926eae6246f102a",
+  "sha256": "15282bdffc8208f4d97457988bc38c2ba4bf4bc5b03b1c98ef31778a21f5e05c",
+  "uncompressedSha256": "25db5156b7d8b2929c9b896883a1cbe70647b7347ca2890b3dc158a9a499293f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmo-strategist/questions-v1.0.8.json.gz",
+  "downloadPath": "question-packs/pmo-strategist/questions-v1.0.9.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.8",
+      "version": "1.0.9",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — PMP (v1.0.8)
+# SME Review Rubric Checklist — PMP (v1.0.9)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **72** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `PMP`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `fb68533f4404e346f252d17af3429a66336126467c30f4b3c7ab3831aafe92fc`
+- **Package Version**: `v1.0.9`
+- **Package SHA-256**: `eab4f634a2acaa7f4fb7cefe50a3f058a5cb22bf6584bef659c7f50a46971a21`
 - **Total Items in Pack**: `72`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_
