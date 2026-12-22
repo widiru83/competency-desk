@@ -89,11 +89,14 @@ function resolveSubstantiveReferences(q) {
       refs.push('REF-IABC-GLOBAL-STD');
     }
   } else if (track === 'PBJ-LKPP-L1') {
-    refs.push('REF-LKPP-PBJ-ID', 'REF-CIPS-ISO20400');
+    refs.push('REF-LKPP-PBJ-ID');
   } else if (track === 'UU-PDP-DPO') {
-    refs.push('REF-UU-PDP-27-2022', 'REF-NIST-SP800-53R5');
+    refs.push('REF-UU-PDP-27-2022');
+    if (/(encryption|enkripsi|rbac|access control|staging|api|json|masking|anonymi)/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-NIST-SP800-53R5');
+    }
   } else if (track === 'TAX-BREVET-AB') {
-    refs.push('REF-DJP-TAX-HPP-ID', 'REF-AACSB-EXEC-CORP');
+    refs.push('REF-DJP-TAX-HPP-ID');
   }
 
   return [...new Set(refs)];
@@ -162,24 +165,34 @@ export function remediateSingleQuestion(q) {
     primaryRefId.startsWith('REF-PMI-ETHICS') ||
     primaryRefId.startsWith('REF-ISC2-ETHICS');
 
-  const referenceMappings = substantiveRefs.map((refId, idx) => ({
-    referenceId: refId,
-    classification: idx === 0 ? 'primary' : 'supplementary',
-    sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
-    relevantChapter: q.domainKey,
-    relevantSection: q.referenceSection,
-    verifiedClause: isOpenClause ? q.referenceSection : null,
-    verifiedPage: null,
-    supportedClaim: {
-      en: q.reasoningPattern,
-      id: q.explanation.id,
-    },
-    relevanceExplanation: {
-      en: `Establishes the methodological rule for "${q.competency}" (${q.subdomain}) independent of topic-outline placement.`,
-      id: `Menetapkan dasar metodologis untuk "${q.competency}" (${q.subdomain}) secara terpisah dari sekadar cakupan topik ujian.`,
-    },
-    learningObjectiveAlignment: q.learningObjective,
-  }));
+  const referenceMappings = substantiveRefs.map((refId, idx) => {
+    let mappedSection = q.referenceSection;
+    if (
+      q.trackId === 'UU-PDP-DPO' &&
+      refId === 'REF-NIST-SP800-53R5' &&
+      idx > 0
+    ) {
+      mappedSection = 'AC-3/AC-6 Access Enforcement & SC-28 Protection of Information at Rest (NIST SP 800-53 Rev. 5)';
+    }
+    return {
+      referenceId: refId,
+      classification: idx === 0 ? 'primary' : 'supplementary',
+      sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
+      relevantChapter: q.domainKey,
+      relevantSection: mappedSection,
+      verifiedClause: isOpenClause ? mappedSection : null,
+      verifiedPage: null,
+      supportedClaim: {
+        en: q.reasoningPattern,
+        id: q.explanation.id,
+      },
+      relevanceExplanation: {
+        en: `Establishes the methodological rule for "${q.competency}" (${q.subdomain}) independent of topic-outline placement.`,
+        id: `Menetapkan dasar metodologis untuk "${q.competency}" (${q.subdomain}) secara terpisah dari sekadar cakupan topik ujian.`,
+      },
+      learningObjectiveAlignment: q.learningObjective,
+    };
+  });
 
   if (blueprintRefId && !substantiveRefs.includes(blueprintRefId)) {
     referenceMappings.push({

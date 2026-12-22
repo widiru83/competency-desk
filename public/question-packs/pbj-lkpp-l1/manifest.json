@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pbj-lkpp-l1",
   "trackId": "PBJ-LKPP-L1",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -15,39 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 19,
-    "practitioner": 18,
-    "advanced": 5,
-    "professional": 2,
+    "foundation": 14,
+    "practitioner": 17,
+    "advanced": 8,
+    "professional": 5,
     "mastery": 6
   },
   "countByType": {
-    "conceptual": 19,
+    "conceptual": 14,
     "analytical": 7,
-    "situational_judgment": 18,
+    "situational_judgment": 23,
     "complex_case": 6
   },
   "countByLevel": {
-    "1": 19,
-    "2": 18,
-    "3": 5,
-    "4": 2,
+    "1": 14,
+    "2": 17,
+    "3": 8,
+    "4": 5,
     "5": 6
   },
-  "compressedSizeBytes": 67350,
-  "uncompressedSizeBytes": 430233,
-  "sha256": "ff2ba656158daa86315d1ebc05498dd01b8b500aea3d4917f287497737f0af95",
-  "uncompressedSha256": "a8f6d16e8cdcbc243142ddbd581d395ffed96560902f926c2d1325863c4d2e4c",
+  "compressedSizeBytes": 65416,
+  "uncompressedSizeBytes": 376813,
+  "sha256": "c3166889298111e6283d21e14abebc9643acba2a45a43411a0c041600cd20efc",
+  "uncompressedSha256": "48a7e7001277cd4cdb0b3f284b8a788c0aefdf10d37abe27191a00eff181105d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pbj-lkpp-l1/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/pbj-lkpp-l1/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

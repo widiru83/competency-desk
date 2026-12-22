@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dbm-fbe",
   "trackId": "DBM-FBE",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34190,
   "uncompressedSizeBytes": 448683,
-  "sha256": "21932e89405a51db2d99bea7afcab8a8fd6bb2119de56d45591ca54bdbd5a747",
-  "uncompressedSha256": "2261acf2410d1daadb0f0095e000fbf7c8d9da98cab93fa9ecbe27c9ab0d8dc8",
+  "sha256": "04b675c7fc145ca73096b3e6dc827751c4b0e003de0e44fd8df1d5439c623cbb",
+  "uncompressedSha256": "2e8d9d6db3add1ec8a39e8f2868e37ffafb7a994cec087c946963b12aa7224b6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dbm-fbe/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/dbm-fbe/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

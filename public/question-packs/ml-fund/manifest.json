@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ml-fund",
   "trackId": "ML-FUND",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34268,
   "uncompressedSizeBytes": 425304,
-  "sha256": "e2b2638bf0a66b0da82abe590bcf4d06c1b60e3a8da352a1bc4720343dfb49e0",
-  "uncompressedSha256": "25cf01fbd0aad21fd745d2fa09ee4c90213ec79d7df00b4316bb2813f302ef33",
+  "sha256": "c0a40a358f68d7f6960ba4d5eb8066bd86e9502a3f6814fe09c643352434db06",
+  "uncompressedSha256": "2902842a8db7df86ac552762c737a7c307a117da23462708fd6f9bd85a197317",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ml-fund/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/ml-fund/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

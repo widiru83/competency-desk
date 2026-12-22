@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dbm-strat",
   "trackId": "DBM-STRAT",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34150,
   "uncompressedSizeBytes": 442720,
-  "sha256": "67864bf9de9a7430f6db7b6864026002f6ed165e69d4cb7450f8c51268e8f7c9",
-  "uncompressedSha256": "efe2d790ef7b04148b621ca1b0ec0568e12b546653217930b7ef4d9962b1db60",
+  "sha256": "9a5cd9b2f73ed7ebfdff813cc40bf729bf53f53fedc7fb5101344f130997ef2d",
+  "uncompressedSha256": "ab3313cfbf32ac4383046a93729e360a8ecb6ecd5ab85872530f0e7ea87f7a50",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dbm-strat/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/dbm-strat/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

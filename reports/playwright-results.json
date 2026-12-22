@@ -1,9 +1,11 @@
 {
   "config": {
     "argv": [
-      "/opt/homebrew/Cellar/node/26.15.0/bin/node",
+      "/opt/homebrew/Cellar/node/26.15.1_1/bin/node",
       "/Users/widiru/.gemini/antigravity/scratch/competency-desk/node_modules/.pnpm/@playwright+test@1.66.1/node_modules/@playwright/test/cli.js",
-      "test"
+      "test",
+      "--",
+      "--reporter=list"
     ],
     "configFile": "/Users/widiru/.gemini/antigravity/scratch/competency-desk/playwright.config.ts",
     "rootDir": "/Users/widiru/.gemini/antigravity/scratch/competency-desk/tests/e2e",
@@ -277,7 +279,7 @@
         {
           "title": "Competency Desk Free Web Edition — Remediated E2E & Offline Flow",
           "file": "app.spec.ts",
-          "line": 103,
+          "line": 106,
           "column": 6,
           "specs": [
             {
@@ -296,12 +298,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4314,
+                      "duration": 5132,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:15.404Z",
+                      "startTime": "2026-12-22T01:05:59.335Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -319,12 +321,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5535,
+                      "duration": 5797,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:26.142Z",
+                      "startTime": "2026-12-22T01:06:11.817Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -342,12 +344,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5680,
+                      "duration": 5399,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:42.166Z",
+                      "startTime": "2026-12-22T01:06:28.929Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -365,12 +367,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4419,
+                      "duration": 5118,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:54.531Z",
+                      "startTime": "2026-12-22T01:06:42.997Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -380,7 +382,7 @@
               ],
               "id": "c31ff144dc4fee3acd0a-87a925fd4fc9059a4929",
               "file": "app.spec.ts",
-              "line": 104,
+              "line": 107,
               "column": 3
             },
             {
@@ -399,12 +401,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6116,
+                      "duration": 6916,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:19.812Z",
+                      "startTime": "2026-12-22T01:06:04.683Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -422,12 +424,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9659,
+                      "duration": 10465,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:32.166Z",
+                      "startTime": "2026-12-22T01:06:18.129Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -445,12 +447,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6253,
+                      "duration": 8240,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:48.053Z",
+                      "startTime": "2026-12-22T01:06:34.536Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -468,12 +470,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6189,
+                      "duration": 6917,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-20T14:23:59.162Z",
+                      "startTime": "2026-12-22T01:06:48.314Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -483,7 +485,7 @@
               ],
               "id": "c31ff144dc4fee3acd0a-b7a377fe494874dc4528",
               "file": "app.spec.ts",
-              "line": 167,
+              "line": 195,
               "column": 3
             }
           ]
@@ -493,8 +495,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-20T14:23:14.829Z",
-    "duration": 50548.631,
+    "startTime": "2026-12-22T01:05:58.710Z",
+    "duration": 56544.437999999995,
     "expected": 8,
     "skipped": 0,
     "unexpected": 0,

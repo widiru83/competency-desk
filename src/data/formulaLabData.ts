@@ -803,12 +803,12 @@ export const FORMULA_LAB_ITEMS: FormulaItem[] = [
     name: { en: 'Indonesian VAT Net Payable (PPN) & PPh Pasal 23 Withholding', id: 'PPN Kurang/Lebih Bayar & PPh Pasal 23 (2%) Indonesia' },
     equation: 'PPN Net = (DPP × Tarif PPN) - PPN Masukan ; PPh23 = DPP Jasa × 2%',
     definition: {
-      en: 'Calculates net monthly VAT payable (Pajak Keluaran minus Pajak Masukan) under PMK 131/2024 (12% × 11/12 DPP nilai lain = 11% effective for non-luxury BKP/JKP; 12% luxury PPnBM), PMK 11/2025 (consolidating DPP Nilai Lain/besaran tertentu, amended by PMK 53/2025 removing crypto trading VAT), and Coretax PER-11/PJ/2025 amended by PER-12/PJ/2026.',
-      id: 'Menghitung PPN kurang/lebih bayar bulanan sesuai PMK 131/2024 (12% × DPP Nilai Lain 11/12 = efektif 11% non-mewah; 12% PPnBM), PMK 11/2025 jo. PMK 53/2025 (pembebasan PPN kripto), serta pemotongan PPh 23 (2%) pada era Coretax PER-11/PJ/2025 jo. PER-12/PJ/2026.',
+      en: 'Calculates net monthly VAT payable (Pajak Keluaran minus Pajak Masukan) under PMK 131/2024 (12% × 11/12 DPP nilai lain = 11% effective for non-luxury BKP/JKP; 12% luxury PPnBM), PMK 11/2025, PMK 50/2025 & PMK 53/2025 (crypto asset delivery likened to securities VAT-exempt / Final PPh 22 while PPMSE & miner verification services remain VAT-taxable), and Coretax PER-11/PJ/2025 amended by PER-12/PJ/2026.',
+      id: 'Menghitung PPN kurang/lebih bayar bulanan sesuai PMK 131/2024 (12% × DPP Nilai Lain 11/12 = efektif 11% non-mewah; 12% PPnBM), PMK 11/2025, PMK 50/2025 jo. PMK 53/2025 (penyerahan aset kripto bebas PPN & dikenai PPh 22 Final; jasa platform PPMSE & verifikasi miner tetap dikenai PPN), serta pemotongan PPh 23 (2%) pada era Coretax PER-11/PJ/2025 jo. PER-12/PJ/2026.',
     },
     applicability: {
-      en: 'Indonesian Brevet A & B tax compliance, PMK 131/2024 / PMK 11/2025 non-luxury 11/12 DPP vs 12% luxury PPnBM, and Coretax SPT Masa reporting (PER-12/PJ/2026 full-replace amendments eff. Oct 1, 2026).',
-      id: 'Kepatuhan SPT Masa PPN (PMK 131/2024, PMK 11/2025, PER-11/PJ/2025 jo. PER-12/PJ/2026 skema penggantian penuh Coretax mulai 1 Okt 2026) serta pemotongan PPh Pasal 23 jasa.',
+      en: 'Indonesian Brevet A & B tax compliance, PMK 131/2024 / PMK 11/2025 non-luxury 11/12 DPP vs 12% luxury PPnBM, PMK 50/53 2025 crypto VAT boundary, and Coretax SPT Masa reporting (PER-12/PJ/2026 full-replace amendments eff. Oct 1, 2026).',
+      id: 'Kepatuhan SPT Masa PPN (PMK 131/2024, PMK 11/2025, PMK 50/53 2025 batasan PPN kripto, PER-11/PJ/2025 jo. PER-12/PJ/2026 skema penggantian penuh Coretax mulai 1 Okt 2026) serta pemotongan PPh Pasal 23 jasa.',
     },
     assumptions: {
       en: 'Default 11% represents effective non-luxury BKP/JKP (12% × 11/12 DPP nilai lain); adjust rate to 12% directly for luxury PPnBM goods. Supplier holds valid NPWP (2% PPh 23).',

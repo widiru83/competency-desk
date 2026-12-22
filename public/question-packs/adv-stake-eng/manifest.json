@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-adv-stake-eng",
   "trackId": "ADV-STAKE-ENG",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33463,
   "uncompressedSizeBytes": 426616,
-  "sha256": "9ae0abdc57011f2652070772e7f9e4d4566357c767599b63809ccd3a74c99834",
-  "uncompressedSha256": "d9704a02bebca12437677defeb9d0f77fbbb965cd907d5413928c8efc35e273e",
+  "sha256": "0531dc1e4b95261c051c7c72d46b4bdf2f4a948fe8552a968b82d882ae92bf04",
+  "uncompressedSha256": "3af154a767a7b1db5822011fd7a9bfc37653fcdd751e019e077a99ae65c6a0ad",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/adv-stake-eng/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/adv-stake-eng/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

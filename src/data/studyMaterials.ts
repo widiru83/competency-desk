@@ -365,8 +365,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Data pribadi umum vs spesifik, 6 dasar pemrosesan sah, notifikasi kebocoran 3×24 jam, transfer lintas batas, dan sanksi.',
     },
     overview: {
-      en: 'Enacted as Indonesia comprehensive privacy statute (UU No. 27/2022 eff. Oct 2024) and implemented by PP No. 33 Tahun 2026 (enacted Jul 16, 2026; 225 articles across 12 chapters; full operational transition ending Jan 16, 2027), binding Controllers and Processors.',
-      id: 'UU No. 27 Tahun 2022 beserta aturan pelaksananya PP No. 33 Tahun 2026 (disahkan 16 Juli 2026, 225 pasal / 12 bab, masa transisi 6 bulan s.d. 16 Jan 2027) mewajibkan Pengendali & Prosesor Data menjaga kepatuhan pemrosesan, DPIA, dan pelaporan insiden.',
+      en: 'Enacted as Indonesia comprehensive privacy statute (UU No. 27/2022 eff. Oct 2024) and implemented by PP No. 33 Tahun 2026 (promulgated Jul 16, 2026; 225 articles; entering into force Jan 16, 2027 after 6-month Art. 225 transition), binding Controllers and Processors.',
+      id: 'UU No. 27 Tahun 2022 beserta aturan pelaksananya PP No. 33 Tahun 2026 (diundangkan 16 Juli 2026, 225 pasal, mulai berlaku 16 Januari 2027 sesuai masa transisi 6 bulan Pasal 225) mewajibkan Pengendali & Prosesor Data menjaga kepatuhan pemrosesan, DPIA, dan pelaporan insiden.',
     },
     sections: [
       {
@@ -496,8 +496,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: 'Sistem self-assessment KUP, PPh 21 TER & PPh 23 (2%), pengkreditan PPN Keluaran-Masukan, dan Koreksi Fiskal PSAK.',
     },
     overview: {
-      en: 'Structured around UU HPP No. 7/2021, PMK 131/2024 (12% × 11/12 DPP nilai lain = 11% effective non-luxury BKP/JKP vs 12% luxury PPnBM), PMK 11/2025 (consolidating DPP nilai lain/besaran tertentu, amended by PMK 53/2025 removing crypto trading VAT), and Coretax PER-11/PJ/2025 amended by PER-12/PJ/2026 (eff. Oct 1, 2026 replace-scheme SPT Masa PPN).',
-      id: 'Disusun merujuk UU HPP No. 7/2021, PMK 131/2024 (PPN 12% × DPP Nilai Lain 11/12 = efektif 11% non-mewah vs 12% mewah PPnBM), PMK 11/2025 jo. PMK 53/2025 (konsolidasi DPP Nilai Lain & pembebasan PPN kripto), serta PER-11/PJ/2025 yang diubah oleh PER-12/PJ/2026 (berlaku 1 Okt 2026: pembetulan SPT Masa PPN memakai skema replace penuh di Coretax).',
+      en: 'Structured around UU HPP No. 7/2021, PMK 131/2024 (12% × 11/12 DPP nilai lain = 11% effective non-luxury BKP/JKP vs 12% luxury PPnBM), PMK 11/2025, PMK 50/2025 & PMK 53/2025 (crypto asset transfers VAT-exempt / Final PPh 22 while PPMSE & miner verification services remain VAT-taxable), and Coretax PER-11/PJ/2025 amended by PER-12/PJ/2026 (eff. Oct 1, 2026 replace-scheme SPT Masa PPN).',
+      id: 'Disusun merujuk UU HPP No. 7/2021, PMK 131/2024 (PPN 12% × DPP Nilai Lain 11/12 = efektif 11% non-mewah vs 12% mewah PPnBM), PMK 11/2025, PMK 50/2025 jo. PMK 53/2025 (penyerahan aset kripto bebas PPN & dikenai PPh 22 Final, sedangkan jasa PPMSE & miner tetap terutang PPN), serta PER-11/PJ/2025 jo. PER-12/PJ/2026 (berlaku 1 Okt 2026: skema replace penuh di Coretax).',
     },
     sections: [
       {
@@ -894,8 +894,8 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
       id: '6 Prinsip Inti, 7 Domain Kinerja, 40 Proses Non-Preskriptif, serta penguatan tata kelola AI, PMO & Keberlanjutan di PMP (33/41/26%).',
     },
     overview: {
-      en: 'PMI released PMBOK® Guide Eighth Edition (digital Nov 2025, print Jan 2026; Second Printing Errata Apr 2026 fixing Table 2-6 Scope Creep % = Unplanned Deliverables/Total Deliverables × 100 and Requirements Stability % = Unchanged/Total Requirements × 100 on p. 46, plus Start-to-finish (SF) successor/predecessor wording on p. 185) aligned with July 2026 PMP ECO (~40% predictive / ~60% agile-hybrid + case studies).',
-      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026 / Ralat Cetakan Kedua Apr 2026 yang meluruskan rumus Scope Creep % & Requirements Stability % hal. 46 Tabel 2-6 serta definisi Start-to-finish hal. 185) selaras PMP ECO Juli 2026 (~40% prediktif / ~60% agile-hibrida): People 33%, Process 41%, Business Environment 26%.',
+      en: 'PMI released PMBOK® Guide Eighth Edition (digital Nov 2025, print Jan 2026; Second Printing Errata Apr 2026 updating p. 40 Fig. 2-14 Quality management plan output, p. 46 Table 2-6 Scope Creep % & Requirements Stability %, p. 157 contingent response strategies definition, p. 170 Relative Size Estimation removal, and p. 185 Start-to-finish (SF) wording) aligned with July 2026 PMP ECO (~40% predictive / ~60% agile-hybrid + case studies).',
+      id: 'PMI merilis PMBOK® Guide Edisi ke-8 (digital Nov 2025 / cetak Jan 2026 / Ralat Cetakan Kedua Apr 2026 yang memperbarui hal. 40 Fig. 2-14 output Quality management plan, hal. 46 Tabel 2-6 Scope Creep % & Requirements Stability %, hal. 157 contingent response strategies, hal. 170 penghapusan Relative Size Estimation, dan hal. 185 Start-to-finish) selaras PMP ECO Juli 2026 (~40% prediktif / ~60% agile-hibrida): People 33%, Process 41%, Business Environment 26%.',
     },
     sections: [
       {

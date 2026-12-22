@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-sps",
   "trackId": "SPS",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -34,20 +34,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32678,
+  "compressedSizeBytes": 32679,
   "uncompressedSizeBytes": 412197,
-  "sha256": "4e4ff150dba4d20e1c6613470bb6fb34de39a055c02d766e1859e1d9dbf70618",
-  "uncompressedSha256": "ccbc4f18f66c57771574535921de8c7505e86e30f201e42070f2b8b686bbf840",
+  "sha256": "43366653fa3a17fa2b333254431070e0797c7665e862d4e5dd89ebc99ca1436a",
+  "uncompressedSha256": "a964c045b8f32b95dd084feacdaadc09731751382b6649a2955da4df8eb3ba28",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/sps/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/sps/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

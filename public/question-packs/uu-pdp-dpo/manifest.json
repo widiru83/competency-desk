@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-uu-pdp-dpo",
   "trackId": "UU-PDP-DPO",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -15,39 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 17,
+    "foundation": 10,
     "practitioner": 18,
-    "advanced": 7,
-    "professional": 1,
-    "mastery": 7
+    "advanced": 12,
+    "professional": 6,
+    "mastery": 4
   },
   "countByType": {
-    "conceptual": 17,
-    "situational_judgment": 23,
-    "complex_case": 7,
-    "analytical": 3
+    "situational_judgment": 31,
+    "analytical": 5,
+    "conceptual": 10,
+    "complex_case": 4
   },
   "countByLevel": {
-    "1": 17,
+    "1": 10,
     "2": 18,
-    "3": 7,
-    "4": 1,
-    "5": 7
+    "3": 12,
+    "4": 6,
+    "5": 4
   },
-  "compressedSizeBytes": 71107,
-  "uncompressedSizeBytes": 446265,
-  "sha256": "092bcbdfa4604fba9998a20d0526473cec0d21412b67cc856294c68cebfd987e",
-  "uncompressedSha256": "4aa1f643d9360ce4bda0768ac77ae2628f9af5e7d2ee684266dd7cedf0f0e61b",
+  "compressedSizeBytes": 69869,
+  "uncompressedSizeBytes": 399441,
+  "sha256": "d6a71335a7f70b3ef8a8e99abc76e8f03bf72225661915cf849444cdf380d9a6",
+  "uncompressedSha256": "454eb78c1915c73a37cac76fb3f40703ef9af0a6cbf7fc297e6c2f0aaa1245ff",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/uu-pdp-dpo/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/uu-pdp-dpo/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-psm-i",
   "trackId": "PSM-I",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,18 +36,18 @@
   },
   "compressedSizeBytes": 32609,
   "uncompressedSizeBytes": 410592,
-  "sha256": "35bfa9b417df07ec334d4e0f959beaafa7b1f1bf96e76547ae4b6da67bf757c0",
-  "uncompressedSha256": "d8d25e8f782e27df5c037c5a2a21c931e250726fba3988e7ff5ffd8c1cbe2b9e",
+  "sha256": "b4aba244fff1a77a0854554a2601f568d03e84c0b2ad692add12a23d09beffe0",
+  "uncompressedSha256": "6d1a8fecfc012e6cad06dbbe9fd8fa598d77eb86464c51c1e2cfc6de27d00b20",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/psm-i/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/psm-i/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

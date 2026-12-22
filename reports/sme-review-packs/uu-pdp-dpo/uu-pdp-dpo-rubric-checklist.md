@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — UU-PDP-DPO (v1.0.6)
+# SME Review Rubric Checklist — UU-PDP-DPO (v1.0.7)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **50** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `UU-PDP-DPO`
-- **Package Version**: `v1.0.6`
-- **Package SHA-256**: `092bcbdfa4604fba9998a20d0526473cec0d21412b67cc856294c68cebfd987e`
+- **Package Version**: `v1.0.7`
+- **Package SHA-256**: `d6a71335a7f70b3ef8a8e99abc76e8f03bf72225661915cf849444cdf380d9a6`
 - **Total Items in Pack**: `50`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_

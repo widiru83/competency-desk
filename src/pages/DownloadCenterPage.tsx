@@ -9,6 +9,7 @@ import {
   AlertCircle,
   HardDrive,
   Search,
+  AlertTriangle,
 } from 'lucide-react';
 import { MASTER_CATALOG, MASTER_CATALOG_MAP } from '../data/masterCatalog';
 import { PaginationControls } from '../components/PaginationControls';
@@ -135,10 +136,60 @@ export const DownloadCenterPage: React.FC = () => {
     setSelectedIds([]);
   };
 
-  const installAllVisible = async () => {
-    const targets = filteredManifests.filter(
-      (m) => !installedMap[m.trackId] || installedMap[m.trackId]!.version !== m.version
+  const visibleUninstalled = useMemo(
+    () =>
+      filteredManifests.filter(
+        (m) => !installedMap[m.trackId] || installedMap[m.trackId]!.version !== m.version
+      ),
+    [filteredManifests, installedMap]
+  );
+
+  const storageBudget = useMemo(() => {
+    const usageBytes = storage?.usageBytes ?? 0;
+    const quotaBytes = storage?.quotaBytes ?? 0;
+    const remainingBytes = quotaBytes > 0 ? Math.max(0, quotaBytes - usageBytes) : Infinity;
+    const usagePct = quotaBytes > 0 ? (usageBytes / quotaBytes) * 100 : 0;
+    const visibleRawBytes = visibleUninstalled.reduce(
+      (sum, m) => sum + (m.uncompressedSizeBytes || 0),
+      0
     );
+    const visibleGzBytes = visibleUninstalled.reduce(
+      (sum, m) => sum + (m.compressedSizeBytes || 0),
+      0
+    );
+    const isHighUsage = usagePct >= 70;
+    const isWebKitConstrained = quotaBytes > 0 && quotaBytes <= 1200 * 1024 * 1024;
+    const insufficientForVisible =
+      quotaBytes > 0 && visibleUninstalled.length > 0 && visibleRawBytes > remainingBytes;
+    const showWarning = Boolean(
+      storage && (isHighUsage || isWebKitConstrained || insufficientForVisible)
+    );
+    return {
+      usagePct,
+      remainingBytes,
+      visibleRawBytes,
+      visibleGzBytes,
+      isHighUsage,
+      isWebKitConstrained,
+      insufficientForVisible,
+      showWarning,
+    };
+  }, [storage, visibleUninstalled]);
+
+  const installAllVisible = async () => {
+    const targets = visibleUninstalled;
+    if (targets.length === 0) return;
+    if (targets.length > 20 || storageBudget.insufficientForVisible) {
+      const estRawMb = (storageBudget.visibleRawBytes / (1024 * 1024)).toFixed(1);
+      const estGzMb = (storageBudget.visibleGzBytes / (1024 * 1024)).toFixed(1);
+      const msg =
+        lang === 'id'
+          ? `Anda akan mengunduh ${targets.length} paket (~${estGzMb} MB terkompresi / ~${estRawMb} MB tersimpan di IndexedDB). Pada perangkat Safari/iOS atau ruang terbatas, sebaiknya unduh jalur yang sedang dipelajari saja. Lanjutkan?`
+          : `Install ${targets.length} packages (~${estGzMb} MB download / ~${estRawMb} MB stored in IndexedDB)? On Safari/iOS or constrained devices, downloading only active study tracks is recommended. Continue?`;
+      if (typeof window !== 'undefined' && typeof window.confirm === 'function' && !window.confirm(msg)) {
+        return;
+      }
+    }
     for (const m of targets) {
       await installOne(m);
     }
@@ -237,19 +288,47 @@ export const DownloadCenterPage: React.FC = () => {
         </div>
 
         {storage && (
-          <div className="mt-4 flex flex-wrap items-center gap-4 rounded-xl bg-slate-50 px-4 py-2.5 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
-            <span className="inline-flex items-center gap-1.5 font-semibold">
-              <HardDrive className="h-4 w-4 text-blue-600" />
-              Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
-            </span>
-            <span>Quota: {storage.quotaBytes ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB` : 'Auto'}</span>
-            <span className="tnum font-semibold text-blue-700 dark:text-blue-400">
-              {lang === 'id'
-                ? `Katalog Tersedia: ${manifests.length} / ${totalCatalogCapacity} Paket (Maks ${totalCatalogCapacity})`
-                : `Catalog Packages: ${manifests.length} / ${totalCatalogCapacity} Ready (Max ${totalCatalogCapacity})`}
-            </span>
-            <span className="tnum">Installed Packs: {Object.keys(installedMap).length} / {totalCatalogCapacity}</span>
-            <span className="tnum">{totalAvailableQuestions.toLocaleString()} Bilingual Qs</span>
+          <div className="mt-4 space-y-2">
+            <div className="flex flex-wrap items-center gap-4 rounded-xl bg-slate-50 px-4 py-2.5 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
+              <span className="inline-flex items-center gap-1.5 font-semibold">
+                <HardDrive className="h-4 w-4 text-blue-600" />
+                Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
+                {storage.quotaBytes > 0 ? ` (${storageBudget.usagePct.toFixed(1)}%)` : ''}
+              </span>
+              <span>
+                Quota:{' '}
+                {storage.quotaBytes
+                  ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB (${((storage.quotaBytes - storage.usageBytes) / (1024 * 1024)).toFixed(0)} MB free)`
+                  : 'Auto'}
+              </span>
+              <span className="tnum font-semibold text-blue-700 dark:text-blue-400">
+                {lang === 'id'
+                  ? `Katalog Tersedia: ${manifests.length} / ${totalCatalogCapacity} Paket (Maks ${totalCatalogCapacity})`
+                  : `Catalog Packages: ${manifests.length} / ${totalCatalogCapacity} Ready (Max ${totalCatalogCapacity})`}
+              </span>
+              <span className="tnum">Installed Packs: {Object.keys(installedMap).length} / {totalCatalogCapacity}</span>
+              <span className="tnum">{totalAvailableQuestions.toLocaleString()} Bilingual Qs</span>
+            </div>
+
+            {storageBudget.showWarning && (
+              <div
+                data-testid="storage-budget-warning"
+                role="alert"
+                className="flex items-start gap-2.5 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/50 dark:text-amber-200"
+              >
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" />
+                <div>
+                  <span className="font-bold">
+                    {lang === 'id'
+                      ? 'Peringatan Kapasitas Penyimpanan Browser (Safari/WebKit & Perangkat Terbatas): '
+                      : 'Browser Storage Budget Notice (Safari/WebKit & Low-Quota Devices): '}
+                  </span>
+                  {lang === 'id'
+                    ? `Terpakai ${storageBudget.usagePct.toFixed(1)}% dari kuota ${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB${storageBudget.insufficientForVisible ? ` (estimasi paket tampil ~${(storageBudget.visibleRawBytes / (1024 * 1024)).toFixed(1)} MB melebihi sisa kuota)` : ''}. Pengguna Safari/iOS atau kuota terbatas disarankan hanya mengunduh jalur ujian yang sedang dipelajari secara aktif.`
+                    : `Using ${storageBudget.usagePct.toFixed(1)}% of ${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB browser quota${storageBudget.insufficientForVisible ? ` (visible packs require ~${(storageBudget.visibleRawBytes / (1024 * 1024)).toFixed(1)} MB raw, exceeding remaining quota)` : ''}. Safari/iOS and mobile users are advised to download only the tracks they actively study.`}
+                </div>
+              </div>
+            )}
           </div>
         )}
 
@@ -303,7 +382,7 @@ export const DownloadCenterPage: React.FC = () => {
             </button>
           )}
 
-          {filteredManifests.some((m) => !installedMap[m.trackId]) && (
+          {visibleUninstalled.length > 0 && (
             <button
               type="button"
               disabled={Boolean(busyId)}
@@ -312,8 +391,8 @@ export const DownloadCenterPage: React.FC = () => {
             >
               <Download className="h-3.5 w-3.5" />
               {lang === 'id'
-                ? `Pasang Semua Tampil (${filteredManifests.filter((m) => !installedMap[m.trackId]).length})`
-                : `Install Visible (${filteredManifests.filter((m) => !installedMap[m.trackId]).length})`}
+                ? `Pasang Semua Tampil (${visibleUninstalled.length} · ~${(storageBudget.visibleRawBytes / (1024 * 1024)).toFixed(1)} MB)`
+                : `Install Visible (${visibleUninstalled.length} · ~${(storageBudget.visibleRawBytes / (1024 * 1024)).toFixed(1)} MB)`}
             </button>
           )}
         </div>

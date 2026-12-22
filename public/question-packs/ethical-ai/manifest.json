@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ethical-ai",
   "trackId": "ETHICAL-AI",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34231,
   "uncompressedSizeBytes": 424255,
-  "sha256": "8b8893f649ee5476a0d2bbf4a9ceb4677ba360b3cd202ba110042bbb29d4afcf",
-  "uncompressedSha256": "00c663ff0a9ba65907fb7b9b5e67f6ca190e53de1afd1420b740077eb9fc0d3a",
+  "sha256": "13827ddb28ad90d53f52948dba08c901623d7dffefe5ebf19590626220698c72",
+  "uncompressedSha256": "848487d96627f05e03543bee052630b7b42131c82d86f6db53d26349c9a27f06",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ethical-ai/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/ethical-ai/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

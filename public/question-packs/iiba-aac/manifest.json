@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-iiba-aac",
   "trackId": "IIBA-AAC",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33466,
   "uncompressedSizeBytes": 428255,
-  "sha256": "40661627a0ea650024478c18618cfcc0562a226fa44e2d020974c962207149b6",
-  "uncompressedSha256": "03462d1f47b3f882066c3b1bcb239b2ac81af20d6c2cc521ce88fcd79f71d9ce",
+  "sha256": "534653d79561b2e65cce20ba11215bc50d66d53dd02f9fc68aec1d531634d7b0",
+  "uncompressedSha256": "922179918bd82bc1871b6d4620bb3336086baecc843b2b1902cbae88a0ec216e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/iiba-aac/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/iiba-aac/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

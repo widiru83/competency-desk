@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-itrm",
   "trackId": "ITRM",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33007,
   "uncompressedSizeBytes": 411632,
-  "sha256": "0ed956f695e036e9997532f8a3b268d0086ed089e3551135ba9afc90db0cbb27",
-  "uncompressedSha256": "38272a4c3ca9a8c8d2bcdd4db2d3f921df144997885212d54792c9c2aebf3fa8",
+  "sha256": "bc8c3537d4a80e84815d92e1724327136ca22d6b978fefb95e032f0860d5c999",
+  "uncompressedSha256": "60abda4ace6ca434c9bef9acf0889d4c34d518528abf0844141e1c23601b5693",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/itrm/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/itrm/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-prince2-foundation",
   "trackId": "PRINCE2-FOUNDATION",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "PRINCE2-v7",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,20 +36,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 32827,
+  "compressedSizeBytes": 32825,
   "uncompressedSizeBytes": 410351,
-  "sha256": "a023c6de1ba4196dc9b17a09f871c5e14b22bf118a0d7b80fa5a9724a88e77a5",
-  "uncompressedSha256": "8ab08bb5f30b354a38e57ba3db21a2b20bd2c822f8d9643a225f0ef51f7aaefe",
+  "sha256": "c3a6f5fb50f565c93c0dc90afea9c805fb6af891d0c041ed80dcde09ef56c075",
+  "uncompressedSha256": "342e664a565da3f7c8e6eb71c87a8951caaca6b8d6e61934e916daf732601ec4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/prince2-foundation/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/prince2-foundation/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

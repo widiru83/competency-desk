@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-tax-brevet-ab",
   "trackId": "TAX-BREVET-AB",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -15,39 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 17,
+    "foundation": 14,
     "practitioner": 27,
-    "advanced": 4,
-    "professional": 0,
-    "mastery": 2
+    "advanced": 3,
+    "professional": 5,
+    "mastery": 1
   },
   "countByType": {
-    "situational_judgment": 15,
-    "conceptual": 17,
+    "situational_judgment": 19,
+    "conceptual": 14,
     "analytical": 16,
-    "complex_case": 2
+    "complex_case": 1
   },
   "countByLevel": {
-    "1": 17,
+    "1": 14,
     "2": 27,
-    "3": 4,
-    "4": 0,
-    "5": 2
+    "3": 3,
+    "4": 5,
+    "5": 1
   },
-  "compressedSizeBytes": 74987,
-  "uncompressedSizeBytes": 513971,
-  "sha256": "9642a3c322dd697498f1c4c264fd37ebcc0067c655688d557977db62af0d0d48",
-  "uncompressedSha256": "0e2bb71f27d6ff167d8f97126a6f93b0888f1dda5973224fe5d81e4ee2ccab29",
+  "compressedSizeBytes": 73169,
+  "uncompressedSizeBytes": 455117,
+  "sha256": "8c4a22c9cad7146ac31300b2b4bbb6649b5495c384b9234576c9f9af8d2def74",
+  "uncompressedSha256": "70e88ec636b40f9f83c1d04a65cf76d9cbfa223f79d5a441c7dcf173671e5c2d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/tax-brevet-ab/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/tax-brevet-ab/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

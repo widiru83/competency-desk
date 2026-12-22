@@ -39,6 +39,7 @@ export interface QuestionBankAuditReport {
   substantiveRefMappedCount?: number;
   similarityCheckTruncated?: boolean;
   similarityCheckCapWarning?: string;
+  duplicateReferenceSectionCount?: number;
 }
 
 export function normalizeQuestionText(text: string): string {
@@ -140,8 +141,10 @@ export function validateQuestionStructure(q: QuestionItem): StructuralError[] {
     push('stem', 'Severe EN/ID stem length mismatch (>2.8x)');
   }
 
-  // Verify normalized referenceMappings when present
-  if (q.referenceMappings && q.referenceMappings.length > 0) {
+  // Enforce at least 1 verified primary/substantive reference mapping (no minimum multi-ref padding)
+  if (!Array.isArray(q.referenceMappings) || q.referenceMappings.length === 0) {
+    push('referenceMappings', 'At least 1 verified primary/substantive reference mapping is required');
+  } else {
     const hasSubstantive = q.referenceMappings.some((m) => m.sourceRole !== 'BLUEPRINT_COVERAGE');
     if (!hasSubstantive) {
       push('referenceMappings', 'Cannot rely solely on EXAM_BLUEPRINT without substantive reference');
@@ -358,5 +361,16 @@ export function auditQuestionBank(
     ).length,
     similarityCheckTruncated,
     similarityCheckCapWarning,
+    duplicateReferenceSectionCount: items.filter((q) => {
+      const seen = new Map<string, string>();
+      for (const m of q.referenceMappings ?? []) {
+        const sec = (m.relevantSection ?? '').trim().toLowerCase();
+        if (!sec) continue;
+        const prev = seen.get(sec);
+        if (prev && prev !== m.referenceId) return true;
+        seen.set(sec, m.referenceId);
+      }
+      return false;
+    }).length,
   };
 }

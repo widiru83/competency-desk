@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.6)
+# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.7)
 
-- **Generated**: `2026-12-22T00:35:30.605Z`
-- **Package Version**: `v1.0.6`
-- **Package SHA-256**: `ff2ba656158daa86315d1ebc05498dd01b8b500aea3d4917f287497737f0af95`
+- **Generated**: `2026-12-22T01:04:32.292Z`
+- **Package Version**: `v1.0.7`
+- **Package SHA-256**: `c3166889298111e6283d21e14abebc9643acba2a45a43411a0c041600cd20efc`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -25,7 +25,7 @@
 - [   ] `opt_2`: **EN:** Requires international bidding regardless of local budget ceilings. | **ID:** Wajib tender internasional tanpa memandang nilai pagu anggaran desa.
   - _Rationale EN_: Incorrect: Small village works prioritize swakelola, local micro businesses, or appropriate simplified selection.
   - _Rationale ID_: Salah: Pekerjaan desa berskala kecil memprioritaskan swakelola, penyedia lokal, atau mekanisme sederhana yang proporsional.
-- [   ] `opt_3`: **EN:** Controlled centrally by national ministry Pokja committees replacing village procurement implementers altogether. | **ID:** Ditangani langsung oleh Pokja Pemilihan kementerian pusat untuk menggantikan pelaksana pengadaan tingkat desa setempat.
+- [   ] `opt_3`: **EN:** Managed by district Pokja Pemilihan teams replacing village-appointed implementers. | **ID:** Ditangani oleh Pokja Pemilihan tingkat kabupaten menggantikan Tim Pelaksana desa.
   - _Rationale EN_: Incorrect: Village authorities execute village procurement without surrendering local authority to ministry Pokja.
   - _Rationale ID_: Salah: Pemerintah desa tetap melaksanakan pengadaannya sendiri sesuai aturan teknis desa dan pedoman LKPP.
 
@@ -48,10 +48,10 @@
 - [   ] `opt_0`: **EN:** Publish spreadsheet markups on SPSE so vendors mirror all cost assumptions. | **ID:** Unggah rincian satuan ke SPSE agar peserta meniru persis asumsi biaya.
   - _Rationale EN_: Incorrect: Releasing detailed HPS unit calculations facilitates price collusion and is prohibited.
   - _Rationale ID_: Salah: Membuka rincian harga satuan HPS dilarang karena memudahkan penyesuaian harga semu antar peserta.
-- [   ] `opt_1`: **EN:** Lock HPS automatically at initial DIPA ceiling without VAT or profit margins. | **ID:** Samakan HPS otomatis dengan pagu DIPA awal tanpa PPN dan profit wajar.
+- [   ] `opt_1`: **EN:** Lock HPS at raw initial DIPA ceiling excluding VAT or profit. | **ID:** Samakan HPS dengan pagu DIPA awal tanpa PPN maupun margin.
   - _Rationale EN_: Incorrect: HPS must reflect reasonable market pricing including overhead, profit, and PPN, up to budget ceiling.
   - _Rationale ID_: Salah: HPS wajib didasarkan pada survei harga pasar wajar termasuk overhead, keuntungan, dan PPN yang masih di bawah pagu.
-- [   ] `opt_2`: **EN:** Wait until Pokja evaluation closes so PPK can align HPS smoothly against the lowest submitted bid price. | **ID:** Menunggu hingga evaluasi teknis selesai agar Pokja menyelaraskan angka HPS dengan nilai penawaran terendah.
+- [   ] `opt_2`: **EN:** Wait until technical evaluation finishes to match the lowest bid quote. | **ID:** Tunggu evaluasi teknis selesai agar HPS diselaraskan ke tawaran termurah.
   - _Rationale EN_: Incorrect: HPS must be locked prior to tender announcement, never adjusted post-bid.
   - _Rationale ID_: Salah: HPS wajib ditetapkan sebelum pengumuman pemilihan dan tidak boleh disesuaikan setelah penawaran dibuka.
 - [KEY] `opt_3`: **EN:** Max 28 working days pre-closing; total HPS is open while unit calculations stay confidential. | **ID:** Maksimal 28 hari kerja sebelum penutupan; total terbuka namun rinciannya tetap rahasia.
@@ -124,7 +124,7 @@
 
 ---
 
-## PBJ-LKPP-L1-0005 — pbj_planning | L1 (Understand / conceptual)
+## PBJ-LKPP-L1-0005 — pbj_planning | L4 (Evaluate / situational_judgment)
 
 - **EN Stem**: Halfway through bid evaluation in SPSE, the PPK asks the Pokja chair for live bidder scores so the PPK can request clarification letters early. Should Pokja grant PPK access?
 - **ID Stem**: Di tengah proses evaluasi penawaran SPSE, PPK meminta akses skor peserta dari Ketua Pokja Pemilihan agar dapat mengirim surat klarifikasi lebih awal. Apakah Pokja boleh memberikannya?
@@ -280,7 +280,7 @@
 - [   ] `opt_0`: **EN:** Both classify as Pekerjaan Konstruksi involving municipal buildings. | **ID:** Keduanya masuk Pekerjaan Konstruksi karena terkait gedung fisik.
   - _Rationale EN_: Incorrect: Physical construction execution differs from advisory engineering planning and routine facility service.
   - _Rationale ID_: Salah: Perancangan konsultan konstruksi berbeda jenis pengadaannya dari pelaksanaan konstruksi maupun jasa pemeliharaan rutin.
-- [   ] `opt_1`: **EN:** Both classify cleanly as pengadaan Barang whenever printed engineering drawings and replacement filters change hands. | **ID:** Keduanya digolongkan pengadaan Barang selama terdapat serah terima filter fisik serta dokumen cetak.
+- [   ] `opt_1`: **EN:** Both classify as pengadaan Barang because technical blueprints print out. | **ID:** Keduanya digolongkan Barang karena gambar cetak dan filter diserahkan.
   - _Rationale EN_: Incorrect: Deliverables containing paper documents or consumables do not convert professional services into Goods.
   - _Rationale ID_: Salah: Penyerahan laporan cetak atau komponen habis pakai tidak mengubah sifat jasa keahlian menjadi pengadaan Barang.
 - [   ] `opt_2`: **EN:** Bridge design is Jasa Lainnya while annual AC servicing is Konsultansi. | **ID:** Desain jembatan Jasa Lainnya sementara servis AC masuk Konsultansi.
@@ -399,7 +399,7 @@
 - [   ] `opt_1`: **EN:** Selective Pre-qualification International Bidding applies due to structural roof safety engineering stakes. | **ID:** Tender Internasional Prakualifikasi Selektif wajib ditempuh akibat tingginya standar keselamatan atap sekolah.
   - _Rationale EN_: Incorrect: Domestic construction below Rp 400M never enters international pre-qualification tiers.
   - _Rationale ID_: Salah: Pekerjaan konstruksi lokal Rp 350 juta jauh di bawah ambang tender internasional.
-- [   ] `opt_2`: **EN:** Emergency Penunjukan Langsung triggers automatically for school timing. | **ID:** Penunjukan Langsung darurat berlaku otomatis akibat jadwal mepet.
+- [   ] `opt_2`: **EN:** Use emergency Penunjukan Langsung whenever school term calendars turn tight. | **ID:** Gunakan Penunjukan Langsung darurat bila jadwal kalender sekolah mendesak.
   - _Rationale EN_: Incorrect: Calendar delays from poor planning do not satisfy Penunjukan Langsung emergency criteria.
   - _Rationale ID_: Salah: Keterlambatan perencanaan kalender tidak membenarkan Penunjukan Langsung darurat.
 - [KEY] `opt_3`: **EN:** Pengadaan Langsung, as Perpres 46/2025 raises Construction direct limit to Rp 400M. | **ID:** Pengadaan Langsung karena batas konstruksi dinaikkan ke Rp 400 juta oleh Perpres 46/2025.
@@ -414,7 +414,7 @@
 
 ---
 
-## PBJ-LKPP-L1-0015 — pbj_selection | L1 (Understand / conceptual)
+## PBJ-LKPP-L1-0015 — pbj_selection | L3 (Analyze / situational_judgment)
 
 - **EN Stem**: An updated compliance checklist asks why "Toko Daring" vanished from statutory text in Perpres 46/2025 compared to Perpres 12/2021. How did LKPP restructure that channel?
 - **ID Stem**: Daftar periksa kepatuhan terbaru menanyakan mengapa frasa "Toko Daring" dihapus dari naskah Perpres 46/2025 dibanding Perpres 12/2021. Bagaimana LKPP menata ulang kanal tersebut?
@@ -599,10 +599,10 @@
 - [KEY] `opt_0`: **EN:** Clarify unit-cost fairness first; if awarded, PPK sets bond at 5% of HPS. | **ID:** Klarifikasi kewajaran harga dulu; bila menang, jaminan sebesar 5% dari nilai HPS.
   - _Rationale EN_: Correct: Below-80% bids require clarification of unit prices rather than automatic disqualification, paired with 5%-of-HPS guarantee.
   - _Rationale ID_: Benar: Penawaran di bawah 80% HPS tidak langsung digugurkan melainkan diklarifikasi kewajaran harganya dan dikenai jaminan 5% nilai HPS bila berkontrak.
-- [   ] `opt_1`: **EN:** Reject any bid under 80% HPS automatically as predatory pricing. | **ID:** Gugurkan otomatis semua penawaran di bawah 80% HPS sebagai predatory.
+- [   ] `opt_1`: **EN:** Disqualify any bid under 80% HPS for suspected predatory dumping. | **ID:** Gugurkan semua penawaran di bawah 80% HPS karena harga tidak wajar.
   - _Rationale EN_: Incorrect: Statutorily, Pokja must conduct price fairness clarification first rather than auto-disqualifying.
   - _Rationale ID_: Salah: Perpres tidak menganut pengguguran otomatis di bawah 80% tanpa proses klarifikasi kewajaran harga.
-- [   ] `opt_2`: **EN:** Instruct the bidder voluntarily to raise its price upward toward Rp 1.65 billion prior to award announcement. | **ID:** Meminta penyedia menaikkan harga penawarannya secara sukarela menjadi Rp 1,65 miliar sebelum penetapan pemenang.
+- [   ] `opt_2`: **EN:** Negotiate a unit-price increase up to 80% of HPS prior to contract award. | **ID:** Meminta penyedia menaikkan penawaran hingga batas 80% HPS sebelum penetapan.
   - _Rationale EN_: Incorrect: Negotiating open-tender sealed bid prices upward breaks fair selection law.
   - _Rationale ID_: Salah: Mengubah/menaikkan harga penawaran tender secara langsung bertentangan dengan prinsip tender.
 - [   ] `opt_3`: **EN:** Award immediately using a standard 5% contract-value bond. | **ID:** Tunjuk pemenang langsung dengan Jaminan Pelaksanaan 5% kontrak.
@@ -617,7 +617,7 @@
 
 ---
 
-## PBJ-LKPP-L1-0022 — pbj_selection | L2 (Apply / situational_judgment)
+## PBJ-LKPP-L1-0022 — pbj_selection | L4 (Evaluate / situational_judgment)
 
 - **EN Stem**: Disappointed bidders lose an IT software development tender and seek to file a formal "Sanggah Banding" accompanied by a 1% appeal bond directly to KPA after Pokja denies their initial Sanggah. How does Perpres 16/2018 treat Sanggah Banding?
 - **ID Stem**: Peserta kalah dalam tender pengembangan perangkat lunak TI ingin mengajukan "Sanggah Banding" ke KPA disertai jaminan 1% setelah Pokja menjawab sanggahan awal. Bagaimana aturan Perpres PBJ terhadap Sanggah Banding?
@@ -747,7 +747,7 @@
 - [   ] `opt_1`: **EN:** PPK must split one SPPBJ into two bilateral contracts mid-project. | **ID:** PPK memecah satu SPPBJ menjadi dua kontrak bilateral di tengah jalan.
   - _Rationale EN_: Incorrect: Contract exists with the KSO entity; PPK does not assume consortium partner management.
   - _Rationale ID_: Salah: Perikatan hukum ditandatangani dengan entitas KSO, bukan memisahkan kewajiban secara sepihak.
-- [   ] `opt_2`: **EN:** The minor piling partner exits smoothly anytime leaving the shared KSO Performance Bond untouched. | **ID:** Mitra pemancangan dapat mengundurkan diri sepihak kapan pun tanpa risiko penyitaan jaminan pelaksanaan KSO.
+- [   ] `opt_2`: **EN:** Minor KSO partners may exit once Lead Firms accept all performance risk. | **ID:** Mitra pemancangan boleh mundur selama Lead Firm mengambil alih kontrak.
   - _Rationale EN_: Incorrect: Default exposes the unified KSO performance guarantee to forfeiture.
   - _Rationale ID_: Salah: Wanprestasi salah satu anggota memicu risiko sanksi dan pencairan jaminan pelaksanaan KSO.
 - [KEY] `opt_3`: **EN:** All KSO partners hold joint-and-several liability led by the appointed Lead Firm. | **ID:** Seluruh anggota KSO menanggung tanggung jawab renteng di bawah Lead Firm.
@@ -950,10 +950,10 @@
 - [   ] `opt_1`: **EN:** Keep deducting 1‰ fines since civil works ban time addenda. | **ID:** Tetap kenakan denda 1‰ karena kontrak konstruksi larang adendum.
   - _Rationale EN_: Incorrect: Force majeure outside vendor control stops punitive delay penalties explicitly.
   - _Rationale ID_: Salah: Keterlambatan akibat Keadaan Kahar yang sah tidak dikenai denda keterlambatan.
-- [   ] `opt_2`: **EN:** Liquidates the full 5% Performance Bond automatically whenever disasters pause concrete work. | **ID:** Mencairkan otomatis Jaminan Pelaksanaan 5% setiap kali bencana alam menghentikan jadwal pengecoran beton.
+- [   ] `opt_2`: **EN:** Liquidate the 5% Performance Bond since concrete delays halt critical path. | **ID:** Cairkan Jaminan Pelaksanaan 5% setiap kali bencana menghentikan pengecoran.
   - _Rationale EN_: Incorrect: Force Majeure is non-default disruption; bond forfeiture applies to contractor breach.
   - _Rationale ID_: Salah: Keadaan Kahar bukan wanprestasi penyedia sehingga tidak memicu penyitaan jaminan pelaksanaan.
-- [   ] `opt_3`: **EN:** Reject notification automatically since statutory rules demand written reporting within 24 hours. | **ID:** Menolak pengajuan karena aturan mewajibkan laporan tertulis diterima maksimal 24 jam usai gempa terjadi.
+- [   ] `opt_3`: **EN:** Deny schedule relief because written Force Majeure notice passed 24 hours. | **ID:** Tolak klaim karena laporan tertulis melewati batas 24 jam pascagempa.
   - _Rationale EN_: Incorrect: Statutory window grants up to 14 calendar days from occurrence for formal notice.
   - _Rationale ID_: Salah: Batas pelaporan tertulis Keadaan Kahar menurut aturan adalah maksimal 14 hari kalender.
 
@@ -979,7 +979,7 @@
 - [   ] `opt_1`: **EN:** Sign final handover BAST-1 on December 29 paying 100% cash so remaining tests wrap up informally in January. | **ID:** Meneken BAST-1 pada 29 Desember dengan pencairan 100% anggaran sementara uji sisa dilanjutkan secara informal Januari.
   - _Rationale EN_: Incorrect: Signing false BAST for incomplete deliverables constitutes criminal fiscal fraud.
   - _Rationale ID_: Salah: Menerbitkan BAST fiktif atas pekerjaan belum selesai 100% melanggar tindak pidana keuangan negara.
-- [   ] `opt_2`: **EN:** Terminate immediately and file blacklist notices automatically whenever completion stays below 100% at year-end. | **ID:** Memutus kontrak seketika dan memproses Daftar Hitam setiap kali progres akhir tahun kurang dari 100%.
+- [   ] `opt_2`: **EN:** Terminate and process Daftar Hitam if year-end progress sits below 100%. | **ID:** Putus kontrak dan ajukan Daftar Hitam bila progres akhir tahun belum 100%.
   - _Rationale EN_: Incorrect: Abrupt termination on 94% finished public works often delays clinic opening far longer than a controlled fine-bearing extension.
   - _Rationale ID_: Salah: Pemutusan kontrak seketika pada progres 94% kerap jauh lebih merugikan layanan publik daripada pemberian kesempatan berdenda.
 - [KEY] `opt_3`: **EN:** Grant Pemberian Kesempatan with daily 1‰ delay fines and extended Performance Bond. | **ID:** Beri Pemberian Kesempatan tetap berdenda 1‰/hari serta perpanjangan Jaminan Pelaksanaan.
@@ -994,7 +994,7 @@
 
 ---
 
-## PBJ-LKPP-L1-0035 — pbj_contracts | L1 (Understand / conceptual)
+## PBJ-LKPP-L1-0035 — pbj_contracts | L3 (Analyze / situational_judgment)
 
 - **EN Stem**: A 10-month fixed Lumsum office interior renovation suffers a 12% imported plywood price spike in month 7. The contractor files for statutory Penyesuaian Harga under Article 53. Does the contract qualify?
 - **ID Stem**: Kontrak Lumsum renovasi interior berdurasi 10 bulan mengalami kenaikan harga material impor 12% pada bulan ketujuh. Penyedia mengajukan Penyesuaian Harga sesuai Pasal 53. Apakah kontrak tersebut memenuhi syarat?
@@ -1066,7 +1066,7 @@
 - [   ] `opt_1`: **EN:** Refund Performance Bonds pro-rata by unfinished road meters. | **ID:** Kembalikan Jaminan Pelaksanaan proporsional sesuai sisa meter.
   - _Rationale EN_: Incorrect: Default triggers full forfeiture of the Performance Bond rather than prorated refunds.
   - _Rationale ID_: Salah: Jaminan Pelaksanaan dicairkan penuh ke kas negara/daerah apabila kontrak diputus karena wanprestasi.
-- [   ] `opt_2`: **EN:** Reassign incomplete construction cleanly to an affiliate sister firm to save regional schedules. | **ID:** Mengalihkan sisa pekerjaan langsung ke perusahaan afiliasi penyedia guna mengejar target operasional jalan.
+- [   ] `opt_2`: **EN:** Reassign remaining works directly to an affiliate firm to protect schedules. | **ID:** Alihkan sisa pekerjaan ke perusahaan afiliasi penyedia demi mengejar jadwal.
   - _Rationale EN_: Incorrect: Post-termination continuation must follow legal re-tendering or valid appointment from shortlisted ranking where permitted.
   - _Rationale ID_: Salah: Pengalihan langsung ke perusahaan afiliasi penyedia wanprestasi menyalahi aturan hukum.
 - [   ] `opt_3`: **EN:** Freeze blacklisting reports for six months while guarantor banks negotiate phased claim payments. | **ID:** Menunda pengajuan daftar hitam enam bulan selama bank penjamin bersedia mengangsur pencairan klaim.
@@ -1081,21 +1081,21 @@
 
 ---
 
-## PBJ-LKPP-L1-0038 — pbj_contracts | L1 (Understand / conceptual)
+## PBJ-LKPP-L1-0038 — pbj_contracts | L4 (Evaluate / situational_judgment)
 
-- **EN Stem**: Three weeks after signing a Rp 12 billion school construction contract, PPK discovers the winning main contractor secretly handed 100% of structural foundations and finishing to another unregistered builder for a 10% fee. Why is this a severe breach?
+- **EN Stem**: Three weeks after signing a Rp 12 billion school construction contract, PPK discovers the winning main contractor assigned 100% of structural foundations and finishing to an undisclosed third-party builder for a 10% fee. Why is this a severe breach?
 - **ID Stem**: Tiga minggu usai kontrak bangunan sekolah Rp 12 miliar diteken, PPK mendapati pemenang tender mengalihkan diam-diam 100% pekerjaan utama struktur dan finishing ke pihak lain dengan imbalan fee 10%. Mengapa hal ini merupakan pelanggaran berat?
 - **Correct Key(s)**: `opt_3`
 - **Primary Reference**: `REF-LKPP-PBJ-ID` — Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP) (Section: Larangan Pengalihan Pekerjaan Utama | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Permitted cleanly provided the secret sub-builder carries higher SBU qualification ratings nationwide. | **ID:** Dibenarkan asalkan pihak pelaksana di lapangan mempunyai sertifikat SBU dengan kualifikasi lebih tinggi.
+- [   ] `opt_0`: **EN:** Permitted when the executing subcontractor holds higher SBU qualification ratings. | **ID:** Dibenarkan asalkan pihak pelaksana di lapangan memegang SBU kualifikasi lebih tinggi.
   - _Rationale EN_: Incorrect: Even higher SBU grading never authorizes secret transfer of evaluated contract ownership.
   - _Rationale ID_: Salah: Kualifikasi subkontraktor tidak menghapus larangan pengalihan pekerjaan utama oleh pemenang tender.
 - [   ] `opt_1`: **EN:** Cured easily by having PPK sign zero-rupiah site progress minutes for the main bidder. | **ID:** Cukup diselesaikan lewat berita acara pemeriksaan lapangan berangka nol terhadap pemenang kontrak awal.
   - _Rationale EN_: Incorrect: Documenting illicit transfers requires formal warnings, cure/termination enforcement, and sanction review.
   - _Rationale ID_: Salah: Pelanggaran pengalihan pekerjaan utama wajib ditindak melalui peringatan keras hingga pemutusan kontrak dan sanksi.
-- [   ] `opt_2`: **EN:** Legalized automatically if all unregistered builders sign attendance logs at final handover. | **ID:** Sah otomatis selama seluruh pekerja subkontraktor menandatangani daftar hadir pada berkas PHO.
+- [   ] `opt_2`: **EN:** Permitted retroactively once site workers sign attendance logs at PHO handover. | **ID:** Sah secara retrospektif bila seluruh pekerja pelaksana dicatat dalam berita acara PHO.
   - _Rationale EN_: Incorrect: Handover attendance logs do not sanitize unauthorized primary contract delegation.
   - _Rationale ID_: Salah: Daftar hadir lapangan tidak dapat memutihkan pelanggaran pengalihan kontrak utama.
 - [KEY] `opt_3`: **EN:** Transferring main contract scope violates prohibitions on illegal package brokering. | **ID:** Mengalihkan pekerjaan utama ke pihak lain termasuk pelanggaran larangan pengalihan paket.
@@ -1118,7 +1118,7 @@
 - **Primary Reference**: `REF-LKPP-PBJ-ID` — Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP) (Section: Pencegahan Benturan Kepentingan | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Ask her brother voluntarily to suspend quarterly board voting compensation until post-award signing. | **ID:** Meminta saudaranya melepaskan hak honor komisaris sementara waktu sampai pengumuman pemenang selesai.
+- [   ] `opt_0`: **EN:** Ask her brother to step back from board decisions until post-award signing. | **ID:** Meminta saudaranya melepaskan hak rapat komisaris hingga pengumuman pemenang.
   - _Rationale EN_: Incorrect: Temporary fee waivers fail to resolve statutory family affiliation conflict.
   - _Rationale ID_: Salah: Hubungan keluarga inti dan kepemilikan saham tetap menimbulkan benturan kepentingan hukum.
 - [   ] `opt_1`: **EN:** Continue grading bids normally unless the relative company finishes inside top three lowest quotes. | **ID:** Melanjutkan keikutsertaan di Pokja kecuali perusahaan keluarga tersebut masuk tiga besar penawaran terendah.
@@ -1197,7 +1197,7 @@
 
 ---
 
-## PBJ-LKPP-L1-0042 — pbj_gov | L1 (Understand / conceptual)
+## PBJ-LKPP-L1-0042 — pbj_gov | L3 (Analyze / situational_judgment)
 
 - **EN Stem**: An agency writes public tender requirements clearly in SPSE so bidders know weights upfront (Principle A), AND avoids geographic barriers barring qualified out-of-province firms from registering (Principle B). Identify A and B.
 - **ID Stem**: Instansi menuliskan kriteria evaluasi dengan jelas di SPSE (Prinsip A) dan tidak membatasi syarat domisili yang menghalangi perusahaan luar provinsi mendaftar (Prinsip B). Identifikasi Prinsip A dan B secara tepat.
@@ -1237,7 +1237,7 @@
 - [   ] `opt_0`: **EN:** Exempt outer-Java regions from competency exams for five years. | **ID:** Bebaskan daerah luar Jawa dari sertifikat LKPP lima tahun penuh.
   - _Rationale EN_: Incorrect: Statutory deadlines already concluded and apply nationwide, using PPK competency escalation paths.
   - _Rationale ID_: Salah: Kewajiban sertifikasi kompetensi berlaku menyeluruh di Indonesia.
-- [   ] `opt_1`: **EN:** Permit civil engineering graduates to grade infrastructure proposals automatically without LKPP certification. | **ID:** Membolehkan sarjana teknik sipil menilai penawaran tender konstruksi langsung tanpa sertifikasi pengadaan LKPP.
+- [   ] `opt_1`: **EN:** Allow civil engineering graduates to score works bids without LKPP certification. | **ID:** Membolehkan sarjana teknik sipil menilai tender konstruksi tanpa sertifikat LKPP.
   - _Rationale EN_: Incorrect: Academic engineering degrees do not substitute for statutory LKPP Level-1 / JF-PBJ certification.
   - _Rationale ID_: Salah: Ijazah akademik teknik tidak menggantikan sertifikasi kompetensi pengadaan pemerintah.
 - [KEY] `opt_2`: **EN:** UKPBJ must serve permanently staffed with certified JF-PBJ or competent officers. | **ID:** UKPBJ wajib permanen diisi pejabat fungsional JF-PBJ atau personel bersertifikat.
@@ -1324,13 +1324,13 @@
 - [   ] `opt_0`: **EN:** Pick lower price between PT A or B if cheaper than DIPA cap. | **ID:** Pilih harga termurah PT A atau B selama hemat di bawah DIPA.
   - _Rationale EN_: Incorrect: Collusive bids simulate false competition and are invalid regardless of nominal price.
   - _Rationale ID_: Salah: Persekongkolan menciptakan persaingan semu dan wajib ditolak tanpa memedulikan nominal penawaran.
-- [   ] `opt_1`: **EN:** Accept informal director letters claiming both bidders innocently rented identical shared cyber-cafe desktop software. | **ID:** Menerima surat pengakuan kedua direktur bahwa mereka kebetulan mengetik dokumen di warnet yang sama.
+- [   ] `opt_1`: **EN:** Accept signed statements claiming both bidders used the same outsourced document consultant. | **ID:** Menerima penjelasan bahwa kemiripan dokumen disebabkan oleh pemakaian konsultan luar yang sama.
   - _Rationale EN_: Incorrect: Shared tax addresses and metadata require documented investigation rather than unverified excuses.
   - _Rationale ID_: Salah: Alamat domisili kembar dan bukti teknis tidak dapat diselesaikan dengan alasan lisan sepihak.
-- [   ] `opt_2`: **EN:** Delete suspicious PDF properties quietly so scoring finalizes cleanly without raising external audit alerts. | **ID:** Menghapus catatan kejanggalan dokumen agar evaluasi cepat rampung tanpa memancing temuan inspektorat.
-  - _Rationale EN_: Incorrect: Erasing audit evidence breaches integrity obligations and hides reportable collusion.
-  - _Rationale ID_: Salah: Menghilangkan jejak indikasi pelanggaran menyalahi akuntabilitas dan kewajiban pelaporan Pokja.
-- [KEY] `opt_3`: **EN:** Verify collusion objectively, disqualify both if proven, and propose Daftar Hitam. | **ID:** Buktikan indikasi persekongkolan secara objektif, gugurkan bila terbukti, dan ajukan sanksi.
+- [   ] `opt_2`: **EN:** Proceed with lowest-price evaluation assuming shared PDF author metadata sits outside tender rules. | **ID:** Lanjutkan evaluasi harga terendah dengan mengesampingkan kesamaan metadata penulis file PDF.
+  - _Rationale EN_: Incorrect: Ignoring objective collusion indicators breaches integrity duties and invites APIP/audit findings.
+  - _Rationale ID_: Salah: Mengabaikan indikasi persekongkolan menyalahi akuntabilitas dan kewajiban pelaporan Pokja.
+- [KEY] `opt_3`: **EN:** Verify collusion objectively, disqualify both if proven, and propose Daftar Hitam. | **ID:** Buktikan indikasi persekongkolan secara objektif, gugurkan bila terbukti, dan ajukan Daftar Hitam.
   - _Rationale EN_: Correct: Identical metadata authorship plus shared domicile constitute classic Persekongkolan horizontal indicators requiring verification.
   - _Rationale ID_: Benar: Kesamaan metadata dokumen, kesalahan penulisan identik, dan alamat kembar merupakan indikasi kuat persekongkolan horizontal untuk diverifikasi dan ditindak.
 
@@ -1443,7 +1443,7 @@
 - [   ] `opt_1`: **EN:** Permit vendor hotel settlement provided engineers upload FAT factory inspection photographs to UKPBJ. | **ID:** Mengizinkan pembayaran hotel oleh penyedia asalkan staf melampirkan foto inspeksi pabrik kepada UKPBJ.
   - _Rationale EN_: Incorrect: Inspection photos never convert illegal third-party lodging payments into compliant spending.
   - _Rationale ID_: Salah: Dokumentasi inspeksi tidak membenarkan pembiayaan perjalanan dinas oleh rekanan kontrak.
-- [   ] `opt_2`: **EN:** Cancel out-of-town FAT testing altogether and verify pump performance purely via PDF marketing flyers. | **ID:** Meniadakan sama sekali pengujian pabrik di tempat dan menandatangani BAST bermodal brosur PDF.
+- [   ] `opt_2`: **EN:** Waive out-of-town factory tests and inspect equipment during site delivery (BAST-1). | **ID:** Tunda verifikasi pabrik hingga serah terima lapangan (BAST-1) demi mengejar pencairan akhir.
   - _Rationale EN_: Incorrect: Skipping required FAT quality verification exposes public infrastructure to unverified defective hardware.
   - _Rationale ID_: Salah: Menghapus uji pabrik yang dibutuhkan kontrak mengorbankan jaminan mutu barang negara.
 - [KEY] `opt_3`: **EN:** Refuse vendor hospitality and fund FAT travel strictly via agency Perjalanan Dinas. | **ID:** Tolak fasilitas penyedia dan biayai uji pabrik melalui pos perjalanan dinas resmi.

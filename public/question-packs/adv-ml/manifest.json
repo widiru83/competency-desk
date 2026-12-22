@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-adv-ml",
   "trackId": "ADV-ML",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-22T00:35:23.094Z",
+  "version": "1.0.7",
+  "publishedAt": "2026-12-22T01:05:42.436Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34367,
+  "compressedSizeBytes": 34366,
   "uncompressedSizeBytes": 422453,
-  "sha256": "adf2a821f98168b64b00479d564397cc8aeb6bc65f1c1b05808c8a8579b3e23e",
-  "uncompressedSha256": "2f2248b59834a9fb0a06f654df20ced83c3877360213c8aba9e464beaf89e8ea",
+  "sha256": "85c29d9256aa094a49eb4584fc5e21eb34b4473fe78cbb9fc18c5b3a90df58ca",
+  "uncompressedSha256": "b0b18da4096a284dfda79716cfc1975e06c9446250f89d466d914a29cf22ca12",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/adv-ml/questions-v1.0.6.json.gz",
+  "downloadPath": "question-packs/adv-ml/questions-v1.0.7.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "date": "2026-12-22",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

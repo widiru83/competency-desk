@@ -141,7 +141,7 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     }
   });
 
-  it('validates 2026 regulatory citations cleanly (OWASP Aug 3 2026, POJK 13/2021 Art 37(c), PMK 11/2025, PER-12/PJ/2026, PMBOK 8 Errata)', () => {
+  it('validates 2026 regulatory citations cleanly (OWASP Aug 3 2026, POJK 13/2021 Pasal 37, PMK 11/2025 & PMK 50/2025, PER-12/PJ/2026, PMBOK 8 Errata)', () => {
     const owasp2026 = REFERENCE_CATALOG_MAP.get('REF-OWASP-LLM-2026');
     expect(owasp2026?.effectiveDate).toBe('2026-08-03');
     expect(owasp2026?.version).toContain('Aug 3, 2026');
@@ -149,12 +149,15 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     expect(REFERENCE_CATALOG_MAP.get('REF-OWASP-LLM-V2-2025')?.supersessionStatus).toBe('SUPERSEDED');
 
     const pojk = REFERENCE_CATALOG_MAP.get('REF-OJK-POJK18-RISK');
-    expect(pojk?.accessNote.en).toContain('Art. 37(c)');
-    expect(pojk?.accessNote.id).toContain('Pasal 37 huruf c');
+    expect(pojk?.frameworkEdition).not.toContain('37(c)');
+    expect(pojk?.accessNote.en).toContain('Pasal 37');
+    expect(pojk?.accessNote.id).toContain('Pasal 37');
+    expect(pojk?.accessNote.id).not.toContain('huruf c');
     expect(pojk?.accessNote.en).toContain('POJK 13/POJK.03/2021');
 
     const taxRef = REFERENCE_CATALOG_MAP.get('REF-DJP-TAX-HPP-ID');
     expect(taxRef?.exactTitle).toContain('PMK 11/2025');
+    expect(taxRef?.exactTitle).toContain('PMK 50/2025');
     expect(taxRef?.exactTitle).toContain('PMK 53/2025');
     expect(taxRef?.exactTitle).toContain('PER-12/PJ/2026');
 
@@ -187,7 +190,7 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     };
 
     for (const slug of ['pbj-lkpp-l1', 'uu-pdp-dpo', 'tax-brevet-ab']) {
-      const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.6.json.gz');
+      const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.7.json.gz');
       expect(fs.existsSync(gzPath)).toBe(true);
       const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8')) as {
         trackId: string;
@@ -346,7 +349,7 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
       packages: Array<{ trackId: string; version: string; downloadPath: string }>;
     };
     expect(manifest.packages).toHaveLength(218);
-    expect(manifest.packages.every((p) => p.version === '1.0.6')).toBe(true);
+    expect(manifest.packages.every((p) => p.version === '1.0.7')).toBe(true);
 
     let total = 0;
     let approved = 0;
@@ -431,16 +434,16 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
       createdAt: '2026-12-20T00:00:00.000Z',
     });
 
-    const v106PackBytes = fs.readFileSync(
-      path.join(ROOT, 'public/question-packs/pbj-lkpp-l1/questions-v1.0.6.json.gz')
+    const v107PackBytes = fs.readFileSync(
+      path.join(ROOT, 'public/question-packs/pbj-lkpp-l1/questions-v1.0.7.json.gz')
     );
     const meta = MASTER_CATALOG_MAP.get('PBJ-LKPP-L1')!;
     expect(meta.trackId).toBe('PBJ-LKPP-L1');
     const res = await importLocalPackageBytes(
-      'questions-v1.0.6.json.gz',
-      new Uint8Array(v106PackBytes)
+      'questions-v1.0.7.json.gz',
+      new Uint8Array(v107PackBytes)
     );
-    expect(res.version).toBe('1.0.6');
+    expect(res.version).toBe('1.0.7');
     expect(res.questionCount).toBe(50);
 
     const profile = await db.userProfile.get('local-user');
@@ -449,6 +452,6 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     expect(profile?.displayName).toBe('Widi Raspito Utomo');
     expect(bookmark?.note).toBe('Review Perpres 46/2025 Pasal 64A');
     expect(cert?.packageVersion).toBe('1.0.5');
-    expect((await db.installedPackages.get('pkg-pbj-lkpp-l1'))?.version).toBe('1.0.6');
+    expect((await db.installedPackages.get('pkg-pbj-lkpp-l1'))?.version).toBe('1.0.7');
   });
 });

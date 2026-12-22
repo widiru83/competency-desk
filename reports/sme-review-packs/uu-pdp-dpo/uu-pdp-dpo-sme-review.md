@@ -1,14 +1,14 @@
-# SME Offline Review Sheet — UU-PDP-DPO (v1.0.6)
+# SME Offline Review Sheet — UU-PDP-DPO (v1.0.7)
 
-- **Generated**: `2026-12-22T00:35:30.666Z`
-- **Package Version**: `v1.0.6`
-- **Package SHA-256**: `092bcbdfa4604fba9998a20d0526473cec0d21412b67cc856294c68cebfd987e`
+- **Generated**: `2026-12-22T01:04:32.353Z`
+- **Package Version**: `v1.0.7`
+- **Package SHA-256**: `d6a71335a7f70b3ef8a8e99abc76e8f03bf72225661915cf849444cdf380d9a6`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
 ---
 
-## UU-PDP-DPO-0001 — pdp_principles | L1 (Understand / conceptual)
+## UU-PDP-DPO-0001 — pdp_principles | L2 (Apply / situational_judgment)
 
 - **EN Stem**: A Singapore SaaS CRM platform with no physical Jakarta branch tracks billing profiles of 80,000 Indonesian SME subscribers. Under Article 2 of UU No. 27/2022 and PP No. 33/2026, does Indonesian privacy law govern this controller?
 - **ID Stem**: Penyedia SaaS CRM di Singapura tanpa kantor cabang di Jakarta mengolah profil tagihan 80.000 pelanggan UMKM Indonesia. Berdasarkan Pasal 2 UU No. 27/2022 jo. PP No. 33/2026, apakah hukum privasi Indonesia mengikat pengendali asing tersebut?
@@ -26,18 +26,18 @@
   - _Rationale EN_: Incorrect: Server physical placement does not defeat Indonesian data subject statutory protections.
   - _Rationale ID_: Salah: Lokasi server tidak menghapus berlakunya hak pelindungan data warga/subjek data di Indonesia.
 - [   ] `opt_3`: **EN:** Deferred completely until bilateral tax treaties ratify cross-border electronic consumer privacy enforcement. | **ID:** Ditunda menunggu ratifikasi perjanjian perpajakan bilateral antarnegara mengenai penegakan aturan data digital.
-  - _Rationale EN_: Incorrect: UU 27/2022 took full effect October 2024 and PP 33/2026 transition concludes January 16, 2027.
-  - _Rationale ID_: Salah: UU PDP telah berlaku penuh sejak Oktober 2024 serta aturan pelaksana PP 33/2026 selesai masa penyesuaian 16 Januari 2027.
+  - _Rationale EN_: Incorrect: UU 27/2022 took full effect October 2024 and PP 33/2026 enters into force January 16, 2027.
+  - _Rationale ID_: Salah: UU PDP telah berlaku penuh sejak Oktober 2024 sedangkan aturan pelaksananya PP 33/2026 mulai berlaku efektif 16 Januari 2027.
 
-- **Explanation (EN)**: UU No. 27/2022 Article 2 establishes extraterritorial jurisdiction over processing outside Indonesia that produces legal consequences in Indonesia or affects Indonesian data subjects; PP No. 33/2026 (enacted July 16, 2026) sets operational rules with full enforcement January 16, 2027.
-- **Explanation (ID)**: Pasal 2 UU 27/2022 menjangkau subjek di luar yurisdiksi RI bila pemrosesan berdampak hukum di Indonesia; PP No. 33/2026 (disahkan 16 Juli 2026) merinci aturan teknisnya dengan masa transisi hingga 16 Januari 2027.
+- **Explanation (EN)**: UU No. 27/2022 Article 2 establishes extraterritorial jurisdiction over processing outside Indonesia that produces legal consequences in Indonesia or affects Indonesian data subjects; PP No. 33/2026 (promulgated July 16, 2026; 225 articles) enters into force January 16, 2027 after its six-month transition.
+- **Explanation (ID)**: Pasal 2 UU 27/2022 menjangkau subjek di luar yurisdiksi RI bila pemrosesan berdampak hukum di Indonesia; PP No. 33/2026 (225 pasal, diundangkan 16 Juli 2026) mulai berlaku efektif pada 16 Januari 2027 setelah masa peralihan enam bulan.
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_
 
 ---
 
-## UU-PDP-DPO-0002 — pdp_principles | L1 (Understand / conceptual)
+## UU-PDP-DPO-0002 — pdp_principles | L3 (Analyze / analytical)
 
 - **EN Stem**: An Indonesian fintech onboarding portal gathers: (1) full ID card name, (2) selfie liveness facial biometrics, (3) mobile number, and (4) digital bank statement balances. Under Article 4 UU PDP, which items count as Data Pribadi Spesifik?
 - **ID Stem**: Portal onboarding fintech mengumpulkan: (1) nama lengkap KTP, (2) biometrik wajah liveness selfie, (3) nomor ponsel, serta (4) data saldo keuangan pribadi. Berdasarkan Pasal 4 UU PDP, mana yang masuk Data Pribadi Spesifik?
@@ -167,7 +167,7 @@
 - [   ] `opt_1`: **EN:** Permitted because outpatient phone CSV lacks clinical codes. | **ID:** Diizinkan karena daftar nomor ponsel tanpa kode diagnosis klinis.
   - _Rationale EN_: Incorrect: Even general mobile numbers remain protected personal data tied to healthcare clinic attendance.
   - _Rationale ID_: Salah: Nomor HP merupakan data pribadi dan keterkaitannya dengan pasien klinik tetap dilindungi ketat.
-- [   ] `opt_2`: **EN:** Authorized automatically as legitimate hospital business interest once outpatient bills clear treasury. | **ID:** Otomatis sah atas dasar kepentingan usaha rumah sakit sesudah pasien melunasi seluruh tagihan berobat.
+- [   ] `opt_2`: **EN:** Valid under legitimate hospital business interest once outpatient invoices clear. | **ID:** Sah atas dasar kepentingan usaha rumah sakit sesudah pasien melunasi tagihan.
   - _Rationale EN_: Incorrect: Settling bills does not grant legitimate-interest authority to monetize patient phone lists externally.
   - _Rationale ID_: Salah: Pelunasan tagihan pasien tidak memberi dasar kepentingan sah untuk menjual kontak ke pihak ketiga.
 - [KEY] `opt_3`: **EN:** Breaches Article 16 Purpose Limitation by diverting queue contacts to external sales. | **ID:** Melanggar pembatasan tujuan Pasal 16 karena membelokkan nomor antrean ke jual-beli luar.
@@ -182,7 +182,7 @@
 
 ---
 
-## UU-PDP-DPO-0007 — pdp_principles | L1 (Understand / conceptual)
+## UU-PDP-DPO-0007 — pdp_principles | L3 (Analyze / situational_judgment)
 
 - **EN Stem**: An Indonesian logistics enterprise contracts a cloud payroll SaaS provider to compute monthly salaries according to the logistics firm schedules, rules, and tax inputs. Under UU PDP, who acts as Pengendali vs Prosesor?
 - **ID Stem**: Perusahaan logistik mengontrak penyedia SaaS payroll cloud untuk menghitung gaji bulanan mengikuti jadwal, kebijakan, dan data pajak dari perusahaan logistik tersebut. Menurut UU PDP, siapa Pengendali dan siapa Prosesornya?
@@ -190,7 +190,7 @@
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Tanggung Jawab Pengendali dan Prosesor | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Both parties shed Article 51 obligations cleanly once workers sign standard domestic employment contracts. | **ID:** Keduanya bebas dari kewajiban Pasal 51 begitu seluruh pegawai menandatangani perjanjian kerja standar.
+- [   ] `opt_0`: **EN:** Employment contracts waive Article 51 written DPA requirements between corporate units. | **ID:** Perjanjian kerja pegawai menggantikan kewajiban kontrak pemrosesan Pasal 51.
   - _Rationale EN_: Incorrect: Controllers remain accountable and must bind Processors contractually under Article 51.
   - _Rationale ID_: Salah: Pengendali tetap bertanggung jawab penuh dan wajib mengikat Prosesor lewat perjanjian pemrosesan data.
 - [   ] `opt_1`: **EN:** SaaS payroll vendors may train outside credit models on wages. | **ID:** Vendor payroll bebas melatih model skor kredit memakai data gaji.
@@ -393,7 +393,7 @@
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Batas Waktu Perbaikan 3×24 Jam | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Within 30 business days aligned cleanly with monthly SLIK OJK batch reporting updates. | **ID:** Paling lambat 30 hari kerja mengikuti siklus pembaruan pelaporan bulanan SLIK OJK lembaga keuangan.
+- [   ] `opt_0`: **EN:** Within 30 business days following monthly SLIK OJK financial batch updates. | **ID:** Maksimal 30 hari kerja mengikuti jadwal pelaporan bulanan SLIK OJK.
   - _Rationale EN_: Incorrect: 30 days mirrors foreign GDPR benchmarks rather than the stricter Indonesian 3×24 hour statutory window.
   - _Rationale ID_: Salah: Batas 30 hari bukan standar UU PDP Indonesia yang mewajibkan 3 × 24 jam.
 - [   ] `opt_1`: **EN:** Within 14 calendar days excluding statutory public holidays and bank settlement days. | **ID:** Paling lambat 14 hari kalender tidak termasuk hari libur nasional maupun akhir pekan operasional bank.
@@ -472,7 +472,7 @@
 
 ---
 
-## UU-PDP-DPO-0017 — pdp_rights | L2 (Apply / situational_judgment)
+## UU-PDP-DPO-0017 — pdp_rights | L4 (Evaluate / situational_judgment)
 
 - **EN Stem**: An e-commerce subscriber previously opted into promotional SMS alerts alongside owning an active paid delivery plan. She now withdraws marketing consent under Article 9. What must the platform ensure within 3 × 24 hours?
 - **ID Stem**: Pelanggan e-commerce yang pernah menyetujui SMS promosi kini menarik kembali persetujuan pemasaran berdasarkan Pasal 9 sembari mempertahankan paket langganan pengirimannya. Apa yang wajib dipastikan platform dalam 3 × 24 jam?
@@ -599,7 +599,7 @@
 - [KEY] `opt_0`: **EN:** Right to sue and claim civil damages (ganti rugi) for proven unlawful violations. | **ID:** Hak menggugat serta memperoleh ganti rugi perdata atas pelanggaran pemrosesan.
   - _Rationale EN_: Correct: Article 12 guarantees private civil remedy rights for proven breach harm.
   - _Rationale ID_: Benar: Pasal 12 memberikan hak subjek data untuk menggugat dan menerima ganti rugi apabila terjadi pelanggaran pemrosesan data pribadinya.
-- [   ] `opt_1`: **EN:** Grant 2% corporate turnover payouts automatically to users. | **ID:** Beri hak otomatis 2% pendapatan korporasi kepada tiap nasabah.
+- [   ] `opt_1`: **EN:** Mandatory statutory payout equal to 2% of corporate annual revenue per user. | **ID:** Hak memperoleh bagian langsung 2% omzet korporasi bagi tiap nasabah terdampak.
   - _Rationale EN_: Incorrect: Up to 2% annual revenue is the maximum administrative fine payable to the state, not automatic consumer payout.
   - _Rationale ID_: Salah: Batas maksimal 2% adalah denda administratif negara (Pasal 57), bukan nominal kompensasi otomatis perorangan.
 - [   ] `opt_2`: **EN:** Authority allowing injured individuals to seize company office hardware ahead of civil trials. | **ID:** Wewenang menyita perangkat keras komputer kantor perusahaan secara sepihak sebelum sidang pengadilan.
@@ -675,7 +675,7 @@
 
 ---
 
-## UU-PDP-DPO-0024 — pdp_rights | L1 (Understand / conceptual)
+## UU-PDP-DPO-0024 — pdp_rights | L3 (Analyze / analytical)
 
 - **EN Stem**: Compare (A) a public PT company generic office landline `+62-21-5550100` & generic `info@company.co.id`, versus (B) the Procurement Director personal mobile number & home NIK saved inside the vendor file. How does Article 1 classify them?
 - **ID Stem**: Bandingkan (A) nomor telepon kantor umum PT `+62-21-5550100` & `info@company.co.id`, dengan (B) nomor HP pribadi & NIK Direktur Pengadaan di berkas vendor. Bagaimana Pasal 1 UU PDP membedakannya?
@@ -773,7 +773,7 @@
 - [   ] `opt_0`: **EN:** Issue one generic press notice post-forensics at Day 45 rather than tracking 72-hour timelines. | **ID:** Menerbitkan siaran pers umum setelah investigasi forensik tuntas dalam 45 hari menggantikan notifikasi 72 jam.
   - _Rationale EN_: Incorrect: Waiting 45 days misses the binding 3 × 24 hour legal notification window.
   - _Rationale ID_: Salah: Penundaan 45 hari melampaui batas tegas maksimal 3 × 24 jam setelah kegagalan terdeteksi.
-- [   ] `opt_1`: **EN:** Notify internal software Processor engineering leads cleanly without escalating beyond corporate executives. | **ID:** Memberitahukan penyedia perangkat lunak prosesor secara internal tanpa pelaporan ke otoritas maupun subjek.
+- [   ] `opt_1`: **EN:** Notify corporate software vendors internally while keeping executive reviews private. | **ID:** Memberitahukan penyedia perangkat lunak prosesor secara internal tanpa laporan eksternal.
   - _Rationale EN_: Incorrect: External breach notification to Authority and impacted subjects is non-negotiable under Article 46.
   - _Rationale ID_: Salah: Notifikasi internal ke vendor tidak menggantikan kewajiban pelaporan hukum eksternal Pasal 46.
 - [KEY] `opt_2`: **EN:** Data Subjects and Supervisory Authority: exposed data, when/how, and handling steps. | **ID:** Subjek Data dan Lembaga Pengawas: data terungkap, waktu/cara, serta upaya penanganan.
@@ -936,7 +936,7 @@
 
 ---
 
-## UU-PDP-DPO-0033 — pdp_breach | L1 (Understand / conceptual)
+## UU-PDP-DPO-0033 — pdp_breach | L3 (Analyze / situational_judgment)
 
 - **EN Stem**: An insider broker deliberately steals 50,000 banking KYC profiles to sell them on an underground marketplace for financial gain. Beyond administrative corporate audits, which legal category in Articles 67–70 addresses this deliberate act?
 - **ID Stem**: Seorang oknum dalam sengaja mencuri 50.000 data KYC nasabah bank lalu memperjualbelikannya di forum gelap demi keuntungan pribadi. Di luar audit administratif korporasi, ketentuan Pasal 67–70 mana yang menjerat tindakan sengaja tersebut?
@@ -950,7 +950,7 @@
 - [   ] `opt_1`: **EN:** Mild non-punitive compliance notices granting thirty days of procedural cure. | **ID:** Hanya sanksi peringatan administratif tertulis ringan dengan masa perbaikan 30 hari tanpa unsur pidana.
   - _Rationale EN_: Incorrect: Intentional malicious data theft and sale trigger direct criminal prosecution.
   - _Rationale ID_: Salah: Pencurian dan jual-beli data pribadi dengan sengaja merupakan tindak pidana murni, bukan pelanggaran administratif ringan.
-- [   ] `opt_2`: **EN:** Cleared cleanly from prosecution whenever banks compensate clients via free credit monitoring. | **ID:** Bebas dari tuntutan pidana apabila bank memberi kompensasi layanan pemantauan kredit kepada para korban.
+- [   ] `opt_2`: **EN:** Exempt from prosecution once banks compensate clients via free credit monitoring. | **ID:** Bebas dari tuntutan pidana bila bank memberi layanan pemantauan kredit gratis.
   - _Rationale EN_: Incorrect: Victim compensation reduces civil tension without erasing statutory criminal prosecution for intentional theft.
   - _Rationale ID_: Salah: Pemulihan ganti rugi kepada korban tidak menghapus pertanggungjawaban tindak pidana pelaku.
 - [   ] `opt_3`: **EN:** Prosecuted criminally strictly if stolen records contain foreign citizen passport IDs. | **ID:** Hanya dipidana apabila data curian tersebut berasal dari warga negara asing pemegang paspor luar negeri.
@@ -1002,10 +1002,10 @@
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Preservasi Bukti Digital Insiden | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** VM disk snapshots replace external Authority and data subject breach notifications outright. | **ID:** Snapshot disk menggantikan penuh kewajiban mengirim pemberitahuan tertulis ke lembaga pengawas.
+- [   ] `opt_0`: **EN:** Snapshot disk backups fulfill regulatory security duties without external breach notices. | **ID:** Pencadangan snapshot disk menggantikan kewajiban notifikasi ke otoritas pengawas.
   - _Rationale EN_: Incorrect: Forensic snapshots guide accurate written reports rather than replacing Article 46 notice.
   - _Rationale ID_: Salah: Snapshot forensik menjadi bahan bukti penyusunan laporan tertulis, bukan pengganti notifikasi.
-- [   ] `opt_1`: **EN:** Infrastructure teams automatically lose cloud console backup access once VMs enter network quarantine. | **ID:** Insinyur kehilangan akses pencadangan otomatis setiap kali VM masuk karantina jaringan internal.
+- [   ] `opt_1`: **EN:** Infrastructure engineers lose cloud console backup access once VMs enter quarantine. | **ID:** Insinyur kehilangan akses pencadangan saat VM masuk karantina jaringan internal.
   - _Rationale EN_: Incorrect: Host isolation stops lateral attacker traffic while preserving controlled offline snapshot access.
   - _Rationale ID_: Salah: Isolasi jaringan justru menjaga host aman untuk pencitraan forensik tanpa menghapus data.
 - [KEY] `opt_2`: **EN:** Wiping destroys forensic evidence proving breach timing, method, and scope for Article 46. | **ID:** Pemformatan menghapus bukti forensik waktu, cara, dan cakupan data bagi laporan Pasal 46.
@@ -1098,7 +1098,7 @@
 - [   ] `opt_2`: **EN:** Leave KTP numbers intact provided gateway rate limits cap queries at 50 calls daily. | **ID:** Membolehkan pengembalian nomor KTP terbuka selama pembatasan tarif API dijaga 50 panggilan per hari.
   - _Rationale EN_: Incorrect: Rate limits slow bulk scraping yet fail fundamental necessity & confidentiality duties.
   - _Rationale ID_: Salah: Pembatasan kuota panggilan API tidak membenarkan pengiriman KTP ke pihak yang tidak berhak.
-- [KEY] `opt_3`: **EN:** Excessive data exposure violates minimization; trim JSON outputs cleanly with scoped auth. | **ID:** Paparan data berlebih melanggar minimisasi; pangkas output JSON dengan otorisasi ketat.
+- [KEY] `opt_3`: **EN:** Excessive exposure violates minimization; apply scoped field auth to trim JSON. | **ID:** Paparan berlebih melanggar minimisasi; pangkas output JSON dengan otorisasi ketat.
   - _Rationale EN_: Correct: API responses must expose strictly necessary fields per requester privilege (Article 16(2)(a) & 35).
   - _Rationale ID_: Benar: API hanya boleh mengembalikan atribut data yang benar-benar diperlukan oleh mitra dengan otentikasi lingkup terbatas.
 
@@ -1110,7 +1110,7 @@
 
 ---
 
-## UU-PDP-DPO-0039 — pdp_dpo | L1 (Remember / conceptual)
+## UU-PDP-DPO-0039 — pdp_dpo | L4 (Evaluate / situational_judgment)
 
 - **EN Stem**: An appellate compliance audit evaluates which Indonesian institutions are legally obligated to appoint a Pejabat Pelindungan Data Pribadi (DPO) under Article 53(1) UU PDP. Which criterion mandates DPO designation?
 - **ID Stem**: Audit kepatuhan menilai organisasi mana di Indonesia yang wajib menunjuk Pejabat Pelindungan Data Pribadi (PPDP/DPO) menurut Pasal 53 ayat (1) UU PDP. Kriteria mana yang mewajibkan penunjukan tersebut?
@@ -1127,7 +1127,7 @@
 - [KEY] `opt_2`: **EN:** Public services, OR regular systematic large-scale monitoring, OR large-scale Specific data. | **ID:** Pelayanan publik, ATAU pemantauan sistematis rutin skala besar, ATAU data spesifik skala besar.
   - _Rationale EN_: Correct: Article 53(1)(a)-(c) codifies those exact three legal triggers regardless of whether the entity hires external or internal DPOs.
   - _Rationale ID_: Benar: Pasal 53 ayat (1) huruf a-c menetapkan secara persis ketiga kriteria pemicu kewajiban penunjukan DPO/PPDP.
-- [   ] `opt_3`: **EN:** Compulsory for every small neighborhood coffee kiosk tracking over 100 guest Wi-Fi sessions annually. | **ID:** Wajib bagi setiap kedai kopi mikro yang mencatat lebih dari 100 sesi login Wi-Fi tamu dalam setahun.
+- [   ] `opt_3`: **EN:** Mandatory for mid-sized e-commerce SMEs logging routine daily parcel addresses. | **ID:** Wajib bagi toko daring UMKM yang sekadar mencatat alamat pengiriman pesanan.
   - _Rationale EN_: Incorrect: Small routine guest logs do not constitute "large-scale systematic monitoring or public service."
   - _Rationale ID_: Salah: Pengumpulan log ringan kafe kecil tidak termasuk pemantauan sistematis skala besar maupun layanan publik.
 
@@ -1139,7 +1139,7 @@
 
 ---
 
-## UU-PDP-DPO-0040 — pdp_dpo | L5 (Evaluate / complex_case)
+## UU-PDP-DPO-0040 — pdp_dpo | L4 (Evaluate / situational_judgment)
 
 - **EN Stem**: To economize headcount, a fintech CEO appoints the Head of Growth Marketing—who decides ad-broker targeting campaigns and bonus KPIs—as corporate Data Protection Officer (PPDP). Why does this breach Article 53 governance?
 - **ID Stem**: Untuk menghemat pos jabatan, CEO fintech mengangkat Kepala Divisi Pertumbuhan Pemasaran—yang menentukan sendiri target broker iklan serta bonus penjualan data—sebagai DPO perusahaan. Mengapa penunjukan rangkap ini menyalahi tata kelola Pasal 53?
@@ -1170,7 +1170,7 @@
 
 ## UU-PDP-DPO-0041 — pdp_dpo | L2 (Apply / situational_judgment)
 
-- **EN Stem**: A municipal transit authority plans deploying real-time facial-recognition cameras across 60 bus terminals matching commuter faces against law-enforcement watchlists automatically. What statutory assessment must finish BEFORE turn-on under Article 34?
+- **EN Stem**: A municipal transit authority plans deploying real-time facial-recognition cameras across 60 bus terminals matching commuter faces against watchlists. What statutory assessment must finish BEFORE turn-on under Article 34?
 - **ID Stem**: Otoritas transportasi kota berencana memasang kamera pengenalan wajah (facial recognition) real-time di 60 terminal bus guna mencocokkan wajah penumpang otomatis. Penilaian wajib apa yang harus diselesaikan SEBELUM sistem diaktifkan menurut Pasal 34?
 - **Correct Key(s)**: `opt_0`
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Pemicu Penilaian Dampak Risiko Tinggi | Clause: UNVERIFIED)
@@ -1237,7 +1237,7 @@
 - [   ] `opt_0`: **EN:** Author commercial marketing sales scripts alongside mobile HTML consent interface components. | **ID:** Menyetujui diskon komersial bisnis sekaligus menulis langsung kode komponen antarmuka aplikasi seluler.
   - _Rationale EN_: Incorrect: Engineering builds controls; DPO advises and verifies compliance independently.
   - _Rationale ID_: Salah: Implementasi teknis kode aplikasi dikerjakan tim rekayasa, bukan tanggung jawab operasional DPO.
-- [   ] `opt_1`: **EN:** Reject customer privacy complaints outright prior to checking legal processing basis inventories. | **ID:** Menolak langsung seluruh pengaduan subjek data sebelum memeriksa daftar dasar pemrosesan resmi.
+- [   ] `opt_1`: **EN:** Reject subject privacy complaints prior to checking processing basis registers. | **ID:** Menolak pengaduan subjek data sebelum memeriksa daftar dasar pemrosesan resmi.
   - _Rationale EN_: Incorrect: DPOs facilitate responsive rights resolution and regulatory cooperation.
   - _Rationale ID_: Salah: DPO bertugas memastikan aduan ditangani patuh terhadap prosedur dan tenggat undang-undang.
 - [KEY] `opt_2`: **EN:** Advise staff, monitor compliance, guide DPIA execution, and liaise with the Authority. | **ID:** Beri saran kepatuhan, pantau pelaksanaan UU PDP, kawal DPIA, serta hubungi otoritas.
@@ -1263,7 +1263,7 @@
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: DPO Internal vs Eksternal | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Allowed cleanly on condition that external privacy consultants bear personal liability for state 2% fines. | **ID:** Diperbolehkan asalkan konsultan eksternal mengambil alih penuh tanggung jawab pembayaran denda 2%.
+- [   ] `opt_0`: **EN:** Permitted on condition external consultants assume corporate 2% fine liability. | **ID:** Boleh asalkan konsultan eksternal mengambil alih tanggung jawab denda 2%.
   - _Rationale EN_: Incorrect: Statutory responsibility for compliance and fines stays strictly with the Controller.
   - _Rationale ID_: Salah: Tanggung jawab hukum atas pemrosesan dan potensi sanksi tetap berada di pundak Pengendali Data Pribadi.
 - [KEY] `opt_1`: **EN:** Permitted under Article 53(3), allowing qualified internal and/or external DPOs. | **ID:** Boleh menurut Pasal 53(3), yakni PPDP dapat berasal dari dalam atau luar Pengendali.
@@ -1284,24 +1284,24 @@
 
 ---
 
-## UU-PDP-DPO-0045 — pdp_dpo | L5 (Evaluate / complex_case)
+## UU-PDP-DPO-0045 — pdp_dpo | L4 (Evaluate / situational_judgment)
 
-- **EN Stem**: Before migrating 120,000 HR talent assessment records onto a cheap startup HR SaaS lacking SOC 2 / ISO 27001 controls, sub-processor lists, or Data Processing Agreement addenda, what duty obligates the hiring corporation to block go-live?
+- **EN Stem**: Before migrating 120,000 HR talent assessment records onto a low-cost HR SaaS lacking SOC 2 / ISO 27001 controls, sub-processor lists, or Data Processing Agreement addenda, what duty obligates the hiring firm to pause onboarding?
 - **ID Stem**: Sebelum memindahkan 120.000 data asesmen pegawai ke SaaS HR murah yang menolak memberi daftar sub-prosesor, bukti keamanan SOC 2 / ISO 27001, maupun kontrak DPA, kewajiban apa yang mengharuskan perusahaan menahan pemakaian?
 - **Correct Key(s)**: `opt_0`
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Uji Tuntas Vendor & DPA | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [KEY] `opt_0`: **EN:** Article 51 requires Controllers to vet Processor security and sign written DPAs upfront. | **ID:** Pasal 51 mewajibkan Pengendali menilai keamanan Prosesor serta meneken perjanjian tertulis.
-  - _Rationale EN_: Correct: Controllers cannot abdicate compliance by choosing cheap unvetted Processors without contractual & security guarantees.
+  - _Rationale EN_: Correct: Controllers cannot abdicate compliance by choosing unvetted Processors without contractual & security guarantees.
   - _Rationale ID_: Benar: Pengendali bertanggung jawab penuh memilih Prosesor yang memiliki jaminan keamanan memadai dan menyepakati batasan sub-prosesor secara tertulis.
-- [   ] `opt_1`: **EN:** Signed pricing quotes transfer 100% of statutory UU PDP compliance fines cleanly onto SaaS startups. | **ID:** Penandatanganan penawaran harga sudah otomatis memindahkan seluruh tanggung jawab hukum UU PDP kepada vendor SaaS.
+- [   ] `opt_1`: **EN:** Signed pricing quotes transfer statutory UU PDP compliance fines onto SaaS vendors. | **ID:** Penandatanganan penawaran harga memindahkan tanggung jawab hukum UU PDP ke vendor.
   - _Rationale EN_: Incorrect: Price quotes never shield a Controller from primary accountability over Processor negligence.
   - _Rationale ID_: Salah: Ketiadaan kontrol dan perjanjian DPA justru membebankan risiko kepatuhan langsung kepada Pengendali.
-- [   ] `opt_2`: **EN:** HR psychometric talent scores lie outside UU PDP whenever saved as decimal percentile statistics. | **ID:** Data psikometri bakat pegawai berada di luar lingkup UU PDP apabila disimpan sebagai nilai persentil.
+- [   ] `opt_2`: **EN:** HR psychometric talent scores lie outside UU PDP whenever saved as percentiles. | **ID:** Data psikometri bakat pegawai berada di luar lingkup UU PDP apabila disimpan sebagai nilai persentil.
   - _Rationale EN_: Incorrect: Talent evaluations tied to identifiable employees remain Personal Data.
   - _Rationale ID_: Salah: Hasil penilaian psikologis maupun kinerja yang terhubung ke nama karyawan merupakan Data Pribadi.
-- [   ] `opt_3`: **EN:** Sub-processor lists operate cleanly as protected vendor trade secrets concealed from client auditors. | **ID:** Daftar sub-prosesor cloud merupakan rahasia dagang vendor yang tidak perlu diketahui oleh klien Pengendali.
+- [   ] `opt_3`: **EN:** Sub-processor lists operate as protected vendor trade secrets concealed from client audit. | **ID:** Daftar sub-prosesor cloud merupakan rahasia dagang vendor yang tertutup bagi klien.
   - _Rationale EN_: Incorrect: Controllers must authorize and maintain visibility over downstream sub-processors holding their subjects data.
   - _Rationale ID_: Salah: Prosesor tidak boleh menunjuk sub-prosesor lain secara diam-diam tanpa persetujuan Pengendali.
 
@@ -1313,29 +1313,29 @@
 
 ---
 
-## UU-PDP-DPO-0046 — pdp_dpo | L1 (Understand / conceptual)
+## UU-PDP-DPO-0046 — pdp_dpo | L3 (Analyze / situational_judgment)
 
-- **EN Stem**: Under Articles 58–60 of UU PDP (and operationalized via PP 33/2026 framework), how is the Indonesian Supervisory Authority positioned and what enforcement powers does it hold?
-- **ID Stem**: Mengacu Pasal 58–60 UU PDP serta kerangka aturan pelaksana PP 33/2026, bagaimana posisi kelembagaan Lembaga Penyelenggara PDP Indonesia dan apa wewenang utamanya?
+- **EN Stem**: Under Articles 58–60 of UU PDP (operationalized through PP No. 33/2026 entering into force January 16, 2027), how is the Indonesian Supervisory Authority positioned and what enforcement powers does it hold?
+- **ID Stem**: Mengacu Pasal 58–60 UU PDP (beserta tata laksana PP No. 33/2026 yang efektif 16 Januari 2027), bagaimana posisi kelembagaan Lembaga Penyelenggara PDP Indonesia dan apa wewenang utamanya?
 - **Correct Key(s)**: `opt_3`
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Kedudukan & Kewenangan Lembaga Pengawas | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Operates as a voluntary industry consortium funded by tech firms lacking binding enforcement powers. | **ID:** Berbentuk asosiasi sukarela industri teknologi yang sekadar memberi saran etika tanpa wewenang sanksi.
-  - _Rationale EN_: Incorrect: Statutory Articles 59–60 establish mandatory public inspection and enforceable penalty authority.
-  - _Rationale ID_: Salah: Pasal 59–60 memberikan kewenangan hukum negara yang mengikat mencakup pemanggilan, pemeriksaan, dan sanksi administratif.
-- [   ] `opt_1`: **EN:** Delegates statutory audit powers downward to regional municipal commercial trade registration bureaus. | **ID:** Melimpahkan penyusunan kebijakan privasi nasional kepada dinas perdagangan pemerintah kabupaten.
-  - _Rationale EN_: Incorrect: National PDP supervision operates through unified central Presidential authority coordination.
-  - _Rationale ID_: Salah: Pengawasan kepatuhan UU PDP diselenggarakan terpusat oleh lembaga pengawas nasional sesuai arahan Presiden.
-- [   ] `opt_2`: **EN:** Exercises direct criminal incarceration trials replacing regional prosecutors and judicial district courts. | **ID:** Memiliki wewenang menjatuhkan vonis pidana penjara langsung menggantikan jaksa dan pengadilan negeri.
-  - _Rationale EN_: Incorrect: Criminal violations follow law enforcement investigation & judicial courts, while the Authority enforces administrative sanctions.
-  - _Rationale ID_: Salah: Lembaga Pengawas mengeksekusi sanksi administratif, sedangkan proses pidana tetap dijalani aparat penegak hukum dan peradilan pidana.
+- [   ] `opt_0`: **EN:** Operates inside a Komdigi technical directorate lacking independent administrative fine power. | **ID:** Berada di bawah direktorat teknis kementerian tanpa kewenangan sanksi administratif mandiri.
+  - _Rationale EN_: Incorrect: Statutory Articles 58–60 establish an independent institution reporting directly to the President with binding Article 57 enforcement authority.
+  - _Rationale ID_: Salah: Pasal 58–60 menetapkan lembaga yang berada di bawah Presiden langsung dengan kewenangan audit serta sanksi administratif mandiri.
+- [   ] `opt_1`: **EN:** Delegates audit and Article 57 administrative fining to provincial Diskominfo offices. | **ID:** Melimpahkan penyidikan kepatuhan dan denda Pasal 57 kepada Dinas Kominfo pemerintah daerah.
+  - _Rationale EN_: Incorrect: National PDP supervision is mandated to the central Presidential Supervisory Body rather than decentralized to provincial Diskominfo offices.
+  - _Rationale ID_: Salah: Penegakan sanksi administratif PDP dilaksanakan lembaga pengawas nasional di bawah Presiden, bukan didesentralisasikan ke dinas daerah.
+- [   ] `opt_2`: **EN:** Imposes criminal prison sentences and civil compensation directly bypassing courts. | **ID:** Menjatuhkan pidana penjara sekaligus ganti rugi perdata secara langsung tanpa pengadilan.
+  - _Rationale EN_: Incorrect: Criminal violations follow law enforcement investigation and judicial courts, while the Authority enforces administrative sanctions.
+  - _Rationale ID_: Salah: Lembaga Pengawas mengeksekusi sanksi administratif, sedangkan proses pidana dan gugatan perdata ditempuh melalui peradilan.
 - [KEY] `opt_3`: **EN:** Reports directly to the President with audit, summons, and Art. 57 sanctioning authority. | **ID:** Bertanggung jawab ke Presiden dengan wewenang audit, pemanggilan, dan sanksi Pasal 57.
   - _Rationale EN_: Correct: Articles 58–60 anchor the authority directly under Presidential oversight holding full supervisory and sanctioning jurisdiction.
   - _Rationale ID_: Benar: Pasal 58-60 menempatkan lembaga pengawas PDP di bawah dan bertanggung jawab kepada Presiden untuk mengawasi, mengaudit, memediasi aduan, hingga menjatuhkan sanksi administratif.
 
-- **Explanation (EN)**: Articles 58–60 designate a Presidentially appointed supervisory institution tasked with policy formulation, compliance audits, cross-authority enforcement, dispute mediation, and imposition of Article 57 administrative sanctions.
-- **Explanation (ID)**: Pasal 58–60 menetapkan lembaga pengawas yang bertanggung jawab kepada Presiden dengan tugas perumusan kebijakan, pengawasan kepatuhan, penyidikan administratif, serta penjatuhan sanksi Pasal 57.
+- **Explanation (EN)**: Articles 58–60 designate a Presidentially appointed supervisory institution tasked with policy formulation, compliance audits, cross-authority enforcement, dispute mediation, and imposition of Article 57 administrative sanctions, operationalized under PP No. 33/2026.
+- **Explanation (ID)**: Pasal 58–60 menetapkan lembaga pengawas yang bertanggung jawab kepada Presiden untuk perumusan kebijakan, pengawasan kepatuhan, penyidikan administratif, serta penjatuhan sanksi Pasal 57 yang dirinci dalam PP No. 33/2026.
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_
@@ -1344,8 +1344,8 @@
 
 ## UU-PDP-DPO-0047 — pdp_dpo | L2 (Apply / situational_judgment)
 
-- **EN Stem**: Following enactment of Government Regulation PP No. 33 Tahun 2026 (July 16, 2026; 225 articles with a six-month transition ending January 16, 2027), a bank CEO suggests waiting until February 2027 to start updating RoPA and vendor contracts. What should DPO advise?
-- **ID Stem**: Pasca disahkannya PP No. 33 Tahun 2026 pada 16 Juli 2026 (225 pasal dengan masa transisi 6 bulan s.d. 16 Januari 2027), direksi bank mengusulkan menunggu Februari 2027 baru mulai membenahi RoPA dan perjanjian vendor. Bagaimana saran DPO?
+- **EN Stem**: Following promulgation of Government Regulation PP No. 33 Tahun 2026 on July 16, 2026 (225 articles, entering into force January 16, 2027 per its six-month transition), a bank CEO suggests waiting until February 2027 to start updating RoPA and vendor contracts. What should DPO advise?
+- **ID Stem**: Pasca diundangkannya PP No. 33 Tahun 2026 pada 16 Juli 2026 (225 pasal, mulai berlaku efektif 16 Januari 2027 setelah masa peralihan enam bulan), direksi bank mengusulkan menunggu Februari 2027 baru mulai membenahi RoPA dan perjanjian vendor. Bagaimana saran DPO?
 - **Correct Key(s)**: `opt_2`
 - **Primary Reference**: `REF-UU-PDP-27-2022` — Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026 (Section: Kesiapan Kepatuhan Menuju 16 Januari 2027 | Clause: UNVERIFIED)
 
@@ -1353,18 +1353,18 @@
 - [   ] `opt_0`: **EN:** Limit bank readiness strictly to footer policy phrasing since PP 33/2026 skips backend DPIA records. | **ID:** Batasi pembenahan khusus di teks footer situs sebab PP 33/2026 menghapus kewajiban inventaris DPIA.
   - _Rationale EN_: Incorrect: Implementing rules operationalize RoPA, DPIA, controller/processor rules, and rights procedures in detail.
   - _Rationale ID_: Salah: PP 33/2026 justru merinci tata cara operasional RoPA, DPIA, kewajiban pengendali/prosesor, dan hak subjek data.
-- [   ] `opt_1`: **EN:** Delegate PP 33/2026 schedule tracking automatically onto external SaaS hosting teams without governance. | **ID:** Menyerahkan pemantauan tenggat PP 33/2026 sepenuhnya ke vendor cloud tanpa pengawasan direksi.
+- [   ] `opt_1`: **EN:** Delegate PP 33/2026 milestone tracking solely onto external SaaS hosting vendors. | **ID:** Serahkan pemantauan tenggat PP 33/2026 kepada vendor hosting SaaS eksternal.
   - _Rationale EN_: Incorrect: Board and DPO governance remains non-delegable across the six-month transition.
   - _Rationale ID_: Salah: Tanggung jawab kepatuhan transisi PP tetap berada di pengawasan internal pengurus serta DPO.
 - [KEY] `opt_2`: **EN:** Close RoPA, DPIA, DSAR, and vendor DPA gaps actively prior to January 16, 2027. | **ID:** Tuntaskan RoPA, DPIA, DSAR, dan DPA vendor secara aktif sebelum 16 Januari 2027.
-  - _Rationale EN_: Correct: Waiting until after the transition expires guarantees day-one non-compliance under both UU 27/2022 and PP 33/2026.
-  - _Rationale ID_: Benar: Masa transisi 6 bulan bertujuan menyelesaikan kesiapan sistemik sebelum tanggal efektif penuh 16 Januari 2027, bukan menunda pekerjaan hingga tenggat lewat.
-- [   ] `opt_3`: **EN:** Delay operational privacy spending cleanly until February 2027 because UU 27/2022 carries zero force today. | **ID:** Menahan seluruh anggaran kepatuhan hingga Februari 2027 sebab UU 27/2022 belum berlaku sama sekali.
-  - _Rationale EN_: Incorrect: UU No. 27/2022 itself took effect October 2024; PP 33/2026 adds detailed implementing mechanics.
-  - _Rationale ID_: Salah: UU PDP No. 27/2022 telah efektif sejak Oktober 2024, dan PP 33/2026 menuntut kesiapan teknis tuntas pada Januari 2027.
+  - _Rationale EN_: Correct: Waiting until after the January 16, 2027 effective date guarantees non-compliance under both UU 27/2022 and PP 33/2026.
+  - _Rationale ID_: Benar: Masa peralihan 6 bulan bertujuan menuntaskan kesiapan sebelum PP 33/2026 efektif berlaku pada 16 Januari 2027, bukan menunda pekerjaan hingga tenggat lewat.
+- [   ] `opt_3`: **EN:** Delay compliance spending until after January 16, 2027 when PP 33/2026 first applies. | **ID:** Tunda belanja kepatuhan hingga PP 33/2026 mulai berlaku efektif pada 16 Januari 2027.
+  - _Rationale EN_: Incorrect: UU No. 27/2022 itself took effect October 2024; the 6-month transition exists to finish readiness before Jan 16, 2027.
+  - _Rationale ID_: Salah: UU PDP No. 27/2022 telah efektif sejak Oktober 2024 dan masa peralihan 6 bulan diberikan untuk penyesuaian sebelum 16 Januari 2027.
 
-- **Explanation (EN)**: Enacted July 16, 2026, PP No. 33/2026 details operational UU PDP obligations across 225 articles and grants a 6-month transition period ending January 16, 2027—the window for closing RoPA, DPIA, DSAR, and vendor DPA gaps.
-- **Explanation (ID)**: PP No. 33 Tahun 2026 (225 pasal, ditetapkan 16 Juli 2026) memberi masa transisi 6 bulan hingga 16 Januari 2027 agar Pengendali merampungkan RoPA, DPIA, prosedur DSAR, dan adendum DPA vendor.
+- **Explanation (EN)**: Promulgated July 16, 2026, PP No. 33/2026 sets out operational UU PDP obligations across 225 articles and enters into force January 16, 2027—leaving six months for closing RoPA, DPIA, DSAR, and vendor DPA gaps.
+- **Explanation (ID)**: PP No. 33 Tahun 2026 (225 pasal, diundangkan 16 Juli 2026) mulai berlaku efektif 16 Januari 2027 setelah masa peralihan 6 bulan untuk menuntaskan RoPA, DPIA, DSAR, dan adendum DPA vendor.
 
 - **SME Decision**: `[ ] APPROVE  [ ] REVISE  [ ] REJECT` | **Reviewer ID**: _________ | **Date**: _________
 - **SME Rubric Notes**: _None_
@@ -1429,7 +1429,7 @@
 
 ---
 
-## UU-PDP-DPO-0050 — pdp_dpo | L5 (Analyze / complex_case)
+## UU-PDP-DPO-0050 — pdp_dpo | L4 (Evaluate / situational_judgment)
 
 - **EN Stem**: Auditing 18 cloud SaaS vendors storing Indonesian consumer data overseas, a DPO finds 12 sit covered by signed cross-border contractual safeguards, 4 operate in jurisdictions awaiting adequacy confirmation without executed SCCs, and 2 allow regional Singapore backups alongside explicit opt-in notices. Which subset poses immediate Article 56 remediation priority?
 - **ID Stem**: Mengaudit 18 vendor SaaS cloud penyimpan data konsumen RI di luar negeri, DPO menemukan 12 sudah terikat klausul pengamanan lintas batas mengikat, 4 belum memiliki penetapan kesetaraan negara maupun klausul kontrak (SCC), dan 2 memakai persetujuan eksplisit. Kelompok mana yang menjadi prioritas perbaikan segera Pasal 56?
