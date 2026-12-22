@@ -252,7 +252,7 @@ export async function submitCommunityScore(
   try {
     parsed = (await res.json()) as { ok?: boolean; status?: string; error?: string };
   } catch {
-    parsed = { ok: true, status: 'PENDING' };
+    parsed = { ok: true, status: 'APPROVED' };
   }
   if (parsed.ok === false) {
     return {
@@ -265,13 +265,25 @@ export async function submitCommunityScore(
     };
   }
   markSubmissionShared(payload.submissionId);
+  try {
+    localStorage.removeItem(CACHE_KEY);
+  } catch {
+    // Ignore storage error
+  }
+  const finalStatus = parsed.status || 'APPROVED';
   return {
     ok: true,
-    status: parsed.status || 'PENDING',
-    message: {
-      en: 'Submitted cleanly! Your score enters the moderation queue (PENDING → APPROVED) before appearing publicly.',
-      id: 'Berhasil dikirim! Skor Anda masuk antrean moderasi (PENDING → APPROVED) sebelum tampil di beranda publik.',
-    },
+    status: finalStatus,
+    message:
+      finalStatus === 'PENDING'
+        ? {
+            en: 'Submitted cleanly! Your score enters the moderation queue (PENDING → APPROVED) before appearing publicly.',
+            id: 'Berhasil dikirim! Skor Anda masuk antrean moderasi (PENDING → APPROVED) sebelum tampil di beranda publik.',
+          }
+        : {
+            en: 'Submitted cleanly! Your score is now APPROVED and listed on the public Community Scoreboard.',
+            id: 'Berhasil dikirim! Skor Anda langsung berstatus APPROVED dan tampil di Papan Skor Komunitas.',
+          },
   };
 }
 

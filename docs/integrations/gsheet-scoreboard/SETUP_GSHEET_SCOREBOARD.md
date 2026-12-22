@@ -4,7 +4,7 @@ Panduan ringkas (~5 menit) untuk mengaktifkan fitur **opt-in** papan skor komuni
 
 > **Prinsip Privasi & Keamanan**:
 > - Gunakan **Google Sheet baru yang terpisah khusus** untuk Competency Desk (jangan dicampur dengan file kerja, data gaji, atau Google Drive sensitif).
-> - Semua kiriman baru otomatis masuk berstatus **`PENDING`** (antrean moderasi). Skor tidak akan muncul ke publik sampai pengelola mengubah kolom `status` menjadi **`APPROVED`**.
+> - Kiriman yang lolos validasi server otomatis berstatus **`APPROVED`** sehingga langsung tampil di beranda publik (tetap tersedia dropdown **`PENDING` / `APPROVED` / `REJECTED`** untuk moderasi/penghapusan jika diperlukan).
 > - Tidak ada email, nomor HP, NIK, maupun riwayat jawaban yang dikirim atau ditampilkan.
 
 ---
@@ -36,7 +36,6 @@ Panduan ringkas (~5 menit) untuk mengaktifkan fitur **opt-in** papan skor komuni
 4. Setelah deploy selesai, aplikasi otomatis mengaktifkan tombol **Bagikan Skor ke Publik** dan memuat skor `APPROVED` pada halaman Beranda.
 
 ## Langkah 5 — Moderasi & Pemeliharaan Berkala
-- **Moderasi Harian/Mingguan**: Periksa baris baru dengan status `PENDING`.
-  - Pastikan kolom `alias` bebas dari PII (email, nomor HP/NIK, nama asli orang lain) atau spam, lalu ubah `status` menjadi **`APPROVED`** (atau `REJECTED` dengan catatan di `moderatorNote`).
-  - Catatan: Cache publik `CacheService` berdurasi `300 detik` (5 menit), jadi baris `APPROVED` baru akan tampil dalam ~5 menit.
+- **Peninjauan Berkala (Post-Moderation)**: Kiriman baru yang lolos validasi otomatis berstatus **`APPROVED`** dan langsung membersihkan cache feed agar segera tampil.
+  - Jika ada entri yang perlu disembunyikan, ubah `status` menjadi **`REJECTED`** (dengan catatan opsional di `moderatorNote`) atau hapus barisnya; perubahan tampil maksimal ~5 menit sesuai `CacheService` 300 detik.
 - **Pengarsipan Berkala**: Jika baris melebihi beberapa ribu entri, pindahkan baris lama ke sheet arsip (`Archive-YYYY`) agar kinerja Google Sheet dan respons JSON tetap cepat.

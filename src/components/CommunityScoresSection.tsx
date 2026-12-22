@@ -78,8 +78,8 @@ export const CommunityScoresSection: React.FC<CommunityScoresSectionProps> = ({ 
           </div>
           <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
             {lang === 'id'
-              ? 'Skor latihan yang dibagikan secara sukarela setelah moderasi (tanpa email, tanpa NIK, tanpa pelacakan otomatis).'
-              : 'Voluntary, moderated practice scores shared explicitly by learners (zero automatic tracking, zero PII).'}
+              ? 'Skor latihan yang dibagikan secara sukarela oleh peserta (tanpa email, tanpa NIK, tanpa pelacakan otomatis).'
+              : 'Voluntary practice scores shared explicitly by learners (zero automatic tracking, zero PII).'}
           </p>
         </div>
 
@@ -147,8 +147,8 @@ export const CommunityScoresSection: React.FC<CommunityScoresSectionProps> = ({ 
           className="rounded-lg border border-slate-200 bg-slate-50 p-4 text-xs text-slate-600 dark:border-slate-800 dark:bg-slate-900/70 dark:text-slate-300"
         >
           {lang === 'id'
-            ? 'Belum ada skor terverifikasi moderasi yang dibagikan pada filter ini. Selesaikan simulasi dan gunakan tombol "Bagikan Skor ke Publik" untuk berpartisipasi.'
-            : 'No moderated community scores match this filter yet. Complete a session and use "Share Score Publicly" to opt in.'}
+            ? 'Belum ada skor komunitas yang dibagikan pada filter ini. Selesaikan simulasi dan gunakan tombol "Bagikan Skor ke Publik" untuk berpartisipasi.'
+            : 'No community scores match this filter yet. Complete a session and use "Share Score Publicly" to opt in.'}
         </div>
       ) : (
         <div className="space-y-3">

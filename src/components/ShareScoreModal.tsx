@@ -218,8 +218,8 @@ export const ShareScoreModal: React.FC<ShareScoreModalProps> = ({
             />
             <span className="leading-relaxed">
               {lang === 'id'
-                ? 'Saya sadar dan menyetujui bahwa ringkasan skor latihan & alias ini akan dikirim ke layanan eksternal Google Sheet milik pengelola untuk ditampilkan secara publik setelah moderasi (sesuai prinsip persetujuan eksplisit UU PDP).'
-                : 'I explicitly consent that this practice score summary and chosen alias will be transmitted to the maintainer’s external Google Sheet and displayed publicly after moderation.'}
+                ? 'Saya sadar dan menyetujui bahwa ringkasan skor latihan & alias ini akan dikirim ke layanan eksternal Google Sheet milik pengelola untuk ditampilkan secara publik di Papan Skor Komunitas (sesuai prinsip persetujuan eksplisit UU PDP).'
+                : 'I explicitly consent that this practice score summary and chosen alias will be transmitted to the maintainer’s external Google Sheet and displayed publicly on the Community Scoreboard.'}
             </span>
           </label>
 
@@ -244,8 +244,8 @@ export const ShareScoreModal: React.FC<ShareScoreModalProps> = ({
                   ? 'Status lokal: Skor sesi ini sudah pernah dikirim.'
                   : 'Local status: This attempt was already submitted.'
                 : lang === 'id'
-                  ? 'Masuk antrean moderasi PENDING sebelum tampil.'
-                  : 'Enters PENDING moderation queue before public listing.'}
+                  ? 'Otomatis berstatus APPROVED & tampil di beranda publik.'
+                  : 'Auto-APPROVED for immediate public scoreboard listing.'}
             </span>
             <div className="flex gap-2">
               <button

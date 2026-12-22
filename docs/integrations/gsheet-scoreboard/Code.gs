@@ -4,7 +4,8 @@
  *
  * Security & Privacy Properties:
  * - Zero PII collected (no email, phone, NIK, IP logging, or profile IDs).
- * - All incoming submissions land strictly in `PENDING` status for human review.
+ * - Incoming submissions passing server validation are automatically set to `APPROVED`
+ *   (status column C retains `PENDING` / `APPROVED` / `REJECTED` dropdown for post-moderation).
  * - `doGet` returns ONLY `APPROVED` rows (never exposing `submissionId` or `moderatorNote`).
  * - Protects against CSV/Sheet formula injection (`=`, `+`, `-`, `@`, tab, CR).
  * - Includes LockService mutex, submissionId deduplication, and hourly rate cap.
@@ -133,7 +134,7 @@ function doPost(e) {
       let hourCount = 0;
       for (let i = 0; i < recent.length; i++) {
         if (String(recent[i][0]) === submissionId) {
-          return jsonResponse({ ok: true, status: 'PENDING', submissionId, deduplicated: true });
+          return jsonResponse({ ok: true, status: 'APPROVED', submissionId, deduplicated: true });
         }
         const ts = Date.parse(String(recent[i][1]));
         if (Number.isFinite(ts) && ts >= oneHourAgoMs) hourCount++;
@@ -149,7 +150,7 @@ function doPost(e) {
     sheet.appendRow([
       submissionId,
       receivedAt,
-      'PENDING',
+      'APPROVED',
       alias,
       isAnonymous,
       trackId,
@@ -165,7 +166,11 @@ function doPost(e) {
       '',
     ]);
 
-    return jsonResponse({ ok: true, status: 'PENDING', submissionId });
+    try {
+      CacheService.getScriptCache().remove(CACHE_KEY_APPROVED);
+    } catch (_) {}
+
+    return jsonResponse({ ok: true, status: 'APPROVED', submissionId });
   } catch (err) {
     return jsonResponse({ ok: false, status: 'SERVER_ERROR', error: String(err && err.message ? err.message : err) });
   } finally {
