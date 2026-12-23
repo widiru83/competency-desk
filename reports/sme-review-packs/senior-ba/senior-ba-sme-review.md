@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — SENIOR-BA (v1.0.8)
+# SME Offline Review Sheet — SENIOR-BA (v1.0.10)
 
-- **Generated**: `2026-12-22T10:31:58.418Z`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `0194e9247b9536eafc9e8fb3f415e604f4cfb5034669e40d988622c96d8f8d44`
+- **Generated**: `2026-12-23T12:31:43.283Z`
+- **Package Version**: `v1.0.10`
+- **Package SHA-256**: `7117986d06cbc1404d583df657ec17689742e1b7359d9005ede5047c4031206c`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

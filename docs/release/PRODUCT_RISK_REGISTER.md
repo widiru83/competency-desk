@@ -1,4 +1,4 @@
-# Product Risk Register — Competency Desk (`v1.0.8`)
+# Product Risk Register — Competency Desk (`v1.0.10`)
 
 | ID | Risk | Severity | Mitigation | Current Status |
 |---|---|---|---|---|

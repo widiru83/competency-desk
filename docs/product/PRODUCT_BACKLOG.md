@@ -1,4 +1,4 @@
-# Product Backlog — Competency Desk (`v1.0.8`)
+# Product Backlog — Competency Desk (`v1.0.10`)
 
 | ID | Work Item | Priority | Status | Notes / Verification |
 |---|---|---|---|---|

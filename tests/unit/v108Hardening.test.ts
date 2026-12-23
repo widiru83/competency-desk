@@ -27,7 +27,7 @@ import { auditQuestionBank } from '../../src/validation/questionValidator';
 const ROOT = path.resolve(process.cwd());
 
 function loadPack(slug: string): QuestionItem[] {
-  const gz = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.9.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.10.json.gz');
   const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     questions: QuestionItem[];
   };
@@ -227,13 +227,13 @@ describe('v1.0.8 Post-Download UX, Discipline Distractors, Pilot Cleanup & Opt-I
       createdAt: '2026-12-22T00:00:00.000Z',
     });
 
-    const pmpGz = fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/questions-v1.0.9.json.gz'));
+    const pmpGz = fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/questions-v1.0.10.json.gz'));
     const pmpManifest = JSON.parse(
       fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/manifest.json'), 'utf8')
     ) as QuestionPackageManifest;
 
     vi.spyOn(packageManager, 'fetchAvailablePackageIndex').mockResolvedValue({
-      catalogVersion: '1.0.9',
+      catalogVersion: '1.0.10',
       generatedAt: '2026-12-22T00:00:00.000Z',
       packages: [pmpManifest],
     });
@@ -243,16 +243,15 @@ describe('v1.0.8 Post-Download UX, Discipline Distractors, Pilot Cleanup & Opt-I
       persisted: true,
     });
     vi.spyOn(packageManager, 'downloadAndInstallPackage').mockImplementation(async () => {
-      const rec = await importLocalPackageBytes('questions-v1.0.9.json.gz', new Uint8Array(pmpGz));
+      const rec = await importLocalPackageBytes('questions-v1.0.10.json.gz', new Uint8Array(pmpGz));
       return rec;
     });
 
     render(React.createElement(MemoryRouter, null, React.createElement(DownloadCenterPage)));
 
-    const pmpRow = await waitFor(() => screen.getByTestId('pack-row-PMP'));
+    await waitFor(() => screen.getByTestId('pack-row-PMP'));
     expect(screen.getByTestId('maturity-badge-PMP')).toHaveTextContent(/Kurasi Mendalam/i);
-    const dlBtn = pmpRow.querySelector('button:last-of-type')!;
-    fireEvent.click(dlBtn);
+    fireEvent.click(screen.getByTestId('download-pack-PMP'));
 
     const banner = await waitFor(() => screen.getByTestId('post-download-next-steps'));
     expect(banner).toHaveTextContent(/Paket PMP .* siap digunakan secara offline/i);
@@ -261,6 +260,6 @@ describe('v1.0.8 Post-Download UX, Discipline Distractors, Pilot Cleanup & Opt-I
 
     expect((await db.userProfile.get('local-user'))?.displayName).toBe('Widi Raspito Utomo');
     expect((await db.bookmarks.get('PMP-0001'))?.note).toBe('Persist v1.0.7 note');
-    expect((await db.installedPackages.get('pkg-pmp'))?.version).toBe('1.0.9');
+    expect((await db.installedPackages.get('pkg-pmp'))?.version).toBe('1.0.10');
   });
 });

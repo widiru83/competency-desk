@@ -1,7 +1,7 @@
-# Quality Assurance Register — Competency Desk (`v1.0.8`)
+# Quality Assurance Register — Competency Desk (`v1.0.10`)
 
-- **Gate Tooling**: `scripts/content-validation/validate-all.mjs`, `scripts/academic-audit/run-audit.mjs`, `scripts/academic-audit/export-sme-pack.mjs`, `scripts/academic-audit/import-sme-pack.mjs`, `src/validation/questionValidator.ts`, `tests/academic/pilotPacks.test.ts`, `tests/unit/v105Hardening.test.ts`, `tests/unit/v106Hardening.test.ts`, `tests/unit/v107Hardening.test.ts`, `tests/unit/v108Hardening.test.ts`.
-- **Structural & Duplicate Metrics (`v1.0.8` across all 218 packs / 10,934 items)**:
+- **Gate Tooling**: `scripts/content-validation/validate-all.mjs`, `scripts/academic-audit/run-audit.mjs`, `scripts/academic-audit/export-sme-pack.mjs`, `scripts/academic-audit/import-sme-pack.mjs`, `src/validation/questionValidator.ts`, `tests/academic/pilotPacks.test.ts`, `tests/unit/v105Hardening.test.ts`, `tests/unit/v106Hardening.test.ts`, `tests/unit/v107Hardening.test.ts`, `tests/unit/v108Hardening.test.ts`, `tests/unit/v1010Consolidated.test.ts`.
+- **Structural & Duplicate Metrics (`v1.0.10` across all 218 packs / 10,934 items)**:
   - `structuralErrors`: **`0`**
   - `nearDuplicates` (`>= 0.78` Jaccard 3-gram similarity): **`0`**
   - Pairwise check ceiling transparency (`MAX_SIMILARITY_ITEMS = 600`): emits explicit `similarityCheckTruncated` warning above 600 items.

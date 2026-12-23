@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-risk",
   "trackId": "MBM-RISK",
-  "version": "1.0.9",
-  "publishedAt": "2026-12-22T14:37:13.682Z",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-23T12:31:41.565Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34806,
-  "uncompressedSizeBytes": 442202,
-  "sha256": "3b698e32a12099f8aaae20cb1b2e44b84b8ee63e8d1e7522c073674737e0b828",
-  "uncompressedSha256": "bf6d0fd3d409715708489dbe9662f209e194f4b71c66a129f9e98f344cb7a1b8",
+  "compressedSizeBytes": 34807,
+  "uncompressedSizeBytes": 442203,
+  "sha256": "3b8e7db0603f986de757f1e595d480ae1a4e0b6fde8023ca99acd698530848b4",
+  "uncompressedSha256": "9d023b266104f60e0c1e3d084f156c94087a497dbca0fd92829d7a776c8701cf",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-risk/questions-v1.0.9.json.gz",
+  "downloadPath": "question-packs/mbm-risk/questions-v1.0.10.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.9",
-      "date": "2026-12-22",
+      "version": "1.0.10",
+      "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

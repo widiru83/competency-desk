@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — CISSP (v1.0.8)
+# SME Review Rubric Checklist — CISSP (v1.0.10)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **50** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `CISSP`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `26e6bfba9f2e0fa6037001759bff6efab632193978c7c94a3fe07a367e79444f`
+- **Package Version**: `v1.0.10`
+- **Package SHA-256**: `40973be767b97d94493c3188ecc81a8037c14c51b730d57c1fdc79f8a91a3c42`
 - **Total Items in Pack**: `50`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_

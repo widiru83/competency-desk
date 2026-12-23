@@ -40,6 +40,12 @@ export interface QuestionBankAuditReport {
   similarityCheckTruncated?: boolean;
   similarityCheckCapWarning?: string;
   duplicateReferenceSectionCount?: number;
+  maxStemOpener5Count?: number;
+  duplicateDecisionProblems?: number;
+  duplicateReasoningPatterns?: number;
+  crossDomainBleedHits?: number;
+  boilerplateFieldHits?: number;
+  medianOptionLengthRatio?: number;
 }
 
 export function normalizeQuestionText(text: string): string {
@@ -337,6 +343,50 @@ export function auditQuestionBank(
   });
 
   const maxBiasPct = biasResults.reduce((m, r) => Math.max(m, r.accuracyPct), 0);
+
+  // Anti-repetition telemetry
+  const opener5Counts = new Map<string, number>();
+  const decisionCounts = new Map<string, number>();
+  const reasoningCounts = new Map<string, number>();
+  let crossDomainBleedHits = 0;
+  let boilerplateFieldHits = 0;
+  const lenRatios: number[] = [];
+  const taxLawBleedRegex = /\b(retail omnichannel commerce)\b/i;
+  const boilerplateRegex = /before unverified escalation or scope drift occurs/i;
+
+  for (const q of items) {
+    const op5 = normalizeQuestionText(q.stem?.en ?? '').split(' ').slice(0, 5).join(' ');
+    if (op5) opener5Counts.set(op5, (opener5Counts.get(op5) ?? 0) + 1);
+    const dec = normalizeQuestionText(q.decisionProblem ?? '');
+    if (dec) decisionCounts.set(dec, (decisionCounts.get(dec) ?? 0) + 1);
+    const rp = normalizeQuestionText(q.reasoningPattern ?? '');
+    if (rp) reasoningCounts.set(rp, (reasoningCounts.get(rp) ?? 0) + 1);
+
+    const blob = `${q.stem?.en ?? ''} ${q.explanation?.en ?? ''} ${q.realWorldApplication?.en ?? ''}`;
+    if (taxLawBleedRegex.test(blob)) crossDomainBleedHits++;
+    if (boilerplateRegex.test(blob)) boilerplateFieldHits++;
+
+    const keyOpt = q.options.find((o) => q.correctOptionIds.includes(o.id));
+    const distLens = q.options
+      .filter((o) => !q.correctOptionIds.includes(o.id))
+      .map((o) => (o.text?.en ?? '').length)
+      .sort((a, b) => a - b);
+    if (keyOpt && distLens.length > 0) {
+      const mid = Math.floor(distLens.length / 2);
+      const med = distLens.length % 2 ? distLens[mid]! : (distLens[mid - 1]! + distLens[mid]!) / 2;
+      if (med > 0) lenRatios.push((keyOpt.text?.en ?? '').length / med);
+    }
+  }
+  lenRatios.sort((a, b) => a - b);
+  const midRatio = lenRatios.length
+    ? lenRatios.length % 2
+      ? lenRatios[Math.floor(lenRatios.length / 2)]!
+      : (lenRatios[lenRatios.length / 2 - 1]! + lenRatios[lenRatios.length / 2]!) / 2
+    : 1;
+  const maxStemOpener5Count = Math.max(0, ...opener5Counts.values());
+  const duplicateDecisionProblems = [...decisionCounts.values()].filter((c) => c > 1).reduce((s, c) => s + (c - 1), 0);
+  const duplicateReasoningPatterns = [...reasoningCounts.values()].filter((c) => c > 1).reduce((s, c) => s + (c - 1), 0);
+
   const passed =
     structuralErrors.length === 0 &&
     exactDuplicates.length === 0 &&
@@ -372,5 +422,11 @@ export function auditQuestionBank(
       }
       return false;
     }).length,
+    maxStemOpener5Count,
+    duplicateDecisionProblems,
+    duplicateReasoningPatterns,
+    crossDomainBleedHits,
+    boilerplateFieldHits,
+    medianOptionLengthRatio: Number(midRatio.toFixed(2)),
   };
 }

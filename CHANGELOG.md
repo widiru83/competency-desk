@@ -1,5 +1,14 @@
 # Changelog — Competency Desk
 
+## [1.0.10] — 2026-12-23 (Anti-Repetition Protocol, PDF Medium/Low UX & Localization Sweep, Star/Comment Reviews)
+### Added & Remediated
+- **Anti-Repetition Authoring & Audit Protocol:** Published [ANTI_REPETITION_PROTOCOL.md](docs/academic/ANTI_REPETITION_PROTOCOL.md) and extended `questionValidator.ts` + `run-audit.mjs` with `maxStemOpener5Count`, `duplicateDecisionProblems`, `duplicateReasoningPatterns`, `crossDomainBleedHits`, `boilerplateFieldHits`, and `medianOptionLengthRatio` hard-gated on all 8 curated tracks.
+- **PDF Medium & Low UI/UX Remediation:** Completed Bahasa Indonesia localization sweep across Home, Download Center, Formula Lab (`HASIL PERHITUNGAN`, `periode`), Knowledge Library (`Perpustakaan` sidebar label + Indonesian filter/tabs), and `QuestionLearningPanel` (eliminating doubled `✓ Correct: Benar:` / `✗ Incorrect:` prefixes). Added progressive disclosure (`Detail Teknis Paket` + `Kelola` action menu), sticky batch selection bar (`Unduh/Hapus Pilihan`), bulk-download confirmation modal, deduplicated track card titles (`PMP — ...`), active Formula Lab highlighting & scroll sync, and neutral `Akhiri Ujian` styling.
+- **Unified Opt-In Community Hub (`Submissions` + `Reviews`):** Extended `communityScoreboard.ts` / `communityHub.ts`, `Code.gs`, and `SETUP_GSHEET_SCOREBOARD.md` with per-topic 1–5 star ratings and comments (`TrackRatingBadge`, `TrackReviewModal` supporting `questionId` prefill, and 2-tab `CommunityHubSection` on Home — preserving `Submissions` auto-`APPROVED` while routing `Reviews` to `PENDING` + `OPEN` solo-founder improvement queue).
+
+## [1.0.9] — 2026-12-22 (High-Priority PDF UX Alignment, Realistic PMP Crisis Distractors & Mobile Safari Responsiveness)
+- Aligned `HomePage` hero CTA dynamically between 0 and >=1 installed packs, updated honest internal certificate subtitle, polished `DownloadCenterPage` post-download copy/actions (`Mode Belajar`), replaced cartoonish distractors in `PMP-0050` + 5 PMP items, hardened mobile Safari/in-app modal scroll-clipping + `viewport-fit=cover` + 16px input zoom prevention, and connected the live `Submissions` Google Sheet (`52e73a6`, `3248889`, `301e22b`).
+
 ## [1.0.8] — 2026-12-22 (Post-Download UX, Discipline Distractors, Pilot Cleanup & Opt-In Community Scoreboard)
 ### Added & Remediated
 - **Post-Download UX Guidance (`DownloadCenterPage.tsx`):** Added inline card `Mulai Latihan` / `Start Practice` button, `Mode Belajar` / `Study Mode` quick launch, track `Study Guide` shortcut, and dismissible post-download `aria-live` next-step guidance banner for single and batch installs.

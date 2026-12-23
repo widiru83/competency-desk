@@ -208,10 +208,10 @@ export const KnowledgeLibraryPage: React.FC = () => {
             {(
               [
                 ['guides', lang === 'id' ? `Materi Belajar (${STUDY_MATERIALS.length})` : `Study Guides (${STUDY_MATERIALS.length})`],
-                ['catalog', `Catalog (${REFERENCE_CATALOG.length})`],
-                ['reading_list', `Reading List (${readingList.length})`],
-                ['notes', `Notes (${notes.length})`],
-                ['history', `History (${readingHistory.length})`],
+                ['catalog', lang === 'id' ? `Katalog (${REFERENCE_CATALOG.length})` : `Catalog (${REFERENCE_CATALOG.length})`],
+                ['reading_list', lang === 'id' ? `Daftar Bacaan (${readingList.length})` : `Reading List (${readingList.length})`],
+                ['notes', lang === 'id' ? `Catatan (${notes.length})` : `Notes (${notes.length})`],
+                ['history', lang === 'id' ? `Riwayat (${readingHistory.length})` : `History (${readingHistory.length})`],
               ] as Array<[LibraryTab, string]>
             ).map(([k, lbl]) => (
               <button
@@ -236,7 +236,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search title, framework, organization, competency..."
+                placeholder={lang === 'id' ? 'Cari judul, kerangka kerja, organisasi, atau kompetensi...' : 'Search title, framework, organization, competency...'}
                 className="w-full rounded-xl border border-slate-300 bg-white py-2 pr-3 pl-9 text-xs dark:border-slate-700 dark:bg-slate-950"
               />
             </div>
@@ -247,7 +247,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
               onChange={(e) => setTrackFilter(e.target.value)}
               className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-950"
             >
-              <option value="ALL">All Exam Tracks</option>
+              <option value="ALL">{lang === 'id' ? 'Semua Jalur Ujian' : 'All Exam Tracks'}</option>
               {facets.tracks.map((tr) => (
                 <option key={tr} value={tr}>
                   {tr}
@@ -261,9 +261,9 @@ export const KnowledgeLibraryPage: React.FC = () => {
               onChange={(e) => setAccessFilter(e.target.value as 'ALL' | AccessClassification)}
               className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-950"
             >
-              <option value="ALL">Free &amp; Restricted</option>
-              <option value="PUBLIC_FREE">Free Public Resources</option>
-              <option value="RESTRICTED_PURCHASE">Restricted / Member Copy</option>
+              <option value="ALL">{lang === 'id' ? 'Gratis & Terbatas' : 'Free & Restricted'}</option>
+              <option value="PUBLIC_FREE">{lang === 'id' ? 'Sumber Publik Gratis' : 'Free Public Resources'}</option>
+              <option value="RESTRICTED_PURCHASE">{lang === 'id' ? 'Berbayar / Salinan Anggota' : 'Restricted / Member Copy'}</option>
             </select>
 
             <select
@@ -272,7 +272,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
               onChange={(e) => setOrgFilter(e.target.value)}
               className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-950"
             >
-              <option value="ALL">All Organizations</option>
+              <option value="ALL">{lang === 'id' ? 'Semua Organisasi' : 'All Organizations'}</option>
               {facets.orgs.map((o) => (
                 <option key={o} value={o}>
                   {o}
@@ -286,7 +286,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
               onChange={(e) => setFrameworkFilter(e.target.value)}
               className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-950"
             >
-              <option value="ALL">All Frameworks</option>
+              <option value="ALL">{lang === 'id' ? 'Semua Kerangka Kerja' : 'All Frameworks'}</option>
               {facets.frameworks.map((fw) => (
                 <option key={fw} value={fw}>
                   {fw}
@@ -300,7 +300,7 @@ export const KnowledgeLibraryPage: React.FC = () => {
               onChange={(e) => setLevelFilter(e.target.value)}
               className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-950"
             >
-              <option value="ALL">All Academic Levels</option>
+              <option value="ALL">{lang === 'id' ? 'Semua Level Akademik' : 'All Academic Levels'}</option>
               {facets.levels.map((lv) => (
                 <option key={lv} value={lv}>
                   {lv}

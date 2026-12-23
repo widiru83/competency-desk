@@ -13,10 +13,15 @@ import {
   Play,
   BookOpen,
   X,
+  MoreVertical,
+  ChevronDown,
 } from 'lucide-react';
 import { MASTER_CATALOG, MASTER_CATALOG_MAP } from '../data/masterCatalog';
 import { PaginationControls } from '../components/PaginationControls';
 import { getStudyGuideIdForTrack, TrackMaturityBadge } from '../components/TrackMaturityBadge';
+import { TrackRatingBadge } from '../components/TrackRatingBadge';
+import { TrackReviewModal, type TrackReviewTarget } from '../components/TrackReviewModal';
+import { fetchCommunityHubData, type TrackRatingSummary } from '../utils/communityScoreboard';
 import { db, getStorageStats } from '../database/db';
 import {
   downloadAndInstallPackage,
@@ -29,6 +34,11 @@ import { useAppStore } from '../stores/appStore';
 import type { InstalledPackageRecord, QuestionPackageManifest } from '../types/domain';
 
 type PackGroupFilter = 'all' | 'certifications' | 'professional' | 'academic' | 'executive' | 'installed';
+
+function formatTrackHeading(trackId: string, name?: string): string {
+  if (!name) return trackId;
+  return name.toUpperCase().startsWith(trackId.toUpperCase()) ? name : `${trackId} — ${name}`;
+}
 
 export const DownloadCenterPage: React.FC = () => {
   const { settings, refreshInstalledPackages } = useAppStore();
@@ -46,6 +56,10 @@ export const DownloadCenterPage: React.FC = () => {
   const [scopeFilter, setScopeFilter] = useState<PackGroupFilter>('all');
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(20);
+  const [openMenuId, setOpenMenuId] = useState<string | null>(null);
+  const [bulkConfirmTargets, setBulkConfirmTargets] = useState<QuestionPackageManifest[] | null>(null);
+  const [reviewTarget, setReviewTarget] = useState<TrackReviewTarget | null>(null);
+  const [ratingSummaries, setRatingSummaries] = useState<Record<string, TrackRatingSummary>>({});
   const [statusMessage, setStatusMessage] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
   const [lastDownloadedNotice, setLastDownloadedNotice] = useState<
     | { mode: 'single'; trackId: string; trackName: string }
@@ -69,16 +83,22 @@ export const DownloadCenterPage: React.FC = () => {
 
   useEffect(() => {
     void (async () => {
-      await reload();
-      try {
-        const idx = await fetchAvailablePackageIndex();
-        setManifests(idx.packages);
-      } catch (err) {
-        setStatusMessage({
-          kind: 'err',
-          text: err instanceof Error ? err.message : 'Unable to fetch remote catalog index (check offline cache).',
-        });
-      }
+      await Promise.all([
+        reload(),
+        fetchAvailablePackageIndex()
+          .then((idx) => {
+            setManifests(idx.packages);
+          })
+          .catch((err) => {
+            setStatusMessage({
+              kind: 'err',
+              text: err instanceof Error ? err.message : 'Unable to fetch remote catalog index (check offline cache).',
+            });
+          }),
+      ]);
+      void fetchCommunityHubData(undefined, false).then((hub) => {
+        if (hub.configured) setRatingSummaries(hub.ratingSummaries);
+      });
     })();
   }, []);
 
@@ -103,8 +123,8 @@ export const DownloadCenterPage: React.FC = () => {
         kind: 'ok',
         text:
           lang === 'id'
-            ? `${manifest.trackId} v${rec.version} installed (${rec.questionCount} soal · siap untuk latihan (Practice Preview), SHA-256 terverifikasi).`
-            : `${manifest.trackId} v${rec.version} installed (${rec.questionCount} items · ready for practice (Practice Preview), SHA-256 verified).`,
+            ? `${manifest.trackId} v${rec.version} terpasang (${rec.questionCount} soal · siap untuk latihan (Practice Preview; belum direview SME), SHA-256 terverifikasi).`
+            : `${manifest.trackId} v${rec.version} installed (${rec.questionCount} items · ready for practice (Practice Preview; pending SME review), SHA-256 verified).`,
       });
       if (!suppressBanner) {
         const meta = MASTER_CATALOG_MAP.get(manifest.trackId);
@@ -163,8 +183,7 @@ export const DownloadCenterPage: React.FC = () => {
     return filteredManifests.slice(start, start + pageSize);
   }, [filteredManifests, page, pageSize]);
 
-  const installSelected = async () => {
-    const targets = manifests.filter((m) => selectedIds.includes(m.trackId));
+  const executeBatchInstall = async (targets: QuestionPackageManifest[]) => {
     const okIds: string[] = [];
     for (const m of targets) {
       if (await installOne(m, true)) okIds.push(m.trackId);
@@ -177,6 +196,40 @@ export const DownloadCenterPage: React.FC = () => {
     } else if (okIds.length > 1) {
       announceReady({ mode: 'batch', count: okIds.length, trackIds: okIds });
     }
+  };
+
+  const installSelected = async () => {
+    const targets = manifests.filter((m) => selectedIds.includes(m.trackId));
+    if (targets.length > 5 || (quotaWouldWarn(targets))) {
+      setBulkConfirmTargets(targets);
+      return;
+    }
+    await executeBatchInstall(targets);
+  };
+
+  const removeSelected = async () => {
+    const targets = selectedIds.filter((id) => Boolean(installedMap[id]));
+    if (targets.length === 0) return;
+    setBusyId('BATCH_REMOVE');
+    for (const tid of targets) {
+      await removeInstalledPackage(tid);
+    }
+    await reload();
+    setSelectedIds([]);
+    setBusyId(null);
+    setStatusMessage({
+      kind: 'ok',
+      text:
+        lang === 'id'
+          ? `${targets.length} paket dihapus bersih. Riwayat ujian & sertifikat lokal tetap tersimpan.`
+          : `${targets.length} packages removed cleanly. Exam history and issued certificates remain preserved.`,
+    });
+  };
+
+  const quotaWouldWarn = (targets: QuestionPackageManifest[]) => {
+    if (!storage || storage.quotaBytes <= 0) return false;
+    const rawNeeded = targets.reduce((s, m) => s + (m.uncompressedSizeBytes || 0), 0);
+    return rawNeeded > Math.max(0, storage.quotaBytes - storage.usageBytes);
   };
 
   const visibleUninstalled = useMemo(
@@ -222,28 +275,11 @@ export const DownloadCenterPage: React.FC = () => {
   const installAllVisible = async () => {
     const targets = visibleUninstalled;
     if (targets.length === 0) return;
-    if (targets.length > 20 || storageBudget.insufficientForVisible) {
-      const estRawMb = (storageBudget.visibleRawBytes / (1024 * 1024)).toFixed(1);
-      const estGzMb = (storageBudget.visibleGzBytes / (1024 * 1024)).toFixed(1);
-      const msg =
-        lang === 'id'
-          ? `Anda akan mengunduh ${targets.length} paket (~${estGzMb} MB terkompresi / ~${estRawMb} MB tersimpan di IndexedDB). Pada perangkat Safari/iOS atau ruang terbatas, sebaiknya unduh jalur yang sedang dipelajari saja. Lanjutkan?`
-          : `Install ${targets.length} packages (~${estGzMb} MB download / ~${estRawMb} MB stored in IndexedDB)? On Safari/iOS or constrained devices, downloading only active study tracks is recommended. Continue?`;
-      if (typeof window !== 'undefined' && typeof window.confirm === 'function' && !window.confirm(msg)) {
-        return;
-      }
+    if (targets.length > 5 || storageBudget.insufficientForVisible) {
+      setBulkConfirmTargets(targets);
+      return;
     }
-    const okIds: string[] = [];
-    for (const m of targets) {
-      if (await installOne(m, true)) okIds.push(m.trackId);
-    }
-    if (okIds.length === 1) {
-      const tid = okIds[0]!;
-      const meta = MASTER_CATALOG_MAP.get(tid);
-      announceReady({ mode: 'single', trackId: tid, trackName: meta ? meta.name[lang] : tid });
-    } else if (okIds.length > 1) {
-      announceReady({ mode: 'batch', count: okIds.length, trackIds: okIds });
-    }
+    await executeBatchInstall(targets);
   };
 
   const outdatedInstalled = useMemo(
@@ -313,24 +349,12 @@ export const DownloadCenterPage: React.FC = () => {
             </h1>
             <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
               {lang === 'id'
-                ? 'Paket soal terkompresi (.json.gz) diverifikasi SHA-256 dan disimpan transaksional di IndexedDB untuk pemakaian offline penuh.'
-                : 'Compressed learning packages (.json.gz) are SHA-256 verified and transactionally committed to IndexedDB for offline assessments.'}
+                ? 'Unduh paket latihan sekali untuk belajar penuh tanpa internet di perangkat Anda.'
+                : 'Download learning packs once for full offline practice directly on this device.'}
             </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
-            {selectedIds.length > 0 && (
-              <button
-                type="button"
-                disabled={Boolean(busyId)}
-                onClick={() => void installSelected()}
-                className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
-              >
-                <Download className="h-4 w-4" />
-                Install Selected ({selectedIds.length})
-              </button>
-            )}
-
             <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
               <Upload className="h-4 w-4" />
               {lang === 'id' ? 'Impor Paket Lokal (.json/.gz)' : 'Import Local Package (.json/.gz)'}
@@ -346,16 +370,24 @@ export const DownloadCenterPage: React.FC = () => {
 
         {storage && (
           <div className="mt-4 space-y-2">
-            <div className="flex flex-wrap items-center gap-4 rounded-xl bg-slate-50 px-4 py-2.5 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
+            <div
+              className="flex flex-wrap items-center gap-4 rounded-xl bg-slate-50 px-4 py-2.5 text-xs text-slate-600 dark:bg-slate-800/70 dark:text-slate-300"
+              title={
+                lang === 'id'
+                  ? 'Estimasi browser (navigator.storage.estimate) mencakup cache PWA, indeks IndexedDB, dan overhead browser di luar ukuran mentah paket soal.'
+                  : 'Browser storage estimate (navigator.storage.estimate) includes PWA cache, IndexedDB indexes, and browser overhead beyond raw pack payload bytes.'
+              }
+            >
               <span className="inline-flex items-center gap-1.5 font-semibold">
                 <HardDrive className="h-4 w-4 text-emerald-600" />
-                Storage Used: {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
+                {lang === 'id' ? 'Penyimpanan Terpakai:' : 'Storage Used:'}{' '}
+                {(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB
                 {storage.quotaBytes > 0 ? ` (${storageBudget.usagePct.toFixed(1)}%)` : ''}
               </span>
               <span>
-                Quota:{' '}
+                {lang === 'id' ? 'Kuota:' : 'Quota:'}{' '}
                 {storage.quotaBytes
-                  ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB (${((storage.quotaBytes - storage.usageBytes) / (1024 * 1024)).toFixed(0)} MB free)`
+                  ? `${(storage.quotaBytes / (1024 * 1024)).toFixed(0)} MB (${((storage.quotaBytes - storage.usageBytes) / (1024 * 1024)).toFixed(0)} MB ${lang === 'id' ? 'tersisa' : 'free'})`
                   : 'Auto'}
               </span>
               <span className="tnum font-semibold text-emerald-700 dark:text-emerald-400">
@@ -363,8 +395,12 @@ export const DownloadCenterPage: React.FC = () => {
                   ? `Katalog Tersedia: ${manifests.length} / ${totalCatalogCapacity} Paket (Maks ${totalCatalogCapacity})`
                   : `Catalog Packages: ${manifests.length} / ${totalCatalogCapacity} Ready (Max ${totalCatalogCapacity})`}
               </span>
-              <span className="tnum">Installed Packs: {Object.keys(installedMap).length} / {totalCatalogCapacity}</span>
-              <span className="tnum">{totalAvailableQuestions.toLocaleString()} Bilingual Qs</span>
+              <span className="tnum">
+                {lang === 'id' ? 'Paket Terpasang:' : 'Installed Packs:'} {Object.keys(installedMap).length} / {totalCatalogCapacity}
+              </span>
+              <span className="tnum">
+                {totalAvailableQuestions.toLocaleString()} {lang === 'id' ? 'Soal Dwibahasa' : 'Bilingual Qs'}
+              </span>
             </div>
 
             {storageBudget.showWarning && (
@@ -404,12 +440,12 @@ export const DownloadCenterPage: React.FC = () => {
           <div className="flex flex-wrap gap-1 rounded-xl border border-slate-200 p-1 dark:border-slate-700">
             {(
               [
-                ['all', `All (${manifests.length || totalCatalogCapacity})`],
-                ['certifications', 'Certs'],
-                ['professional', 'Prof'],
-                ['academic', 'Academic'],
-                ['executive', 'Exec'],
-                ['installed', 'Installed'],
+                ['all', lang === 'id' ? `Semua (${manifests.length || totalCatalogCapacity})` : `All (${manifests.length || totalCatalogCapacity})`],
+                ['certifications', lang === 'id' ? 'Sertifikasi' : 'Certs'],
+                ['professional', lang === 'id' ? 'Profesi' : 'Prof'],
+                ['academic', lang === 'id' ? 'Akademik' : 'Academic'],
+                ['executive', lang === 'id' ? 'Eksekutif' : 'Exec'],
+                ['installed', lang === 'id' ? 'Terpasang' : 'Installed'],
               ] as const
             ).map(([k, lbl]) => (
               <button
@@ -444,7 +480,7 @@ export const DownloadCenterPage: React.FC = () => {
               type="button"
               disabled={Boolean(busyId)}
               onClick={() => void installAllVisible()}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 disabled:opacity-60 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
             >
               <Download className="h-3.5 w-3.5" />
               {lang === 'id'
@@ -601,33 +637,54 @@ export const DownloadCenterPage: React.FC = () => {
                       </span>
                     )}
                     <span className="font-bold text-slate-900 dark:text-white">
-                      {m.trackId}{trMeta ? ` · ${trMeta.name[lang]}` : ''}
+                      {formatTrackHeading(m.trackId, trMeta?.name[lang])}
                     </span>
                     <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[11px] dark:bg-slate-800">
-                      v{m.version} · {m.blueprintVersion}
+                      v{m.version}
                     </span>
                     {inst && inst.version !== m.version && (
                       <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-900 dark:bg-amber-950 dark:text-amber-300">
-                        Update Available (v{inst.version} → v{m.version})
+                        {lang === 'id'
+                          ? `Pembaruan Tersedia (v${inst.version} → v${m.version})`
+                          : `Update Available (v${inst.version} → v${m.version})`}
                       </span>
                     )}
                     {inst && inst.version === m.version && (
                       <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-                        Installed
+                        {lang === 'id' ? 'Terpasang' : 'Installed'}
                       </span>
                     )}
                     <TrackMaturityBadge trackId={m.trackId} lang={lang} />
+                    <TrackRatingBadge
+                      trackId={m.trackId}
+                      summary={ratingSummaries[m.trackId]}
+                      lang={lang}
+                      onClick={() =>
+                        setReviewTarget({
+                          trackId: m.trackId,
+                          trackTitle: trMeta?.name[lang] ?? m.trackId,
+                        })
+                      }
+                    />
                   </div>
                   <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
-                    {m.availableQuestionCount} bilingual questions · {(m.compressedSizeBytes / 1024).toFixed(1)} KB gzipped ({(m.uncompressedSizeBytes / 1024).toFixed(1)} KB raw) · {m.learningObjectivesCount} learning objectives
+                    {m.availableQuestionCount} {lang === 'id' ? 'soal dwibahasa' : 'bilingual questions'} · {(m.compressedSizeBytes / 1024).toFixed(0)} KB · {m.learningObjectivesCount} {lang === 'id' ? 'tujuan belajar' : 'learning objectives'}
                   </p>
-                  <p className="mt-0.5 font-mono text-[11px] text-slate-400">
-                    SHA-256: {m.sha256.slice(0, 20)}... · {m.contentReviewStatus}
-                  </p>
+                  <details className="mt-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+                    <summary className="inline-flex cursor-pointer items-center gap-1 font-medium text-slate-600 hover:text-emerald-700 dark:text-slate-400 dark:hover:text-emerald-400">
+                      <ChevronDown className="h-3 w-3" />
+                      {lang === 'id' ? 'Detail Teknis Paket' : 'Technical Details'}
+                    </summary>
+                    <div className="mt-1 space-y-0.5 rounded-lg bg-slate-50 px-2.5 py-2 font-mono text-[10px] dark:bg-slate-800/70">
+                      <div>Blueprint: {m.blueprintVersion} · {(m.compressedSizeBytes / 1024).toFixed(1)} KB gzipped ({(m.uncompressedSizeBytes / 1024).toFixed(1)} KB raw)</div>
+                      <div className="break-all">SHA-256: {m.sha256}</div>
+                      <div>{m.contentReviewStatus}</div>
+                    </div>
+                  </details>
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="relative flex flex-wrap items-center gap-2">
                 {inst ? (
                   <>
                     <button
@@ -664,43 +721,77 @@ export const DownloadCenterPage: React.FC = () => {
                     )}
                     <button
                       type="button"
-                      onClick={() => void handleVerify(m.trackId)}
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                      onClick={() => setOpenMenuId((cur) => (cur === m.trackId ? null : m.trackId))}
+                      aria-expanded={openMenuId === m.trackId}
+                      aria-label={lang === 'id' ? `Kelola paket ${m.trackId}` : `Manage ${m.trackId}`}
+                      className="inline-flex items-center gap-1 rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
                     >
-                      <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-                      Verify
+                      <MoreVertical className="h-3.5 w-3.5" />
+                      {lang === 'id' ? 'Kelola' : 'Manage'}
                     </button>
-                    <button
-                      type="button"
-                      disabled={isBusy}
-                      onClick={() => void installOne(m)}
-                      className={`rounded-xl px-3 py-1.5 text-xs font-semibold ${
-                        inst.version !== m.version
-                          ? 'bg-amber-600 text-white hover:bg-amber-700'
-                          : 'border border-slate-300 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800'
-                      }`}
-                    >
-                      {inst.version !== m.version ? `Update v${m.version}` : 'Reinstall'}
-                    </button>
-                    <button
-                      type="button"
-                      disabled={isBusy}
-                      onClick={() => void handleRemove(m.trackId)}
-                      className="inline-flex items-center gap-1 rounded-xl border border-red-200 px-3 py-1.5 text-xs font-semibold text-red-700 hover:bg-red-50 dark:border-red-900 dark:text-red-400 dark:hover:bg-red-950/50"
-                    >
-                      <Trash2 className="h-3.5 w-3.5" />
-                      Remove
-                    </button>
+                    {openMenuId === m.trackId && (
+                      <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 p-1.5 dark:border-slate-700 dark:bg-slate-800">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setOpenMenuId(null);
+                            void handleVerify(m.trackId);
+                          }}
+                          className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
+                        >
+                          <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
+                          {lang === 'id' ? 'Verifikasi' : 'Verify'}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={isBusy}
+                          onClick={() => {
+                            setOpenMenuId(null);
+                            void installOne(m);
+                          }}
+                          className={`rounded-lg px-2.5 py-1 text-xs font-semibold ${
+                            inst.version !== m.version
+                              ? 'bg-amber-600 text-white hover:bg-amber-700'
+                              : 'border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200'
+                          }`}
+                        >
+                          {inst.version !== m.version
+                            ? lang === 'id'
+                              ? `Perbarui v${m.version}`
+                              : `Update v${m.version}`
+                            : lang === 'id'
+                              ? 'Pasang Ulang'
+                              : 'Reinstall'}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={isBusy}
+                          onClick={() => {
+                            setOpenMenuId(null);
+                            void handleRemove(m.trackId);
+                          }}
+                          className="inline-flex items-center gap-1 rounded-lg border border-red-200 bg-white px-2.5 py-1 text-xs font-semibold text-red-700 hover:bg-red-50 dark:border-red-900 dark:bg-slate-900 dark:text-red-400"
+                        >
+                          <Trash2 className="h-3.5 w-3.5" />
+                          {lang === 'id' ? 'Hapus' : 'Remove'}
+                        </button>
+                      </div>
+                    )}
                   </>
                 ) : (
                   <button
                     type="button"
+                    data-testid={`download-pack-${m.trackId}`}
                     disabled={isBusy}
                     onClick={() => void installOne(m)}
                     className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
                   >
                     <Download className="h-3.5 w-3.5" />
-                    {isBusy ? 'Installing...' : `Download (${(m.compressedSizeBytes / 1024).toFixed(0)} KB)`}
+                    {isBusy
+                      ? lang === 'id'
+                        ? 'Mengunduh...'
+                        : 'Installing...'
+                      : `${lang === 'id' ? 'Unduh' : 'Download'} (${(m.compressedSizeBytes / 1024).toFixed(0)} KB)`}
                   </button>
                 )}
               </div>
@@ -721,6 +812,122 @@ export const DownloadCenterPage: React.FC = () => {
         }}
         lang={lang}
         itemLabel={{ en: 'packages', id: 'paket' }}
+      />
+
+      {/* Sticky Batch Selection Bar */}
+      {selectedIds.length > 0 && (
+        <div
+          data-testid="batch-action-bar"
+          className="sticky bottom-3 z-20 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-500 bg-white/95 px-4 py-3 text-xs shadow-lg backdrop-blur-xs dark:border-emerald-700 dark:bg-slate-900/95"
+        >
+          <span className="font-bold text-slate-900 dark:text-white">
+            {lang === 'id' ? `${selectedIds.length} paket dipilih` : `${selectedIds.length} selected`}
+          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              disabled={Boolean(busyId)}
+              onClick={() => void installSelected()}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 font-semibold text-white hover:bg-emerald-800"
+            >
+              <Download className="h-3.5 w-3.5" />
+              {lang === 'id' ? `Unduh Pilihan (${selectedIds.length})` : `Install Selected (${selectedIds.length})`}
+            </button>
+            {selectedIds.some((id) => Boolean(installedMap[id])) && (
+              <button
+                type="button"
+                disabled={Boolean(busyId)}
+                onClick={() => void removeSelected()}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-red-300 px-3 py-2 font-semibold text-red-700 hover:bg-red-50 dark:border-red-900 dark:text-red-400"
+              >
+                <Trash2 className="h-3.5 w-3.5" />
+                {lang === 'id'
+                  ? `Hapus Pilihan (${selectedIds.filter((id) => Boolean(installedMap[id])).length})`
+                  : `Remove Selected (${selectedIds.filter((id) => Boolean(installedMap[id])).length})`}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setSelectedIds([])}
+              className="rounded-lg border border-slate-300 px-3 py-2 font-semibold text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300"
+            >
+              {lang === 'id' ? 'Batal' : 'Clear'}
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Bulk Install Safety Confirmation Modal */}
+      {bulkConfirmTargets && (
+        <div
+          className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-slate-950/70 p-4 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          data-testid="bulk-install-confirm-modal"
+          onClick={() => setBulkConfirmTargets(null)}
+        >
+          <div className="mx-auto flex min-h-full w-full max-w-md flex-col">
+            <div
+              className="my-auto w-full rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl dark:border-slate-700 dark:bg-slate-900"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-start gap-2.5">
+                <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" />
+                <div>
+                  <h2 className="text-base font-bold text-slate-900 dark:text-white">
+                    {lang === 'id'
+                      ? `Konfirmasi Unduh Massal (${bulkConfirmTargets.length} Paket)`
+                      : `Confirm Bulk Download (${bulkConfirmTargets.length} Packs)`}
+                  </h2>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                    {lang === 'id'
+                      ? `Estimasi unduhan ~${(
+                          bulkConfirmTargets.reduce((s, m) => s + (m.compressedSizeBytes || 0), 0) /
+                          (1024 * 1024)
+                        ).toFixed(1)} MB terkompresi (~${(
+                          bulkConfirmTargets.reduce((s, m) => s + (m.uncompressedSizeBytes || 0), 0) /
+                          (1024 * 1024)
+                        ).toFixed(1)} MB tersimpan di IndexedDB). Pada Safari/iOS atau perangkat berkuota terbatas, disarankan mengunduh jalur yang sedang dipelajari saja.`
+                      : `Estimated transfer ~${(
+                          bulkConfirmTargets.reduce((s, m) => s + (m.compressedSizeBytes || 0), 0) /
+                          (1024 * 1024)
+                        ).toFixed(1)} MB compressed (~${(
+                          bulkConfirmTargets.reduce((s, m) => s + (m.uncompressedSizeBytes || 0), 0) /
+                          (1024 * 1024)
+                        ).toFixed(1)} MB stored in IndexedDB). On Safari/iOS or constrained devices, installing only active study tracks is recommended.`}
+                  </p>
+                </div>
+              </div>
+              <div className="mt-5 flex justify-end gap-2">
+                <button
+                  type="button"
+                  onClick={() => setBulkConfirmTargets(null)}
+                  className="rounded-lg border border-slate-300 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:text-slate-200"
+                >
+                  {lang === 'id' ? 'Batal' : 'Cancel'}
+                </button>
+                <button
+                  type="button"
+                  data-testid="confirm-bulk-install-btn"
+                  onClick={() => {
+                    const targets = bulkConfirmTargets;
+                    setBulkConfirmTargets(null);
+                    void executeBatchInstall(targets);
+                  }}
+                  className="rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-800"
+                >
+                  {lang === 'id' ? 'Lanjutkan Unduh' : 'Continue Install'}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <TrackReviewModal
+        open={Boolean(reviewTarget)}
+        onClose={() => setReviewTarget(null)}
+        target={reviewTarget}
       />
     </div>
   );

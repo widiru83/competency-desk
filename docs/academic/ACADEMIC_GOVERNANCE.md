@@ -1,8 +1,9 @@
-# Academic Governance — Competency Desk (`v1.0.8`)
+# Academic Governance — Competency Desk (`v1.0.10`)
 
-- **Total Catalog Tracks**: `218` (`10,934` bilingual items across `v1.0.8` `.json.gz` packages).
+- **Total Catalog Tracks**: `218` (`10,934` bilingual items across `v1.0.10` `.json.gz` packages).
 - **Normalized Reference Registry**: `67` catalog references in `public/catalog/reference-registry.json`, separating `EXAM_BLUEPRINT` vs `BODY_OF_KNOWLEDGE` vs `PUBLIC_STANDARD` vs `PRACTICE_GUIDE`, preserving superseded editions (`REF-PMI-PMBOK-7ED-2021`, `REF-HASHICORP-TF003-2022`, `REF-OWASP-LLM-V2-2025`), and citing verified legal/technical provisions cleanly (`POJK 13/POJK.03/2021 Pasal 37`, `PMK 11/2025`, `PMK 50/2025` & `PMK 53/2025`, `PER-12/PJ/2026`, `PP 33/2026` eff. `Jan 16, 2027` alongside Art. 58(5)/61 `Perpres`, `OWASP Aug 3 2026`, `PMBOK 8th Ed. Apr 2026 Errata`).
-- **Discipline Distractor Governance**: Standardized across all 6 discipline clusters in `docs/academic/DISCIPLINE_DISTRACTOR_GUIDELINES.md`, paired with cross-track distractor boilerplate telemetry in `run-audit.mjs` and visible UI quality-maturity badges (`Kurasi Mendalam — Practice Preview` vs `Draft Template — penyempurnaan bertahap`).
+- **Discipline & Anti-Repetition Governance**: Standardized across all 6 discipline clusters in [DISCIPLINE_DISTRACTOR_GUIDELINES.md](./DISCIPLINE_DISTRACTOR_GUIDELINES.md) and enforced by [ANTI_REPETITION_PROTOCOL.md](./ANTI_REPETITION_PROTOCOL.md) (`maxStemOpener5Count <= 2`, `duplicateDecisionProblems = 0`, `duplicateReasoningPatterns = 0`, `crossDomainBleedHits = 0`, `boilerplateFieldHits = 0` on all 8 curated tracks) plus UI quality-maturity badges (`Kurasi Mendalam — Practice Preview` vs `Draft Template — penyempurnaan bertahap`).
+- **Community User Reviews vs. SME Review**: Learner 1–5 star ratings and comments (`TrackReviewModal`) are strictly labeled `Ulasan Pengguna Komunitas · Bukan Validasi SME` and **never** unlock the `INDEPENDENTLY_REVIEWED` certificate gate.
 - **Category Taxonomy**: Every track declares its exact classification (`Official Certification Preparation`, `Professional Certificate Curriculum`, `Independent Professional Assessment`, `Academic Curriculum Assessment`, `Executive Competency Assessment`, `Legacy Certification Learning`, or `Cross-Domain Assessment`).
 - **Retired Track Governance**: `DASM`, `DASSM`, `DAC`, `DAVSC` remain labeled `LEGACY_RETIRED` reflecting PMI's retirement notices while preserving study material.
 - **Review & Empirical Honesty**:

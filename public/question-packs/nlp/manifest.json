@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-nlp",
   "trackId": "NLP",
-  "version": "1.0.9",
-  "publishedAt": "2026-12-22T14:37:13.682Z",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-23T12:31:41.565Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34298,
-  "uncompressedSizeBytes": 422143,
-  "sha256": "6f449d7f8874baaaae28c137dc634e59c9ca12c8539e782ffd24729011ab989a",
-  "uncompressedSha256": "77b3de64dd0c943356315d36098a32f5e6bb2d264de05a058d71dcd6bd5f3fb5",
+  "compressedSizeBytes": 34299,
+  "uncompressedSizeBytes": 422144,
+  "sha256": "441e40ee8b07aeb67a5319efe9d777b537be1de2ac22cec0b525f1ec3355687f",
+  "uncompressedSha256": "8ae1039c344042f3146e26abcd7813a13f8728f490a3550d26b59f82e9811f0a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/nlp/questions-v1.0.9.json.gz",
+  "downloadPath": "question-packs/nlp/questions-v1.0.10.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.9",
-      "date": "2026-12-22",
+      "version": "1.0.10",
+      "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

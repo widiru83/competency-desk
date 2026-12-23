@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bbm-acc",
   "trackId": "BBM-ACC",
-  "version": "1.0.9",
-  "publishedAt": "2026-12-22T14:37:13.682Z",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-23T12:31:41.565Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34747,
-  "uncompressedSizeBytes": 440209,
-  "sha256": "cec018f2fcd2e09ae4817cde06b905a1b678eac57689ba24120cad7027334d5b",
-  "uncompressedSha256": "6558099ee15cf5543f3fd479e219002610d12244cd01ab500c32582bd956d318",
+  "compressedSizeBytes": 34748,
+  "uncompressedSizeBytes": 440210,
+  "sha256": "6f56b7b9b42a36985c03c3a458a02362c0ebec8699ad832d60f975827b725d42",
+  "uncompressedSha256": "05665297e7e4e4cce3533887dbfdbf09a9d2b9043478c9d7e6cfc09f0cb3a911",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bbm-acc/questions-v1.0.9.json.gz",
+  "downloadPath": "question-packs/bbm-acc/questions-v1.0.10.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.9",
-      "date": "2026-12-22",
+      "version": "1.0.10",
+      "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

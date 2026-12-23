@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — CISSP (v1.0.8)
+# SME Offline Review Sheet — CISSP (v1.0.10)
 
-- **Generated**: `2026-12-22T10:31:58.356Z`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `26e6bfba9f2e0fa6037001759bff6efab632193978c7c94a3fe07a367e79444f`
+- **Generated**: `2026-12-23T12:31:43.280Z`
+- **Package Version**: `v1.0.10`
+- **Package SHA-256**: `40973be767b97d94493c3188ecc81a8037c14c51b730d57c1fdc79f8a91a3c42`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

@@ -126,6 +126,9 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await expect(page.getByTestId('home-hero-primary-cta')).toContainText(/Browse & Download Packs/i);
     await expect(page.getByTestId('community-scoreboard-section')).toBeVisible();
     await expect(page.getByTestId('community-scoreboard-empty')).toBeVisible();
+    await page.getByTestId('hub-tab-reviews').click();
+    await expect(page.getByTestId('community-reviews-empty')).toBeVisible();
+    await page.getByTestId('hub-tab-scores').click();
 
     // 2. Verify Download Center pagination reaches #218/218, quality-maturity badges, post-download CTA UX, and Study Guides
     await page.goto('./#/knowledge-library?tab=guides');
@@ -145,8 +148,8 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
 
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await expect(page.getByRole('button', { name: /Install Visible \(218 · ~/i })).toBeVisible();
-    await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.9 installed.*Practice Preview/i);
+    await psmRow.getByTestId('download-pack-PSM-II').click();
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.10 installed.*Practice Preview/i);
     await expect(page.getByTestId('post-download-next-steps')).toBeVisible();
     await expect(page.getByTestId('post-download-start-cta')).toBeVisible();
     await expect(page.getByTestId('post-download-study-cta')).toBeVisible();
@@ -155,8 +158,8 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByPlaceholder(/Search track ID/i).fill('KANBAN-PRO-PK1');
     const kanbanRow = page.getByTestId('pack-row-KANBAN-PRO-PK1');
     await expect(page.getByTestId('maturity-badge-KANBAN-PRO-PK1')).toContainText(/Template Draft — refinement in progress/i);
-    await kanbanRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.9 installed/i);
+    await kanbanRow.getByTestId('download-pack-KANBAN-PRO-PK1').click();
+    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.10 installed/i);
 
     await page.goto('./');
     await expect(page.getByTestId('home-hero-primary-cta')).toContainText(/Start Practice/i);
@@ -175,8 +178,18 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await expect(page.getByText(/Q 1 \//)).toBeVisible();
     await page.keyboard.press('a');
     await expect(page.getByText(/Detailed Answer Explanation/i)).toBeVisible();
+    await expect(page.getByTestId('finish-exam-btn')).not.toHaveClass(/bg-emerald-700/);
     await expect(page.getByText(/Underlying Concept/i)).toBeVisible();
     await expect(page.getByText(/Common Misconceptions/i)).toBeVisible();
+    const rateBtn = page.locator('[data-testid^="rate-question-"]').first();
+    const rateTestId = await rateBtn.getAttribute('data-testid');
+    const currentQid = (rateTestId ?? '').replace(/^rate-question-/, '');
+    expect(currentQid).toMatch(/^PSM2-/);
+    await rateBtn.click();
+    await expect(page.getByTestId('track-review-modal')).toBeVisible();
+    await expect(page.getByTestId('review-question-id-input')).toHaveValue(currentQid);
+    await expect(page.getByTestId('review-consent-checkbox')).not.toBeChecked();
+    await page.getByRole('button', { name: 'Close', exact: true }).click();
     await page.getByTestId('report-question-toggle').click();
     await expect(page.getByTestId('report-question-preview')).toContainText(/Track ID.*PSM-II/);
     await expect(page.getByTestId('report-question-preview')).not.toContainText(/Widi Raspito Utomo/);
@@ -196,6 +209,13 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.getByTestId('open-share-score-modal').click();
     await expect(page.getByTestId('share-consent-checkbox')).not.toBeChecked();
     await expect(page.getByTestId('share-payload-preview')).toContainText(/self_reported_practice/);
+    await page.getByRole('button', { name: 'Close', exact: true }).click();
+
+    await page.getByTestId('open-track-review-modal').click();
+    await expect(page.getByTestId('track-review-modal')).toBeVisible();
+    await page.getByTestId('review-star-4').click();
+    await page.getByTestId('review-cat-DISTRACTOR').click();
+    await expect(page.getByTestId('review-payload-preview')).toContainText(/"rating": 4/);
     await page.getByRole('button', { name: 'Close', exact: true }).click();
 
     // 4. Knowledge Library persists reading list, notes & filters cleanly offline
@@ -230,8 +250,8 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
 
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
-    await psmRow.getByRole('button', { name: /Download/i }).click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.9 installed/i);
+    await psmRow.getByTestId('download-pack-PSM-II').click();
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.10 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

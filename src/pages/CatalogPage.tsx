@@ -2,6 +2,9 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { PaginationControls } from '../components/PaginationControls';
 import { TrackMaturityBadge } from '../components/TrackMaturityBadge';
+import { TrackRatingBadge } from '../components/TrackRatingBadge';
+import { TrackReviewModal, type TrackReviewTarget } from '../components/TrackReviewModal';
+import { fetchCommunityHubData, type TrackRatingSummary } from '../utils/communityScoreboard';
 import {
   Search,
   CheckCircle2,
@@ -71,7 +74,15 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
 
   const [query, setQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'PILOT' | 'INSTALLED'>('ALL');
+  const [reviewTarget, setReviewTarget] = useState<TrackReviewTarget | null>(null);
+  const [ratingSummaries, setRatingSummaries] = useState<Record<string, TrackRatingSummary>>({});
   const [page, setPage] = useState(1);
+
+  useEffect(() => {
+    void fetchCommunityHubData(undefined, false).then((hub) => {
+      if (hub.configured) setRatingSummaries(hub.ratingSummaries);
+    });
+  }, []);
   const [pageSize, setPageSize] = useState(18);
   const [selectedBlueprint, setSelectedBlueprint] = useState<CatalogTrack | null>(null);
 
@@ -232,19 +243,23 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
                   {tr.status === 'AVAILABLE' && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
                       <CheckCircle2 className="h-3 w-3" />
-                      {isInstalled ? 'Installed' : `${tr.isPilot ? 'Pilot' : 'Pack'} · ${tr.questionCountAvailable} Qs`}
+                      {isInstalled
+                        ? lang === 'id'
+                          ? 'Terpasang'
+                          : 'Installed'
+                        : `${tr.isPilot ? 'Pilot' : lang === 'id' ? 'Paket' : 'Pack'} · ${tr.questionCountAvailable} ${lang === 'id' ? 'Soal' : 'Qs'}`}
                     </span>
                   )}
                   {tr.status === 'IN_DEVELOPMENT' && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
                       <Clock className="h-3 w-3" />
-                      In Development
+                      {lang === 'id' ? 'Dalam Pengembangan' : 'In Development'}
                     </span>
                   )}
                   {tr.status === 'LEGACY_RETIRED' && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800 dark:bg-amber-950 dark:text-amber-300">
                       <Archive className="h-3 w-3" />
-                      Legacy / Retired
+                      {lang === 'id' ? 'Sertifikasi Lama / Pensiun' : 'Legacy / Retired'}
                     </span>
                   )}
                 </div>
@@ -253,8 +268,14 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
                 <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                   {tr.provider} · {tr.category}
                 </p>
-                <div className="mt-2">
+                <div className="mt-2 flex flex-wrap items-center gap-1.5">
                   <TrackMaturityBadge trackId={tr.trackId} lang={lang} />
+                  <TrackRatingBadge
+                    trackId={tr.trackId}
+                    summary={ratingSummaries[tr.trackId]}
+                    lang={lang}
+                    onClick={() => setReviewTarget({ trackId: tr.trackId, trackTitle: tr.name[lang] })}
+                  />
                 </div>
                 {tr.retirementNote && (
                   <p className="mt-2 rounded-lg bg-amber-50 p-2 text-[11px] text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">
@@ -379,6 +400,11 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({ scope }) => {
           </div>
         </div>
       )}
+      <TrackReviewModal
+        open={Boolean(reviewTarget)}
+        onClose={() => setReviewTarget(null)}
+        target={reviewTarget}
+      />
     </div>
   );
 };

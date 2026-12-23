@@ -15,6 +15,7 @@ import {
   Download,
   EyeOff,
   Share2,
+  Star,
 } from 'lucide-react';
 import { db } from '../database/db';
 import { MASTER_CATALOG_MAP } from '../data/masterCatalog';
@@ -36,6 +37,9 @@ import { buildPostExamRecommendations } from '../services/recommendationService'
 import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
 import { ReportQuestionButton } from '../components/ReportQuestionButton';
 import { ShareScoreModal } from '../components/ShareScoreModal';
+import { TrackRatingBadge } from '../components/TrackRatingBadge';
+import { TrackReviewModal, type TrackReviewTarget } from '../components/TrackReviewModal';
+import { fetchCommunityHubData, type TrackRatingSummary } from '../utils/communityScoreboard';
 import { TrackMaturityBadge } from '../components/TrackMaturityBadge';
 import { evaluateArithmeticExpression } from '../security/safeArithmetic';
 import { generateUuid } from '../security/crypto';
@@ -96,6 +100,14 @@ export const ExamSimulatorPage: React.FC = () => {
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<ReviewFilter>('all');
   const [shareModalOpen, setShareModalOpen] = useState(false);
+  const [reviewTarget, setReviewTarget] = useState<TrackReviewTarget | null>(null);
+  const [ratingSummaries, setRatingSummaries] = useState<Record<string, TrackRatingSummary>>({});
+
+  useEffect(() => {
+    void fetchCommunityHubData(undefined, false).then((hub) => {
+      if (hub.configured) setRatingSummaries(hub.ratingSummaries);
+    });
+  }, []);
 
   const lastTickRef = useRef<number>(Date.now());
   const submittingRef = useRef<boolean>(false);
@@ -478,7 +490,20 @@ export const ExamSimulatorPage: React.FC = () => {
                   <label htmlFor="exam-track-select" className="block text-xs font-semibold text-slate-700 dark:text-slate-300">
                     Track / Package
                   </label>
-                  <TrackMaturityBadge trackId={trackId} lang={lang} />
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <TrackRatingBadge
+                      trackId={trackId}
+                      summary={ratingSummaries[trackId]}
+                      lang={lang}
+                      onClick={() =>
+                        setReviewTarget({
+                          trackId,
+                          trackTitle: MASTER_CATALOG_MAP.get(trackId)?.name[lang] ?? trackId,
+                        })
+                      }
+                    />
+                    <TrackMaturityBadge trackId={trackId} lang={lang} />
+                  </div>
                 </div>
                 <select
                   id="exam-track-select"
@@ -774,6 +799,11 @@ export const ExamSimulatorPage: React.FC = () => {
             </div>
           </div>
         </div>
+        <TrackReviewModal
+          open={Boolean(reviewTarget)}
+          onClose={() => setReviewTarget(null)}
+          target={reviewTarget}
+        />
       </div>
     );
   }
@@ -848,8 +878,9 @@ export const ExamSimulatorPage: React.FC = () => {
 
             <button
               type="button"
+              data-testid="finish-exam-btn"
               onClick={() => setConfirmSubmitOpen(true)}
-              className="rounded-lg bg-emerald-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800"
+              className="rounded-lg border border-amber-500/70 bg-amber-50 px-3.5 py-1.5 text-xs font-semibold text-amber-900 hover:bg-amber-100 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200 dark:hover:bg-amber-900/50"
             >
               {t.exam.submit}
             </button>
@@ -1252,6 +1283,20 @@ export const ExamSimulatorPage: React.FC = () => {
               </button>
               <button
                 type="button"
+                data-testid="open-track-review-modal"
+                onClick={() =>
+                  setReviewTarget({
+                    trackId: result.trackId,
+                    trackTitle: result.trackTitleSnapshot[lang],
+                  })
+                }
+                className="inline-flex items-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-900 hover:bg-amber-100 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-200"
+              >
+                <Star className="h-3.5 w-3.5" />
+                {lang === 'id' ? 'Beri Rating & Komentar' : 'Rate & Review'}
+              </button>
+              <button
+                type="button"
                 onClick={() => window.print()}
                 className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-semibold dark:border-slate-700"
               >
@@ -1506,6 +1551,11 @@ export const ExamSimulatorPage: React.FC = () => {
             totalQuestions: result.scoredQuestions,
             completedAt: result.completedAt,
           }}
+        />
+        <TrackReviewModal
+          open={Boolean(reviewTarget)}
+          onClose={() => setReviewTarget(null)}
+          target={reviewTarget}
         />
       </div>
     );

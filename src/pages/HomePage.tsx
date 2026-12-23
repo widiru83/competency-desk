@@ -19,7 +19,7 @@ import {
   fetchAvailablePackageIndex,
 } from '../services/packageManager';
 import { useAppStore } from '../stores/appStore';
-import { CommunityScoresSection } from '../components/CommunityScoresSection';
+import { CommunityHubSection } from '../components/CommunityHubSection';
 import type {
   CertificateRecord,
   ExamResultRecord,
@@ -235,7 +235,10 @@ export const HomePage: React.FC = () => {
             {lang === 'id' ? 'Paket Terpasang' : 'Installed Learning Packs'}
           </p>
           <p className="tnum mt-1 text-2xl font-bold text-slate-900 dark:text-white">
-            {installedPackIds.length} / {MASTER_CATALOG.length} <span className="text-xs font-normal text-slate-500">packs</span>
+            {installedPackIds.length} / {MASTER_CATALOG.length}{' '}
+            <span className="text-xs font-normal text-slate-500">
+              {lang === 'id' ? 'paket' : 'packs'}
+            </span>
           </p>
         </div>
 
@@ -257,7 +260,14 @@ export const HomePage: React.FC = () => {
           </p>
         </div>
 
-        <div className="rounded-xl border border-slate-200 border-t-[3px] border-t-slate-600 bg-white p-4 shadow-xs dark:border-slate-800 dark:border-t-slate-500 dark:bg-[#0f1715]">
+        <div
+          className="rounded-xl border border-slate-200 border-t-[3px] border-t-slate-600 bg-white p-4 shadow-xs dark:border-slate-800 dark:border-t-slate-500 dark:bg-[#0f1715]"
+          title={
+            lang === 'id'
+              ? 'Estimasi browser (navigator.storage.estimate) mencakup cache PWA, indeks IndexedDB, dan overhead browser di luar ukuran mentah paket soal.'
+              : 'Browser storage estimate (navigator.storage.estimate) includes PWA cache, IndexedDB indexes, and browser overhead beyond raw pack payload bytes.'
+          }
+        >
           <p className="flex items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
             <HardDrive className="h-3.5 w-3.5 text-emerald-700 dark:text-emerald-400" />
             {lang === 'id' ? 'Penyimpanan Lokal' : 'IndexedDB Storage'}
@@ -266,7 +276,13 @@ export const HomePage: React.FC = () => {
             {storage ? `${(storage.usageBytes / (1024 * 1024)).toFixed(2)} MB` : '—'}
           </p>
           <p className="text-[11px] text-slate-500">
-            {storage?.persisted ? 'Persistent granted' : 'Standard browser storage'}
+            {lang === 'id'
+              ? storage?.persisted
+                ? 'Penyimpanan persisten aktif'
+                : 'Penyimpanan lokal browser'
+              : storage?.persisted
+                ? 'Persistent granted'
+                : 'Standard browser storage'}
           </p>
         </div>
       </div>
@@ -585,8 +601,8 @@ export const HomePage: React.FC = () => {
         </section>
       </div>
 
-      {/* Opt-In Community Scoreboard */}
-      <CommunityScoresSection />
+      {/* Opt-In Community Hub (Scoreboard + Reviews) */}
+      <CommunityHubSection />
     </div>
   );
 };

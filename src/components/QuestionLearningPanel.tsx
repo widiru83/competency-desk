@@ -12,9 +12,11 @@ import {
   Calculator,
   Play,
   Radar,
+  Star,
 } from 'lucide-react';
 import { db } from '../database/db';
 import { getReferenceEntry } from '../data/referenceCatalog';
+import { TrackReviewModal } from './TrackReviewModal';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
 import type { QuestionItem } from '../types/domain';
@@ -33,6 +35,7 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
   const [noteOpen, setNoteOpen] = useState(false);
   const [noteText, setNoteText] = useState('');
   const [noteSaved, setNoteSaved] = useState(false);
+  const [reviewModalOpen, setReviewModalOpen] = useState(false);
 
   const primaryMapping = question.referenceMappings?.find((m) => m.classification === 'primary') ?? question.referenceMappings?.[0];
   const primaryRef = primaryMapping ? getReferenceEntry(primaryMapping.referenceId) : undefined;
@@ -113,6 +116,10 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
         </div>
         {question.options.map((opt) => {
           const isKey = question.correctOptionIds.includes(opt.id);
+          const cleanRationale = opt.distractorRationale[lang].replace(
+            /^(?:(?:✓|✗)?\s*(?:Correct|Benar|Incorrect|Salah)\s*:\s*)+/i,
+            ''
+          );
           return (
             <div
               key={opt.id}
@@ -122,8 +129,10 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
                   : 'text-slate-700 dark:text-slate-300'
               }`}
             >
-              <span className="font-semibold">{isKey ? '✓ Correct: ' : '✗ Incorrect: '}</span>
-              <span>{opt.distractorRationale[lang]}</span>
+              <span className="font-semibold">
+                {isKey ? (lang === 'id' ? '✓ Benar: ' : '✓ Correct: ') : lang === 'id' ? '✗ Salah: ' : '✗ Incorrect: '}
+              </span>
+              <span>{cleanRationale}</span>
             </div>
           );
         })}
@@ -343,7 +352,27 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
           <Compass className="h-3.5 w-3.5" />
           Roadmap
         </button>
+
+        <button
+          type="button"
+          data-testid={`rate-question-${question.id}`}
+          onClick={() => setReviewModalOpen(true)}
+          className="inline-flex items-center gap-1 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1.5 font-semibold text-amber-900 hover:bg-amber-100 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-200"
+        >
+          <Star className="h-3.5 w-3.5" />
+          {lang === 'id' ? 'Nilai Soal Ini' : 'Rate Question'}
+        </button>
       </div>
+
+      <TrackReviewModal
+        open={reviewModalOpen}
+        onClose={() => setReviewModalOpen(false)}
+        target={{
+          trackId: question.trackId,
+          trackTitle: question.trackId,
+          questionId: question.id,
+        }}
+      />
 
       {noteOpen && (
         <div className="space-y-2 rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900">

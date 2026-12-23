@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-prompt-ai-workplace",
   "trackId": "PROMPT-AI-WORKPLACE",
-  "version": "1.0.9",
-  "publishedAt": "2026-12-22T14:37:13.682Z",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-23T12:31:41.565Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34614,
-  "uncompressedSizeBytes": 483703,
-  "sha256": "beaf53aab94dc91cb082fec74caf36c4af1d0d890e03d2f8fc4514c93e611309",
-  "uncompressedSha256": "22f8964d79c919338dc5dac9bd62eaa3963e68387e99eb5bea7fdc971432b9a5",
+  "compressedSizeBytes": 34615,
+  "uncompressedSizeBytes": 483704,
+  "sha256": "a5880227a893fcbda9becbcd0edf64ccfabbc57e4c9222762201862d5b0d16f2",
+  "uncompressedSha256": "df8845c6a6e3854a1c8d5ebba1be7bc2a2ad457f5ba272f21a094f6f8345e8d7",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/prompt-ai-workplace/questions-v1.0.9.json.gz",
+  "downloadPath": "question-packs/prompt-ai-workplace/questions-v1.0.10.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.9",
-      "date": "2026-12-22",
+      "version": "1.0.10",
+      "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

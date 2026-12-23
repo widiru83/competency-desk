@@ -10,3 +10,4 @@ test-results
 *.tsbuildinfo
 blob-report
 reports/tmp-*
+reports/e2e-screenshots/

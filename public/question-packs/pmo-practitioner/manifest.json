@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmo-practitioner",
   "trackId": "PMO-PRACTITIONER",
-  "version": "1.0.9",
-  "publishedAt": "2026-12-22T14:37:13.682Z",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-23T12:31:41.565Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "5": 3
   },
   "compressedSizeBytes": 32828,
-  "uncompressedSizeBytes": 409109,
-  "sha256": "b0fea17c20d58cb3e65ad3b8de0c2aee5bd2221ce9db81a39f0958c9f8f6beda",
-  "uncompressedSha256": "1bdbc3cb08bcf8f410ff5dba55f811ef18f333706cf7403fa038bcb2b5c38b42",
+  "uncompressedSizeBytes": 409110,
+  "sha256": "36236d9d6e3f9c9d8da184fac069fbe5318d092df5ee8356362aafba1d0b02b4",
+  "uncompressedSha256": "76591e7d633b65a0cbf957e734ea35638a367760fb15ef41fb0c405d751c731d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmo-practitioner/questions-v1.0.9.json.gz",
+  "downloadPath": "question-packs/pmo-practitioner/questions-v1.0.10.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.9",
-      "date": "2026-12-22",
+      "version": "1.0.10",
+      "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-blockchain",
   "trackId": "BLOCKCHAIN",
-  "version": "1.0.9",
-  "publishedAt": "2026-12-22T14:37:13.682Z",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-23T12:31:41.565Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 35680,
-  "uncompressedSizeBytes": 442875,
-  "sha256": "2c960c40ce766b7d44c9a9c279727bc69b41f61002dd164732e7fc3b63100beb",
-  "uncompressedSha256": "6ee5c2b96fed1cee40cb46bed6703bdc5ea6cfd3e249e65387ad07da6c01af20",
+  "compressedSizeBytes": 35681,
+  "uncompressedSizeBytes": 442876,
+  "sha256": "9fbdbdfbed9beae55d67ca1e898f9ff9222db57bf89e85b943fc81cc43b6f412",
+  "uncompressedSha256": "aeb6b94bce5ec5846de50c6a4297275a293d875d2e50c443724845d1348a2387",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/blockchain/questions-v1.0.9.json.gz",
+  "downloadPath": "question-packs/blockchain/questions-v1.0.10.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.9",
-      "date": "2026-12-22",
+      "version": "1.0.10",
+      "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

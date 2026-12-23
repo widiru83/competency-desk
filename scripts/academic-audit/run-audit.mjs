@@ -8,14 +8,39 @@ const ROOT = path.resolve(__dirname, '../..');
 const REPORTS_DIR = path.join(ROOT, 'reports');
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
 
-function openerKey(text) {
+const CURATED_TRACKS = new Set([
+  'PMP',
+  'PSM-II',
+  'CISSP',
+  'SENIOR-BA',
+  'STRATEGIC-COMM',
+  'PBJ-LKPP-L1',
+  'UU-PDP-DPO',
+  'TAX-BREVET-AB',
+]);
+
+function normText(text) {
   return String(text || '')
     .replace(/^\[[A-Z0-9-]+\]\s*/i, '')
     .toLowerCase()
-    .split(/\s+/)
-    .slice(0, 6)
-    .join(' ');
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
+
+function openerKey(text, words = 5) {
+  return normText(text).split(' ').filter(Boolean).slice(0, words).join(' ');
+}
+
+function medianNum(vals) {
+  if (!vals.length) return 1;
+  const s = [...vals].sort((a, b) => a - b);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+
+const BLEED_REGEX = /\b(retail omnichannel commerce)\b/i;
+const BOILERPLATE_REGEX = /before unverified escalation or scope drift occurs/i;
 
 function distractorOpener4(text) {
   return String(text || '')
@@ -47,17 +72,29 @@ const results = ALL_PACKS.map((p) => {
   const loSet = new Set(p.questions.map((q) => q.learningObjective));
   const famSet = new Set(p.questions.map((q) => q.scenarioFamily));
   const decisionSet = new Set(p.questions.map((q) => String(q.decisionProblem || '').trim().toLowerCase()));
-  const stemOpeners = new Set(p.questions.map((q) => openerKey(q.stem?.en)));
-  const rationalePatterns = new Set(p.questions.map((q) => openerKey(q.options?.[0]?.distractorRationale?.en)));
+  const reasoningSet = new Set(p.questions.map((q) => normText(q.reasoningPattern)));
+  const stemOpeners = new Set(p.questions.map((q) => openerKey(q.stem?.en, 6)));
+  const stemOpener5Counts = new Map();
+  const rationalePatterns = new Set(p.questions.map((q) => openerKey(q.options?.[0]?.distractorRationale?.en, 6)));
   const repeatedDecisionProblems = res.count - decisionSet.size;
+  const duplicateReasoningPatterns = res.count - reasoningSet.size;
   const repeatedStemOpeners = res.count - stemOpeners.size;
 
   let duplicateReferenceSectionCount = 0;
   let totalDistractors = 0;
   let crossTrackReusedDistractors = 0;
+  let crossDomainBleedHits = 0;
+  let boilerplateFieldHits = 0;
+  const lenRatios = [];
   const distOpenerMap = new Map();
 
   for (const q of p.questions) {
+    const op5 = openerKey(q.stem?.en, 5);
+    if (op5) stemOpener5Counts.set(op5, (stemOpener5Counts.get(op5) || 0) + 1);
+    const blob = `${q.stem?.en || ''} ${q.explanation?.en || ''} ${q.realWorldApplication?.en || ''}`;
+    if (BLEED_REGEX.test(blob)) crossDomainBleedHits += 1;
+    if (BOILERPLATE_REGEX.test(blob)) boilerplateFieldHits += 1;
+
     const secs = (q.referenceMappings || [])
       .filter((m) => m.sourceRole !== 'BLUEPRINT_COVERAGE')
       .map((m) => String(m.relevantSection || '').trim())
@@ -69,9 +106,12 @@ const results = ALL_PACKS.map((p) => {
       duplicateReferenceSectionCount += 1;
     }
 
+    const keyOpt = (q.options || []).find((o) => (q.correctOptionIds || []).includes(o.id));
+    const distLens = [];
     for (const o of q.options || []) {
       if ((q.correctOptionIds || []).includes(o.id)) continue;
       totalDistractors += 1;
+      distLens.push(String(o.text?.en || '').length);
       const norm = String(o.text?.en || '').toLowerCase().replace(/\s+/g, ' ').trim();
       if ((crossTrackDistractorTracks.get(norm)?.size || 0) > 1) {
         crossTrackReusedDistractors += 1;
@@ -79,29 +119,45 @@ const results = ALL_PACKS.map((p) => {
       const op4 = distractorOpener4(o.text?.en);
       if (op4) distOpenerMap.set(op4, (distOpenerMap.get(op4) || 0) + 1);
     }
+    if (keyOpt && distLens.length > 0) {
+      const med = medianNum(distLens);
+      if (med > 0) lenRatios.push(String(keyOpt.text?.en || '').length / med);
+    }
   }
 
+  const maxStemOpener5Count = Math.max(0, ...stemOpener5Counts.values());
   const topDistOpener = [...distOpenerMap.entries()].sort((a, b) => b[1] - a[1])[0];
   const dominantDistractorOpener = topDistOpener?.[0] || '';
   const dominantDistractorOpenerHits = topDistOpener?.[1] || 0;
+  const dominantDistractorOpenerPct =
+    totalDistractors > 0 ? Number(((dominantDistractorOpenerHits / totalDistractors) * 100).toFixed(2)) : 0;
+  const medianOptionLengthRatio = Number(medianNum(lenRatios).toFixed(2));
   const distractorBoilerplateWarning =
     dominantDistractorOpenerHits >= 20 || crossTrackReusedDistractors >= Math.floor(totalDistractors * 0.25);
 
   return {
     trackId: p.trackId,
+    isCurated: CURATED_TRACKS.has(p.trackId),
     authoredCount: res.count,
     distinctLearningObjectives: loSet.size,
     distinctScenarioFamilies: famSet.size,
     distinctDecisionProblems: decisionSet.size,
     repeatedDecisionProblems,
+    duplicateDecisionProblems: repeatedDecisionProblems,
+    duplicateReasoningPatterns,
     distinctStemOpeners: stemOpeners.size,
     repeatedStemOpeners,
+    maxStemOpener5Count,
     distinctRationaleOpeners: rationalePatterns.size,
     duplicateReferenceSectionCount,
     totalDistractors,
     crossTrackReusedDistractors,
     dominantDistractorOpener,
     dominantDistractorOpenerHits,
+    dominantDistractorOpenerPct,
+    crossDomainBleedHits,
+    boilerplateFieldHits,
+    medianOptionLengthRatio,
     distractorBoilerplateWarning,
     templateRepetitionWarning: repeatedDecisionProblems > Math.floor(res.count * 0.5) || repeatedStemOpeners > Math.floor(res.count * 0.75),
     structuralErrorCount: res.errors.length,
@@ -149,4 +205,22 @@ fs.writeFileSync(path.join(REPORTS_DIR, 'academic-audit-latest.json'), JSON.stri
 console.log(
   `Academic Audit written to reports/academic-audit-latest.json: ${summary.totalPilotQuestions} items across ${summary.totalPilotTracks} tracks | errors=${summary.totalErrors} | nearDups=${summary.totalNearDuplicates} | dupRefSections=${summary.totalDuplicateReferenceSections} (${summary.tracksWithDuplicateReferenceSections} tracks) | distBoilerplateTracks=${summary.tracksWithDistractorBoilerplateWarning} (crossTrackPatterns=${summary.totalUniqueCrossTrackReusedDistractors})`
 );
-if (summary.totalErrors > 0 || summary.totalNearDuplicates > 0) process.exit(1);
+const curatedFailures = results.filter(
+  (r) =>
+    r.isCurated &&
+    (r.duplicateReferenceSectionCount > 0 ||
+      r.duplicateDecisionProblems > 0 ||
+      r.duplicateReasoningPatterns > 0 ||
+      r.maxStemOpener5Count > 2 ||
+      r.crossDomainBleedHits > 0 ||
+      r.boilerplateFieldHits > 0 ||
+      r.templateRepetitionWarning ||
+      r.maxBiasPct >= 35)
+);
+
+if (summary.totalErrors > 0 || summary.totalNearDuplicates > 0 || curatedFailures.length > 0) {
+  if (curatedFailures.length > 0) {
+    console.error('Curated track anti-repetition gate failed:', curatedFailures.map((c) => c.trackId));
+  }
+  process.exit(1);
+}

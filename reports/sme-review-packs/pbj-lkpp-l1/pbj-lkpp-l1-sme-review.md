@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.8)
+# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.10)
 
-- **Generated**: `2026-12-22T10:31:58.539Z`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `21102c498e640905818da4fa0bbe8ee79e8325cee0fcee4c8b1cd9047a6792ab`
+- **Generated**: `2026-12-23T12:31:43.289Z`
+- **Package Version**: `v1.0.10`
+- **Package SHA-256**: `c0eb64e9368d94c485843771fdb6a0f865846acb6c83066c9c87b13ba2edf619`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

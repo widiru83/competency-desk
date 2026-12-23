@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Calculator, AlertTriangle, Search } from 'lucide-react';
 import {
@@ -19,6 +19,7 @@ export const FormulaLabPage: React.FC = () => {
   const [domain, setDomain] = useState<FormulaDomain | 'ALL'>('ALL');
   const [query, setQuery] = useState('');
   const [selectedId, setSelectedId] = useState<string>(initialItem.id);
+  const formulaBtnRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const [inputs, setInputs] = useState<Record<string, number>>(() => {
     const init: Record<string, number> = {};
     FORMULA_LAB_ITEMS.forEach((f) => {
@@ -55,6 +56,15 @@ export const FormulaLabPage: React.FC = () => {
 
   const computed = useMemo(() => active.compute(currentVarMap), [active, currentVarMap]);
 
+  useEffect(() => {
+    const el = formulaBtnRefs.current[active.id];
+    if (el && typeof el.scrollIntoView === 'function') {
+      el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }, [active.id]);
+
+  const localizePeriods = (text: string) => (lang === 'id' ? text.replace(/\bperiods\b/g, 'periode') : text);
+
   return (
     <div className="space-y-6">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
@@ -87,7 +97,7 @@ export const FormulaLabPage: React.FC = () => {
             onClick={() => setDomain('ALL')}
             className={`rounded-lg px-3 py-1.5 text-xs font-semibold ${domain === 'ALL' ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}`}
           >
-            All ({FORMULA_LAB_ITEMS.length})
+            {lang === 'id' ? `Semua (${FORMULA_LAB_ITEMS.length})` : `All (${FORMULA_LAB_ITEMS.length})`}
           </button>
           {(Object.keys(FORMULA_DOMAIN_LABELS) as FormulaDomain[]).map((dk) => (
             <button
@@ -106,15 +116,19 @@ export const FormulaLabPage: React.FC = () => {
 
       <div className="grid gap-6 lg:grid-cols-3">
         {/* Formula Sidebar List */}
-        <div className="space-y-2">
+        <div className="max-h-[70vh] space-y-2 overflow-y-auto pr-1">
           {visibleFormulas.map((f) => (
             <button
               key={f.id}
+              ref={(el) => {
+                formulaBtnRefs.current[f.id] = el;
+              }}
+              data-testid={`formula-item-${f.id}`}
               type="button"
               onClick={() => setSelectedId(f.id)}
               className={`block w-full rounded-xl border p-3.5 text-left transition ${
                 f.id === active.id
-                  ? 'border-emerald-700 bg-emerald-50 dark:border-emerald-500 dark:bg-emerald-950/60'
+                  ? 'border-emerald-700 bg-emerald-50 ring-2 ring-emerald-500/40 dark:border-emerald-500 dark:bg-emerald-950/60'
                   : 'border-slate-200 bg-white hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800'
               }`}
             >
@@ -165,9 +179,11 @@ export const FormulaLabPage: React.FC = () => {
             ))}
 
             <div className="flex flex-col justify-center rounded-xl bg-white p-4 sm:col-span-2 dark:bg-slate-900">
-              <div className="text-xs font-semibold text-slate-500 uppercase">Computed Result</div>
+              <div className="text-xs font-semibold text-slate-500 uppercase">
+                {lang === 'id' ? 'HASIL PERHITUNGAN' : 'Computed Result'}
+              </div>
               <div className="tnum mt-1 text-2xl font-bold text-emerald-700 dark:text-emerald-400">
-                {computed.formatted}
+                {localizePeriods(computed.formatted)}
               </div>
               <div className="mt-1 font-mono text-xs text-slate-500">{computed.steps[lang]}</div>
               <div className="mt-1 text-xs font-medium text-emerald-700 dark:text-emerald-400">
@@ -178,24 +194,26 @@ export const FormulaLabPage: React.FC = () => {
 
           <div className="grid gap-3 text-xs sm:grid-cols-2">
             <div className="rounded-xl border border-slate-200 p-3.5 dark:border-slate-800">
-              <div className="font-bold text-slate-900 dark:text-white">Applicability & Assumptions</div>
+              <div className="font-bold text-slate-900 dark:text-white">
+                {lang === 'id' ? 'Keterpakaian & Asumsi' : 'Applicability & Assumptions'}
+              </div>
               <p className="mt-1 text-slate-600 dark:text-slate-300">{active.applicability[lang]}</p>
               <p className="mt-1 text-slate-500">{active.assumptions[lang]}</p>
             </div>
             <div className="rounded-xl border border-amber-200 bg-amber-50 p-3.5 dark:border-amber-800 dark:bg-amber-950/30">
               <div className="flex items-center gap-1.5 font-bold text-amber-900 dark:text-amber-200">
                 <AlertTriangle className="h-3.5 w-3.5" />
-                Common Mistakes
+                {lang === 'id' ? 'Kesalahan Umum' : 'Common Mistakes'}
               </div>
               <p className="mt-1 text-amber-900 dark:text-amber-300">{active.commonMistakes[lang]}</p>
             </div>
           </div>
 
           <div className="rounded-xl border border-slate-200 p-3.5 text-xs dark:border-slate-800">
-            <span className="font-bold">Worked Baseline Example: </span>
+            <span className="font-bold">{lang === 'id' ? 'Contoh Teruji: ' : 'Worked Baseline Example: '}</span>
             {active.workedExample.scenario[lang]} →{' '}
             <span className="tnum font-mono font-bold text-emerald-700 dark:text-emerald-400">
-              {active.workedExample.expectedOutput}
+              {localizePeriods(active.workedExample.expectedOutput)}
             </span>
           </div>
         </div>

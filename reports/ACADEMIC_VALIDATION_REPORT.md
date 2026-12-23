@@ -1,8 +1,8 @@
-# Academic Validation Report (`v1.0.8` — 218 Tracks / 10,934 Items)
+# Academic Validation Report (`v1.0.10` — 218 Tracks / 10,934 Items)
 
-> **Governance Distinction**: Structural validation & anti-bias heuristics (`10,934 / 10,934 PASS`) are strictly separated from **Independent Human SME Review (`0 / 10,934`)** and **Empirical Psychometrics (`0 / 10,934 PENDING_EMPIRICAL_VALIDATION`)**.
+> **Governance Distinction**: Structural validation & anti-repetition heuristics (`10,934 / 10,934 PASS`) are strictly separated from **Independent Human SME Review (`0 / 10,934`)**, **Empirical Psychometrics (`0 / 10,934 PENDING_EMPIRICAL_VALIDATION`)**, and **Community User Reviews** (`TrackReviewModal`).
 
-## 1. Deep-Curated Tracks (`8`) + Template Draft Tracks (`210`) = `218` Tracks (`v1.0.8`)
+## 1. Deep-Curated Tracks (`8`) + Template Draft Tracks (`210`) = `218` Tracks (`v1.0.10`)
 
 | Scope / Track | Stored Items | Unique Normalized Stems | Duplicate `relevantSection` Cross-Ref | Cross-Track Reused Distractors | Independently Reviewed | Eligible for Certified Exam | Worst Heuristic Bias | Template Repetition Warning |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -22,3 +22,4 @@
 - **Removed Generic `realWorldApplication` & Cartoonish Distractor Boilerplate across `8` Curated Tracks (`434` items)**: Replaced robotic `"before unverified escalation or scope drift occurs"` phrasing with discipline-specific application notes and eliminated `"do nothing"` / `"ignore"` / `"fabricate"` options across `PMP`, `PSM-II`, `SENIOR-BA`, `STRATEGIC-COMM`, `PBJ-LKPP-L1`, `UU-PDP-DPO`, and `TAX-BREVET-AB`.
 - **Formal Guidelines & UI Transparency**: Published `docs/academic/DISCIPLINE_DISTRACTOR_GUIDELINES.md`, added cross-track distractor boilerplate telemetry to `scripts/academic-audit/run-audit.mjs`, and added bilingual quality-maturity badges (`Kurasi Mendalam — Practice Preview` vs `Draft Template — penyempurnaan bertahap`) across Catalog, Download Center, and Exam Simulator.
 - **Applied `v1.0.7` Surgical Fixes**: Corrected `PBJ-LKPP-L1-0021` (`Perpres 16/2018 Art. 26(5)` & `Art. 33(3)(b)`), `PBJ-LKPP-L1-0001` (`district Pokja Pemilihan`), `PBJ-LKPP-L1-0046` (`mengusulkan Sanksi Daftar Hitam` / `Pasal 78 ayat (5)`), `UU-PDP-DPO-0046` (`Perpres Art. 58(5)/61` vs `PP 33/2026` effective `Jan 16, 2027`), and `TAX-BREVET-AB-0028` (`PMK 50/2025 dan PMK 53/2025`).
+- **`v1.0.9 / v1.0.10` Anti-Repetition & PMP Crisis Distractor Hardening**: Replaced cartoonish crisis distractors in `PMP-0050` plus extreme distractors in `PMP-0014`, `PMP-0034`, `PMP-0039`, `PMP-0046`, and `PMP-0055`. Published `docs/academic/ANTI_REPETITION_PROTOCOL.md` enforcing `maxStemOpener5Count <= 2` (currently `1` across all 8 curated tracks), `duplicateDecisionProblems = 0`, `duplicateReasoningPatterns = 0`, `crossDomainBleedHits = 0`, `boilerplateFieldHits = 0`, and balanced `medianOptionLengthRatio` (`0.94–1.10`) across all `8` curated tracks.

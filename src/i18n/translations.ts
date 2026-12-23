@@ -68,7 +68,7 @@ export const TRANSLATIONS = {
       noData: 'No records found yet.',
       offlineReady: 'Offline Ready',
       offlineMode: 'Offline Mode',
-      onlineMode: 'Online',
+      onlineMode: 'Online Mode',
       zeroOpex: 'Free Web Edition · Zero Mandatory OPEX',
     },
     exam: {
@@ -139,7 +139,7 @@ export const TRANSLATIONS = {
       executive: 'Akademi Eksekutif',
       examSimulator: 'Simulator Ujian',
       questionBank: 'Bank Soal',
-      knowledgeLibrary: 'Perpustakaan Pengetahuan',
+      knowledgeLibrary: 'Perpustakaan',
       caseStudies: 'Lab Studi Kasus',
       formulaLab: 'Lab Rumus',
       roadmap: 'Peta Jalan Belajar',
@@ -193,7 +193,7 @@ export const TRANSLATIONS = {
       noData: 'Belum ada data tercatat.',
       offlineReady: 'Siap Offline',
       offlineMode: 'Mode Offline',
-      onlineMode: 'Online',
+      onlineMode: 'Daring',
       zeroOpex: 'Edisi Web Gratis · Nol OPEX Wajib',
     },
     exam: {

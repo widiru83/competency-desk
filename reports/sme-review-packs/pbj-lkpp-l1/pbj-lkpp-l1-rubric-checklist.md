@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — PBJ-LKPP-L1 (v1.0.8)
+# SME Review Rubric Checklist — PBJ-LKPP-L1 (v1.0.10)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **50** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `PBJ-LKPP-L1`
-- **Package Version**: `v1.0.8`
-- **Package SHA-256**: `21102c498e640905818da4fa0bbe8ee79e8325cee0fcee4c8b1cd9047a6792ab`
+- **Package Version**: `v1.0.10`
+- **Package SHA-256**: `c0eb64e9368d94c485843771fdb6a0f865846acb6c83066c9c87b13ba2edf619`
 - **Total Items in Pack**: `50`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_

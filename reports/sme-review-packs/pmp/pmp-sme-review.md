@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PMP (v1.0.9)
+# SME Offline Review Sheet — PMP (v1.0.10)
 
-- **Generated**: `2026-12-22T14:37:15.227Z`
-- **Package Version**: `v1.0.9`
-- **Package SHA-256**: `eab4f634a2acaa7f4fb7cefe50a3f058a5cb22bf6584bef659c7f50a46971a21`
+- **Generated**: `2026-12-23T12:31:43.272Z`
+- **Package Version**: `v1.0.10`
+- **Package SHA-256**: `960d518e62baf8d9f1df9710f04c6e5e79350604e7607bcec55e2f3970925be2`
 - **Items Count**: `72`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
