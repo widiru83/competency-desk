@@ -2407,6 +2407,7 @@ const EXTRA_PMP = [
     refSection: 'People Domain — Collaborate With Stakeholders',
   },
   {
+    version: '1.0.1',
     domainKey: 'People',
     subdomain: 'Conflict Resolution Modes',
     learningObjective: 'PMP-ECO-P1: Distinguish conflict resolution techniques',

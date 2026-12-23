@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-emba",
   "trackId": "MBM-EMBA",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34732,
   "uncompressedSizeBytes": 425346,
-  "sha256": "82db374e82ca1ea0605f774b4e44a0245c5896c0e8d21e09b7e3578172ad14cb",
-  "uncompressedSha256": "5a8c8ec0c5dcdac3ed5cf3763119ee8e732c604e74ab59abb7ffc6b48ac29cac",
+  "sha256": "cac11f2760729cbedaa2c9c16703d46d40332fc1cfbce6a276916a4f3ac8068f",
+  "uncompressedSha256": "dc8a5a93a7c0ab1e40ccffea1e23c98d1132522d124c5d40ecc06ca8773e5c37",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-emba/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/mbm-emba/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,4 +1,4 @@
-# Academic Governance — Competency Desk (`v1.0.10`)
+# Academic Governance — Competency Desk (`v1.0.11`)
 
 - **Total Catalog Tracks**: `218` (`10,934` bilingual items across `v1.0.10` `.json.gz` packages).
 - **Normalized Reference Registry**: `67` catalog references in `public/catalog/reference-registry.json`, separating `EXAM_BLUEPRINT` vs `BODY_OF_KNOWLEDGE` vs `PUBLIC_STANDARD` vs `PRACTICE_GUIDE`, preserving superseded editions (`REF-PMI-PMBOK-7ED-2021`, `REF-HASHICORP-TF003-2022`, `REF-OWASP-LLM-V2-2025`), and citing verified legal/technical provisions cleanly (`POJK 13/POJK.03/2021 Pasal 37`, `PMK 11/2025`, `PMK 50/2025` & `PMK 53/2025`, `PER-12/PJ/2026`, `PP 33/2026` eff. `Jan 16, 2027` alongside Art. 58(5)/61 `Perpres`, `OWASP Aug 3 2026`, `PMBOK 8th Ed. Apr 2026 Errata`).

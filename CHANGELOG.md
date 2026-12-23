@@ -1,5 +1,11 @@
 # Changelog — Competency Desk
 
+## [1.0.11] — 2026-12-23 (Code.gs v4 Kill-Switch & Anti-Spam, SBA/CISSP Cleanup & Full Docs Sync)
+### Added & Hardened
+- **`Code.gs` Version 4 Candidate (`docs/integrations/gsheet-scoreboard/Code.gs`):** Added `Config` runtime kill-switch tab (`AUTO_APPROVE_SCORES`, `ACCEPT_SUBMISSIONS`, `ACCEPT_REVIEWS` with 60s `CacheService` TTL), granular hourly flood caps (`MAX_SCORES_PER_HOUR=30`, `MAX_REVIEWS_PER_HOUR=20`, `MAX_PER_ALIAS_PER_HOUR=5`), 60s throttled `cd_community_hub_v2` cache invalidation, obfuscated email (`[at]`/`(at)`/`at...dot`) & bare-domain/shortlink (`wa.me`, `t.me`, `bit.ly`, `.com/.id/...`) filtering, word-boundary abuse filter, and `tests/unit/v1011Hardening.test.ts` runtime coverage. *(Manual PO Apps Script Version 4 deployment step required to activate live.)*
+- **Content & Citation Precision (`SBA-0001`..`0050`, `CISSP-0001`, `PBJ-LKPP-L1-0001`, `PMP-0050`):** Replaced cartoonish distractors across `12` `SENIOR-BA` items (`SBA-0001`, `0004`, `0022`, `0023`, `0024`, `0030`, `0036`, `0041`, `0043`, `0044`, `0049`, `0050`; item `version: '1.0.1'`), cleared exam-outline domain strings from NIST/OWASP/PMI Ethics `verifiedClause` entries (`0` outline leaks across all `8` curated tracks; `CISSP-0001` `REF-NIST-SP800-30R1` `verifiedClause: null`), aligned `PBJ-LKPP-L1-0001` ID `TPK` wording (`version: '1.0.9'`), bumped `PMP-0050` (`version: '1.0.1'`), and capitalized `BLUEPRINT_COVERAGE` domain labels in packs & UI (`formatReferenceLabel`).
+- **UI & Docs Synchronization:** Updated `ExamSimulatorPage` final submit confirmation modal button off solid `bg-emerald-700` to neutral amber (`bg-amber-600`) and synchronized all `12` outdated documents plus `SETUP_GSHEET_SCOREBOARD.md`, `QUALITY_ASSURANCE_REGISTER.md`, and `PRODUCT_BACKLOG.md` to `v1.0.11`.
+
 ## [1.0.10] — 2026-12-23 (Anti-Repetition Protocol, PDF Medium/Low UX & Localization Sweep, Star/Comment Reviews)
 ### Added & Remediated
 - **Anti-Repetition Authoring & Audit Protocol:** Published [ANTI_REPETITION_PROTOCOL.md](docs/academic/ANTI_REPETITION_PROTOCOL.md) and extended `questionValidator.ts` + `run-audit.mjs` with `maxStemOpener5Count`, `duplicateDecisionProblems`, `duplicateReasoningPatterns`, `crossDomainBleedHits`, `boilerplateFieldHits`, and `medianOptionLengthRatio` hard-gated on all 8 curated tracks.

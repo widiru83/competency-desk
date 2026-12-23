@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bbm-hrm",
   "trackId": "BBM-HRM",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34623,
   "uncompressedSizeBytes": 450119,
-  "sha256": "64bf630d75b10050c03111f0a6aa1acdc1cfdc91dd17d81186b8bba27050171a",
-  "uncompressedSha256": "fb1a5c9fc0f0c551502039d7b330c50b55b775b1cc9f135d5b64a075a6a928a4",
+  "sha256": "828c0c2a5ba833f2f331668e7358539fbd0efbfde8912371e6cdfd2064180442",
+  "uncompressedSha256": "0b03cdf2bef519e308226ec7f7b89d155b3b8b7aed849b8db4e338d0386d7940",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bbm-hrm/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/bbm-hrm/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

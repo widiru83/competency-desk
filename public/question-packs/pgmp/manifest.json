@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pgmp",
   "trackId": "PgMP",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "ECO-PgMP",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -38,18 +38,18 @@
   },
   "compressedSizeBytes": 33335,
   "uncompressedSizeBytes": 411807,
-  "sha256": "b31648b33755320c1b00468993000991496e19a5734ff0c6f48c430e76a5130c",
-  "uncompressedSha256": "f5ffc77af82679a2b55c99af9e3c388431e054c12d57fcbac13d260e0330042c",
+  "sha256": "ae8ca8665a0b31c0c6501c9d4bf1fd3213ee7af69f5138e01ae3f559c79f4ebe",
+  "uncompressedSha256": "bcb04c2a29e83a212e59be5686fb09c8b77d1d8a2eb1becf661dd7769d13ce34",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pgmp/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/pgmp/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

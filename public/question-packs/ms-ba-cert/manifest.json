@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ms-ba-cert",
   "trackId": "MS-BA-CERT",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33592,
   "uncompressedSizeBytes": 440875,
-  "sha256": "ac0c3b16f34b8eb4532d961efab3bdca17755f59ee8c654c2a73850004fec3a3",
-  "uncompressedSha256": "3f06c4416ccba2a24c7a61036c339b62126b0a736b4db79c62bd7cece489b54f",
+  "sha256": "61a4e007ee8a9aa12cb877f0748ce3a4a14a62b3e3e2e9f1eb6f4c4f32a9c2ab",
+  "uncompressedSha256": "413baf59425baea2823f21ecc6cca1f4f7081a58228b04a9d49018b251890e5d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ms-ba-cert/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/ms-ba-cert/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

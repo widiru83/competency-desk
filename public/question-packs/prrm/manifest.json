@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-prrm",
   "trackId": "PRRM",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33484,
   "uncompressedSizeBytes": 422842,
-  "sha256": "5d06bfb3fc24f78de8e6d9e9b60b85d27ab9f15701f58bcad0a934926ecdc735",
-  "uncompressedSha256": "2bec9f5d1d72896baf060ca63d9fb3b0a6a75361a0280a1e5ed00d02cf2bf0af",
+  "sha256": "da5d578d4feb2e7d1588f32da3cc19862ef7cf2dce2fda8d8d46dd742bddeb34",
+  "uncompressedSha256": "55852a407615ecab1f1cdb8c66e63416d93b091b4985c334c2b60d9e359505c9",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/prrm/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/prrm/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

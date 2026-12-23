@@ -1,4 +1,4 @@
-export const APP_COMMUNITY_VERSION = '1.0.10';
+export const APP_COMMUNITY_VERSION = '1.0.11';
 const CACHE_KEY_SCORES = 'cd_community_feed_cache_v1';
 const CACHE_KEY_HUB = 'cd_community_hub_cache_v2';
 const SHARED_IDS_KEY = 'cd_shared_score_ids_v1';

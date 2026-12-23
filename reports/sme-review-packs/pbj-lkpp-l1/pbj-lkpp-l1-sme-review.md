@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.10)
+# SME Offline Review Sheet — PBJ-LKPP-L1 (v1.0.11)
 
-- **Generated**: `2026-12-23T12:31:43.289Z`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `c0eb64e9368d94c485843771fdb6a0f865846acb6c83066c9c87b13ba2edf619`
+- **Generated**: `2026-12-23T13:07:28.925Z`
+- **Package Version**: `v1.0.11`
+- **Package SHA-256**: `5a59881b4dd9aafda6eda19bbb02f158f98cf21083cbba6348606b46fb349c39`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -27,7 +27,7 @@
   - _Rationale ID_: Salah: Pekerjaan desa berskala kecil memprioritaskan swakelola, penyedia lokal, atau mekanisme sederhana yang proporsional.
 - [   ] `opt_3`: **EN:** Managed by district Pokja Pemilihan teams replacing village-appointed implementers. | **ID:** Ditangani oleh Pokja Pemilihan tingkat kabupaten menggantikan Tim Pelaksana desa.
   - _Rationale EN_: Incorrect: Village authorities execute village procurement through TPK without surrendering local authority to district Pokja Pemilihan.
-  - _Rationale ID_: Salah: Pemerintah desa tetap melaksanakan pengadaannya sendiri sesuai aturan teknis desa dan pedoman LKPP.
+  - _Rationale ID_: Salah: Pemerintah desa tetap melaksanakan pengadaannya secara mandiri melalui TPK sesuai aturan teknis desa dan pedoman LKPP.
 
 - **Explanation (EN)**: Perpres No. 46 Tahun 2025 formally incorporates Pemerintah Desa procurement (Articles 64A-64C), prioritizing local village/district UMKM and structured accountability.
 - **Explanation (ID)**: Perpres No. 46 Tahun 2025 memasukkan Pemerintah Desa (Pasal 64A-64C) ke dalam cakupan Perpres PBJ guna memperkuat akuntabilitas serta keberpihakan pada penyedia UMK desa setempat.

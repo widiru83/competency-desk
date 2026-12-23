@@ -15,7 +15,7 @@ import {
   Star,
 } from 'lucide-react';
 import { db } from '../database/db';
-import { getReferenceEntry } from '../data/referenceCatalog';
+import { formatReferenceLabel, getReferenceEntry } from '../data/referenceCatalog';
 import { TrackReviewModal } from './TrackReviewModal';
 import { generateUuid } from '../security/crypto';
 import { useAppStore } from '../stores/appStore';
@@ -247,7 +247,7 @@ export const QuestionLearningPanel: React.FC<Props> = ({ question, onPracticeRel
                   </div>
                   <div className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">
                     {entry ? `${entry.authorOrOrg} · ${entry.frameworkEdition} (${entry.publicationYear}) · ` : ''}
-                    Chapter/Domain: {rm.relevantChapter} · Section: {rm.relevantSection}
+                    Chapter/Domain: {formatReferenceLabel(rm.relevantChapter)} · Section: {formatReferenceLabel(rm.relevantSection)}
                     {rm.verifiedClause ? ` · Clause/Concept: ${rm.verifiedClause}` : ' · Page/Clause: Verified metadata only'}
                   </div>
                   <div className="mt-0.5 text-[11px] text-slate-500">{rm.relevanceExplanation[lang]}</div>

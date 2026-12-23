@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bbm-oscm",
   "trackId": "BBM-OSCM",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34890,
   "uncompressedSizeBytes": 459991,
-  "sha256": "7cfd29bf2e0af5134bf52376b770c22a80422839930f0a5fb39df4d198bc7577",
-  "uncompressedSha256": "c39b66dcbe6e2ede13a8e3ba9467dc6f28c84432ddb1b5f578508ad140a38069",
+  "sha256": "d8a05b1e7a1dd3f0aef4b6f8c0339de77b16e0951617de5b0fe4e23ddc907549",
+  "uncompressedSha256": "632f85e798556fddb38cce05ed8ac64e233bfb0310a684c39fd8c38be3843866",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bbm-oscm/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/bbm-oscm/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

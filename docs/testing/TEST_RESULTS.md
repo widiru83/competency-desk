@@ -1,25 +1,22 @@
-# Test Results — Competency Desk `v1.0.0-rc.1`
+# Test Results — Competency Desk (`v1.0.11`)
 
-All results reported below were observed directly from executed commands after final source changes:
+All results reported below were observed directly from executed commands for `v1.0.11`:
 
-## 1. Content QA & Pack Build (`pnpm validate:content && pnpm build:packs`)
-- `PMP`: `72` items · `0` structural errors · `0` near-duplicates · max heuristic bias `27.78%` · SHA-256 verified (`70,864 B` gz / `247,180 B` raw)
-- `PSM-II`: `62` items · `0` structural errors · `0` near-duplicates · max heuristic bias `31.15%` · SHA-256 verified (`57,030 B` gz / `209,417 B` raw)
-- `CISSP`: `50` items · `0` structural errors · `0` near-duplicates · max heuristic bias `32%` · SHA-256 verified (`48,377 B` gz / `167,855 B` raw)
-- `SENIOR-BA`: `50` items · `0` structural errors · `0` near-duplicates · max heuristic bias `34%` · SHA-256 verified (`47,199 B` gz / `162,042 B` raw)
-- `STRATEGIC-COMM`: `50` items · `0` structural errors · `0` near-duplicates · max heuristic bias `32%` · SHA-256 verified (`47,677 B` gz / `162,061 B` raw)
-- **Pilot Authored Total**: `284` independent bilingual pairs (`0` errors, `0` duplicates, all 11 bias strategies `<= 34%`).
+## 1. Content QA, Audit & Package Build
+- `pnpm validate:content`: **PASS** — `ALL 218 TRACK PACKS (10934 bilingual items, worst bias 28%) PASSED STRUCTURAL, DUPLICATE & BIAS GATES.`
+- `pnpm audit:academic`: **PASS** — `10934 items across 218 tracks | errors=0 | nearDups=0 | dupRefSections=10500 (210 tracks) | distBoilerplateTracks=210 (crossTrackPatterns=749)`.
+- **8 Deep-Curated Tracks (`434` items)**: `dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1 <= 2`, `bleed=0`, `boilerplate=0`, `0` exam-outline domain leaks in `verifiedClause`, `maxBias <= 28%`.
+- `SENIOR-BA` (`50` items): `12` items cleaned of strawman distractors (`SBA-0001`, `0004`, `0022`, `0023`, `0024`, `0030`, `0036`, `0041`, `0043`, `0044`, `0049`, `0050`, each `version: '1.0.1'`).
 
-## 2. Static Checks & Unit / Integration / Security Tests
+## 2. Static Checks, Security & Unit/Integration Suite
 - `pnpm typecheck` (`tsc --noEmit`): **PASS** (`0` errors)
-- `pnpm lint` (`eslint src scripts tests`): **PASS** (`0` warnings/errors)
-- `pnpm test` (`vitest run`): **3 test files, 12/12 tests PASSED**:
-  - `tests/academic/pilotPacks.test.ts` (1 test): decompresses all 5 built `.json.gz` archives, verifies SHA-256 integrity and structural/bias QA gates.
-  - `tests/unit/examEngine.test.ts` (7 tests): 200-track uniqueness, verified blueprint weights (`PMP`, `PgMP`, `PMI-CP`, `PMI-CPMAI`, `PRINCE2`, `PSM-II`, `DASM` legacy flag), mandatory PMP 500-item `33/41/26 -> 165/205/130` reconciliation (`500/500`), duplicate padding prohibition, unrounded passing boundary (`69%` fails `>=70%`), pretest exclusion, immutable certificate snapshots across profile renames, and Formula Lab baseline calculation verification.
-  - `tests/security/cryptoAndSafety.test.ts` (4 tests): safe arithmetic parser injection rejection, prototype pollution stripping in `safeJsonParse`, PBKDF2 + AES-256-GCM encrypted `.enc.cdbackup` round-trip & wrong-password rejection, social privacy defaults & offline captions.
+- `pnpm lint` (`eslint src scripts tests`): **PASS** (`0` errors)
+- Expanded `src/` Security Scan: `0` unsafe sinks (`eval`, `new Function`, `dangerouslySetInnerHTML`, `innerHTML`, `outerHTML`, `document.write`, string-arg timers) and `MISSING_NOOPENER_COUNT: 0` across all `target="_blank"` anchors.
+- `pnpm test` (`vitest run`): **11 test files, `44 / 44` tests PASSED**:
+  - `tests/academic/pilotPacks.test.ts` (1 test): decompresses and verifies SHA-256 + schema/reference/level integrity across all `218` `.json.gz` packs (`10,934` items).
+  - `tests/unit/v1011Hardening.test.ts` (3 tests): verifies `Code.gs` v4 runtime `Config` kill-switch (`AUTO_APPROVE_SCORES`, `ACCEPT_SUBMISSIONS`, `ACCEPT_REVIEWS`), granular `30/20/5` hourly flood caps, throttled cache invalidation, obfuscated email + bare-domain filters (`assessment`/`class`/`v1.0.11` allowed), `SBA-0001` & `CISSP-0001` cleanup, `0` outline-domain `verifiedClause` leaks across `8` curated tracks, `PBJ-LKPP-L1-0001` ID `TPK` parity (`1.0.9`), `PMP-0050` (`1.0.1`), capitalized `BLUEPRINT_COVERAGE`, and modal submit button class.
+  - `tests/unit/v1010Consolidated.test.ts` (4 tests), `tests/unit/v108Hardening.test.ts` (5 tests), `tests/unit/v107Hardening.test.ts` (4 tests), `tests/unit/v106Hardening.test.ts` (6 tests), `tests/unit/v105Hardening.test.ts` (5 tests), `tests/unit/highPriorityAudit.test.ts` (3 tests), `tests/unit/examEngine.test.ts` (6 tests), `tests/unit/remediationAndMigration.test.ts` (3 tests), `tests/security/cryptoAndSafety.test.ts` (4 tests).
 
-## 3. Cross-Browser & Offline E2E Tests (`pnpm test:e2e`)
-- Executed against production `vite preview` build across **4 browser projects**: `chromium`, `firefox`, `webkit`, and `mobile-chrome` (`Pixel 7`).
-- **8/8 PASSED** (`53.7s`):
-  1. Onboarding whitespace rejection & profile persistence, live EN/ID toggle, `.json.gz` download + SHA-256 check, Level 1 session launch, built-in safe calculator, keyboard answer/flag, full reload resume recovery, exam submission & domain breakdown, and `context.setOffline(true)` reload verification.
-  2. Full 50-question `PSM-II` Level 1 pass flow -> Certificate of Achievement issuance -> `Local Integrity SHA-256 Verified` -> Certificate PNG & A4 PDF downloads -> Social Media Card PNG download -> Formula Lab & Case Study Lab smoke checks -> Encrypted `.enc.cdbackup` download.
+## 3. Production Build & 4-Browser E2E Tests
+- `pnpm build`: **PASS** (`161.04 kB` initial JS gzip, PWA precache `44 entries / 2003.97 KiB`, `dist/` `12,571,743 B`, `ZERO_SME_SCREENSHOT_LEAK`, `ZERO_LEAK_IN_SW`).
+- `pnpm test:e2e`: **8 / 8 PASSED** across `chromium`, `firefox`, `webkit`, and `mobile-chrome` (`1.0m`).

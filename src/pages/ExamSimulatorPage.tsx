@@ -1186,7 +1186,7 @@ export const ExamSimulatorPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => void finalizeExam(activeSession, false)}
-                  className="rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
+                  className="rounded-xl bg-amber-600 px-4 py-2 text-xs font-semibold text-white hover:bg-amber-700 dark:bg-amber-700 dark:hover:bg-amber-600"
                 >
                   {t.exam.submit}
                 </button>

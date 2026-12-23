@@ -40,7 +40,7 @@ const RAW_PBJ_LKPP = [
         en: 'Managed by district Pokja Pemilihan teams replacing village-appointed implementers.',
         id: 'Ditangani oleh Pokja Pemilihan tingkat kabupaten menggantikan Tim Pelaksana desa.',
         rationaleEn: 'Incorrect: Village authorities execute village procurement through TPK without surrendering local authority to district Pokja Pemilihan.',
-        rationaleId: 'Salah: Pemerintah desa tetap melaksanakan pengadaannya sendiri sesuai aturan teknis desa dan pedoman LKPP.',
+        rationaleId: 'Salah: Pemerintah desa tetap melaksanakan pengadaannya secara mandiri melalui TPK sesuai aturan teknis desa dan pedoman LKPP.',
         isCorrect: false,
       },
     ],
@@ -2442,7 +2442,7 @@ export const PBJ_LKPP_L1_QUESTIONS = RAW_PBJ_LKPP.map((item, idx) =>
   buildQuestion({
     ...item,
     id: `PBJ-LKPP-L1-${String(idx + 1).padStart(4, '0')}`,
-    version: '1.0.8',
+    version: idx === 0 ? '1.0.9' : '1.0.8',
     trackId: 'PBJ-LKPP-L1',
     refUrl: 'https://jdih.lkpp.go.id/',
     rotateSeed: idx,

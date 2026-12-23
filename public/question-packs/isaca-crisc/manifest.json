@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-isaca-crisc",
   "trackId": "ISACA-CRISC",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34347,
   "uncompressedSizeBytes": 409558,
-  "sha256": "1e71599f94a8e95f08f216f81bfb59115b720ab0bf5a4cc3f0243e5d62502acb",
-  "uncompressedSha256": "354ec51ea1b592bf1e3faba68d304e00e7daa43378d3dae958d1f87cf76fdbe3",
+  "sha256": "b08ccf49398edc6bba271d8551ee6ba78a7ab3da11237c55dab769de5d979d1a",
+  "uncompressedSha256": "6c8955b42317c88f19a81ff43e68ef17231003cfdafa7a27e6a266a38f7f5b8c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isaca-crisc/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/isaca-crisc/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

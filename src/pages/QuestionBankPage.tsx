@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search, Bookmark, ExternalLink, BookOpen } from 'lucide-react';
 import { db } from '../database/db';
-import { getReferenceEntry } from '../data/referenceCatalog';
+import { formatReferenceLabel, getReferenceEntry } from '../data/referenceCatalog';
 import { PaginationControls } from '../components/PaginationControls';
 import { QuestionLearningPanel } from '../components/QuestionLearningPanel';
 import { ReportQuestionButton } from '../components/ReportQuestionButton';
@@ -194,7 +194,7 @@ export const QuestionBankPage: React.FC = () => {
                         {primaryRef ? `${primaryRef.authorOrOrg} — ${primaryRef.exactTitle} (${primaryRef.publicationYear})` : `${q.referenceTitle} (${q.referenceVersion})`}
                       </span>
                       {primaryMap?.relevantSection && (
-                        <span className="text-slate-500">§ {primaryMap.relevantSection}</span>
+                        <span className="text-slate-500">§ {formatReferenceLabel(primaryMap.relevantSection)}</span>
                       )}
                       {sourceUrl && (
                         <a

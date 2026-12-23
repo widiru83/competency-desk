@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bit-ds",
   "trackId": "BIT-DS",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 36017,
   "uncompressedSizeBytes": 429788,
-  "sha256": "3bb1dfce337927d452cf232e2b593f12bc6eeb06325629a0b18d861f16fd28de",
-  "uncompressedSha256": "69ad4210bb757a95a6b46aad7776e670b499464e42fa3f01ee67450159505f46",
+  "sha256": "ff79ad9cfdcd13483eb812f67f3fd3c92ac0a7a47e8acab6db7446e906bf6bae",
+  "uncompressedSha256": "9a6913d8de6268d0282c6a5e4345115bd86c6fcc989c370142efb6afbb570277",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bit-ds/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/bit-ds/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

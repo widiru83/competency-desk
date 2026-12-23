@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bsmr-bank-risk",
   "trackId": "BSMR-BANK-RISK",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34259,
   "uncompressedSizeBytes": 469156,
-  "sha256": "a0c10c48fe513e849930feb9689fc444e1cd37c806d20751034b49b55bd12d68",
-  "uncompressedSha256": "ca3a7b14aa93fb35f51c892ec66f5589f15f32a6576006cbf99b191da244e9e7",
+  "sha256": "fd1d6b92da7aea9f69d8f05685940fa2971cef200387b3cc9706a70d7d6b875b",
+  "uncompressedSha256": "764fae48f09cf284734e53df1b51707b713c58b02af339b3519f881ab5b47774",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bsmr-bank-risk/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/bsmr-bank-risk/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

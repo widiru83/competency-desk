@@ -1,4 +1,4 @@
-# Product Risk Register — Competency Desk (`v1.0.10`)
+# Product Risk Register — Competency Desk (`v1.0.11`)
 
 | ID | Risk | Severity | Mitigation | Current Status |
 |---|---|---|---|---|
@@ -6,5 +6,5 @@
 | `R-02` | Repetitive scenario & distractor templates across `210` generated non-pilot packs (`10,500` items) | High | `run-audit.mjs` logs `templateRepetitionWarning`, `distractorBoilerplateWarning`, and `duplicateReferenceSectionCount`; UI shows explicit `Draft Template` badge and keeps certificates locked (`PENDING_REVIEW`) | Active — Documented & UI-Transparent |
 | `R-03` | Premature certificate issuance before independent SME sign-off | Critical | `certificateEligibilityService.ts` hard-locks certificates unless every item is `INDEPENDENTLY_REVIEWED` & `L1–L5` quotas met; `M-02` pre-exam warning added | Mitigated & Tested |
 | `R-04` | Browser storage eviction or Safari/WebKit `~1 GB` storage limit | High | Persistent storage request, Download Center WebKit storage budget warning (`>=70%` / tight quota / raw MB preview), passphrase-loss & single-device warnings | Mitigated via UX Safeguards (`BL-017`) |
-| `R-05` | External standard obsolescence (Terraform `004`, Perpres `46/2025`, `PMK 11/50/53/2025`, `PER-12/PJ/2026`, `PP 33/2026` & Art. 58(5) `Perpres`, `POJK 13/2021`, `OWASP 2026`, `PMBOK 8` Errata) | High | All remediated across `referenceCatalog.ts`, `formulaLabData.ts`, `studyMaterials.ts`, and `.json.gz` packs with `SUPERSEDED` audit records preserved | Mitigated for `v1.0.8` |
-| `R-06` | Public Community Scoreboard spam, formula injection, or accidental PII disclosure | High | Explicit unchecked-by-default UU PDP consent box, strict PII/URL/formula validator in client + `Code.gs`, hourly rate cap, `PENDING` moderation queue, CSP restricted to `script.google(usercontent).com` | Mitigated & Tested |
+| `R-05` | External standard obsolescence (Terraform `004`, Perpres `46/2025`, `PMK 11/50/53/2025`, `PER-12/PJ/2026`, `PP 33/2026` eff. `Jan 16, 2027` & Art. 58(5) `Perpres`, `POJK 13/2021`, `OWASP 2026`, `PMBOK 8` Errata) | High | All remediated across `referenceCatalog.ts`, `formulaLabData.ts`, `studyMaterials.ts`, and `.json.gz` packs with `SUPERSEDED` audit records preserved; `Jan 16, 2027` update note logged in handover | Mitigated for `v1.0.11` |
+| `R-06` | Public Community Hub spam, PII/domain leakage, or formula injection | High | Unchecked UU PDP consent, runtime `Config` kill-switch tab (`AUTO_APPROVE_SCORES`, `ACCEPT_SUBMISSIONS`, `ACCEPT_REVIEWS`), granular `30/20/5` hourly caps, throttled cache invalidation, obfuscated email + bare-domain filters, `' ` formula prefix, CSP restricted to `script.google(usercontent).com` | Mitigated & Tested (`Code.gs` v4) |

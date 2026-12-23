@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — PMP (v1.0.10)
+# SME Offline Review Sheet — PMP (v1.0.11)
 
-- **Generated**: `2026-12-23T12:31:43.272Z`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `960d518e62baf8d9f1df9710f04c6e5e79350604e7607bcec55e2f3970925be2`
+- **Generated**: `2026-12-23T13:07:28.921Z`
+- **Package Version**: `v1.0.11`
+- **Package SHA-256**: `3edfda4c600a4b4731a5a1a6b2713bf3131de42a14705dc7d52728dc247bca8f`
 - **Items Count**: `72`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -1318,7 +1318,7 @@
 - **EN Stem**: While delivering an automated credit-scoring module, data scientists note that the model achieves high accuracy but rejects applicants from certain postal codes disproportionately while requiring GPU clusters with high energy consumption. Under the 2026 Business Environment standards, what should you do?
 - **ID Stem**: Saat mengembangkan modul penilaian kredit otomatis, tim data mencatat akurasi model tinggi namun menolak pemohon dari kode pos tertentu secara tidak proporsional dan membutuhkan kluster GPU berenergi tinggi. Sesuai standar Business Environment 2026, apa yang harus dilakukan?
 - **Correct Key(s)**: `opt_0`
-- **Primary Reference**: `REF-PMI-ETHICS` — PMI Code of Ethics and Professional Conduct (Section: Business Environment Domain — External Environment, Ethics & Sustainability | Clause: Business Environment Domain — External Environment, Ethics & Sustainability)
+- **Primary Reference**: `REF-PMI-ETHICS` — PMI Code of Ethics and Professional Conduct (Section: Business Environment Domain — External Environment, Ethics & Sustainability | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [KEY] `opt_0`: **EN:** Add fairness and explainability gates and evaluate energy-efficient model options alongside risk leads. | **ID:** Terapkan gerbang keadilan/keterjelasan dan evaluasi opsi model hemat energi bersama risiko.

@@ -77,13 +77,13 @@ describe('High-Priority Audit Remediation (Home Hero, Download Center CTAs & PMP
       settings: { ...useAppStore.getState().settings, language: 'id' },
     });
 
-    const pmpGz = fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/questions-v1.0.10.json.gz'));
+    const pmpGz = fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/questions-v1.0.11.json.gz'));
     const pmpManifest = JSON.parse(
       fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/manifest.json'), 'utf8')
     ) as QuestionPackageManifest;
 
     vi.spyOn(packageManager, 'fetchAvailablePackageIndex').mockResolvedValue({
-      catalogVersion: '1.0.10',
+      catalogVersion: '1.0.11',
       generatedAt: '2026-12-22T00:00:00.000Z',
       packages: [pmpManifest],
     });
@@ -93,7 +93,7 @@ describe('High-Priority Audit Remediation (Home Hero, Download Center CTAs & PMP
       persisted: true,
     });
     vi.spyOn(packageManager, 'downloadAndInstallPackage').mockImplementation(async () => {
-      return importLocalPackageBytes('questions-v1.0.10.json.gz', new Uint8Array(pmpGz));
+      return importLocalPackageBytes('questions-v1.0.11.json.gz', new Uint8Array(pmpGz));
     });
 
     render(
@@ -116,7 +116,7 @@ describe('High-Priority Audit Remediation (Home Hero, Download Center CTAs & PMP
     fireEvent.click(screen.getByTestId('download-pack-PMP'));
 
     const status = await waitFor(() => screen.getByRole('status'));
-    expect(status).toHaveTextContent(/PMP v1\.0\.10.*Practice Preview/i);
+    expect(status).toHaveTextContent(/PMP v1\.0\.11.*Practice Preview/i);
     expect(status).not.toHaveTextContent(/validated questions/i);
 
     expect(screen.getByTestId('post-download-start-cta')).toHaveTextContent(/Mulai Latihan Sekarang/i);
@@ -135,7 +135,7 @@ describe('High-Priority Audit Remediation (Home Hero, Download Center CTAs & PMP
     const gzBytes = fs.readFileSync(gzPath);
     const actualSha = crypto.createHash('sha256').update(gzBytes).digest('hex');
 
-    expect(manifest.version).toBe('1.0.10');
+    expect(manifest.version).toBe('1.0.11');
     expect(actualSha).toBe(manifest.sha256);
 
     const payload = JSON.parse(zlib.gunzipSync(gzBytes).toString('utf8')) as { questions: QuestionItem[] };

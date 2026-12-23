@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dbm-ms",
   "trackId": "DBM-MS",
-  "version": "1.0.10",
-  "publishedAt": "2026-12-23T12:31:41.565Z",
+  "version": "1.0.11",
+  "publishedAt": "2026-12-23T13:07:27.343Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34159,
   "uncompressedSizeBytes": 440063,
-  "sha256": "d1fa14c112c2a0b28a4a6a8afd4d9bd0f94bb77e4305f8508bcb3ad353b8c3d1",
-  "uncompressedSha256": "0b7aa1153c9fc190f28c6f0e75b71242084d48f9da5ee5ed5217c2df0b564950",
+  "sha256": "675ef12a2775dd6d861761db26b96820b91089aef2d30dfc8205f8d4858eaf8c",
+  "uncompressedSha256": "9f8258c8111153e51b1e171476b31402f6cf78eb415f37cb49b0ac83e3b1d545",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dbm-ms/questions-v1.0.10.json.gz",
+  "downloadPath": "question-packs/dbm-ms/questions-v1.0.11.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

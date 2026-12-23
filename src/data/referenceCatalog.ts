@@ -2138,3 +2138,9 @@ export const REFERENCE_CATALOG_MAP = new Map<string, ReferenceCatalogEntry>(
 export function getReferenceEntry(refId: string): ReferenceCatalogEntry | undefined {
   return REFERENCE_CATALOG_MAP.get(refId);
 }
+
+export function formatReferenceLabel(label: string | undefined | null): string {
+  const s = String(label ?? '').trim();
+  if (!s) return '';
+  return s.replace(/^([a-z])/, (_, c: string) => c.toUpperCase());
+}

@@ -158,12 +158,15 @@ export function remediateSingleQuestion(q) {
   const primaryRefId = substantiveRefs[0] || blueprintRefId;
 
   const isOpenClause =
-    primaryRefId.startsWith('REF-SCRUM') ||
-    primaryRefId.startsWith('REF-NIST') ||
-    primaryRefId.startsWith('REF-OWASP') ||
-    primaryRefId.startsWith('REF-AMEC') ||
-    primaryRefId.startsWith('REF-PMI-ETHICS') ||
-    primaryRefId.startsWith('REF-ISC2-ETHICS');
+    (primaryRefId.startsWith('REF-SCRUM') ||
+      primaryRefId.startsWith('REF-NIST') ||
+      primaryRefId.startsWith('REF-OWASP') ||
+      primaryRefId.startsWith('REF-AMEC') ||
+      primaryRefId.startsWith('REF-PMI-ETHICS') ||
+      primaryRefId.startsWith('REF-ISC2-ETHICS')) &&
+    !/^(Domain\s+\d+|People Domain|Process Domain|Business Environment Domain)\b/i.test(
+      String(q.referenceSection || '').trim()
+    );
 
 const SECONDARY_SECTION_LABELS = {
   'REF-PMI-PMBOK-8ED-2025': 'PMBOK Guide 8th Ed. — Performance Domains & Value Delivery Governance',
@@ -253,7 +256,7 @@ function buildDisciplineApplication(q) {
       sourceRole: 'SUBSTANTIVE_JUSTIFICATION',
       relevantChapter: q.domainKey,
       relevantSection: mappedSection,
-      verifiedClause: isOpenClause ? mappedSection : null,
+      verifiedClause: idx === 0 && isOpenClause ? mappedSection : null,
       verifiedPage: null,
       supportedClaim: {
         en: q.reasoningPattern,
@@ -268,12 +271,16 @@ function buildDisciplineApplication(q) {
   });
 
   if (blueprintRefId && !substantiveRefs.includes(blueprintRefId)) {
+    const cleanDomainLabel =
+      typeof q.domainKey === 'string' && q.domainKey.length > 0
+        ? q.domainKey.charAt(0).toUpperCase() + q.domainKey.slice(1)
+        : q.domainKey;
     referenceMappings.push({
       referenceId: blueprintRefId,
       classification: 'supplementary',
       sourceRole: 'BLUEPRINT_COVERAGE',
-      relevantChapter: q.domainKey,
-      relevantSection: `${q.domainKey} — ${q.subdomain}`,
+      relevantChapter: cleanDomainLabel,
+      relevantSection: `${cleanDomainLabel} — ${q.subdomain}`,
       verifiedClause: null,
       verifiedPage: null,
       supportedClaim: {
