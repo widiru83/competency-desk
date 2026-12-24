@@ -15,6 +15,21 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE3_TRACKS = new Set([
+  'AZURE-AZ-104',
+  'EXCEL-SQL-MODELING',
+  'PSPO-I',
+  'PRINCE2-FOUNDATION',
+  'ISACA-CISM',
+  'ISC2-CC',
+  'IIBA-CBAP',
+  'GOOGLE-DA',
+  'UIUX-PRODUCT-DESIGN',
+  'DIGITAL-MKT-ANALYTICS',
+  'BASIC-CHIP',
+  'ANTIVIRUS-EDR',
+]);
+
 const BLUEPRINT_BY_TRACK = {
   PMP: 'REF-PMI-PMP-ECO-2026',
   'PSM-II': 'REF-SCRUM-PSM2-COMP',
@@ -161,6 +176,40 @@ function resolveSubstantiveReferences(q) {
     if (refs.length === 0 || /power bi|pl-300|pro|ppu|capacity|fabric|app|workspace|bookmark|slicer|q&a|alt text|tab order|licensing|stakeholder/i.test(`${title} ${q.stem?.en ?? ''}`)) {
       refs.unshift('REF-MS-PL300-LEARN');
     }
+  } else if (WAVE3_TRACKS.has(track)) {
+    // Wave 3: exactly one primary reference resolved from the authored source title (no padding).
+    const t = String(q.referenceTitle || '').toLowerCase();
+    const pick = (id) => refs.push(id);
+    if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
+    else if (track === 'PRINCE2-FOUNDATION') pick('REF-PEOPLECERT-PRINCE2-7');
+    else if (track === 'BASIC-CHIP') pick(/nist/.test(t) ? 'REF-NIST-CRYPTO-SUITE' : 'REF-IEEE-SEMICONDUCTOR-CHIP');
+    else if (track === 'PSPO-I') pick(/evidence-based/.test(t) ? 'REF-SCRUM-EBM-2024' : 'REF-SCRUM-GUIDE-2020');
+    else if (track === 'IIBA-CBAP') {
+      if (/bpmn/.test(t)) pick('REF-OMG-BPMN-20');
+      else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
+      else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
+      else pick('REF-IIBA-BABOK-V3');
+    } else if (/800-53/.test(t)) pick('REF-NIST-SP800-53R5');
+    else if (/800-61/.test(t)) pick('REF-NIST-SP800-61R2');
+    else if (/800-83/.test(t)) pick('REF-NIST-SP800-83-MALWARE');
+    else if (/800-207/.test(t)) pick('REF-NIST-SP800-207');
+    else if (/csf|cybersecurity framework/.test(t)) pick('REF-NIST-CSF-20');
+    else if (/iso 31000/.test(t)) pick('REF-ISO-31000-2018');
+    else if (/code of ethics/.test(t)) pick('REF-ISC2-ETHICS');
+    else if (/cbk/.test(t)) pick('REF-ISC2-CISSP-CBK-6ED');
+    else if (/trustworthy online/.test(t)) pick('REF-KOHAVI-OCE-2020');
+    else if (/marketing metrics/.test(t)) pick('REF-FARRIS-MKT-METRICS');
+    else if (/google analytics 4/.test(t)) pick('REF-GA4-ADS-DOCS');
+    else if (/google search central/.test(t)) pick('REF-W3C-UX-SEO-OWASP');
+    else if (/amec/.test(t)) pick('REF-AMEC-IEF');
+    else if (/uu no\. 27/.test(t)) pick('REF-UU-PDP-27-2022');
+    else if (/openintro/.test(t)) pick('REF-OPENINTRO-STATS-4ED');
+    else if (/r for data science/.test(t)) pick('REF-R4DS-2ED');
+    else if (/iso 9241/.test(t)) pick('REF-ISO-9241-HCD');
+    else if (/wcag/.test(t)) pick('REF-W3C-WCAG22');
+    else if (/w3c ux/.test(t)) pick('REF-W3C-UX-SEO-OWASP');
+    else if (/dama/.test(t)) pick('REF-DAMA-DMBOK2');
+    else if (/sql|excel|power query/.test(t)) pick('REF-EXCEL-SQL-PG');
   }
 
   return [...new Set(refs)];
@@ -219,9 +268,12 @@ export function remediateSingleQuestion(q) {
 
   const substantiveRefs = resolveSubstantiveReferences(q);
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
-  const primaryRefId = substantiveRefs[0] || blueprintRefId;
+  const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
+  // Wave 3 section labels are descriptive topic labels authored without clause-level source access,
+  // so they are never presented as verified clauses.
   const isOpenClause =
+    !WAVE3_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -383,6 +435,27 @@ function buildDisciplineApplication(q) {
     return {
       en: `Used by BI analysts modeling semantic star schemas, DAX measures, and governed Power BI reports in ${q.subdomain}.`,
       id: `Digunakan analis BI dalam memodelkan star schema, formula DAX, dan tata kelola Power BI pada ${q.subdomain}.`,
+    };
+  }
+  const WAVE3_APPLICATION = {
+    'AZURE-AZ-104': ['Azure administrators governing identity, storage, compute, and network controls', 'administrator Azure dalam mengelola identitas, penyimpanan, komputasi, dan jaringan'],
+    'EXCEL-SQL-MODELING': ['analysts reconciling spreadsheet logic, Power Query steps, and SQL result sets', 'analis yang merekonsiliasi logika spreadsheet, langkah Power Query, dan hasil kueri SQL'],
+    'PSPO-I': ['Product Owners ordering the Product Backlog and inspecting value with evidence', 'Product Owner dalam mengurutkan Product Backlog dan menginspeksi nilai berbasis bukti'],
+    'PRINCE2-FOUNDATION': ['PRINCE2 project managers and boards controlling stages, tolerances, and business justification', 'manajer proyek dan dewan proyek PRINCE2 dalam mengendalikan tahap, toleransi, dan justifikasi bisnis'],
+    'ISACA-CISM': ['security managers aligning the security program with business risk appetite', 'manajer keamanan dalam menyelaraskan program keamanan dengan selera risiko bisnis'],
+    'ISC2-CC': ['entry-level security practitioners applying core controls and ethical conduct', 'praktisi keamanan pemula dalam menerapkan kontrol dasar dan etika profesi'],
+    'IIBA-CBAP': ['senior business analysts tracing needs to validated solution requirements', 'business analyst senior dalam menelusuri kebutuhan hingga persyaratan solusi tervalidasi'],
+    'GOOGLE-DA': ['data analysts moving from a business question to a defensible recommendation', 'analis data dari pertanyaan bisnis hingga rekomendasi yang dapat dipertanggungjawabkan'],
+    'UIUX-PRODUCT-DESIGN': ['product designers validating usable, accessible interfaces with real users', 'desainer produk dalam memvalidasi antarmuka yang mudah dipakai dan aksesibel bersama pengguna nyata'],
+    'DIGITAL-MKT-ANALYTICS': ['growth marketers measuring incremental, consent-compliant campaign results', 'pemasar digital dalam mengukur hasil kampanye yang inkremental dan patuh persetujuan'],
+    'BASIC-CHIP': ['hardware engineers reasoning about power, timing, pipelines, and hardware trust', 'insinyur perangkat keras dalam menganalisis daya, timing, pipeline, dan keamanan perangkat keras'],
+    'ANTIVIRUS-EDR': ['endpoint defenders tuning detection, containment, and ransomware recovery', 'tim pertahanan endpoint dalam menyetel deteksi, penahanan, dan pemulihan ransomware'],
+  };
+  if (WAVE3_APPLICATION[tid]) {
+    const [roleEn, roleId] = WAVE3_APPLICATION[tid];
+    return {
+      en: `Used by ${roleEn} in ${q.subdomain}.`,
+      id: `Digunakan oleh ${roleId} pada ${q.subdomain}.`,
     };
   }
   return {

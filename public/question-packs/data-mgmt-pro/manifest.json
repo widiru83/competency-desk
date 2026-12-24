@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-data-mgmt-pro",
   "trackId": "DATA-MGMT-PRO",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34867,
   "uncompressedSizeBytes": 425652,
-  "sha256": "b7d4d567855facdac59a30b097df690af22b1618d7c945db543fdf036fd6cf87",
-  "uncompressedSha256": "890e96ff415af8b6a0258f541db1e2bbf1ced1624237b0a7d81cb79a92a1c60e",
+  "sha256": "731ca6ec34a90fbaaa62591d363a62276880c9c7affe8e549330e94ced5f74a8",
+  "uncompressedSha256": "3d709fa7b015ddae01251c12719a076b7c7b165f7b891d5c967261d86a70d6d0",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-mgmt-pro/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/data-mgmt-pro/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

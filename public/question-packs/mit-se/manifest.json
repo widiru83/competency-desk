@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mit-se",
   "trackId": "MIT-SE",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34518,
+  "compressedSizeBytes": 34519,
   "uncompressedSizeBytes": 428405,
-  "sha256": "5ff2aecd4e3ffe3547ae9607f2ddaafd067a6036055e9590b2aef31abca5ca90",
-  "uncompressedSha256": "3ce785c12bcc8fe1bb2984e189ee2852d08fa283cfcf288e6c9ea001f594f8ed",
+  "sha256": "20f0cdb70a9f9166ddcd5e970bb21ef377a52a38680dedba05fb2cc593f5d81e",
+  "uncompressedSha256": "a474647334846e6b06f5b17a9a32a8575880610c4b0069e8d2e0e4f7cc0e6ebb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mit-se/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/mit-se/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

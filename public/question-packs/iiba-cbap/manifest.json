@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-iiba-cbap",
   "trackId": "IIBA-CBAP",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "strategy_needs": 13,
     "elicitation": 10,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 6,
+    "practitioner": 17,
+    "advanced": 14,
+    "professional": 13,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 19,
+    "conceptual": 8,
+    "short_case": 3,
+    "quantitative": 6,
+    "analytical": 14
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 6,
+    "2": 17,
+    "3": 14,
+    "4": 13,
+    "5": 0
   },
-  "compressedSizeBytes": 33174,
-  "uncompressedSizeBytes": 411545,
-  "sha256": "7ecfc340aedc695448a2d1118a8b60f98fa15f4fc37fc4bf6ea28abbaa713c2e",
-  "uncompressedSha256": "a881db3ebd7ffa0db5d5c66d6bf6b5326f4b4cad31d8cf7e1d20d5da478db8af",
+  "compressedSizeBytes": 72845,
+  "uncompressedSizeBytes": 393463,
+  "sha256": "f7f3d3bea67ec3b95d814f4079470da1ac7a28a66dc54449a61eaabc31e0787b",
+  "uncompressedSha256": "712931865b73dd798c09813e29ed7f3cd470ad161d8b6732f6b7bace7de16525",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/iiba-cbap/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/iiba-cbap/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

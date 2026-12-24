@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-conflict-med",
   "trackId": "CONFLICT-MED",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33434,
+  "compressedSizeBytes": 33435,
   "uncompressedSizeBytes": 425783,
-  "sha256": "adf7602a9db0bb3f92b2aeef4d36e2544a9f86db4b6f3ad210e117838fd553b7",
-  "uncompressedSha256": "4aa5da053aaefb1ea29e57a164e68992c18799995969e39e746508bdd43ffb85",
+  "sha256": "d263a5fd69382c7efc788841305e3909db1ab0575f66353a0dfda917152b5edc",
+  "uncompressedSha256": "44d572a4ae2884d67ca4b7810c87669be237e2c58177619796ad496f1176ffb5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/conflict-med/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/conflict-med/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

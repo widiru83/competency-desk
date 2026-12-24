@@ -1,6 +1,6 @@
 {
   "catalogVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-23T23:55:09.746Z",
+  "generatedAt": "2026-12-24T06:16:49.281Z",
   "plannedTrackTotal": 200,
   "longTermQuestionTargetPerTrack": 500,
   "longTermQuestionTargetTotal": 100000,
@@ -10,1526 +10,1526 @@
     {
       "trackId": "PMP",
       "packageId": "pkg-pmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 72,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CAPM",
       "packageId": "pkg-capm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PgMP",
       "packageId": "pkg-pgmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PfMP",
       "packageId": "pkg-pfmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-ACP",
       "packageId": "pkg-pmi-acp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-RMP",
       "packageId": "pkg-pmi-rmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-SP",
       "packageId": "pkg-pmi-sp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-PBA",
       "packageId": "pkg-pmi-pba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-CP",
       "packageId": "pkg-pmi-cp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-PMOCP",
       "packageId": "pkg-pmi-pmocp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMI-CPMAI",
       "packageId": "pkg-pmi-cpmai",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DASM",
       "packageId": "pkg-dasm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DASSM",
       "packageId": "pkg-dassm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DAC",
       "packageId": "pkg-dac",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DAVSC",
       "packageId": "pkg-davsc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSM-I",
       "packageId": "pkg-psm-i",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSM-II",
       "packageId": "pkg-psm-ii",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 62,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSM-III",
       "packageId": "pkg-psm-iii",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSPO-I",
       "packageId": "pkg-pspo-i",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSPO-II",
       "packageId": "pkg-pspo-ii",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSPO-III",
       "packageId": "pkg-pspo-iii",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSD",
       "packageId": "pkg-psd",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "SPS",
       "packageId": "pkg-sps",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSK",
       "packageId": "pkg-psk",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PAL-I",
       "packageId": "pkg-pal-i",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PAL-EBM",
       "packageId": "pkg-pal-ebm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PSU",
       "packageId": "pkg-psu",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PRINCE2-FOUNDATION",
       "packageId": "pkg-prince2-foundation",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PRINCE2-PRACTITIONER",
       "packageId": "pkg-prince2-practitioner",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMO-PRACTITIONER",
       "packageId": "pkg-pmo-practitioner",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMO-CONSULTANT",
       "packageId": "pkg-pmo-consultant",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PMO-STRATEGIST",
       "packageId": "pkg-pmo-strategist",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISC2-CC",
       "packageId": "pkg-isc2-cc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "COMPTIA-SEC-PLUS",
       "packageId": "pkg-comptia-sec-plus",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISC2-SSCP",
       "packageId": "pkg-isc2-sscp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CISSP",
       "packageId": "pkg-cissp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISC2-CCSP",
       "packageId": "pkg-isc2-ccsp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISACA-CISM",
       "packageId": "pkg-isaca-cism",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISACA-CISA",
       "packageId": "pkg-isaca-cisa",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISACA-CRISC",
       "packageId": "pkg-isaca-crisc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "COMPTIA-CYSA-PLUS",
       "packageId": "pkg-comptia-cysa-plus",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GOOGLE-CYBERSEC",
       "packageId": "pkg-google-cybersec",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MS-SC-900",
       "packageId": "pkg-ms-sc-900",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISO-27001-FOUND",
       "packageId": "pkg-iso-27001-found",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISO-27001-LI",
       "packageId": "pkg-iso-27001-li",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ISO-27001-LA",
       "packageId": "pkg-iso-27001-la",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CYBERSEC-MGR",
       "packageId": "pkg-cybersec-mgr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ENT-INFOSEC",
       "packageId": "pkg-ent-infosec",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "IIBA-ECBA",
       "packageId": "pkg-iiba-ecba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "IIBA-CCBA",
       "packageId": "pkg-iiba-ccba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "IIBA-CBAP",
       "packageId": "pkg-iiba-cbap",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "IIBA-AAC",
       "packageId": "pkg-iiba-aac",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MS-BA-CERT",
       "packageId": "pkg-ms-ba-cert",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MS-PL-300",
       "packageId": "pkg-ms-pl-300",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GOOGLE-DA",
       "packageId": "pkg-google-da",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GOOGLE-BI",
       "packageId": "pkg-google-bi",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GOOGLE-ADA",
       "packageId": "pkg-google-ada",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ENT-BA",
       "packageId": "pkg-ent-ba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "IT-BA",
       "packageId": "pkg-it-ba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "SENIOR-BA",
       "packageId": "pkg-senior-ba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GCCC-CMP",
       "packageId": "pkg-gccc-cmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GCCC-SCMP",
       "packageId": "pkg-gccc-scmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CORP-COMM-MGR",
       "packageId": "pkg-corp-comm-mgr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "STRATEGIC-COMM",
       "packageId": "pkg-strategic-comm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PROJ-PROG-COMM",
       "packageId": "pkg-proj-prog-comm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GOV-COMM-MGR",
       "packageId": "pkg-gov-comm-mgr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CRISIS-COMM-MGR",
       "packageId": "pkg-crisis-comm-mgr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-STAKE-COMM",
       "packageId": "pkg-exec-stake-comm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ERM",
       "packageId": "pkg-erm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ORM",
       "packageId": "pkg-orm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "FRM-GEN",
       "packageId": "pkg-frm-gen",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "SRM",
       "packageId": "pkg-srm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PRRM",
       "packageId": "pkg-prrm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ITRM",
       "packageId": "pkg-itrm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CSRM",
       "packageId": "pkg-csrm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "TPRM",
       "packageId": "pkg-tprm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BCOR",
       "packageId": "pkg-bcor",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GRC",
       "packageId": "pkg-grc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CRO",
       "packageId": "pkg-cro",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GARP-FRM-PREP",
       "packageId": "pkg-garp-frm-prep",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PROC-FUND",
       "packageId": "pkg-proc-fund",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "STRAT-PROC",
       "packageId": "pkg-strat-proc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CONTRACT-MGMT",
       "packageId": "pkg-contract-mgmt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "COMMERCIAL-MGMT",
       "packageId": "pkg-commercial-mgmt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "VENDOR-SUPPLIER",
       "packageId": "pkg-vendor-supplier",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "IT-PROCUREMENT",
       "packageId": "pkg-it-procurement",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "SCM",
       "packageId": "pkg-scm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PUBLIC-PROC",
       "packageId": "pkg-public-proc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PROC-RISK-COMP",
       "packageId": "pkg-proc-risk-comp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PROC-MGR",
       "packageId": "pkg-proc-mgr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CIPS-PREP",
       "packageId": "pkg-cips-prep",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CPO",
       "packageId": "pkg-cpo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "STAKE-FUND",
       "packageId": "pkg-stake-fund",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ADV-STAKE-ENG",
       "packageId": "pkg-adv-stake-eng",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "STRAT-NEGOT",
       "packageId": "pkg-strat-negot",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CONFLICT-MED",
       "packageId": "pkg-conflict-med",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ORG-CHANGE-MGMT",
       "packageId": "pkg-org-change-mgmt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-STAKE-MGMT",
       "packageId": "pkg-exec-stake-mgmt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GOV-RELATIONS",
       "packageId": "pkg-gov-relations",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ORG-LEAD-INF",
       "packageId": "pkg-org-lead-inf",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-LITERACY",
       "packageId": "pkg-data-literacy",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-MGMT-PRO",
       "packageId": "pkg-data-mgmt-pro",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DAMA-CDMP",
       "packageId": "pkg-dama-cdmp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-GOV",
       "packageId": "pkg-data-gov",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-ARCH",
       "packageId": "pkg-data-arch",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-ENG",
       "packageId": "pkg-data-eng",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-ANALYTICS",
       "packageId": "pkg-data-analytics",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BUS-INTEL",
       "packageId": "pkg-bus-intel",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-SCIENCE-PRO",
       "packageId": "pkg-data-science-pro",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DB-MGMT",
       "packageId": "pkg-db-mgmt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIG-DATA",
       "packageId": "pkg-big-data",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DATA-PRIVACY",
       "packageId": "pkg-data-privacy",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CDO",
       "packageId": "pkg-cdo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ENT-DATA-STRAT",
       "packageId": "pkg-ent-data-strat",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AI-FUND",
       "packageId": "pkg-ai-fund",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ML-FUND",
       "packageId": "pkg-ml-fund",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ADV-ML",
       "packageId": "pkg-adv-ml",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DEEP-LEARNING",
       "packageId": "pkg-deep-learning",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "GEN-AI",
       "packageId": "pkg-gen-ai",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "LLM",
       "packageId": "pkg-llm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "NLP",
       "packageId": "pkg-nlp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "COMP-VISION",
       "packageId": "pkg-comp-vision",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AI-ENG",
       "packageId": "pkg-ai-eng",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MLOPS-LLMOPS",
       "packageId": "pkg-mlops-llmops",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AI-PRODUCT",
       "packageId": "pkg-ai-product",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AI-PROJECT",
       "packageId": "pkg-ai-project",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AI-GOV",
       "packageId": "pkg-ai-gov",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ETHICAL-AI",
       "packageId": "pkg-ethical-ai",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AI-RISK",
       "packageId": "pkg-ai-risk",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ENT-AI-TRANS",
       "packageId": "pkg-ent-ai-trans",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AGENTIC-AI",
       "packageId": "pkg-agentic-ai",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CAIO",
       "packageId": "pkg-caio",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-CS",
       "packageId": "pkg-bit-cs",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-IT",
       "packageId": "pkg-bit-it",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-IS",
       "packageId": "pkg-bit-is",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-SE",
       "packageId": "pkg-bit-se",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-CE",
       "packageId": "pkg-bit-ce",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-CYBER",
       "packageId": "pkg-bit-cyber",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-DS",
       "packageId": "pkg-bit-ds",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BIT-AI",
       "packageId": "pkg-bit-ai",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-CS",
       "packageId": "pkg-mit-cs",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-IT",
       "packageId": "pkg-mit-it",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-IS",
       "packageId": "pkg-mit-is",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-SE",
       "packageId": "pkg-mit-se",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-CYBER",
       "packageId": "pkg-mit-cyber",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-DS",
       "packageId": "pkg-mit-ds",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-AI",
       "packageId": "pkg-mit-ai",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MIT-DT-ITM",
       "packageId": "pkg-mit-dt-itm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DIT-CS",
       "packageId": "pkg-dit-cs",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DIT-IT",
       "packageId": "pkg-dit-it",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DIT-IS",
       "packageId": "pkg-dit-is",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DIT-AIDS",
       "packageId": "pkg-dit-aids",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DIT-DITM",
       "packageId": "pkg-dit-ditm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-MGMT",
       "packageId": "pkg-bbm-mgmt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-BA",
       "packageId": "pkg-bbm-ba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-ACC",
       "packageId": "pkg-bbm-acc",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-FIN",
       "packageId": "pkg-bbm-fin",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-MKT",
       "packageId": "pkg-bbm-mkt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-HRM",
       "packageId": "pkg-bbm-hrm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-OSCM",
       "packageId": "pkg-bbm-oscm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-DB",
       "packageId": "pkg-bbm-db",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-IB",
       "packageId": "pkg-bbm-ib",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BBM-ENT",
       "packageId": "pkg-bbm-ent",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-MM",
       "packageId": "pkg-mbm-mm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-MBA",
       "packageId": "pkg-mbm-mba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-STRAT",
       "packageId": "pkg-mbm-strat",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-FIN",
       "packageId": "pkg-mbm-fin",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-MKT",
       "packageId": "pkg-mbm-mkt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-HCM",
       "packageId": "pkg-mbm-hcm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-OSCM",
       "packageId": "pkg-mbm-oscm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-RISK",
       "packageId": "pkg-mbm-risk",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-DB",
       "packageId": "pkg-mbm-db",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "MBM-EMBA",
       "packageId": "pkg-mbm-emba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DBM-MS",
       "packageId": "pkg-dbm-ms",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DBM-DBA",
       "packageId": "pkg-dbm-dba",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DBM-STRAT",
       "packageId": "pkg-dbm-strat",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DBM-OB",
       "packageId": "pkg-dbm-ob",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DBM-FBE",
       "packageId": "pkg-dbm-fbe",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DBM-IDT",
       "packageId": "pkg-dbm-idt",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CEO",
       "packageId": "pkg-exec-ceo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CIO",
       "packageId": "pkg-exec-cio",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CTO",
       "packageId": "pkg-exec-cto",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CISO",
       "packageId": "pkg-exec-ciso",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CFO",
       "packageId": "pkg-exec-cfo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-COO",
       "packageId": "pkg-exec-coo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CTO-TRANS",
       "packageId": "pkg-exec-cto-trans",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CSO",
       "packageId": "pkg-exec-cso",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-HEAD-PMO",
       "packageId": "pkg-exec-head-pmo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-PROG-DIR",
       "packageId": "pkg-exec-prog-dir",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-EA",
       "packageId": "pkg-exec-ea",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-TECH-BIZ-CONS",
       "packageId": "pkg-exec-tech-biz-cons",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-DT-DIR",
       "packageId": "pkg-exec-dt-dir",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-SBP",
       "packageId": "pkg-exec-sbp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CORP-GOV",
       "packageId": "pkg-exec-corp-gov",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-PUB-TRANS",
       "packageId": "pkg-exec-pub-trans",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-TECH-PROD-DIR",
       "packageId": "pkg-exec-tech-prod-dir",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-BTI",
       "packageId": "pkg-exec-bti",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-EDI",
       "packageId": "pkg-exec-edi",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-CDSM",
       "packageId": "pkg-exec-cdsm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXEC-ELGM",
       "packageId": "pkg-exec-elgm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BASIC-CHIP",
       "packageId": "pkg-basic-chip",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BLOCKCHAIN",
       "packageId": "pkg-blockchain",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "CRYPTOGRAPHY",
       "packageId": "pkg-cryptography",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "ANTIVIRUS-EDR",
       "packageId": "pkg-antivirus-edr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PBJ-LKPP-L1",
       "packageId": "pkg-pbj-lkpp-l1",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "UU-PDP-DPO",
       "packageId": "pkg-uu-pdp-dpo",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BNSP-PM",
       "packageId": "pkg-bnsp-pm",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BSMR-BANK-RISK",
       "packageId": "pkg-bsmr-bank-risk",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "TAX-BREVET-AB",
       "packageId": "pkg-tax-brevet-ab",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "BNSP-K3-HSE",
       "packageId": "pkg-bnsp-k3-hse",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "KANBAN-PRO-PK1",
       "packageId": "pkg-kanban-pro-pk1",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AWS-SAA-C03",
       "packageId": "pkg-aws-saa-c03",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "AZURE-AZ-104",
       "packageId": "pkg-azure-az-104",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "K8S-TERRAFORM-DEVOPS",
       "packageId": "pkg-k8s-terraform-devops",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "EXCEL-SQL-MODELING",
       "packageId": "pkg-excel-sql-modeling",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "PROMPT-AI-WORKPLACE",
       "packageId": "pkg-prompt-ai-workplace",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "UIUX-PRODUCT-DESIGN",
       "packageId": "pkg-uiux-product-design",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     },
     {
       "trackId": "DIGITAL-MKT-ANALYTICS",
       "packageId": "pkg-digital-mkt-analytics",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "questionCount": 50,
       "reviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION"
     }

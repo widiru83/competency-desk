@@ -1,6 +1,6 @@
-# Curriculum Coverage & Pilot Inventory (`v1.1.0`)
+# Curriculum Coverage & Pilot Inventory (`v1.2.0`)
 
-## Deep-Curated Non-Templated Packages (`20` Tracks / `1,034` Items)
+## Deep-Curated Non-Templated Packages (`32` Tracks / `1,634` Items)
 
 | Track ID | Track Name | Authored Items | Learning Objectives | QA & Anti-Repetition Status | Review & Empirical Status |
 |---|---|---:|---|---|---|
@@ -24,8 +24,20 @@
 | `K8S-TERRAFORM-DEVOPS` *(Wave 2E)* | Kubernetes (CKA) & Terraform Associate 004 | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 | `COMPTIA-SEC-PLUS` *(Wave 2F)* | CompTIA Security+ Core Concepts | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 | `MS-PL-300` *(Wave 2F)* | Microsoft Power BI Data Analyst (PL-300) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `AZURE-AZ-104` *(Wave 3A)* | Microsoft Azure Administrator (AZ-104) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `EXCEL-SQL-MODELING` *(Wave 3A)* | Excel & SQL Data Modeling Practitioner | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PSPO-I` *(Wave 3B)* | Professional Scrum Product Owner I | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PRINCE2-FOUNDATION` *(Wave 3B)* | PRINCE2 7 Foundation | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ISACA-CISM` *(Wave 3C)* | Certified Information Security Manager (CISM) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ISC2-CC` *(Wave 3C)* | ISC2 Certified in Cybersecurity (CC) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `IIBA-CBAP` *(Wave 3D)* | Certified Business Analysis Professional (CBAP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `GOOGLE-DA` *(Wave 3D)* | Data Analytics Lifecycle & SQL/R Practitioner | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `UIUX-PRODUCT-DESIGN` *(Wave 3E)* | UI/UX Product Design & WCAG 2.2 Accessibility | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `DIGITAL-MKT-ANALYTICS` *(Wave 3E)* | Digital Marketing Analytics & Experimentation | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `BASIC-CHIP` *(Wave 3F)* | Semiconductor Physics, Digital Logic & CPU Pipeline | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ANTIVIRUS-EDR` *(Wave 3F)* | Endpoint Detection, Antivirus & Ransomware IR | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 
 ## Full Catalog Inventory (`218` Downloadable Packs / `10,934` Bilingual Items)
 - **Total Tracks**: `218` (`200` core certification, competency, IT/Business academic, and executive tracks + `#201–#204` emerging tech + `#205–#210` Indonesian regulatory/competency + `#211–#218` ProKanban/global skill tracks).
-- **198 Template Draft Packs (`9,900` Items)**: `50` items each, structurally valid (`0` errors, `0` near-dups, `maxBias <= 26%`), transparently labeled `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`, queued for incremental Wave 3+ rewrites under `ANTI_REPETITION_PROTOCOL.md`.
+- **186 Template Draft Packs (`9,300` Items)**: `50` items each, structurally valid (`0` errors, `0` near-dups, `maxBias <= 26%`), transparently labeled `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`, queued for incremental Wave 4+ rewrites under `ANTI_REPETITION_PROTOCOL.md`.
 - **Certificate Eligibility Gate**: Strictly locked (`0 / 218` tracks unlocked until independent human SME review + L1–L5 quota completion).

@@ -100,7 +100,7 @@ try {
       tx.objectStore('installedPackages').put({
         packageId: 'pkg-pmp',
         trackId: 'PMP',
-        version: '1.1.0',
+        version: '1.2.0',
         status: 'installed',
         sha256: 'bench',
         installedAt: new Date().toISOString(),

@@ -323,7 +323,7 @@ function doPost(e) {
     }
 
     const trackTitle = neutralizeFormula(payload.trackTitle || trackId).slice(0, 100);
-    const appVersion = neutralizeFormula(payload.appVersion || '1.1.0').slice(0, 20);
+    const appVersion = neutralizeFormula(payload.appVersion || '1.2.0').slice(0, 20);
     const receivedAt = new Date().toISOString();
 
     if (reqType === 'review') {
@@ -466,7 +466,7 @@ function readApprovedData() {
         totalQuestions: Number(r[10]) || 1,
         accuracyPct: Number(r[11]) || 0,
         completedAt: String(r[12] || ''),
-        appVersion: String(r[13] || '1.1.0'),
+        appVersion: String(r[13] || '1.2.0'),
         sourceTag: 'self_reported_practice',
       });
     }
@@ -501,7 +501,7 @@ function readApprovedData() {
           category: String(r[7] || 'GENERAL'),
           comment: String(r[8] || ''),
           createdAt: String(r[1] || ''),
-          appVersion: String(r[11] || '1.1.0'),
+          appVersion: String(r[11] || '1.2.0'),
           sourceTag: 'community_user_review',
           resolutionStatus: String(r[14] || 'OPEN'),
           resolvedNote: String(r[15] || ''),

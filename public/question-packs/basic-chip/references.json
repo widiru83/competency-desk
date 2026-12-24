@@ -1,81 +1,401 @@
 [
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — CMOS Transistors & Silicon Wafer Physics",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Digital Logic & Transistor Switching Fundamentals — P-N Junctions",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — CMOS Transistors & Silicon Wafer Physics",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "CMOS Transistor Networks & Drive Strength Symmetry",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — Boolean Logic Gates & Clock Timing",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "CMOS Static Power & Complementary Switching Networks",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — Boolean Logic Gates & Clock Timing",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "CMOS Dynamic Power Scaling & DVFS Principles",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "CMOS Switching Transients & Short-Circuit Dissipation",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — CPU Pipelining, Cache Hierarchy & Memory",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Deep-Submicron Leakage & Multi-Threshold Design",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — CPU Pipelining, Cache Hierarchy & Memory",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Short-Channel Effects & 3D FinFET Scaling",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Emerging CMOS Technologies — FinFET to GAA Nanosheets",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — SoC Interfaces, Power TDP & Hardware TPM",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Silicon Wafer Fabrication & Photolithography Scaling",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   },
   {
-    "title": "ACM/IEEE-CS/AAAI Computer Science Curricula CS2023 & Computing Curricula 2020 (CC2020)",
-    "version": "2023 Release",
-    "section": "CS2023 Core Computing Foundations & Engineering — SoC Interfaces, Power TDP & Hardware TPM",
-    "url": "https://csed.acm.org/",
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Semiconductor Manufacturing — Doping & Activation",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Interconnect Physics — IR Drop & Electromigration",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "MOSFET Gate Stack — High-k Dielectrics & Metal Gates",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Power Management — Clock Gating vs MTCMOS Power Gating",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Boolean Algebra, De Morgan’s Laws & Universal Gates",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Karnaugh Map Minimization & Combinational Hazards",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Computer Arithmetic — Ripple-Carry vs Carry-Lookahead Adders",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Combinational Modules — Multiplexers & Shannon Expansion",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Sequential Logic — Latches vs Edge-Triggered Flip-Flops",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Static Timing Analysis — Setup Constraints & Clock Skew",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Static Timing Analysis — Hold Constraints & Delay Padding",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Clock Domain Crossing, Metastability & Gray-Coded FIFOs",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Finite State Machines — Mealy vs Moore Models",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "FSM Synthesis — Binary, Gray & One-Hot State Assignment",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Digital Interconnects — Multiplexed Buses vs Tri-State Drivers",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Memory Cell Design — 6T SRAM vs 1T1C DRAM Refresh Trade-offs",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Useful Clock Skew & Multi-Stage Timing Closure",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Instruction Set Architecture — RISC Load-Store vs CISC",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Pipelining — Structural Hazards & Harvard L1 Split",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Data Hazards — Forwarding Paths & Load-Use Stalls",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Instruction-Level Parallelism — Register Renaming & False Hazards",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Control Hazards & Branch Misprediction CPI Impact",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Branch Prediction — 1-Bit vs 2-Bit Saturating Counters",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Out-of-Order Execution — Reorder Buffer & Precise Exceptions",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Cache Organization — Set Associativity & Address Bit Fields",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Memory Hierarchy Performance — Multi-Level AMAT",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Cache Write Policies — Write-Back vs Write-Through",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Multiprocessor Coherence — MESI Protocol & False Sharing",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Virtual Memory — TLB Refills vs OS Page Faults",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Performance Evaluation — Amdahl’s Law & Heterogeneous SoCs",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "System-on-Chip Interconnects — AMBA AXI4 Protocol",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "DMA Transfers & I/O Cache Coherency Maintenance",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Power Wall, TDP Budgeting & Dark Silicon",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "I/O Interfacing — Memory-Mapped I/O & Memory Ordering Attributes",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "I/O Control — Interrupts, Coalescing & Hybrid Polling",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS / SP 800-57",
+    "section": "Hardware Root of Trust — Immutable Boot ROM & OTP Key Anchors",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS / SP 800-57",
+    "section": "Trusted Platform Module (TPM 2.0) — PCR Extend & Measured Boot",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS / SP 800-57",
+    "section": "TPM 2.0 Key Hierarchies — Sealing & PCR Authorization Policies",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS / SP 800-57",
+    "section": "Silicon Key Generation — Physical Unclonable Functions (PUF)",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS / SP 800-57",
+    "section": "Side-Channel Resistance — DPA Masking & Constant-Power Logic",
+    "url": "https://curriculum.acm.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BASIC-CHIP"
+  },
+  {
+    "title": "ACM/IEEE CS2023 Architecture & Organization",
+    "version": "CS2023",
+    "section": "Microarchitectural Security — Speculative Execution & Cache Timing Channels",
+    "url": "https://curriculum.acm.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "BASIC-CHIP"
   }

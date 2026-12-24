@@ -9,7 +9,7 @@ import { auditQuestionBank } from '../../src/validation/questionValidator';
 const ROOT = path.resolve(__dirname, '../..');
 
 function readPack(slug: string) {
-  const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.1.0.json.gz');
+  const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.2.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8'));
 }
 

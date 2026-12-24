@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-google-da",
   "trackId": "GOOGLE-DA",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "strategy_needs": 13,
     "elicitation": 10,
@@ -15,41 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 10,
+    "practitioner": 23,
+    "advanced": 7,
+    "professional": 10,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 11,
+    "analytical": 18,
+    "situational_judgment": 14,
+    "quantitative": 7
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 10,
+    "2": 23,
+    "3": 7,
+    "4": 10,
+    "5": 0
   },
-  "compressedSizeBytes": 33511,
-  "uncompressedSizeBytes": 420777,
-  "sha256": "c2abe3af64c48a538c39de0da126bed6e2960cb6eaf21c9df14cd674a4ca63e6",
-  "uncompressedSha256": "01d8131850b9aa7861034c5eb0e4e6b30d019ef153176160cad35297005ded05",
+  "compressedSizeBytes": 74906,
+  "uncompressedSizeBytes": 396379,
+  "sha256": "63f824bce29a37169625d8b5a12fc2d695a2b7232241cc8858a701f466317301",
+  "uncompressedSha256": "112a7bee4464523ec473b2a5e8725b976fcbab50725bb5bcfc2504f9b6f4defc",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/google-da/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/google-da/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

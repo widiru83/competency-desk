@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-comp-vision",
   "trackId": "COMP-VISION",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34094,
   "uncompressedSizeBytes": 416296,
-  "sha256": "55b8938c8a3501615d2d7ddd8a4a9855167236ab4df7c845f2ea642c41723cfe",
-  "uncompressedSha256": "aa4420aac94e9f87ba2ef0db72f8e8ac998b4ae3ab50e1a9f3f761ded73829e8",
+  "sha256": "ed79463b5ed3c7f7c1427528187e1c9347497cacceb690c9d63804bfc68dc68f",
+  "uncompressedSha256": "21a20e99141d5e8342fe4c1470fd77739fc601b368ee1862eda5c9846371be74",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/comp-vision/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/comp-vision/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

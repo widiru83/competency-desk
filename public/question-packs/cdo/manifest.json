@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-cdo",
   "trackId": "CDO",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34861,
+  "compressedSizeBytes": 34862,
   "uncompressedSizeBytes": 413957,
-  "sha256": "ca4d26dc8961b41a5242d73ec26e6848c51d1190caf60f22c163cbb7cda0e7f3",
-  "uncompressedSha256": "8ef30e1634577f590554559e3a8daf3cc407cf735ecf36c52c7297c9b7939eb0",
+  "sha256": "adaaf18f9174e5d1c243a17079f175a65aea615b7e0e33eec3805775284d0fc6",
+  "uncompressedSha256": "95101de730e790679b448b27c8b3deed507e087f3976cc8b24d4828631389653",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/cdo/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/cdo/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

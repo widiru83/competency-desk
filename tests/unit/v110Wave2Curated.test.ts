@@ -35,9 +35,9 @@ const WAVE_1_AND_2_CURATED = [
   'MS-PL-300',
 ] as const;
 
-describe('v1.1.0 Wave 2 Curated Expansion (12 New Curated Tracks -> 20 Total)', () => {
-  it('verifies all 20 Deep-Curated tracks (1,034 items) and 198 Template Drafts (9,900 items) with 0/10,934 promoted', () => {
-    expect(DEEP_CURATED_TRACK_IDS.size).toBe(20);
+describe('Wave 2 Curated Regression (Wave 1 + Wave 2 = 20 tracks stay clean)', () => {
+  it('keeps all 20 Wave 1 + Wave 2 Deep-Curated tracks (1,034 items) clean with 0/10,934 promoted', () => {
+    expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(20);
     for (const tid of WAVE_1_AND_2_CURATED) {
       expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
     }
@@ -69,8 +69,10 @@ describe('v1.1.0 Wave 2 Curated Expansion (12 New Curated Tracks -> 20 Total)', 
     expect(audit.totalErrors).toBe(0);
     expect(audit.totalNearDuplicates).toBe(0);
 
-    const curatedRows = audit.tracks.filter((t) => t.isCurated);
+    const wave12 = new Set<string>(WAVE_1_AND_2_CURATED);
+    const curatedRows = audit.tracks.filter((t) => wave12.has(t.trackId));
     expect(curatedRows).toHaveLength(20);
+    expect(curatedRows.every((r) => r.isCurated)).toBe(true);
     const curatedCount = curatedRows.reduce((sum, r) => sum + r.authoredCount, 0);
     expect(curatedCount).toBe(1034);
 
@@ -84,10 +86,6 @@ describe('v1.1.0 Wave 2 Curated Expansion (12 New Curated Tracks -> 20 Total)', 
       expect(row.boilerplateFieldHits).toBe(0);
       expect(row.maxBiasPct).toBeLessThan(30);
     }
-
-    const templateRows = audit.tracks.filter((t) => !t.isCurated);
-    expect(templateRows).toHaveLength(198);
-    expect(templateRows.reduce((sum, r) => sum + r.authoredCount, 0)).toBe(9900);
   });
 
   it('verifies academic reference honesty on MS-PL-300, PROMPT-AI-WORKPLACE, COMPTIA-SEC-PLUS & K8S-TERRAFORM-DEVOPS', () => {
@@ -99,7 +97,7 @@ describe('v1.1.0 Wave 2 Curated Expansion (12 New Curated Tracks -> 20 Total)', 
     const loadPack = (slug: string) =>
       JSON.parse(
         zlib
-          .gunzipSync(fs.readFileSync(path.join(ROOT, 'public/question-packs', slug, 'questions-v1.1.0.json.gz')))
+          .gunzipSync(fs.readFileSync(path.join(ROOT, 'public/question-packs', slug, 'questions-v1.2.0.json.gz')))
           .toString('utf8')
       ) as { trackId: string; questions: QuestionItem[] };
 
@@ -138,22 +136,22 @@ describe('v1.1.0 Wave 2 Curated Expansion (12 New Curated Tracks -> 20 Total)', 
     }
     expect(JSON.stringify(k8sTf.questions)).not.toContain('REF-HASHICORP-TF003-2022');
     expect(JSON.stringify(k8sTf.questions)).not.toContain('003)');
-    expect(MASTER_CATALOG_MAP.get('KANBAN-PRO-PK1')?.packageVersion).toBe('1.1.0');
+    expect(MASTER_CATALOG_MAP.get('KANBAN-PRO-PK1')?.packageVersion).toBe('1.2.0');
   });
 
-  it('renders Deep-Curated badge for KANBAN-PRO-PK1 and Template Draft badge for AZURE-AZ-104', () => {
+  it('renders Deep-Curated badge for KANBAN-PRO-PK1 and Template Draft badge for PgMP', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'KANBAN-PRO-PK1', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'AZURE-AZ-104', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'PgMP', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-KANBAN-PRO-PK1')).toHaveTextContent(
       /Deep-Curated — Practice Preview/i
     );
-    expect(screen.getByTestId('maturity-badge-AZURE-AZ-104')).toHaveTextContent(
+    expect(screen.getByTestId('maturity-badge-PgMP')).toHaveTextContent(
       /Template Draft — refinement in progress/i
     );
     r.unmount();

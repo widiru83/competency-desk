@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-commercial-mgmt",
   "trackId": "COMMERCIAL-MGMT",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34493,
+  "compressedSizeBytes": 34494,
   "uncompressedSizeBytes": 425291,
-  "sha256": "023cc0c3216c42fbab045d31240e11b7abf72ff0e014ee7aae3181896cd2980a",
-  "uncompressedSha256": "7cd5ad5d0a9543ae29bc677a83a0aba868c79fcd4e007238bd130cd6966a5ccf",
+  "sha256": "68f80937972f49ddd5a9ab253ea18d212431a5b9c4b2265cd37c588041c11e9e",
+  "uncompressedSha256": "26d562fd53e63d21565ef9b62affff780a8f007b39a2c77cd044f7d122dc1114",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/commercial-mgmt/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/commercial-mgmt/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

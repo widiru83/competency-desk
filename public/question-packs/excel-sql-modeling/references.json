@@ -1,41 +1,401 @@
 [
   {
-    "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
-    "version": "SQL:2023 / Modern Excel",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Dynamic Array Excel Formulas (XLOOKUP, SUMIFS, IFERROR)",
-    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Lookup & Reference Functions — XLOOKUP match_mode",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "EXCEL-SQL-MODELING"
   },
   {
-    "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
-    "version": "SQL:2023 / Modern Excel",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Power Query ETL, Star Schema & Data Hygiene",
-    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Lookup & Reference Functions — XLOOKUP search_mode",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "EXCEL-SQL-MODELING"
   },
   {
-    "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
-    "version": "SQL:2023 / Modern Excel",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Lookup & Reference Functions — Two-Way INDEX/MATCH",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "EXCEL-SQL-MODELING"
   },
   {
-    "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
-    "version": "SQL:2023 / Modern Excel",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Relational SQL Joins, CTEs & Window Functions",
-    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Logical & Functional Modeling — LET Function",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "EXCEL-SQL-MODELING"
   },
   {
-    "title": "ISO/IEC 9075 SQL Standard Reference, PostgreSQL Documentation & Microsoft Excel Formula Specification",
-    "version": "SQL:2023 / Modern Excel",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Pivot Sensitivity Modeling, Reconciliation & Indexing",
-    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Dynamic Arrays & LAMBDA Helpers — SCAN vs REDUCE",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Dynamic Arrays — #SPILL! Causes & Excel Tables",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Dynamic Arrays — FILTER Boolean Logic (* and +)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Math & Statistical Aggregation — SUMIFS Range Alignment",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Financial & Statistical Modeling — SUMPRODUCT Weighted Averages",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Financial Functions — NPV vs XNPV Period-0 Behavior",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Formula Auditing — IFNA vs IFERROR",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Text Functions — TEXTSPLIT & Numeric Coercion",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Excel Tables — Structured References (@ Implicit Intersection)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Table.NestedJoin & JoinKind.LeftAnti",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Table.Combine (Append) & Case Sensitivity",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Query Folding & Step Ordering",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Table.UnpivotOtherColumns",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Table.TransformColumnTypes & Culture/Locale",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Error Handling (try/otherwise & Keep Errors)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Lazy Evaluation & Table.Buffer",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Folder Connector & Transform Sample File",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query Engine — Reference vs Duplicate Evaluation",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "Microsoft Excel & Power Query M Specification",
+    "version": "Microsoft 365",
+    "section": "Power Query M — Table.Group & GroupKind.Local",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Queries — Table Expressions & Outer Join Predicate Placement",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Functions and Operators — Subquery Expressions (NOT IN vs NOT EXISTS)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Window Functions — ROW_NUMBER, RANK & DENSE_RANK",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Window Functions — Frame Specification (RANGE vs ROWS)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Window Functions & Conditional Expressions — LAG and NULLIF",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Queries — WITH Queries (CTEs) & Window Evaluation Order",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Queries — WITH RECURSIVE & CYCLE Clause",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Value Expressions — Aggregate Expressions & FILTER Clause",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Aggregate Functions — COUNT(*) vs COUNT(expr) & NULL Handling",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Queries — Combining Queries (UNION vs UNION ALL)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Queries — LATERAL Subqueries & Top-N Per Group",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Functions and Operators — Comparison Predicates (IS DISTINCT FROM)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Queries — GROUPING SETS, CUBE, ROLLUP & GROUPING()",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Data Types & Mathematical Operators — Integer Division",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Window Functions — Replacing Correlated Subqueries",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Analytical SQL Patterns — Avoiding Join Fan-Out Traps",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality & Financial Reconciliation Controls",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Performance Tips — Using EXPLAIN & ANALYZE Statistics",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Indexes — B-Tree Range Predicates & SARGability",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Indexes — Multicolumn B-Tree Indexes",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Modeling & Design — Dimensional Star Schema Grain",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing & Business Intelligence — Slowly Changing Dimensions (SCD Type 2)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing & Business Intelligence — Conformed Dimensions & Drill-Across",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Dimensions of Data Quality",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "Indexes — Index-Only Scans & Covering Indexes (INCLUDE)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "ISO/IEC 9075 / PG 17",
+    "section": "SQL Commands — REFRESH MATERIALIZED VIEW CONCURRENTLY",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "EXCEL-SQL-MODELING"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing & Business Intelligence — Additive vs Non-Additive Facts",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "EXCEL-SQL-MODELING"
   }

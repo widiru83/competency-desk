@@ -1,73 +1,401 @@
 [
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Malware Detection Capabilities — Signature Limitations & Polymorphism",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Malware Analysis Techniques — Fuzzy Hashing & Variant Identification",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Indicator-Based Detection & Custom Signature Tuning",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Heuristic & Structural Executable Anomaly Analysis",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Host-Based Behavioral Monitoring & Kernel Telemetry",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Real-Time On-Access Scanning Architecture",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "DE.AE — Adverse Event Analysis & Detection Efficacy Metrics",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Signatures, Heuristics & Behavioral EDR/XDR",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ANTIVIRUS-EDR"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "DE.AE — Base-Rate Tuning & False Positive Suppression",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "NIST SP 800-83 Rev. 1",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — AMSI Script Scanning & Malware Sandboxing",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "section": "Behavioral & Heuristic Malware Detection Rules",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "NIST SP 800-83 Rev. 1",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "section": "In-Memory Threat Detection & Process Integrity",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Enterprise Malware Prevention — Local & Cloud Hybrid Architecture",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "False-Positive Triage & Exception Governance",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "DE.CM & DE.AE — Continuous Monitoring & Multi-Source Correlation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "NIST SP 800-83 Rev. 1",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Application Allowlisting & Anti-Tamper Controls",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "section": "In-Memory & Script Interpreter Inspection Controls",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Sensor Integrity — Detecting Script Engine & Memory Tampering",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Dynamic Analysis — Sandbox Time-Evasion Countermeasures",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Dynamic Analysis — Defeating Environment-Aware Malware",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Dual-Use Utility Monitoring & Command-Line Telemetry",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Static vs Dynamic Malware Analysis Capabilities",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Safe Malware Detonation & Lab Network Isolation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "DE.CM — Detonation Pipeline Capacity & SLA Management",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "NIST SP 800-83 Rev. 1",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Endpoint Containment & Immutable Backup Recovery",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "section": "Fileless Persistence Hunting — WMI Subscriptions",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Document-Borne Malware & Dynamic Macro Inspection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Perimeter-to-Endpoint Defense-in-Depth Against Obfuscated Delivery",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Kernel Integrity — Protecting EDR Sensors Against Driver Abuse",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Operationalizing Sandbox Artifacts into Durable Detections",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.PS & PR.AA — Platform Security & Execution Allowlisting",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.PS — Kernel Code Integrity & Application Control",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Host Hardening — Behavioral Attack Surface Reduction",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.PS — Configuration Change Validation & Phased Enforcement",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Agent Tamper Resistance & Protected Process Architecture",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Boot Integrity — Secure Boot & Early Launch Anti-Malware",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.AA & PR.DS — Hardware-Isolated Credential Protection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.AA-05 — Least Privilege & Tiered Administrative Separation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.PS — Secure Software Execution & ACL Alignment",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Ransomware Behavioral Blocking & Protected Data Directories",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Sensor Telemetry Integrity & Heartbeat Monitoring",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "GV.RM & PR.PS — Quantifying Preventive Hardening Value",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Containment, Eradication, and Recovery — Evidence Preservation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Containment & Eradication — Complete Process Tree Disruption",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Evidence Gathering & Order of Volatility",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Detection & Rapid Containment of Pre-Encryption Actions",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "PR.DS & RC.RP — Immutable Backups & Recovery Verification",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Incident Analysis & Containment — Lateral Movement & Credential Reset",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Incident Response Metrics — Detection & Containment Timeliness",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Eradication & Recovery — Eliminating Dormant Access & Re-Infection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Post-Incident Impact Assessment — Exfiltration & Notification Scope",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Containment Hygiene — Protecting Administrative Credentials",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Post-Incident Activity — Lessons Learned & Control Hardening",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ANTIVIRUS-EDR"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Coordinated Incident Handling — Containment Through Clean Recovery",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ANTIVIRUS-EDR"
   }

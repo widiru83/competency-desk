@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-uiux-product-design",
   "trackId": "UIUX-PRODUCT-DESIGN",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "ux_research_ia": 13,
     "ui_design_sys": 13,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 7,
+    "practitioner": 26,
+    "advanced": 6,
+    "professional": 10,
+    "mastery": 1
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 17,
+    "conceptual": 12,
+    "analytical": 9,
+    "short_case": 5,
+    "quantitative": 7
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 7,
+    "2": 26,
+    "3": 6,
+    "4": 10,
+    "5": 1
   },
-  "compressedSizeBytes": 34916,
-  "uncompressedSizeBytes": 486959,
-  "sha256": "2b2ec590fa14883e8d29d53658e99d5c26f54119030d1626a46455eb46a32e4b",
-  "uncompressedSha256": "a2a2b0d6db1b2e9c3f4bae114e8b0efb1d0a59491dcec465b0831445c332de23",
+  "compressedSizeBytes": 73871,
+  "uncompressedSizeBytes": 398226,
+  "sha256": "fa0c15ea17981c983591b07cfd15ddb95191cadd11e271e90379aded7df83f46",
+  "uncompressedSha256": "b2cb2077f0ba12ee26d53fa84dea4a64cd55cfb35357d09c45a9187227ee45c0",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/uiux-product-design/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/uiux-product-design/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

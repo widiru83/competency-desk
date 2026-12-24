@@ -1509,7 +1509,7 @@ const PACK_QUESTION_COUNTS: Record<string, number> = {
     reviewStatus: 'STRUCTURALLY_VERIFIED',
     empiricalStatus: 'PENDING_EMPIRICAL_VALIDATION',
     packageId: `pkg-${seed.trackId.toLowerCase()}`,
-    packageVersion: '1.1.0',
+    packageVersion: '1.2.0',
   };
 });
 

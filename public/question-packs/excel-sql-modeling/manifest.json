@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-excel-sql-modeling",
   "trackId": "EXCEL-SQL-MODELING",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "ex_formulas": 13,
     "ex_powerquery": 10,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 5,
+    "practitioner": 19,
+    "advanced": 16,
+    "professional": 8,
+    "mastery": 2
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 10,
+    "situational_judgment": 13,
+    "analytical": 14,
+    "short_case": 5,
+    "quantitative": 8
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 5,
+    "2": 19,
+    "3": 16,
+    "4": 8,
+    "5": 2
   },
-  "compressedSizeBytes": 35071,
-  "uncompressedSizeBytes": 478297,
-  "sha256": "ebb04bad73e6550f15d6a2948b5334c039ab56fb4576ef1131c31a58524898fa",
-  "uncompressedSha256": "6549e3650bec0712eaba8c923f4c47fb32549b52b3f907a79eccfce331ff075f",
+  "compressedSizeBytes": 76409,
+  "uncompressedSizeBytes": 436262,
+  "sha256": "6a27694ab0df4b4c87efa961aca0b4d0d83f3b7119863ad181ec0fa164e64ed7",
+  "uncompressedSha256": "01843f37bc1440c5c2ba1bbf826e75a59cb6fd5f254c84a99cd417aba6c89754",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/excel-sql-modeling/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/excel-sql-modeling/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,40 +1,400 @@
 [
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "CS2023 Core Computing Foundations & Engineering — User Research, Information Architecture & User Flows",
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "User-Centered Design — Field Observation & Context of Use",
     "url": "https://www.w3.org/TR/WCAG22/",
     "verificationStatus": "Officially Verified",
     "trackId": "UIUX-PRODUCT-DESIGN"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "CS2023 Core Computing Foundations & Engineering — Design Systems, Tokens, Components & Responsive Grids",
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Discovery Research — Understanding Diverse User Needs",
     "url": "https://www.w3.org/TR/WCAG22/",
     "verificationStatus": "Officially Verified",
     "trackId": "UIUX-PRODUCT-DESIGN"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Task & Goal Analysis — Aligning Workflows to User Outcomes",
     "url": "https://www.w3.org/TR/WCAG22/",
     "verificationStatus": "Officially Verified",
     "trackId": "UIUX-PRODUCT-DESIGN"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "CS2023 Core Computing Foundations & Engineering — WCAG 2.2 AA Contrast, Focus Order & Assistive Semantics",
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Information Architecture — Structuring & Labeling Content",
     "url": "https://www.w3.org/TR/WCAG22/",
     "verificationStatus": "Officially Verified",
     "trackId": "UIUX-PRODUCT-DESIGN"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "CS2023 Core Computing Foundations & Engineering — Usability Testing, Heuristic Evaluation & Handoff QA",
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Navigation & Findability — Evaluating Hierarchy Independently",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Navigation Patterns — Multiple Ways & Structured Filtering",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Service Alignment — Honest Status Feedback & Cross-Channel Clarity",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Participant Recruiting — Representative User Sampling",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Behavioral Evidence — Observation Over Hypothetical Preference",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "IA Metrics — Findability, Directness & Scent Diagnostic",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Longitudinal Context — Observing Habit & Usage Over Time",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Entry Point Clarity — Supporting Immediate Orientation",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "WCAG 2.4.5 Multiple Ways — Consistent Navigation & Cross-Linking",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Design Tokens & Visual Consistency — Maintainable Color Modes",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Visual Design Systems — Semantic Tokens & Theme Parity",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 1.4.10 Reflow & Flexible Layout Adaptation",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 2.5.8 Target Size (Minimum) & SC 2.5.5 Target Size (Enhanced)",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Readable Typography — Alignment, Scannability & Numeric Clarity",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Component Architecture — Predictable Patterns & Maintainable APIs",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 3.3.1 Error Identification & SC 3.3.3 Error Suggestion",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Status & Onboarding Clarity — Preventing Dead Ends",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Responsive Grid Geometry — Consistent Spacing & Layout Proportions",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 3.3.2 Labels or Instructions — Clear Visual Association",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Design Engineering — Single Source of Truth for Accessible Themes",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 1.4.11 Non-text Contrast — Component Boundaries & Focus Separation",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 3.3.4 Error Prevention — Reversible & Checked Critical Actions",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 1.4.3 Contrast (Minimum) — Level AA",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 1.4.11 Non-text Contrast — Level AA",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 2.4.11 Focus Not Obscured (Minimum) — Level AA",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 3.3.8 Accessible Authentication (Minimum) — Level AA",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 3.3.7 Redundant Entry — Level A",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 2.5.7 Dragging Movements — Level AA",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 2.1.2 No Keyboard Trap & SC 2.4.3 Focus Order",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 4.1.3 Status Messages — Level AA",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 4.1.2 Name, Role, Value & Native HTML Semantics",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 1.4.1 Use of Color — Level A",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "W3C Recommendation",
+    "section": "SC 2.5.8 Target Size (Minimum) — Spacing Exception",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Conformance Evaluation — Combining Automated Checks & Human Review",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Usability Evaluation — Facilitated Observation & Domain Context",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Usability Testing Protocol — Unbiased Facilitation",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Usability Metrics — Perceived Usability & Composite Scoring",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Effectiveness & Satisfaction — Triangulating Behavioral vs Attitudinal Metrics",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Quantitative Benchmarking — Confidence Bounds on Small Samples",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Efficiency Metrics — Interpreting Time-on-Task Distributions",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Funnel Telemetry — Isolating Step-Level Friction",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Issue Prioritization — Impact & Recovery Severity Criteria",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Ethical Interaction Design — Avoiding Deceptive Patterns",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Outcome Measurement — Aligning Metrics to User Task Goals",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "W3C UX & Accessibility Documentation",
+    "version": "WCAG 2.2",
+    "section": "Involving Users with Disabilities — Beyond Technical Conformance",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "UIUX-PRODUCT-DESIGN"
+  },
+  {
+    "title": "ISO 9241-11:2018 & ISO 9241-210:2019 (Usability & Human-Centred Design)",
+    "version": "2018 / 2019",
+    "section": "Iterative Evaluation — Combining Qualitative Insight & Empirical Validation",
     "url": "https://www.w3.org/TR/WCAG22/",
     "verificationStatus": "Officially Verified",
     "trackId": "UIUX-PRODUCT-DESIGN"

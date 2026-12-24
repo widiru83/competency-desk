@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-db",
   "trackId": "MBM-DB",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34784,
+  "compressedSizeBytes": 34785,
   "uncompressedSizeBytes": 442635,
-  "sha256": "1277fea369278e062e41788ea1c8ec13cb4fb2954f1f0c5efa5b9fa74239e487",
-  "uncompressedSha256": "c3d178c1a1da8f31c46c84ea47ef702c62fc3895b12afc50773d33a21f63e939",
+  "sha256": "a670b2ad10173feada8296e2064eccba101483c1f76cd134ce5431500e0d4737",
+  "uncompressedSha256": "103b0cc2edc1cea549c77b159312e77a17fd25b5146f153538e0962918a99801",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-db/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/mbm-db/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

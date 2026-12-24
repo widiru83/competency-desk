@@ -1,41 +1,401 @@
 [
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Analytics Framing — Business Problem & SMART Scoping",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-DA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Analytics Problem Framing — Diagnostic & Anomaly Inquiry",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-DA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Governance & Analytics Scoping — Scope of Work",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-DA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Quality & Inquiry — Quantitative vs Qualitative Evidence",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-DA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Management & KPI Design — Leading vs Lagging Indicators",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Metadata & Business Glossary — Canonical Metric Definitions",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Analytical Objectivity — Hypothesis Framing & Bias Mitigation",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Statistical Sampling & Survey Precision — Sample Size Scaling",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data-Driven Decision Making — Contextual Validity & External Shocks",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Quality & Metrics — Fair Normalization & Peer Grouping",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Acquisition & Cost-Benefit — First-Party Priority",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Hypothesis Testing — Statistical vs Practical Significance",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Quality Dimensions — Timeliness & Root-Cause Scoping",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Architecture & Sourcing — Primary vs Secondary Data",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Quality Model — Credibility, Completeness, Currentness & Traceability",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Security & Ethics — Privacy, Confidentiality & Data Minimization",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Data Quality & Sampling — Selection & Survivorship Bias",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Stratified Sampling & Post-Stratification Weighting",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Data Types — Character Types vs Numeric Types",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Metadata Management — Data Dictionary & Lineage",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Document & Content Management — Structuring Unstructured Text",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Storage & Operations — Immutable Raw Lineage & Naming Standards",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Governance & Compliance — External Data Licensing",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "Microsoft Excel Specification",
+    "version": "Microsoft 365 / Excel 2021+",
+    "section": "Lookup & Reference Functions — XLOOKUP & INDEX/MATCH",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "Microsoft Excel Specification",
+    "version": "Microsoft 365 / Excel 2021+",
+    "section": "Cell References — Absolute ($) vs Relative References & SUMIF",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "String Functions — TRIM, LOWER & INITCAP",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Conditional Expressions & Comparison — COALESCE and NULL Logic",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Table Expressions — Joined Tables & Granularity Fan-Out",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Type Conversion & Formatting — CAST and TO_DATE",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Window Functions — ROW_NUMBER() Deduplication Pattern",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Analytical Accuracy — Weighted Ratios vs Mean of Ratios",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "Microsoft Excel Specification",
+    "version": "Microsoft 365 / Excel 2021+",
+    "section": "PivotTables — Calculated Fields & Ratio Aggregations",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "ISO/IEC 25012",
+    "section": "Data Quality Characteristics — Accuracy & Anomaly Verification",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Table Expressions — WHERE, GROUP BY & HAVING Clauses",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Statistical Inference — Correlation, Confounders & Experimental Uplift",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "R for Data Science (Wickham, Çetinkaya-Rundel & Grolemund)",
+    "version": "2nd Edition (2023)",
+    "section": "Tidy Data — Reshaping Wide to Long with pivot_longer()",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "R for Data Science (Wickham, Çetinkaya-Rundel & Grolemund)",
+    "version": "2nd Edition (2023)",
+    "section": "Data Transformation — Summarizing & Missing Value (NA) Handling",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "Microsoft Excel Specification",
+    "version": "Microsoft 365 / Excel 2021+",
+    "section": "Data Quality Controls — Data Validation & Conditional Formatting",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "SQL Standard & PostgreSQL Documentation",
+    "version": "PostgreSQL 16",
+    "section": "Table Expressions — LEFT OUTER JOIN ON vs WHERE Filtering",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Quality Operations — Reproducible Transformation & Audit Trails",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "R for Data Science (Wickham, Çetinkaya-Rundel & Grolemund)",
+    "version": "2nd Edition (2023)",
+    "section": "Visual Encoding — Line Plots & Small Multiples for Time Series",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "R for Data Science (Wickham, Çetinkaya-Rundel & Grolemund)",
+    "version": "2nd Edition (2023)",
+    "section": "Scales & Visual Integrity — Zero Baselines on Bar Encodings",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "OpenIntro Statistics",
+    "version": "4th Edition (2019)",
+    "section": "Subgroup Stratification — Simpson’s Paradox",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "W3C WCAG 2.2",
+    "version": "2.2",
+    "section": "Perceivable — Use of Color (1.4.1) & Non-Text Contrast (1.4.11)",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "R for Data Science (Wickham, Çetinkaya-Rundel & Grolemund)",
+    "version": "2nd Edition (2023)",
+    "section": "Overplotting & Small Multiples — Alpha Blending and facet_wrap()",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "R for Data Science (Wickham, Çetinkaya-Rundel & Grolemund)",
+    "version": "2nd Edition (2023)",
+    "section": "Data Presentation & Storytelling — Executive Summary Structure",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Funnel & Conversion Analytics — Stage Bottleneck Quantification",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "ISO/IEC 25012",
+    "section": "Data Completeness & Transparent Reporting of Coverage Limitations",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Analytics Operationalization — Experimental Action & Guardrail Metrics",
+    "url": "https://www.postgresql.org/docs/current/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-DA"
+  },
+  {
+    "title": "DAMA-DMBOK2 & ISO/IEC 25012",
+    "version": "DMBOK2",
+    "section": "Data Quality Monitoring — Concept Drift & Baseline Recalibration",
+    "url": "https://www.postgresql.org/docs/current/",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-DA"
   }

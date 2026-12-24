@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-gen-ai",
   "trackId": "GEN-AI",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34330,
+  "compressedSizeBytes": 34331,
   "uncompressedSizeBytes": 426937,
-  "sha256": "5988380c679bb0c4a30e9add7c7c494e821e24da4a19b8e61091399575a0ba09",
-  "uncompressedSha256": "2d0e894ca9d8d1219450d062886e52508cf8fc55727ccb04ca0918cd7643aab1",
+  "sha256": "cb1da0948f97168835144e60093e01ef7fab6a142dcad25ce4feed4500d618c7",
+  "uncompressedSha256": "c4809539d9da7d2d2e2ab7a72875faf133a1099a4724ec9f437ffd07bbe6c002",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/gen-ai/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/gen-ai/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

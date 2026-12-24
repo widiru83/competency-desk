@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ent-ai-trans",
   "trackId": "ENT-AI-TRANS",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34280,
+  "compressedSizeBytes": 34282,
   "uncompressedSizeBytes": 426952,
-  "sha256": "a8fed4b6d2bd8b047dfd4111ac402602751cfb18434e56d5b7573d43cbfa823e",
-  "uncompressedSha256": "92a63533c6b2d64637338117c8a16e42752bd1aea3a425a98ae415a50c055d0b",
+  "sha256": "30900d88e5c07c3590d74eb594f700887d7b4bf0a3852e77f6cda652a26bece8",
+  "uncompressedSha256": "555558f931cecca58a9249d25167f1b42467b184d1ffa879d223f92934dec29f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ent-ai-trans/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/ent-ai-trans/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

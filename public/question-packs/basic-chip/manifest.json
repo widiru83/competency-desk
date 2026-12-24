@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-basic-chip",
   "trackId": "BASIC-CHIP",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "semiconductor_cmos": 13,
     "digital_logic": 13,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 8,
+    "practitioner": 15,
+    "advanced": 11,
+    "professional": 12,
+    "mastery": 4
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 15,
+    "analytical": 12,
+    "quantitative": 7,
+    "situational_judgment": 8,
+    "short_case": 8
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 8,
+    "2": 15,
+    "3": 11,
+    "4": 12,
+    "5": 4
   },
-  "compressedSizeBytes": 34744,
-  "uncompressedSizeBytes": 439448,
-  "sha256": "2bf09febcf85bb1b8baa9c302d11e75b1ca20c68d326d9f3c767b74ca9688b9a",
-  "uncompressedSha256": "fd1e06ab01dab80d01d3ed472454731420760b2095beb983a31a9dcf896edcec",
+  "compressedSizeBytes": 72649,
+  "uncompressedSizeBytes": 404513,
+  "sha256": "4b2514a16cffed35a47adec51dc6ce1ed720f685b64aee9368d6cf89b5c3d740",
+  "uncompressedSha256": "c111c747f659838c76c283ca56151fc81feee39c2880cedf4d279d16b3c94199",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/basic-chip/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/basic-chip/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

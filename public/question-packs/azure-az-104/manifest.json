@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-azure-az-104",
   "trackId": "AZURE-AZ-104",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "AZ-104-2025",
   "effectiveDate": "2025-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "az_identity_gov": 11,
     "az_storage": 9,
@@ -16,41 +16,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 6,
+    "practitioner": 21,
+    "advanced": 14,
+    "professional": 8,
+    "mastery": 1
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 12,
+    "situational_judgment": 18,
+    "analytical": 6,
+    "short_case": 7,
+    "quantitative": 7
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 6,
+    "2": 21,
+    "3": 14,
+    "4": 8,
+    "5": 1
   },
-  "compressedSizeBytes": 34342,
-  "uncompressedSizeBytes": 471632,
-  "sha256": "87ba65b823d37146c27c94145205722c25e978cf90ce78ca85784a44c4d59433",
-  "uncompressedSha256": "c9a6aba2cb6a2739dc7458bd983da018ad826dc0ee73a32147e9ba14a44d7d47",
+  "compressedSizeBytes": 73166,
+  "uncompressedSizeBytes": 435460,
+  "sha256": "8f7ad6822add991b6aa088b4bef2921d07b3b79de8803360270327a68014d7ae",
+  "uncompressedSha256": "5f1524106eea2c4529ca306f420f07654e12d6c748ac27305bc2d94d53a1f7d3",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/azure-az-104/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/azure-az-104/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

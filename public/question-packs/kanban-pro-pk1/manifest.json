@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-kanban-pro-pk1",
   "trackId": "KANBAN-PRO-PK1",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "KanbanGuide-2020",
   "effectiveDate": "2020-12-01",
   "learningObjectivesCount": 50,
@@ -33,21 +33,21 @@
     "4": 8,
     "5": 3
   },
-  "compressedSizeBytes": 64298,
+  "compressedSizeBytes": 64301,
   "uncompressedSizeBytes": 366683,
-  "sha256": "b7c153d3923244a9e335adffae3b721e5451bfb7cc04b5f91d9a02dffd057400",
-  "uncompressedSha256": "95769e6d0820f593d5d1c20421b5d10d87ab7daecf294daac39b62290520641b",
+  "sha256": "9d2ae9c9ec460388bddda9a221e768804044b11c286b48d55313fbfbd4558c51",
+  "uncompressedSha256": "6f3770eefc9646279450541f7af3017ed5aa11a7fe95b383ea9224bbe6a56de0",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/kanban-pro-pk1/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/kanban-pro-pk1/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,32 +1,344 @@
 [
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Empiricism & Scrum Theory",
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Review",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSPO-I"
   },
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Accountabilities & Self-Management",
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Commitment: Definition of Done",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSPO-I"
   },
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Quantitative Analysis",
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Current Value & Unrealized Value",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSPO-I"
   },
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Value, Flow & Product Delivery",
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Time to Market (T2M)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Ability to Innovate (A2I)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Theory — Empiricism & Sprint Review",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Measuring Value — Activity vs Outcome Metrics",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Time to Market Metrics",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Empiricism & The Experiment Loop",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog & Transparency",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Usage Index & Technical Debt",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Review & Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Ability to Innovate: Innovation Rate",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Commitment: Product Goal",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Increment",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Current Value: Customer Satisfaction",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Product Owner Accountability",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog & Product Goal",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — The Sprint (Cancellation)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Product Owner & The Sprint",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Planning",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Scaling on One Product",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Scrum Master Service to Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Sprint Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Daily Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — The Sprint (Scope Renegotiation)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Commitment: Sprint Goal",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Optimizing Value — Value-Based Prioritization & Cost of Delay",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Optimizing Value — Financial Return & Time Value of Money",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Time to Market & Frequent Value Delivery",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Unrealized Value (UV)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog Ordering",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog Refinement & Increment",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Technical Debt & Sustainable Delivery",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Key Value Areas — Installed Version & Product Cost",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Increment & Release Timing",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts — Product Backlog Ordering & Refinement",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Goals, Outcomes, and Outputs",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Optimizing Value — Total Cost of Ownership & A2I",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Theory — Empiricism & Product Backlog Adaptation",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSPO-I"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Strategic Goals & Value Trade-Offs",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSPO-I"

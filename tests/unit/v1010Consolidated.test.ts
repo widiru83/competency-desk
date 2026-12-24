@@ -28,7 +28,7 @@ import { auditQuestionBank } from '../../src/validation/questionValidator';
 const ROOT = path.resolve(process.cwd());
 
 function loadPackQuestions(slug: string): QuestionItem[] {
-  const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.1.0.json.gz');
+  const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.2.0.json.gz');
   const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8')) as {
     questions: QuestionItem[];
   };
@@ -171,7 +171,7 @@ describe('v1.0.10 Consolidated Release: Anti-Repetition Protocol, PDF Medium/Low
       fs.readFileSync(path.join(ROOT, 'public/question-packs/pmp/manifest.json'), 'utf8')
     ) as QuestionPackageManifest;
     vi.spyOn(packageManager, 'fetchAvailablePackageIndex').mockResolvedValue({
-      catalogVersion: '1.1.0',
+      catalogVersion: '1.2.0',
       generatedAt: '2026-12-23T00:00:00.000Z',
       packages: [pmpManifest],
     });

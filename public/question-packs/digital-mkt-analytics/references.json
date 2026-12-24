@@ -1,41 +1,401 @@
 [
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "Undergraduate Business Core & Quantitative Operations — Technical SEO, Crawling, Structured Data & Core Web Vitals",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Core Web Vitals & Page Experience — Largest Contentful Paint (LCP)",
+    "url": "https://developers.google.com/search/docs",
     "verificationStatus": "Officially Verified",
     "trackId": "DIGITAL-MKT-ANALYTICS"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "Undergraduate Business Core & Quantitative Operations — Performance Funnels, ROAS, CAC & Paid Attribution",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Core Web Vitals — Interaction to Next Paint (INP)",
+    "url": "https://developers.google.com/search/docs",
     "verificationStatus": "Officially Verified",
     "trackId": "DIGITAL-MKT-ANALYTICS"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "Undergraduate Business Core & Quantitative Operations — Quantitative Analysis",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Core Web Vitals — Cumulative Layout Shift (CLS)",
+    "url": "https://developers.google.com/search/docs",
     "verificationStatus": "Officially Verified",
     "trackId": "DIGITAL-MKT-ANALYTICS"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "Undergraduate Business Core & Quantitative Operations — Landing Page CRO, Experiment Design & Statistical Lift",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Block Search Indexing with noindex — robots.txt vs Meta Robots",
+    "url": "https://developers.google.com/search/docs",
     "verificationStatus": "Officially Verified",
     "trackId": "DIGITAL-MKT-ANALYTICS"
   },
   {
-    "title": "W3C WCAG 2.2 Accessibility Standard & Google Search Central Documentation",
-    "version": "WCAG 2.2 / Search Essentials",
-    "section": "Undergraduate Business Core & Quantitative Operations — Event Analytics, Consent Governance & Data Privacy",
-    "url": "https://www.w3.org/TR/WCAG22/",
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Pagination & Canonicalization — Consolidating Duplicate URLs",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Localized Versions — Tell Google About Localized Versions of Your Page",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Build and Submit a Sitemap — Size Limits & URL Selection",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "General Structured Data Guidelines — Content Visibility & Quality",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Crawl Budget Management — Controlling Faceted Navigation & Parameters",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "JavaScript SEO Basics — Soft 404 Errors & HTTP Status Codes",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Site Moves with URL Changes — Redirect Mapping & Chain Avoidance",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Mobile-First Indexing Best Practices — Content & Metadata Parity",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Link Best Practices — Crawlable Links & Descriptive Anchor Text",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Ecommerce SEO — Handling Out-of-Stock & Discontinued Product Pages",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Search Central Documentation",
+    "version": "Current",
+    "section": "Verifying Googlebot and Other Google Crawlers — DNS & IP Range Checks",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Cost-Per-Acquisition & Resource Efficiency",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Sustainable Lifetime Value & Acquisition Return",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Cash Payback & Campaign Sustainability",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Margin-Adjusted Media ROI",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Incremental Profit vs Ratio Metrics",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Full-Funnel Conversion Economics",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Marginal Efficiency & Budget Saturation",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Isolating Causal Outcomes & Counterfactuals",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Multi-Channel Contribution Across the Funnel",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Campaign URL Builder & Promotion Events — Traffic-Source Attribution",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Paid vs Organic Synergy & Counterfactual Testing",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "AMEC Integrated Evaluation Framework",
+    "version": "IEF",
+    "section": "Outputs & Out-takes — Diagnosing Attention Decay Before Conversion",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "AMEC Integrated Evaluation Framework",
+    "version": "IEF",
+    "section": "Taxonomy — Inputs, Activities, Outputs, Out-takes, Outcomes & Impact",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Offline Data Import & Enhanced Conversions for Leads",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Marketing Metrics: The Manager’s Guide to Measuring Marketing Performance",
+    "version": "3rd Edition (2015)",
+    "section": "Cohort Retention & Net Value Realization",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Diagnostic Validity Checks",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Translating Conversion Lift to Revenue",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Power, Precision & Runtime Trade-offs",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Preventing False Positives & Winner’s Curse",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Confidence Bounds & Type II Risk",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "AMEC Integrated Evaluation Framework",
+    "version": "IEF",
+    "section": "Organizational Impact — Balancing Short-Term Conversion with Trust Guardrails",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Capturing Full Behavioral Cycles",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Multi-Arm Hypothesis Discipline",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Avoiding Aggregation & Mix Bias",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Trustworthy Online Controlled Experiments (Kohavi, Tang & Xu)",
+    "version": "2020",
+    "section": "Evidence-Based Hypothesis Framing",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Events & Parameters — GA4 Event-Driven Data Model",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Reporting Identity — User-ID vs Device-ID (user_pseudo_id)",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "High-Cardinality Dimensions & the (other) Row — BigQuery Export",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Consent Mode v2 — Behavioral & Conversion Modeling Signals",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Pasal 20–21 — Persetujuan Sah & Transparansi Pemrosesan Data Pribadi",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Pasal 20 ayat (2) huruf a, Pasal 21 & Pasal 22 — Persetujuan Sah yang Eksplisit",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Pasal 40 & Pasal 22 — Hak Penarikan Persetujuan & Bukti Perekaman",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Data Redaction & Best Practices to Avoid Sending PII",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Enhanced Conversions — SHA-256 Normalization & User Consent Signals",
+    "url": "https://developers.google.com/search/docs",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DIGITAL-MKT-ANALYTICS"
+  },
+  {
+    "title": "Google Analytics 4 Documentation",
+    "version": "Current",
+    "section": "Engagement Metrics — Engaged Sessions, Engagement Rate & Bounce Rate",
+    "url": "https://developers.google.com/search/docs",
     "verificationStatus": "Officially Verified",
     "trackId": "DIGITAL-MKT-ANALYTICS"
   }

@@ -1,48 +1,400 @@
 [
   {
-    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
     "version": "AZ-104",
-    "section": "CS2023 Core Computing Foundations & Engineering — Manage Azure Identities & Governance (Entra ID / RBAC)",
+    "section": "Manage Azure Identities and Governance — Entra ID Roles vs Azure RBAC",
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
     "verificationStatus": "Officially Verified",
     "trackId": "AZURE-AZ-104"
   },
   {
-    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
     "version": "AZ-104",
-    "section": "CS2023 Core Computing Foundations & Engineering — Implement & Manage Azure Storage (Blob / Files / SAS)",
+    "section": "Manage Azure Identities and Governance — RBAC Evaluation & Deny Assignments",
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
     "verificationStatus": "Officially Verified",
     "trackId": "AZURE-AZ-104"
   },
   {
-    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
     "version": "AZ-104",
-    "section": "CS2023 Core Computing Foundations & Engineering — Deploy & Manage Compute (VMs, Bicep & Containers)",
+    "section": "Manage Azure Identities and Governance — Custom RBAC Role Definitions",
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
     "verificationStatus": "Officially Verified",
     "trackId": "AZURE-AZ-104"
   },
   {
-    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
     "version": "AZ-104",
-    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
+    "section": "Manage Azure Identities and Governance — Resource Locks (CanNotDelete vs ReadOnly)",
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
     "verificationStatus": "Officially Verified",
     "trackId": "AZURE-AZ-104"
   },
   {
-    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
     "version": "AZ-104",
-    "section": "CS2023 Core Computing Foundations & Engineering — Implement & Manage Virtual Networking (VNet / NSG / LB)",
+    "section": "Manage Azure Identities and Governance — Azure Policy Effects & Remediation",
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
     "verificationStatus": "Officially Verified",
     "trackId": "AZURE-AZ-104"
   },
   {
-    "title": "Study Guide for Exam AZ-104: Microsoft Azure Administrator",
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
     "version": "AZ-104",
-    "section": "CS2023 Core Computing Foundations & Engineering — Monitor & Back Up Azure Resources",
+    "section": "Manage Azure Identities and Governance — Conditional Access & Emergency Access",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Manage Azure Identities and Governance — Privileged Identity Management (PIM)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Manage Azure Identities and Governance — Administrative Units",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Manage Azure Identities and Governance — Managed Identities",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Manage Azure Identities and Governance — External Identities & Access Reviews",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Manage Azure Identities and Governance — Cost Management Budgets & Action Groups",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Storage Redundancy (LRS, ZRS, GRS, RA-GRS)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Shared Access Signatures & User Delegation SAS",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Access Tiers & Early Deletion Fees",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Blob Rehydration Priority & Copy Operations",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Azure Files Identity-Based Authentication",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Immutable Storage (WORM & Legal Hold)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Storage Firewalls & Trusted Services",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Azure File Sync Cloud Tiering",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Implement and Manage Storage — Blob Versioning & Point-in-Time Restore",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — Availability Zones vs Availability Sets",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — Composite SLA Design",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — Managed Disk Caching & Performance",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — VM & Disk IOPS/Throughput Limits",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — VMSS Flexible vs Uniform Orchestration",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — Resizing Virtual Machines",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — App Service Deployment Slots",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — App Service VNet Integration & Private Endpoints",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — Azure Container Instances (ACI)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — AKS Networking & Node Pools",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — VM Extensions & Run Command",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Deploy and Manage Azure Compute Resources — Ephemeral OS Disks",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — VNet Subnetting & Reserved IPs",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — AzureBastionSubnet & GatewaySubnet Sizing",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — VNet Peering & Gateway Transit",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — NSG Evaluation & Priority",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — Application Security Groups",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — User-Defined Routes & IP Forwarding",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — Standard Load Balancer vs Basic SKU",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — Azure Application Gateway & WAF",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — Private Endpoints vs Service Endpoints",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Configure and Manage Virtual Networking — Azure Private DNS Zones",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Azure Monitor Alert Types",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Azure Monitor Agent & Data Collection Rules",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Log Analytics & KQL Queries",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Network Watcher Troubleshooting",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Azure Backup & Recovery Services Vault",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Azure Backup Storage Sizing",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Azure Site Recovery Test Failover",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AZURE-AZ-104"
+  },
+  {
+    "title": "Microsoft Learn AZ-104 Study Guide & Azure Documentation",
+    "version": "AZ-104",
+    "section": "Monitor and Maintain Azure Resources — Alert Processing Rules & Maintenance",
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
     "verificationStatus": "Officially Verified",
     "trackId": "AZURE-AZ-104"

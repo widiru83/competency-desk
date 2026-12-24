@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pal-i",
   "trackId": "PAL-I",
-  "version": "1.1.0",
-  "publishedAt": "2026-12-23T23:55:09.746Z",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-24T06:16:49.281Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
   },
   "compressedSizeBytes": 32638,
   "uncompressedSizeBytes": 411536,
-  "sha256": "ae8694d607e2a41f5aa82d03d9a63b31beaafcdcef6c0094bf0dc0c4b065b28b",
-  "uncompressedSha256": "60532b4ac78a7bda554272ed058a1b9e59b25940cc9a550e645808c0ad4afd6f",
+  "sha256": "845550b199d4507e4482759ddbf5d5e11dce7caedb19c13c9e0942f81c1f2e70",
+  "uncompressedSha256": "50e14df6791362eb9ea351b99ba7142e90ebb329416c50c8fe4c5837c79e74a6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pal-i/questions-v1.1.0.json.gz",
+  "downloadPath": "question-packs/pal-i/questions-v1.2.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.1.0",
-      "date": "2026-12-23",
+      "version": "1.2.0",
+      "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

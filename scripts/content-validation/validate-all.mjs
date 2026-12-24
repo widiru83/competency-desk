@@ -20,6 +20,18 @@ import { AWS_SAA_C03_QUESTIONS } from '../../content/question-sources/aws-saa-c0
 import { K8S_TERRAFORM_DEVOPS_QUESTIONS } from '../../content/question-sources/k8s-terraform-devops.mjs';
 import { COMPTIA_SEC_PLUS_QUESTIONS } from '../../content/question-sources/comptia-sec-plus.mjs';
 import { MS_PL_300_QUESTIONS } from '../../content/question-sources/ms-pl-300.mjs';
+import { AZURE_AZ_104_QUESTIONS } from '../../content/question-sources/azure-az-104.mjs';
+import { EXCEL_SQL_MODELING_QUESTIONS } from '../../content/question-sources/excel-sql-modeling.mjs';
+import { PSPO_I_QUESTIONS } from '../../content/question-sources/pspo-i.mjs';
+import { PRINCE2_FOUNDATION_QUESTIONS } from '../../content/question-sources/prince2-foundation.mjs';
+import { ISACA_CISM_QUESTIONS } from '../../content/question-sources/isaca-cism.mjs';
+import { ISC2_CC_QUESTIONS } from '../../content/question-sources/isc2-cc.mjs';
+import { IIBA_CBAP_QUESTIONS } from '../../content/question-sources/iiba-cbap.mjs';
+import { GOOGLE_DA_QUESTIONS } from '../../content/question-sources/google-da.mjs';
+import { UIUX_PRODUCT_DESIGN_QUESTIONS } from '../../content/question-sources/uiux-product-design.mjs';
+import { DIGITAL_MKT_ANALYTICS_QUESTIONS } from '../../content/question-sources/digital-mkt-analytics.mjs';
+import { BASIC_CHIP_QUESTIONS } from '../../content/question-sources/basic-chip.mjs';
+import { ANTIVIRUS_EDR_QUESTIONS } from '../../content/question-sources/antivirus-edr.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -46,6 +58,18 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'K8S-TERRAFORM-DEVOPS', questions: remediateTrackQuestions(K8S_TERRAFORM_DEVOPS_QUESTIONS) },
   { trackId: 'COMPTIA-SEC-PLUS', questions: remediateTrackQuestions(COMPTIA_SEC_PLUS_QUESTIONS) },
   { trackId: 'MS-PL-300', questions: remediateTrackQuestions(MS_PL_300_QUESTIONS) },
+  { trackId: 'AZURE-AZ-104', questions: remediateTrackQuestions(AZURE_AZ_104_QUESTIONS) },
+  { trackId: 'EXCEL-SQL-MODELING', questions: remediateTrackQuestions(EXCEL_SQL_MODELING_QUESTIONS) },
+  { trackId: 'PSPO-I', questions: remediateTrackQuestions(PSPO_I_QUESTIONS) },
+  { trackId: 'PRINCE2-FOUNDATION', questions: remediateTrackQuestions(PRINCE2_FOUNDATION_QUESTIONS) },
+  { trackId: 'ISACA-CISM', questions: remediateTrackQuestions(ISACA_CISM_QUESTIONS) },
+  { trackId: 'ISC2-CC', questions: remediateTrackQuestions(ISC2_CC_QUESTIONS) },
+  { trackId: 'IIBA-CBAP', questions: remediateTrackQuestions(IIBA_CBAP_QUESTIONS) },
+  { trackId: 'GOOGLE-DA', questions: remediateTrackQuestions(GOOGLE_DA_QUESTIONS) },
+  { trackId: 'UIUX-PRODUCT-DESIGN', questions: remediateTrackQuestions(UIUX_PRODUCT_DESIGN_QUESTIONS) },
+  { trackId: 'DIGITAL-MKT-ANALYTICS', questions: remediateTrackQuestions(DIGITAL_MKT_ANALYTICS_QUESTIONS) },
+  { trackId: 'BASIC-CHIP', questions: remediateTrackQuestions(BASIC_CHIP_QUESTIONS) },
+  { trackId: 'ANTIVIRUS-EDR', questions: remediateTrackQuestions(ANTIVIRUS_EDR_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

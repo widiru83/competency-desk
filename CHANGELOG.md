@@ -1,5 +1,14 @@
 # Changelog — Competency Desk
 
+## [1.2.0] — 2026-12-24 (Wave 3 Full-Authority Curated Expansion: 12 New Tracks -> 32 Total / 1,634 Items)
+### Added & Remediated
+- **Wave 3 Full-Authority Replacement (`12` New Curated Tracks / `600` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across **Batch 3A** (`AZURE-AZ-104`, `EXCEL-SQL-MODELING`), **Batch 3B** (`PSPO-I`, `PRINCE2-FOUNDATION`), **Batch 3C** (`ISACA-CISM`, `ISC2-CC`), **Batch 3D** (`IIBA-CBAP`, `GOOGLE-DA`), **Batch 3E** (`UIUX-PRODUCT-DESIGN`, `DIGITAL-MKT-ANALYTICS`), and **Batch 3F** (`BASIC-CHIP`, `ANTIVIRUS-EDR`) with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=0.88..1.00`, `maxBiasPct <= 28%`).
+  - Expanded deep-curated track inventory from **`20` (`1,034` items)** to **`32` (`1,634` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`186` (`9,300` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Academic Reference Honesty (`+6` Verified Catalog Entries -> `74` Total) & Regression Coverage:**
+  - Added `REF-KOHAVI-OCE-2020`, `REF-FARRIS-MKT-METRICS`, `REF-GA4-ADS-DOCS`, `REF-ISO-9241-HCD`, `REF-R4DS-2ED`, and `REF-OPENINTRO-STATS-4ED` to `src/data/referenceCatalog.ts` (`74` entries total in `reference-registry.json`) so `DIGITAL-MKT-ANALYTICS`, `GOOGLE-DA`, and `UIUX-PRODUCT-DESIGN` cite sources that genuinely cover each topic without fabricated IDs.
+  - Updated `content/question-sources/remediate-item.mjs` with explicit Wave 3 reference resolution (1 primary reference per item, `verifiedClause: null` where section labels are descriptive), added `tests/unit/v120Wave3Curated.test.ts` (Vitest `13` files / `51` tests PASS), refreshed SME packs in `reports/sme-review-packs/`, and synchronized docs/reports to `v1.2.0`.
+
 ## [1.1.0] — 2026-12-24 (Wave 2 Full-Authority Curated Expansion: 12 New Tracks -> 20 Total / 1,034 Items)
 ### Added & Remediated
 - **Wave 2 Full-Authority Replacement (`12` New Curated Tracks / `600` Non-Templated Bilingual Items):**

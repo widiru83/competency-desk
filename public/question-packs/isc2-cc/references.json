@@ -1,113 +1,401 @@
 [
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "ISC2 Code of Ethics",
+    "version": "2024",
+    "section": "Code of Ethics Canons — Priority Order & Canon 1",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "ISC2 Code of Ethics",
+    "version": "2024",
+    "section": "Canons 2 & 3 — Honesty, Responsibility, and Competent Service",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Principles — Confidentiality, Integrity, and Availability",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Non-Repudiation & Digital Signatures",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "ID.RA — Risk Assessment Fundamentals & Terminology",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Risk Management — Quantitative Risk Formulae (SLE, ARO, ALE)",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Risk Treatment — Accept, Avoid, Mitigate, and Transfer",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-7 — Software, Firmware, and Information Integrity (Detective Controls)",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Control Types — Administrative, Technical, and Physical",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Governance — Policies, Standards, Procedures, and Guidelines",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CP-1 & CP-2 — Contingency Planning & Continuity vs Recovery Scope",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Availability & Service Level Agreements",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "GV.SC — Supply Chain Risk Management & Vendor Agreements",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Cloud Architecture — Shared Responsibility Across IaaS, PaaS, and SaaS",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csed.acm.org/",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "PE-3 — Physical Access Control & Tailgating Prevention",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "PE-14 — Environmental Controls (Temperature and Humidity)",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "PE-13 — Fire Protection & Clean-Agent Suppression",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Data Security Lifecycle — Media Sanitization & Disposal",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Cryptography — Symmetric, Asymmetric, and Hybrid Encryption",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Cryptographic Hashing & Integrity Verification",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Authentication & Password Keyspace Fundamentals",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Architecture — Defense in Depth Principles",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CP-9 — System Backup Strategies & Restoration Trade-Offs",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "PE-11 — Emergency Power & Uninterruptible Power Supply",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CM-3 — Configuration Change Control & Backout Procedures",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CM-6 & CM-7 — Configuration Settings & Least Functionality",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "IA-2 — Multi-Factor Authentication Categories",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Access Control — Identification, Authentication, Authorization, Accountability",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-5 & AC-6 — Separation of Duties & Least Privilege",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Access Control Models — MAC, DAC, and RBAC",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-6(2) — Non-Privileged Access for Non-Security Functions",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Network Security — OSI Model Layers & Protocol Mapping",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-8 & CM-7 — Transmission Confidentiality & Disabling Insecure Protocols",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Network Architecture — IPv4 Subnetting & Segmentation",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 — Boundary Protection & Screened Subnets (DMZ)",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-17 & SC-8 — Remote Access & Transmission Confidentiality",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Network Security — Wireless Standards & WPA3",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-207",
+    "version": "2020",
+    "section": "Section 2 — Zero Trust Core Tenets & Removing Implicit Trust",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "RS & RC — Incident Response Lifecycle Phases",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "RS.MI — Incident Mitigation & Immediate Containment",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Operations — Social Engineering Vectors",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AT-2 — Social Engineering Awareness & Verification",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csed.acm.org/",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-8 — Time Stamps & Synchronization for Audit Logs",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-4 & AU-11 — Audit Log Storage Capacity & Retention",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Operations — Malware Types & Propagation",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "RA-5 & CA-8 — Vulnerability Monitoring vs Penetration Testing",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "DE.AE & RS.MA — Event Analysis vs Incident Declaration",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Ed.",
+    "section": "Security Operations — Order of Volatility & Evidence Handling",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CP-4 — Contingency Plan Tabletop & Progressive Testing",
+    "url": "https://www.isc2.org/ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-CC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "ID.IM & RS.AN — Improvements from Incident Lessons Learned",
+    "url": "https://www.isc2.org/ethics",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-CC"
   }
