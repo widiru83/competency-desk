@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-cio",
   "trackId": "EXEC-CIO",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34000,
-  "uncompressedSizeBytes": 433854,
-  "sha256": "45d4a07c894d4bbf5b744b299b7d4152e90c4c45c615fe4925511b20a6e2f05a",
-  "uncompressedSha256": "6a8e272afe34c156107ba03973476560655f1f091bc98d20791cb617d5f03dc6",
+  "compressedSizeBytes": 33999,
+  "uncompressedSizeBytes": 433853,
+  "sha256": "41cf4df7ae4dc476c515c8563616a2807f721194aefda1fc53d59f91ed73b1c3",
+  "uncompressedSha256": "446e45da95c5bed5291aaf1452134684390e10d766de16414eb2a8c10ed5f3ca",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-cio/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/exec-cio/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

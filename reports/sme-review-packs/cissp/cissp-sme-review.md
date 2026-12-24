@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — CISSP (v1.0.10)
+# SME Offline Review Sheet — CISSP (v1.1.0)
 
-- **Generated**: `2026-12-23T12:31:43.280Z`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `40973be767b97d94493c3188ecc81a8037c14c51b730d57c1fdc79f8a91a3c42`
+- **Generated**: `2026-12-23T23:56:30.477Z`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `5c599ed2a1a867201c59eb4a77ba1e23564dda73d2cb18dec219db20f364d336`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -13,7 +13,7 @@
 - **EN Stem**: An enterprise application server cluster has an Asset Value (AV) of $400,000. A ransomware threat carries an Exposure Factor (EF) of 35% and an Annualized Rate of Occurrence (ARO) of 0.25 (once every 4 years). What is the Annualized Loss Expectancy (ALE) before safeguards?
 - **ID Stem**: Sebuah kluster server aplikasi perusahaan memiliki Asset Value (AV) sebesar $400.000. Ancaman ransomware memiliki Exposure Factor (EF) 35% dan Annualized Rate of Occurrence (ARO) 0,25 (sekali tiap 4 tahun). Berapa Annualized Loss Expectancy (ALE) sebelum pengendalian?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-SP800-30R1` — NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments (Section: Domain 1 — Security and Risk Management | Clause: Domain 1 — Security and Risk Management)
+- **Primary Reference**: `REF-NIST-SP800-30R1` — NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments (Section: Domain 1 — Security and Risk Management | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** $560,000 per year | **ID:** $560.000 per tahun
@@ -71,7 +71,7 @@
 - **EN Stem**: A financial institution plans to integrate a third-party analytics SDK into its core mobile banking app. Which governance control best mitigates hidden transitive library vulnerabilities in the supply chain?
 - **ID Stem**: Sebuah lembaga keuangan berencana mengintegrasikan SDK analitik pihak ketiga ke dalam aplikasi mobile banking intinya. Kontrol tata kelola mana yang paling tepat memitigasi kerentanan pustaka transitif tersembunyi di rantai pasok?
 - **Correct Key(s)**: `opt_3`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 1 — Supply Chain Risk Management | Clause: Domain 1 — Supply Chain Risk Management)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 1 — Supply Chain Risk Management | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Accept a generic verbal assurance from the vendor account manager that no open-source code was used. | **ID:** Menerima jaminan lisan umum dari manajer akun vendor bahwa tidak ada kode open-source yang dipakai.
@@ -100,7 +100,7 @@
 - **EN Stem**: A Business Impact Analysis (BIA) establishes that an electronic clearing system has a Maximum Tolerable Downtime (MTD/MTPD) of 4 hours, a Recovery Time Objective (RTO) of 2 hours, and a Recovery Point Objective (RPO) of 15 minutes. Which strategy satisfies BOTH objectives?
 - **ID Stem**: Business Impact Analysis (BIA) menetapkan bahwa sistem kliring elektronik memiliki Maximum Tolerable Downtime (MTD) 4 jam, Recovery Time Objective (RTO) 2 jam, dan Recovery Point Objective (RPO) 15 menit. Strategi mana yang memenuhi KEDUA target tersebut?
 - **Correct Key(s)**: `opt_0`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 1 — Business Continuity & BIA | Clause: Domain 1 — Business Continuity & BIA)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 1 — Business Continuity & BIA | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [KEY] `opt_0`: **EN:** Warm/hot standby site with asynchronous database log shipping every 5 minutes and automated failover tested under 90 minutes. | **ID:** Situs siaga warm/hot dengan pengiriman log basis data asinkron tiap 5 menit dan failover otomatis teruji di bawah 90 menit.
@@ -129,7 +129,7 @@
 - **EN Stem**: After implementing MFA and network segmentation, a residual risk of $18,000/year remains on a legacy manufacturing controller because patching would void vendor safety certification. Who has the authority to formally sign off on accepting this residual risk?
 - **ID Stem**: Setelah menerapkan MFA dan segmentasi jaringan, masih tersisa risiko residu $18.000/tahun pada pengendali manufaktur lama karena penambalan membatalkan sertifikasi keselamatan vendor. Siapa yang berwenang menandatangani penerimaan risiko residu tersebut?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-SP800-37R2` — NIST SP 800-37 Rev. 2: Risk Management Framework for Information Systems and Organizations (Section: Domain 1 — Risk Management Roles & Risk Acceptance | Clause: Domain 1 — Risk Management Roles & Risk Acceptance)
+- **Primary Reference**: `REF-NIST-SP800-37R2` — NIST SP 800-37 Rev. 2: Risk Management Framework for Information Systems and Organizations (Section: Domain 1 — Risk Management Roles & Risk Acceptance | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** The firewall administrator configuring the network ACL. | **ID:** Administrator firewall yang mengonfigurasi ACL jaringan.
@@ -187,7 +187,7 @@
 - **EN Stem**: A security engineer discovers a critical unpatched flaw in a municipal water-treatment controller that risks public contamination, but the plant director orders the engineer to keep it quiet for six months until budget cycle renewal. Under the ISC2 Code of Ethics Canons, which principle takes highest precedence?
 - **ID Stem**: Seorang insinyur keamanan menemukan celah kritis yang belum ditambal pada pengendali instalasi pengolahan air kota yang mengancam keselamatan publik, namun direktur pabrik memerintahkan untuk merahasiakannya enam bulan hingga anggaran baru. Menurut Kanon Kode Etik ISC2, prinsip mana yang menempati prioritas tertinggi?
 - **Correct Key(s)**: `opt_3`
-- **Primary Reference**: `REF-ISC2-ETHICS` — ISC2 Code of Ethics (Section: Domain 1 — Professional Ethics | Clause: Domain 1 — Professional Ethics)
+- **Primary Reference**: `REF-ISC2-ETHICS` — ISC2 Code of Ethics (Section: Domain 1 — Professional Ethics | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Provide diligent and competent service to principals by obeying the plant director’s six-month silence order. | **ID:** Memberikan layanan patuh kepada atasan dengan menaati perintah diam enam bulan dari direktur pabrik.
@@ -274,7 +274,7 @@
 - **EN Stem**: A hospital is decommissioning 80 NVMe solid-state drives (SSDs) that stored sensitive patient diagnostics. Why is a simple single-pass file overwrite insufficient if drives are leaving hospital custody, and what NIST SP 800-88 method applies?
 - **ID Stem**: Sebuah rumah sakit mempensiunkan 80 drive SSD NVMe yang menyimpan data diagnostik pasien sensitif. Mengapa penimpaan berkas biasa tidak memadai jika drive keluar dari pengawasan rumah sakit, dan metode NIST SP 800-88 mana yang tepat?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-SP800-88R1` — NIST SP 800-88 Rev. 1: Guidelines for Media Sanitization (Section: Domain 2 — Media Sanitization | Clause: Domain 2 — Media Sanitization)
+- **Primary Reference**: `REF-NIST-SP800-88R1` — NIST SP 800-88 Rev. 1: Guidelines for Media Sanitization (Section: Domain 2 — Media Sanitization | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Degaussing the NVMe SSDs with a strong magnetic wand erases NAND flash charges. | **ID:** Melakukan degaussing pada SSD NVMe dengan medan magnet kuat menghapus muatan flash NAND.
@@ -390,7 +390,7 @@
 - **EN Stem**: An engineering team proposes encrypting sensitive database payloads using AES-256-ECB because it requires no Initialization Vector (IV). Why should security architecture reject ECB and mandate AES-256-GCM instead?
 - **ID Stem**: Sebuah tim rekayasa mengusulkan enkripsi payload basis data sensitif memakai AES-256-ECB karena tidak memerlukan Initialization Vector (IV). Mengapa arsitektur keamanan harus menolak ECB dan mewajibkan AES-256-GCM?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 3 — Cryptography | Clause: Domain 3 — Cryptography)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 3 — Cryptography | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** AES-GCM requires sharing the private encryption key publicly with all clients. | **ID:** AES-GCM mewajibkan kunci enkripsi dibagikan secara publik ke semua klien.
@@ -448,7 +448,7 @@
 - **EN Stem**: Once employees connect via corporate VPN, they can reach every internal finance and HR server without further verification because the network trusts internal IPs. Which architectural shift aligns with NIST SP 800-207 Zero Trust?
 - **ID Stem**: Begitu karyawan terhubung melalui VPN perusahaan, mereka dapat mengakses seluruh server keuangan dan HR internal tanpa verifikasi ulang karena jaringan memercayai IP internal. Perubahan arsitektur mana yang selaras dengan Zero Trust NIST SP 800-207?
 - **Correct Key(s)**: `opt_0`
-- **Primary Reference**: `REF-NIST-SP800-207` — NIST SP 800-207: Zero Trust Architecture (Section: Domain 3 — Zero Trust Architecture | Clause: Domain 3 — Zero Trust Architecture)
+- **Primary Reference**: `REF-NIST-SP800-207` — NIST SP 800-207: Zero Trust Architecture (Section: Domain 3 — Zero Trust Architecture | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [KEY] `opt_0`: **EN:** Authenticate and authorize every session dynamically via identity and posture. | **ID:** Autentikasi dan otorisasi tiap sesi secara dinamis berdasar identitas dan postur.
@@ -477,7 +477,7 @@
 - **EN Stem**: A code audit reveals a web service stores user passwords using raw SHA-256 without salts. Why is this vulnerable even though SHA-256 is collision-resistant, and what should replace it?
 - **ID Stem**: Audit kode menemukan layanan web menyimpan kata sandi pengguna dengan SHA-256 mentah tanpa salt. Mengapa hal ini rentan meskipun SHA-256 tahan tabrakan, dan apa penggantinya?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-SP800-63B` — NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management (Section: Domain 3 — Password Hashing & KDFs | Clause: Domain 3 — Password Hashing & KDFs)
+- **Primary Reference**: `REF-NIST-SP800-63B` — NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management (Section: Domain 3 — Password Hashing & KDFs | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Store passwords in plaintext inside an encrypted ZIP archive instead. | **ID:** Menyimpan kata sandi dalam bentuk teks biasa di dalam arsip ZIP terenkripsi.
@@ -593,7 +593,7 @@
 - **EN Stem**: An architecture review flags that an internet-facing reverse proxy in the DMZ holds direct network connectivity on port 5432 to the internal PostgreSQL customer database. What defensive change should be mandated?
 - **ID Stem**: Tinjauan arsitektur menemukan bahwa reverse proxy di DMZ yang menghadap internet memiliki koneksi langsung pada port 5432 ke basis data pelanggan PostgreSQL internal. Perubahan defensif mana yang wajib diterapkan?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 4 — Secure Network Architecture | Clause: Domain 4 — Secure Network Architecture)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 4 — Secure Network Architecture | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Enable ICMP echo replies between the DMZ and database subnet for easier troubleshooting. | **ID:** Mengaktifkan balasan ping ICMP antara DMZ dan subnet basis data demi kemudahan pemecahan masalah.
@@ -709,7 +709,7 @@
 - **EN Stem**: A public citizen services portal experiences a 40 Gbps volumetric UDP reflection flood alongside targeted HTTP GET requests exhausting backend database connections—saturating the 10 Gbps office ISP link. Why are on-premise firewall rules alone insufficient, and what architecture mitigates this?
 - **ID Stem**: Portal layanan publik mengalami banjir UDP 40 Gbps sekaligus banjir HTTP GET yang menghabiskan koneksi basis data—mengisi penuh jalur ISP kantor 10 Gbps. Mengapa aturan firewall lokal saja tidak cukup, dan arsitektur apa yang efektif memitigasinya?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 4 — Availability & DDoS Defense | Clause: Domain 4 — Availability & DDoS Defense)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 4 — Availability & DDoS Defense | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Turn off TLS encryption on the portal to reduce CPU usage during the attack. | **ID:** Mematikan enkripsi TLS di portal untuk mengurangi beban CPU saat serangan.
@@ -738,7 +738,7 @@
 - **EN Stem**: An organization relies heavily on a strong perimeter firewall inspecting North-South internet traffic, but once an attacker compromises one employee workstation, they scan and pivot freely across internal servers. Which defensive control closes this gap?
 - **ID Stem**: Sebuah organisasi mengandalkan firewall perimeter kuat untuk trafik North-South internet, tetapi ketika satu laptop karyawan terkompromi, penyerang bebas memindai dan berpindah lintas server internal. Kontrol defensif mana yang menutup celah ini?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-SP800-207` — NIST SP 800-207: Zero Trust Architecture (Section: Domain 4 — Network Segmentation | Clause: Domain 4 — Network Segmentation)
+- **Primary Reference**: `REF-NIST-SP800-207` — NIST SP 800-207: Zero Trust Architecture (Section: Domain 4 — Network Segmentation | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Enabling Telnet management interfaces on internal switches for faster response. | **ID:** Mengaktifkan antarmuka manajemen Telnet di switch internal demi respons lebih cepat.
@@ -767,7 +767,7 @@
 - **EN Stem**: Several finance executives bypassed SMS one-time passwords (OTPs) and push-notification MFA after being tricked by a real-time Adversary-in-the-Middle (AitM) reverse-proxy phishing page. Which authentication upgrade provides phishing-resistant protection?
 - **ID Stem**: Beberapa eksekutif keuangan terjebak halaman phishing reverse-proxy Adversary-in-the-Middle (AitM) yang mencuri kata sandi sekaligus kode OTP SMS dan push notification MFA. Peningkatan autentikasi mana yang tahan terhadap phishing semacam ini?
 - **Correct Key(s)**: `opt_3`
-- **Primary Reference**: `REF-NIST-SP800-63B` — NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management (Section: Domain 5 — Multifactor Authentication | Clause: Domain 5 — Multifactor Authentication)
+- **Primary Reference**: `REF-NIST-SP800-63B` — NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management (Section: Domain 5 — Multifactor Authentication | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Increasing SMS OTP length from 6 digits to 8 digits. | **ID:** Memperpanjang kode OTP SMS dari 6 digit menjadi 8 digit.
@@ -825,7 +825,7 @@
 - **EN Stem**: A hospital EHR must restrict clinicians so they can edit patient charts ONLY if (1) the clinician is assigned to that ward, (2) the access occurs during an active scheduled shift, and (3) the request originates from an encrypted hospital tablet. Which access control model expresses this most cleanly without role explosion?
 - **ID Stem**: Sistem rekam medis rumah sakit harus membatasi dokter agar hanya dapat menyunting berkas pasien JIKA (1) bertugas di bangsal terkait, (2) akses dilakukan selama jam jaga aktif, dan (3) berasal dari tablet terenkripsi rumah sakit. Model kontrol akses mana yang paling tepat tanpa ledakan jumlah peran?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 5 — Access Control Models | Clause: Domain 5 — Access Control Models)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 5 — Access Control Models | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Lattice Mandatory Access Control (MAC) using Top Secret military labels only. | **ID:** Mandatory Access Control (MAC) hanya dengan label klasifikasi militer Top Secret.
@@ -854,7 +854,7 @@
 - **EN Stem**: An internal audit discovers 12 platform engineers use permanent Domain Admin accounts for routine daily email, web browsing, and production administration. Which remediation best aligns with least privilege?
 - **ID Stem**: Audit internal menemukan 12 insinyur platform menggunakan akun Domain Admin permanen untuk aktivitas harian seperti email, penjelajahan web, sekaligus administrasi produksi. Perbaikan mana yang paling sesuai prinsip least privilege?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-SP800-53R5` — NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations (Section: Domain 5 — Privileged Access Management | Clause: Domain 5 — Privileged Access Management)
+- **Primary Reference**: `REF-NIST-SP800-53R5` — NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations (Section: Domain 5 — Privileged Access Management | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Have all 12 engineers share one single anonymous "root" password stored in a shared text file. | **ID:** Meminta ke-12 insinyur berbagi satu kata sandi "root" anonim di berkas teks bersama.
@@ -970,7 +970,7 @@
 - **EN Stem**: A compliance manager claims "we ran an automated authenticated vulnerability scanner last week and saw zero Critical CVEs, so no attacker can breach our payroll API." Why is this assumption flawed?
 - **ID Stem**: Seorang manajer kepatuhan menyatakan "kami sudah menjalankan pemindai kerentanan otomatis terautentikasi minggu lalu dan hasilnya nol CVE Kritis, jadi penyerang mustahil membobol API penggajian kami." Mengapa asumsi ini keliru?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 6 — Security Assessment and Testing | Clause: Domain 6 — Security Assessment and Testing)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 6 — Security Assessment and Testing | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Vulnerability scanners automatically fix all discovered software flaws without human approval. | **ID:** Pemindai kerentanan otomatis memperbaiki seluruh celah perangkat lunak tanpa persetujuan manusia.
@@ -999,7 +999,7 @@
 - **EN Stem**: Before an external security firm begins a black-box penetration test against your production web application hosted in a shared cloud environment, which governance artifact MUST be signed first?
 - **ID Stem**: Sebelum firma keamanan eksternal memulai uji penetrasi black-box terhadap aplikasi web produksi Anda di lingkungan cloud bersama, artefak tata kelola mana yang WAJIB ditandatangani terlebih dahulu?
 - **Correct Key(s)**: `opt_3`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 6 — Penetration Testing Rules of Engagement | Clause: Domain 6 — Penetration Testing Rules of Engagement)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 6 — Penetration Testing Rules of Engagement | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** An unapproved Slack confirmation from a junior frontend developer. | **ID:** Konfirmasi Slack informal dari pengembang frontend junior.
@@ -1057,7 +1057,7 @@
 - **EN Stem**: An AppSec team runs Static Application Security Testing (SAST) on every pull request, yet missed a critical missing HTTP security header and broken session-cookie flag in the deployed staging environment. Which complementary testing type catches runtime environment issues?
 - **ID Stem**: Tim AppSec menjalankan Static Application Security Testing (SAST) pada setiap pull request, tetapi melewatkan ketiadaan header keamanan HTTP dan bendera cookie sesi yang salah di lingkungan staging berjalan. Jenis pengujian pelengkap mana yang menangkap masalah runtime ini?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-SSDF-218` — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1 (Section: Domain 6 — Security Testing Techniques | Clause: Domain 6 — Security Testing Techniques)
+- **Primary Reference**: `REF-NIST-SSDF-218` — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1 (Section: Domain 6 — Security Testing Techniques | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Replacing HTTPS with HTTP so headers are easier to read in plain text. | **ID:** Mengganti HTTPS dengan HTTP agar header lebih mudah dibaca dalam teks biasa.
@@ -1086,7 +1086,7 @@
 - **EN Stem**: During a forensic security audit, analysts cannot reconstruct the sequence of lateral events because firewall logs are 9 minutes ahead of Active Directory logs and database logs use local non-UTC clocks. What foundational logging control is missing?
 - **ID Stem**: Saat audit forensik keamanan, analis gagal merekonstruksi urutan kejadian lateral karena log firewall lebih cepat 9 menit dibanding log Active Directory dan log basis data memakai zona waktu lokal tanpa UTC. Kontrol logging mendasar apa yang hilang?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 6 — Log Management & Audit Trails | Clause: Domain 6 — Log Management & Audit Trails)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 6 — Log Management & Audit Trails | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Storing log files exclusively in local server /tmp directories. | **ID:** Menyimpan berkas log hanya di direktori /tmp lokal masing-masing server.
@@ -1144,7 +1144,7 @@
 - **EN Stem**: A SOC analyst confirms an active credential-stealing malware beacon on a critical file server. The IT infrastructure lead proposes wiping and re-imaging the server immediately within 10 minutes. What should the Incident Commander instruct first?
 - **ID Stem**: Seorang analis SOC mengonfirmasi adanya suar malware pencuri kredensial aktif di server berkas kritis. Pimpinan infrastruktur TI mengusulkan memformat ulang server segera dalam 10 menit. Apa yang harus diinstruksikan Komandan Insiden terlebih dahulu?
 - **Correct Key(s)**: `opt_0`
-- **Primary Reference**: `REF-NIST-SP800-61R2` — NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide (Section: Domain 7 — Incident Response | Clause: Domain 7 — Incident Response)
+- **Primary Reference**: `REF-NIST-SP800-61R2` — NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide (Section: Domain 7 — Incident Response | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [KEY] `opt_0`: **EN:** Network-isolate the affected host and capture volatile RAM/disk forensics before re-imaging. | **ID:** Isolasi jaringan host dan ambil bukti forensik RAM/disk sebelum format ulang.
@@ -1231,7 +1231,7 @@
 - **EN Stem**: Patch Tuesday drops two CVEs: CVE-A (CVSS 9.8) affects an air-gapped lab printer with no external connectivity, while CVE-B (CVSS 8.6) affects your internet-facing VPN gateway and has confirmed active exploitation in the wild (CISA KEV). Which should operations remediate first?
 - **ID Stem**: Rilis patch bulanan memunculkan dua kerentanan: CVE-A (CVSS 9,8) pada printer laboratorium air-gapped tanpa koneksi luar, sedangkan CVE-B (CVSS 8,6) pada gateway VPN yang menghadap internet dan sudah aktif dieksploitasi di lapangan (CISA KEV). Mana yang harus ditambal terlebih dahulu?
 - **Correct Key(s)**: `opt_3`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 7 — Patch and Vulnerability Management | Clause: Domain 7 — Patch and Vulnerability Management)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 7 — Patch and Vulnerability Management | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** CVE-A strictly because 9.8 is numerically higher than 8.6 regardless of network isolation. | **ID:** CVE-A semata karena angka 9,8 lebih tinggi dari 8,6 tanpa memandang isolasi jaringan.
@@ -1289,7 +1289,7 @@
 - **EN Stem**: An engineer makes an emergency firewall rule change directly on a production appliance at 2 a.m. without opening a ticket, accidentally exposing an administrative port to the internet. Which operational control ensures such unauthorized configuration drift is promptly detected?
 - **ID Stem**: Seorang insinyur mengubah aturan firewall langsung di perangkat produksi pukul 02.00 tanpa tiket perubahan sehingga tanpa sengaja membuka port admin ke internet. Kontrol operasional mana yang memastikan penyimpangan konfigurasi tak berizin ini segera terdeteksi?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 7 — Change & Configuration Management | Clause: Domain 7 — Change & Configuration Management)
+- **Primary Reference**: `REF-NIST-GENERAL-800` — NIST Computer Security Resource Center (SP 800 Series: 800-34, 800-38D, 800-40, 800-41, 800-92, 800-115, 800-128, 800-161, 800-162) (Section: Domain 7 — Change & Configuration Management | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Removing change tickets completely for emergency maintenance. | **ID:** Menghapus tiket perubahan sepenuhnya untuk pemeliharaan darurat.
@@ -1318,7 +1318,7 @@
 - **EN Stem**: A code audit finds an API endpoint concatenating raw user search input directly into a SQL string (`"SELECT * FROM users WHERE name = '" + input + "'"`). Which defensive coding control provides the strongest primary defense against SQL Injection?
 - **ID Stem**: Audit kode menemukan endpoint API yang menggabungkan langsung input pencarian pengguna ke dalam string SQL. Kontrol pengkodean defensif mana yang memberikan perlindungan primer terkuat terhadap SQL Injection?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-OWASP-STANDARDS` — OWASP Application Security Verification Standard (ASVS), API Security Top 10 & Cheat Sheets (Section: Domain 8 — Secure Coding Controls | Clause: Domain 8 — Secure Coding Controls)
+- **Primary Reference**: `REF-OWASP-STANDARDS` — OWASP Application Security Verification Standard (ASVS), API Security Top 10 & Cheat Sheets (Section: Domain 8 — Secure Coding Controls | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Hiding database error stack traces while keeping string concatenation intact. | **ID:** Menyembunyikan pesan galat basis data sambil mempertahankan penggabungan string mentah.
@@ -1376,7 +1376,7 @@
 - **EN Stem**: A developer accidentally pushes a production cloud API secret into a Git repository branch and then deletes the line in a follow-up commit. What two actions MUST occur?
 - **ID Stem**: Seorang pengembang tidak sengaja mengirim kunci rahasia API cloud produksi ke cabang repositori Git lalu menghapus baris tersebut pada commit berikutnya. Dua tindakan apa yang WAJIB dilakukan?
 - **Correct Key(s)**: `opt_0`
-- **Primary Reference**: `REF-NIST-SSDF-218` — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1 (Section: Domain 8 — Secure DevSecOps Pipelines | Clause: Domain 8 — Secure DevSecOps Pipelines)
+- **Primary Reference**: `REF-NIST-SSDF-218` — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1 (Section: Domain 8 — Secure DevSecOps Pipelines | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [KEY] `opt_0`: **EN:** Rotate the exposed API key immediately and enforce CI secret scanning. | **ID:** Segera rotasi kunci API terekspos dan terapkan pemindaian rahasia CI.
@@ -1405,7 +1405,7 @@
 - **EN Stem**: A security test shows that any logged-in user can view another customer’s confidential tax receipt simply by changing the URL ID in `GET /api/receipts/4821` to `GET /api/receipts/4822`. Which flaw is this and how is it fixed?
 - **ID Stem**: Pengujian keamanan menunjukkan pengguna yang sudah login dapat melihat bukti pajak rahasia pelanggan lain hanya dengan mengganti ID di URL `GET /api/receipts/4821` menjadi `GET /api/receipts/4822`. Celah apakah ini dan bagaimana perbaikannya?
 - **Correct Key(s)**: `opt_1`
-- **Primary Reference**: `REF-OWASP-STANDARDS` — OWASP Application Security Verification Standard (ASVS), API Security Top 10 & Cheat Sheets (Section: Domain 8 — API Authorization Controls | Clause: Domain 8 — API Authorization Controls)
+- **Primary Reference**: `REF-OWASP-STANDARDS` — OWASP Application Security Verification Standard (ASVS), API Security Top 10 & Cheat Sheets (Section: Domain 8 — API Authorization Controls | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Weak Password Policy—resolved by adding special characters to user passwords. | **ID:** Kebijakan Kata Sandi Lemah—diselesaikan dengan menambah simbol pada kata sandi pengguna.
@@ -1434,7 +1434,7 @@
 - **EN Stem**: To debug reporting glitches faster, developers regularly restore full unmasked backups of the production customer PII database onto local staging VMs and development laptops. What defensive rule should Security enforce?
 - **ID Stem**: Agar cepat menelusuri bug pelaporan, pengembang rutin memulihkan salinan penuh basis data PII pelanggan produksi tanpa penyamaran ke VM staging dan laptop pengembangan. Aturan defensif mana yang harus ditegakkan Keamanan?
 - **Correct Key(s)**: `opt_2`
-- **Primary Reference**: `REF-NIST-SP800-53R5` — NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations (Section: Domain 8 — Separation of Environments & Test Data | Clause: Domain 8 — Separation of Environments & Test Data)
+- **Primary Reference**: `REF-NIST-SP800-53R5` — NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations (Section: Domain 8 — Separation of Environments & Test Data | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
 - [   ] `opt_0`: **EN:** Disable production database backups altogether so developers cannot copy them. | **ID:** Menonaktifkan seluruh pencadangan basis data produksi agar pengembang tidak bisa menyalinnya.

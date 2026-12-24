@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-prog-dir",
   "trackId": "EXEC-PROG-DIR",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
     "5": 3
   },
   "compressedSizeBytes": 33934,
-  "uncompressedSizeBytes": 428514,
-  "sha256": "f5ef19323959a425a0a1573103bb5f0a07afab5c77db9d3ad75eb4bb5af3540a",
-  "uncompressedSha256": "8b949bc13492bd0da247b9828a0da150d1703a362061d89515028e6f2c369268",
+  "uncompressedSizeBytes": 428513,
+  "sha256": "9e84f6f285d009e0aef00ebb3c55f9c4a3ad8916bcfdc06e05545b227b2e1634",
+  "uncompressedSha256": "324ec73646c6aa90b2d8530d7710a86a8bf8825e84fa314eeceaa12d306d80fb",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-prog-dir/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/exec-prog-dir/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ent-ba",
   "trackId": "ENT-BA",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33368,
-  "uncompressedSizeBytes": 424498,
-  "sha256": "eaa5d234d4b42de70f97b643b154f68c5366f3275b887c3607a23441c76bc68f",
-  "uncompressedSha256": "93c6e5a24160d664ac7163984c17eca01c0bb8d6515e8a1cebdb04923d82abef",
+  "compressedSizeBytes": 33367,
+  "uncompressedSizeBytes": 424497,
+  "sha256": "ec1056a7f28e085ce94fc60f13324767905741948acd62eb677d047cb7903ef1",
+  "uncompressedSha256": "88685f2ce2133b1a899201ba1159dcbaa94d2484853bb703f3c312618779396f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ent-ba/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/ent-ba/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

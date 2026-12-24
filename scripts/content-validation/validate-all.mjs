@@ -8,6 +8,18 @@ import { STRATEGIC_COMM_QUESTIONS } from '../../content/question-sources/strateg
 import { PBJ_LKPP_L1_QUESTIONS } from '../../content/question-sources/pbj-lkpp-l1.mjs';
 import { UU_PDP_DPO_QUESTIONS } from '../../content/question-sources/uu-pdp-dpo.mjs';
 import { TAX_BREVET_AB_QUESTIONS } from '../../content/question-sources/tax-brevet-ab.mjs';
+import { KANBAN_PRO_PK1_QUESTIONS } from '../../content/question-sources/kanban-pro-pk1.mjs';
+import { PSM_I_QUESTIONS } from '../../content/question-sources/psm-i.mjs';
+import { CAPM_QUESTIONS } from '../../content/question-sources/capm.mjs';
+import { PMI_ACP_QUESTIONS } from '../../content/question-sources/pmi-acp.mjs';
+import { BNSP_PM_QUESTIONS } from '../../content/question-sources/bnsp-pm.mjs';
+import { BSMR_BANK_RISK_QUESTIONS } from '../../content/question-sources/bsmr-bank-risk.mjs';
+import { BNSP_K3_HSE_QUESTIONS } from '../../content/question-sources/bnsp-k3-hse.mjs';
+import { PROMPT_AI_WORKPLACE_QUESTIONS } from '../../content/question-sources/prompt-ai-workplace.mjs';
+import { AWS_SAA_C03_QUESTIONS } from '../../content/question-sources/aws-saa-c03.mjs';
+import { K8S_TERRAFORM_DEVOPS_QUESTIONS } from '../../content/question-sources/k8s-terraform-devops.mjs';
+import { COMPTIA_SEC_PLUS_QUESTIONS } from '../../content/question-sources/comptia-sec-plus.mjs';
+import { MS_PL_300_QUESTIONS } from '../../content/question-sources/ms-pl-300.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -22,6 +34,18 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'PBJ-LKPP-L1', questions: remediateTrackQuestions(PBJ_LKPP_L1_QUESTIONS) },
   { trackId: 'UU-PDP-DPO', questions: remediateTrackQuestions(UU_PDP_DPO_QUESTIONS) },
   { trackId: 'TAX-BREVET-AB', questions: remediateTrackQuestions(TAX_BREVET_AB_QUESTIONS) },
+  { trackId: 'KANBAN-PRO-PK1', questions: remediateTrackQuestions(KANBAN_PRO_PK1_QUESTIONS) },
+  { trackId: 'PSM-I', questions: remediateTrackQuestions(PSM_I_QUESTIONS) },
+  { trackId: 'CAPM', questions: remediateTrackQuestions(CAPM_QUESTIONS) },
+  { trackId: 'PMI-ACP', questions: remediateTrackQuestions(PMI_ACP_QUESTIONS) },
+  { trackId: 'BNSP-PM', questions: remediateTrackQuestions(BNSP_PM_QUESTIONS) },
+  { trackId: 'BSMR-BANK-RISK', questions: remediateTrackQuestions(BSMR_BANK_RISK_QUESTIONS) },
+  { trackId: 'BNSP-K3-HSE', questions: remediateTrackQuestions(BNSP_K3_HSE_QUESTIONS) },
+  { trackId: 'PROMPT-AI-WORKPLACE', questions: remediateTrackQuestions(PROMPT_AI_WORKPLACE_QUESTIONS) },
+  { trackId: 'AWS-SAA-C03', questions: remediateTrackQuestions(AWS_SAA_C03_QUESTIONS) },
+  { trackId: 'K8S-TERRAFORM-DEVOPS', questions: remediateTrackQuestions(K8S_TERRAFORM_DEVOPS_QUESTIONS) },
+  { trackId: 'COMPTIA-SEC-PLUS', questions: remediateTrackQuestions(COMPTIA_SEC_PLUS_QUESTIONS) },
+  { trackId: 'MS-PL-300', questions: remediateTrackQuestions(MS_PL_300_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

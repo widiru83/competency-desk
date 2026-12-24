@@ -1,5 +1,16 @@
 # Changelog — Competency Desk
 
+## [1.1.0] — 2026-12-24 (Wave 2 Full-Authority Curated Expansion: 12 New Tracks -> 20 Total / 1,034 Items)
+### Added & Remediated
+- **Wave 2 Full-Authority Replacement (`12` New Curated Tracks / `600` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across **Batch 2A** (`KANBAN-PRO-PK1`, `PSM-I`), **Batch 2B** (`CAPM`, `PMI-ACP`), **Batch 2C** (`BNSP-PM`, `BSMR-BANK-RISK`), **Batch 2D** (`BNSP-K3-HSE`, `PROMPT-AI-WORKPLACE`), **Batch 2E** (`AWS-SAA-C03`, `K8S-TERRAFORM-DEVOPS`), and **Batch 2F** (`COMPTIA-SEC-PLUS`, `MS-PL-300`) with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count <= 2`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `maxBiasPct <= 28%`).
+  - Expanded deep-curated track inventory from **`8` (`434` items)** to **`20` (`1,034` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`198` (`9,900` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Academic Reference Honesty & Tooling Upgrades (`MS-PL-300`, `K8S-TERRAFORM-DEVOPS`, `PROMPT-AI-WORKPLACE`, `COMPTIA-SEC-PLUS`):**
+  - Added `REF-MS-PL300-LEARN` (`PUBLIC_FREE`, Microsoft Learn PL-300 Study Guide; registry total now `68`) and removed mismatched `REF-IIBA-BABOK-V3` citations + naive Pro login-sharing distractor (`MS-PL-300-0001`).
+  - Narrowed `isOpenClause` and word-boundary regexes in `content/question-sources/remediate-item.mjs` so synthesized NIST CSF 2.0 / Crypto / AI RMF / ISO 42001 / OWASP ASVS-API section descriptions stay `verifiedClause: null` rather than claiming unverified clause numbers.
+  - Aligned `K8S-TERRAFORM-DEVOPS` strictly to Terraform Associate `004` (Terraform 1.12) & CNCF CKA (`0` retired `003` hits), `BSMR-BANK-RISK` with `POJK 13/POJK.03/2021 Pasal 37`, and `PROMPT-AI-WORKPLACE` with OWASP GenAI LLM Top 10 (`Aug 3, 2026`).
+  - Tightened `run-audit.mjs` fail-closed curated threshold to `maxBiasPct >= 30 || crossTrackReusedDistractors > 0`, added `tests/unit/v110Wave2Curated.test.ts` (Vitest `12` files / `47` tests PASS), refreshed all `20` offline SME review packs in `reports/sme-review-packs/`, and synchronized docs/reports to `v1.1.0`.
+
 ## [1.0.11] — 2026-12-23 (Code.gs v4 Kill-Switch & Anti-Spam, SBA/CISSP Cleanup & Full Docs Sync)
 ### Added & Hardened
 - **`Code.gs` Version 4 Candidate (`docs/integrations/gsheet-scoreboard/Code.gs`):** Added `Config` runtime kill-switch tab (`AUTO_APPROVE_SCORES`, `ACCEPT_SUBMISSIONS`, `ACCEPT_REVIEWS` with 60s `CacheService` TTL), granular hourly flood caps (`MAX_SCORES_PER_HOUR=30`, `MAX_REVIEWS_PER_HOUR=20`, `MAX_PER_ALIAS_PER_HOUR=5`), 60s throttled `cd_community_hub_v2` cache invalidation, obfuscated email (`[at]`/`(at)`/`at...dot`) & bare-domain/shortlink (`wa.me`, `t.me`, `bit.ly`, `.com/.id/...`) filtering, word-boundary abuse filter, and `tests/unit/v1011Hardening.test.ts` runtime coverage. *(Manual PO Apps Script Version 4 deployment step required to activate live.)*

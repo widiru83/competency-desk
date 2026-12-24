@@ -17,6 +17,18 @@ const CURATED_TRACKS = new Set([
   'PBJ-LKPP-L1',
   'UU-PDP-DPO',
   'TAX-BREVET-AB',
+  'KANBAN-PRO-PK1',
+  'PSM-I',
+  'CAPM',
+  'PMI-ACP',
+  'BNSP-PM',
+  'BSMR-BANK-RISK',
+  'BNSP-K3-HSE',
+  'PROMPT-AI-WORKPLACE',
+  'AWS-SAA-C03',
+  'K8S-TERRAFORM-DEVOPS',
+  'COMPTIA-SEC-PLUS',
+  'MS-PL-300',
 ]);
 
 function normText(text) {
@@ -212,10 +224,11 @@ const curatedFailures = results.filter(
       r.duplicateDecisionProblems > 0 ||
       r.duplicateReasoningPatterns > 0 ||
       r.maxStemOpener5Count > 2 ||
+      r.crossTrackReusedDistractors > 0 ||
       r.crossDomainBleedHits > 0 ||
       r.boilerplateFieldHits > 0 ||
       r.templateRepetitionWarning ||
-      r.maxBiasPct >= 35)
+      r.maxBiasPct >= 30)
 );
 
 if (summary.totalErrors > 0 || summary.totalNearDuplicates > 0 || curatedFailures.length > 0) {

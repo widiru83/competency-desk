@@ -44,4 +44,4 @@
 - `boilerplateFieldHits`
 - `medianOptionLengthRatio`
 
-These checks fail closed on all **8 curated tracks** (`PMP`, `PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`, `PBJ-LKPP-L1`, `UU-PDP-DPO`, `TAX-BREVET-AB`) and emit transparent non-blocking telemetry for the 210 remaining template-draft tracks until they are progressively rewritten.
+These checks fail closed on all **20 deep-curated tracks** (Wave 1 `8` + Wave 2 `12`) and emit transparent non-blocking telemetry for the `198` remaining template-draft tracks until they are progressively rewritten.

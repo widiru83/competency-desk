@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — TAX-BREVET-AB (v1.0.10)
+# SME Review Rubric Checklist — TAX-BREVET-AB (v1.1.0)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **50** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `TAX-BREVET-AB`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `779a5d7141255506e30eb76b39c078990bb6e311ba7c6095551d86c7549e2c1c`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `23cffcccb65c69d1e1bda1a3f12260321dd17e42e3ff60f7ffbac931a5c62400`
 - **Total Items in Pack**: `50`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_

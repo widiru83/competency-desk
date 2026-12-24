@@ -1,6 +1,6 @@
-# Known Limitations & Honest Readiness Scope (`v1.0.11`)
+# Known Limitations & Honest Readiness Scope (`v1.1.0`)
 
-1. **Question Depth vs. 500/Track Target**: Competency Desk `v1.0.11` ships **`218` tracks / `10,934` bilingual items** (`50–72` items per track, `~10.03%` of the long-term `500`/track roadmap target). `8` tracks (`434` items: `PMP`, `PSM-II`, `CISSP`, `SENIOR-BA`, `STRATEGIC-COMM`, `PBJ-LKPP-L1`, `UU-PDP-DPO`, `TAX-BREVET-AB`) are deep-curated non-templated packs; `210` tracks (`10,500` items) remain transparently badged `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`.
+1. **Question Depth vs. 500/Track Target**: Competency Desk `v1.1.0` ships **`218` tracks / `10,934` bilingual items** (`50–72` items per track, `~10.03%` of the long-term `500`/track roadmap target). **`20` tracks (`1,034` items: `8` Wave 1 + `12` Wave 2 curated tracks)** are deep-curated non-templated packs; **`198` tracks (`9,900` items)** remain transparently badged `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`.
 2. **Competency Levels L2–L5 Locked**: Levels requiring `75`, `100`, `125`, or `150` unique items remain intentionally disabled (`P0-02`) on `50–72`-item tracks rather than padding or duplicating items.
 3. **Human SME Review & Certificate Lock**: `0 / 10,934` items have independent human SME sign-off (`PENDING_INDEPENDENT_REVIEW`); certificates remain strictly locked (`P0-03`, `0 / 218` unlocked) and tracks operate explicitly in `Practice Preview`.
 4. **Empirical Psychometric Validation**: All `10,934` items carry `PENDING_EMPIRICAL_VALIDATION`; heuristic bias (`<= 28%`) checks structural balance, not live IRT/DIF psychometrics.

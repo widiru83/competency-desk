@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-google-ada",
   "trackId": "GOOGLE-ADA",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33536,
-  "uncompressedSizeBytes": 428277,
-  "sha256": "69ddb0ba33417bd358920b8c3868d94b485c9205e0caab381ea0273162e3b103",
-  "uncompressedSha256": "21df1810d51a427d04c70277446f4c142e900a9de71e610497bdaac1b0014051",
+  "compressedSizeBytes": 33535,
+  "uncompressedSizeBytes": 428276,
+  "sha256": "ec307888c7a55091a4107bb71baea876a2f2ecffd074a8a8903342a68e5b7511",
+  "uncompressedSha256": "eed8b64afe13bbd6c1ebdd1241a201c68024af7afe454e6169a988a2ee21fba6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/google-ada/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/google-ada/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

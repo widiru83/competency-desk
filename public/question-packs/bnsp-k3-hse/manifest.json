@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-bnsp-k3-hse",
   "trackId": "BNSP-K3-HSE",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "k3_law": 13,
     "k3_hazard": 15,
@@ -15,40 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 11,
+    "practitioner": 22,
+    "advanced": 5,
+    "professional": 4,
+    "mastery": 8
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 13,
+    "situational_judgment": 18,
+    "analytical": 11,
+    "complex_case": 8
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 11,
+    "2": 22,
+    "3": 5,
+    "4": 4,
+    "5": 8
   },
-  "compressedSizeBytes": 34242,
-  "uncompressedSizeBytes": 464363,
-  "sha256": "43b280289487218eb2ce78fff506b74e8d1d5b119c5db31d0791c20f41d83226",
-  "uncompressedSha256": "e22e482eb3ca786e4750abeff6f17623910c5045c8f42ada847e9ef5405a7b9b",
+  "compressedSizeBytes": 70925,
+  "uncompressedSizeBytes": 398722,
+  "sha256": "e02f7510c1e40e09063c2b0c12055d1de6d1bc3f6a903a7d33beefe5343839de",
+  "uncompressedSha256": "dcffac27aecf22925d5252a8b19d199f089244f356a40b03df842e32a55c8b02",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bnsp-k3-hse/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/bnsp-k3-hse/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

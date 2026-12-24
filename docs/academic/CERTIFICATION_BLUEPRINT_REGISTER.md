@@ -1,4 +1,4 @@
-# Certification Blueprint Register — Competency Desk (`v1.0.11`)
+# Certification Blueprint Register — Competency Desk (`v1.1.0`)
 
 > Audited baseline values aligned in `src/data/masterCatalog.ts` and exported per-track into `reports/BLUEPRINT_COMPLIANCE_MATRIX.csv`. Official simulation strictly prohibits silent cross-domain borrowing (`P1-01`). Where official providers do not publish domain weights, internal equal-allocation distributions are clearly marked `UNPUBLISHED_INTERNAL_WEIGHT`.
 
@@ -22,4 +22,4 @@
 | `CISSP` | `ISC2 CISSP 2024` | 8 Security Domains (CAT adaptive `100–150` Qs) | Fixed practice approximation (`UNVERIFIED` CAT weights) | UI discloses fixed-length practice approximation limitation |
 | `AWS-SAA-C03` | `AWS SAA-C03` | `30`, `26`, `24`, `20` | `65` Qs / `130` min | Official AWS SAA-C03 published domain weights |
 | `K8S-TERRAFORM-DEVOPS` | `Terraform Associate 004` (`eff. Jan 8, 2026`; `003` superseded) + `CNCF CKA/CKAD` | `UNPUBLISHED_INTERNAL_WEIGHT` (`officialWeightPublished: false`) | Internal Blueprint | `004` domain sub-weights withheld rather than invented (`UNVERIFIED`) |
-| `PBJ-LKPP-L1`, `UU-PDP-DPO`, `BNSP-PM`, `BSMR-BANK-RISK`, `TAX-BREVET-AB`, `BNSP-K3-HSE`, `KANBAN-PRO-PK1`, etc. | Track-specific national/global outlines | Equal domain split unless published | `50` Qs (`v1.0.11`) | Clause/exam weights not publicly codified remain `UNVERIFIED` / practice distribution |
+| `PBJ-LKPP-L1`, `UU-PDP-DPO`, `BNSP-PM`, `BSMR-BANK-RISK`, `TAX-BREVET-AB`, `BNSP-K3-HSE`, `KANBAN-PRO-PK1`, etc. | Track-specific national/global outlines | Equal domain split unless published | `50` Qs (`v1.1.0`) | Clause/exam weights not publicly codified remain `UNVERIFIED` / practice distribution |

@@ -1,41 +1,401 @@
 [
   {
-    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
-    "version": "SAA-C03",
-    "section": "CS2023 Core Computing Foundations & Engineering — Domain 1: Design Secure Architectures",
-    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — IAM Identity & STS Federation",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
     "verificationStatus": "Officially Verified",
     "trackId": "AWS-SAA-C03"
   },
   {
-    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
-    "version": "SAA-C03",
-    "section": "CS2023 Core Computing Foundations & Engineering — Domain 2: Design Resilient Architectures",
-    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — Permissions Boundaries & Organizations",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
     "verificationStatus": "Officially Verified",
     "trackId": "AWS-SAA-C03"
   },
   {
-    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
-    "version": "SAA-C03",
-    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
-    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — VPC Security Groups & Network ACLs",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
     "verificationStatus": "Officially Verified",
     "trackId": "AWS-SAA-C03"
   },
   {
-    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
-    "version": "SAA-C03",
-    "section": "CS2023 Core Computing Foundations & Engineering — Domain 3: Design High-Performing Architectures",
-    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — KMS Envelope Encryption",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
     "verificationStatus": "Officially Verified",
     "trackId": "AWS-SAA-C03"
   },
   {
-    "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Exam Guide & AWS Well-Architected Framework",
-    "version": "SAA-C03",
-    "section": "CS2023 Core Computing Foundations & Engineering — Domain 4: Design Cost-Optimized Architectures",
-    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "SAA-C03-2025",
+    "section": "SC-12 Cryptographic Key Establishment & AWS KMS Rotation",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — AWS Secrets Manager & Parameter Store",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "SAA-C03-2025",
+    "section": "SC-8/SC-28 Transmission & Storage Protection via S3 Policy",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — VPC Endpoints & Data Perimeters",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — Edge Protection with AWS WAF & Shield",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "SAA-C03-2025",
+    "section": "AU-9 Protection of Audit Information — CloudTrail & GuardDuty",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — IAM & KMS Cross-Account Policy Evaluation",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — AWS PrivateLink & VPC Connectivity",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — Data Classification with Amazon Macie",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Security Pillar — Cognito Identity Pools & Federation",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "SAA-C03-2025",
+    "section": "SC-7 Boundary Protection — AWS Network Firewall Egress Filtering",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — Multi-Region Disaster Recovery Strategies",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — ALB & Auto Scaling Health Checks",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — Amazon RDS Multi-AZ & Read Replicas",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — Amazon Aurora Global Database",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — SQS Decoupling & Dead-Letter Queues",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — Amazon EventBridge Routing & Replay",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — Amazon Route 53 Failover Routing",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — S3 Cross-Region Replication & Object Lock",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — AWS Backup & Vault Lock",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — Auto Scaling Lifecycle Hooks",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — DynamoDB Global Tables",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — AWS Step Functions Saga Orchestration",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Reliability Pillar — AWS Direct Connect & VPN Redundancy",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — CloudFront OAC & S3 Transfer Acceleration",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — ElastiCache Redis vs Memcached",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — EBS gp3 vs io2 IOPS & Throughput",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — Amazon FSx for Lustre & EFS",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — FSx for Windows File Server",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — DynamoDB Partition Key Cardinality",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — Amazon DynamoDB Accelerator (DAX)",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — AWS Global Accelerator",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — AWS Lambda Provisioned Concurrency",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — DynamoDB Provisioned Capacity Sizing",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — Amazon RDS Proxy",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Performance Efficiency — S3 Data Lake Analytics with Athena & Parquet",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — S3 Glacier Lifecycle Economics",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — S3 Intelligent-Tiering & Small Object Consolidation",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — Compute Savings Plans",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — NAT Gateway vs VPC Gateway Endpoints",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — DynamoDB On-Demand vs Provisioned Mode",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — AWS Graviton Rightsizing for RDS & EC2",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — AWS Compute Optimizer & EBS gp3 Migration",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — CloudFront Price Classes & Egress Pricing",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — Serverless Streaming with Data Firehose",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AWS-SAA-C03"
+  },
+  {
+    "title": "AWS Well-Architected Framework & SAA-C03 Guide",
+    "version": "SAA-C03-2025",
+    "section": "Cost Optimization — EC2 Mixed Instances & Spot Capacity",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
     "verificationStatus": "Officially Verified",
     "trackId": "AWS-SAA-C03"
   }

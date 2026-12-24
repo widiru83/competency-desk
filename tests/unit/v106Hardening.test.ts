@@ -190,7 +190,7 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     };
 
     for (const slug of ['pbj-lkpp-l1', 'uu-pdp-dpo', 'tax-brevet-ab']) {
-      const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.0.11.json.gz');
+      const gzPath = path.join(ROOT, 'public/question-packs', slug, 'questions-v1.1.0.json.gz');
       expect(fs.existsSync(gzPath)).toBe(true);
       const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8')) as {
         trackId: string;
@@ -349,7 +349,7 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
       packages: Array<{ trackId: string; version: string; downloadPath: string }>;
     };
     expect(manifest.packages).toHaveLength(218);
-    expect(manifest.packages.every((p) => p.version === '1.0.11')).toBe(true);
+    expect(manifest.packages.every((p) => p.version === '1.1.0')).toBe(true);
 
     let total = 0;
     let approved = 0;
@@ -435,15 +435,15 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     });
 
     const v1010PackBytes = fs.readFileSync(
-      path.join(ROOT, 'public/question-packs/pbj-lkpp-l1/questions-v1.0.11.json.gz')
+      path.join(ROOT, 'public/question-packs/pbj-lkpp-l1/questions-v1.1.0.json.gz')
     );
     const meta = MASTER_CATALOG_MAP.get('PBJ-LKPP-L1')!;
     expect(meta.trackId).toBe('PBJ-LKPP-L1');
     const res = await importLocalPackageBytes(
-      'questions-v1.0.11.json.gz',
+      'questions-v1.1.0.json.gz',
       new Uint8Array(v1010PackBytes)
     );
-    expect(res.version).toBe('1.0.11');
+    expect(res.version).toBe('1.1.0');
     expect(res.questionCount).toBe(50);
 
     const profile = await db.userProfile.get('local-user');
@@ -452,6 +452,6 @@ describe('v1.0.6 Regulatory Precision, Wave 1B De-Templating, SME Importer & Har
     expect(profile?.displayName).toBe('Widi Raspito Utomo');
     expect(bookmark?.note).toBe('Review Perpres 46/2025 Pasal 64A');
     expect(cert?.packageVersion).toBe('1.0.5');
-    expect((await db.installedPackages.get('pkg-pbj-lkpp-l1'))?.version).toBe('1.0.11');
+    expect((await db.installedPackages.get('pkg-pbj-lkpp-l1'))?.version).toBe('1.1.0');
   });
 });

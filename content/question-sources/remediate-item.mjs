@@ -97,6 +97,70 @@ function resolveSubstantiveReferences(q) {
     }
   } else if (track === 'TAX-BREVET-AB') {
     refs.push('REF-DJP-TAX-HPP-ID');
+  } else if (track === 'KANBAN-PRO-PK1') {
+    refs.push('REF-PROKANBAN-GUIDE');
+    if (/scrum/i.test(title)) refs.push('REF-SCRUM-KANBAN-2021');
+  } else if (track === 'PSM-I') {
+    refs.push('REF-SCRUM-GUIDE-2020');
+    if (/ebm|evidence-based|key value/i.test(title)) refs.push('REF-SCRUM-EBM-2024');
+  } else if (track === 'CAPM') {
+    if (/business analysis|babok|requirement|stakeholder/i.test(title)) refs.push('REF-IIBA-BABOK-V3');
+    if (/agile|adaptive|scrum|sprint|iteration/i.test(title)) refs.push('REF-PMI-AGILE-PG-2017');
+    if (q.isMath || /evm|earned value|cpm|critical path|wbs|pert|schedule|cost|predictive/i.test(title)) {
+      refs.push('REF-PMI-PROCESS-PG-2022');
+    }
+    if (refs.length === 0 || /pmbok|domain|fundamental|charter|ethics|governance/i.test(title)) {
+      refs.push('REF-PMI-PMBOK-8ED-2025');
+    }
+  } else if (track === 'PMI-ACP') {
+    if (/kanban|wip|cycle time|flow/i.test(title)) refs.push('REF-SCRUM-KANBAN-2021');
+    if (/scrum/i.test(title) && !/kanban/i.test(title)) refs.push('REF-SCRUM-GUIDE-2020');
+    if (refs.length === 0 || /agile|mindset|leadership|product|delivery/i.test(title)) {
+      refs.unshift('REF-PMI-AGILE-PG-2017');
+    }
+  } else if (track === 'BNSP-PM') {
+    refs.push('REF-BNSP-SKKNI-PM-K3');
+    if (/lkpp|perpres 16|perpres 46|pengadaan barang\/jasa/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-LKPP-PBJ-ID');
+    } else if (q.isMath || /evm|cpm|wbs|pert/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-PMI-PROCESS-PG-2022');
+    }
+  } else if (track === 'BSMR-BANK-RISK') {
+    refs.push('REF-OJK-POJK18-RISK');
+    if (/iso 31000|coso|three lines/i.test(title)) refs.push('REF-ISO-31000-2018');
+  } else if (track === 'BNSP-K3-HSE') {
+    refs.push('REF-BNSP-SKKNI-PM-K3');
+  } else if (track === 'PROMPT-AI-WORKPLACE') {
+    if (/owasp|llm0|injection|excessive agency|sensitive information|misinformation/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-OWASP-LLM-2026');
+    }
+    if (refs.length === 0 || /nist|ai rmf|42001|rag|copilot|governance|workflow/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-NIST-AI-RMF-ISO42001');
+    }
+  } else if (track === 'AWS-SAA-C03') {
+    refs.push('REF-AWS-SAA-C03');
+    if (/nist|kms|fips/i.test(title)) refs.push('REF-NIST-SP800-53R5');
+  } else if (track === 'K8S-TERRAFORM-DEVOPS') {
+    refs.push('REF-CNCF-CKA-TF');
+  } else if (track === 'COMPTIA-SEC-PLUS') {
+    if (/malware|ransomware|edr|800-83/i.test(title)) refs.push('REF-NIST-SP800-83-MALWARE');
+    if (/aes|sha|tls|pki|crypto|fips|key|800-57/i.test(title)) refs.push('REF-NIST-CRYPTO-SUITE');
+    if (/owasp|xss|sqli|\bapi\b|\bweb\b/i.test(title)) refs.push('REF-OWASP-STANDARDS');
+    if (/rfc|oauth|dmarc|ipsec|8446/i.test(title)) refs.push('REF-IETF-RFC-SEC');
+    if (/800-53|ac-3|sc-28/i.test(title)) refs.push('REF-NIST-SP800-53R5');
+    if (refs.length === 0 || /csf|governance|risk|incident|zero trust|compliance/i.test(title)) {
+      refs.push('REF-NIST-CSF-20');
+    }
+  } else if (track === 'MS-PL-300') {
+    if (/dax|power query|m language|sql|row-level|rls|measure|calculated|agg/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-EXCEL-SQL-PG');
+    }
+    if (/dama|dmbok|governance|lineage|star schema|dimension|fact|quality/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.push('REF-DAMA-DMBOK2');
+    }
+    if (refs.length === 0 || /power bi|pl-300|pro|ppu|capacity|fabric|app|workspace|bookmark|slicer|q&a|alt text|tab order|licensing|stakeholder/i.test(`${title} ${q.stem?.en ?? ''}`)) {
+      refs.unshift('REF-MS-PL300-LEARN');
+    }
   }
 
   return [...new Set(refs)];
@@ -159,8 +223,11 @@ export function remediateSingleQuestion(q) {
 
   const isOpenClause =
     (primaryRefId.startsWith('REF-SCRUM') ||
-      primaryRefId.startsWith('REF-NIST') ||
-      primaryRefId.startsWith('REF-OWASP') ||
+      (primaryRefId.startsWith('REF-NIST') &&
+        primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
+        primaryRefId !== 'REF-NIST-CSF-20' &&
+        primaryRefId !== 'REF-NIST-CRYPTO-SUITE') ||
+      (primaryRefId.startsWith('REF-OWASP') && primaryRefId !== 'REF-OWASP-STANDARDS') ||
       primaryRefId.startsWith('REF-AMEC') ||
       primaryRefId.startsWith('REF-PMI-ETHICS') ||
       primaryRefId.startsWith('REF-ISC2-ETHICS')) &&
@@ -189,6 +256,23 @@ const SECONDARY_SECTION_LABELS = {
   'REF-IABC-GLOBAL-STD': 'IABC Global Standard — Ethics, Consistency & Strategic Context',
   'REF-AMEC-IEF': 'AMEC Integrated Evaluation Framework — Outputs, Outtakes & Outcomes',
   'REF-CIPR-CRISIS': 'CIPR Issues & Crisis Communication Standards',
+  'REF-PROKANBAN-GUIDE': 'The Kanban Guide — WIP Limits, Flow Metrics & SLE',
+  'REF-LKPP-PBJ-ID': 'Perpres No. 16/2018 jo. 12/2021 & 46/2025 — Tata Kelola Pengadaan Publik',
+  'REF-BNSP-SKKNI-PM-K3': 'SKKNI Kemnaker & Pedoman Sertifikasi BNSP',
+  'REF-OJK-POJK18-RISK': 'POJK No. 18/POJK.03/2016 (jo. POJK 13/2021 Pasal 37) — Manajemen Risiko Bank Umum',
+  'REF-ISO-31000-2018': 'ISO 31000:2018 Risk Management Guidelines & COSO ERM',
+  'REF-OWASP-LLM-2026': 'OWASP GenAI LLM Top 10 (Aug 3, 2026) — Generative AI Security Risks',
+  'REF-NIST-AI-RMF-ISO42001': 'NIST AI RMF 1.0 & ISO/IEC 42001:2023 — AI Governance & Risk Controls',
+  'REF-AWS-SAA-C03': 'AWS Well-Architected Framework & SAA-C03 Architecture Best Practices',
+  'REF-CNCF-CKA-TF': 'CNCF Kubernetes Docs & HashiCorp Terraform 1.12 (Associate 004)',
+  'REF-NIST-CSF-20': 'NIST Cybersecurity Framework (CSF) 2.0 & CIS Controls v8.1',
+  'REF-NIST-CRYPTO-SUITE': 'NIST FIPS 197 / 180-4 / 186-5 & SP 800-57 Key Management',
+  'REF-NIST-SP800-83-MALWARE': 'NIST SP 800-83 Rev. 1 — Malware Prevention & Handling',
+  'REF-OWASP-STANDARDS': 'OWASP Application & API Security Verification Standards',
+  'REF-IETF-RFC-SEC': 'IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)',
+  'REF-EXCEL-SQL-PG': 'SQL Standard, Power Query & DAX Tabular Analytical Semantics',
+  'REF-DAMA-DMBOK2': 'DAMA-DMBOK2 — Data Modeling, Governance & Quality Architecture',
+  'REF-MS-PL300-LEARN': 'Microsoft Learn PL-300 — Power BI Workspaces, Licensing & Report Delivery',
 };
 
 function buildDisciplineApplication(q) {
@@ -233,6 +317,72 @@ function buildDisciplineApplication(q) {
     return {
       en: `Applied by strategic communication leads to align stakeholder research, channel framing, and outcome measurement in ${q.subdomain}.`,
       id: `Diterapkan pemimpin komunikasi strategis untuk menyelaraskan riset audiens, penyampaian pesan, dan pengukuran dampak pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'KANBAN-PRO-PK1') {
+    return {
+      en: `Practiced by ProKanban flow practitioners to manage WIP limits, Work Item Age, and SLE predictability in ${q.subdomain}.`,
+      id: `Diterapkan praktisi ProKanban untuk mengendalikan batas WIP, Work Item Age, dan keterprediksian SLE pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'PSM-I') {
+    return {
+      en: `Practiced by Scrum Teams to uphold empiricism, clear accountabilities, and usable Increments in ${q.subdomain}.`,
+      id: `Diterapkan Tim Scrum untuk menjaga empirisme, kejelasan akuntabilitas, dan Inkremen siap pakai pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'CAPM' || tid === 'PMI-ACP') {
+    return {
+      en: `Applied by delivery practitioners in ${q.subdomain} to align scope, value flow, and team collaboration.`,
+      id: `Diterapkan praktisi proyek dan agile pada ${q.subdomain} untuk menyelaraskan cakupan, aliran nilai, dan kolaborasi tim.`,
+    };
+  }
+  if (tid === 'BNSP-PM') {
+    return {
+      en: `Applied by Indonesian project managers under SKKNI/BNSP competency units to govern ${q.subdomain}.`,
+      id: `Diterapkan manajer proyek Indonesia sesuai unit kompetensi SKKNI/BNSP dalam mengelola ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'BSMR-BANK-RISK') {
+    return {
+      en: `Applied by Indonesian bank risk officers under POJK 18/POJK.03/2016 and OJK prudential oversight in ${q.subdomain}.`,
+      id: `Diterapkan praktisi manajemen risiko perbankan Indonesia sesuai POJK 18/POJK.03/2016 dan ketentuan OJK pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'BNSP-K3-HSE') {
+    return {
+      en: `Applied by Ahli K3 & HSE officers under UU No. 1/1970 and PP No. 50/2012 SMK3 in ${q.subdomain}.`,
+      id: `Diterapkan Ahli K3 dan praktisi HSE sesuai UU No. 1/1970 dan PP No. 50/2012 SMK3 pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'PROMPT-AI-WORKPLACE') {
+    return {
+      en: `Used by enterprise AI builders to enforce grounded context, schema reliability, and OWASP LLM 2026 safety in ${q.subdomain}.`,
+      id: `Digunakan praktisi AI kerja untuk menjaga ketepatan konteks, keandalan skema, dan keamanan OWASP LLM 2026 pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'AWS-SAA-C03') {
+    return {
+      en: `Applied by cloud solutions architects designing resilient, secure, cost-aware AWS workloads in ${q.subdomain}.`,
+      id: `Diterapkan arsitek cloud dalam merancang arsitektur AWS yang tangguh, aman, dan efisien biaya pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'K8S-TERRAFORM-DEVOPS') {
+    return {
+      en: `Used by platform and DevOps engineers operating Kubernetes CKA workloads and Terraform 1.12 state in ${q.subdomain}.`,
+      id: `Digunakan platform & DevOps engineer dalam mengelola kluster Kubernetes dan state Terraform 1.12 pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'COMPTIA-SEC-PLUS') {
+    return {
+      en: `Applied by security analysts and engineers hardening controls, identity, and incident triage in ${q.subdomain}.`,
+      id: `Diterapkan analis keamanan untuk memperkuat kontrol pertahanan, identitas, dan respons insiden pada ${q.subdomain}.`,
+    };
+  }
+  if (tid === 'MS-PL-300') {
+    return {
+      en: `Used by BI analysts modeling semantic star schemas, DAX measures, and governed Power BI reports in ${q.subdomain}.`,
+      id: `Digunakan analis BI dalam memodelkan star schema, formula DAX, dan tata kelola Power BI pada ${q.subdomain}.`,
     };
   }
   return {

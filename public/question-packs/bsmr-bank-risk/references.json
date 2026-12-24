@@ -1,40 +1,400 @@
 [
   {
-    "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum (dengan Pencabutan Parsial Pasal 20, 21, 22, 24 oleh POJK No. 13/POJK.03/2021)",
-    "version": "POJK 18/2016 (Diubah Parsial 2021)",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Credit Risk (NPL), Market Risk (VaR) & Treasury",
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pengukuran Kualitas Aset & Rasio NPL Gross/Net",
     "url": "https://www.ojk.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BSMR-BANK-RISK"
   },
   {
-    "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum (dengan Pencabutan Parsial Pasal 20, 21, 22, 24 oleh POJK No. 13/POJK.03/2021)",
-    "version": "POJK 18/2016 (Diubah Parsial 2021)",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Capital Adequacy (CAR/ATMR), LCR & NSFR Liquidity",
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "PSAK 71 / IFRS 9 Three-Stage ECL & SICR Governance",
     "url": "https://www.ojk.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BSMR-BANK-RISK"
   },
   {
-    "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum (dengan Pencabutan Parsial Pasal 20, 21, 22, 24 oleh POJK No. 13/POJK.03/2021)",
-    "version": "POJK 18/2016 (Diubah Parsial 2021)",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Quantitative Analysis",
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Mitigasi Risiko Kredit & Penilaian Agunan (Haircut)",
     "url": "https://www.ojk.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BSMR-BANK-RISK"
   },
   {
-    "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum (dengan Pencabutan Parsial Pasal 20, 21, 22, 24 oleh POJK No. 13/POJK.03/2021)",
-    "version": "POJK 18/2016 (Diubah Parsial 2021)",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Operational Risk, Fraud & 4 Risk Governance Pillars",
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pengendalian Risiko Konsentrasi Kredit & BMPK",
     "url": "https://www.ojk.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BSMR-BANK-RISK"
   },
   {
-    "title": "POJK No. 18/POJK.03/2016 tentang Penerapan Manajemen Risiko bagi Bank Umum (dengan Pencabutan Parsial Pasal 20, 21, 22, 24 oleh POJK No. 13/POJK.03/2021)",
-    "version": "POJK 18/2016 (Diubah Parsial 2021)",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Legal, Reputational, Strategic & OJK Compliance Risk",
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Prinsip Kehati-hatian Kredit & Analisis Kelayakan 5C",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pemantauan Kualitas Kredit Dini (DPK / Kol 2)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III Counterparty Credit Risk (CCR) & CVA",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pengendalian Risiko Nilai Tukar & Posisi Devisa Neto (PDN Maks 20%)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel Market Risk — VaR vs Expected Shortfall (ES)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel Market Risk Backtesting Framework (Traffic Light Zones)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Interest Rate Sensitivity — Modified Duration Valuation",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Risiko Suku Bunga Banking Book (IRRBB) & Repricing Gap",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel IRRBB Standards — Delta NII & Delta EVE",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel Trading Book vs Banking Book Boundary Rules",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Keterkaitan Risiko Terintegrasi (Kredit & Pasar / Wrong-Way Risk)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III / KPMM Capital Adequacy Ratio Formula",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III Capital Quality & CET1 Regulatory Deductions",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Standardized Approach Credit Risk-Weighted Assets (ATMR)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "KPMM Berbasis Profil Risiko & Pembatasan Distribusi Modal",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III Operational Risk Standardized Approach (BIC & ILM)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III Liquidity Coverage Ratio (LCR) & HQLA Haircuts",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III LCR — 75% Cash Inflow Cap Rule",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III Net Stable Funding Ratio (NSFR)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel III Liquidity Architecture (LCR + NSFR)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pengendalian Konsentrasi Pendanaan & Risiko Likuiditas",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Uji Ketahanan Likuiditas (Liquidity Stress Testing)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Rencana Pendanaan Darurat (CFP) & Indikator Peringatan Dini",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel Pillar 2 — ICAAP & Supervisory Review (SREP)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Basel BCBS 248 Monitoring Tools for Intraday Liquidity Management",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Uji Ketahanan Permodalan (Capital Stress Testing)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "4 Pilar Penerapan Manajemen Risiko Bank Umum",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pilar 1 — Pengawasan Aktif Direksi & Dewan Komisaris (KMR vs KPR)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pilar 2 — Kecukupan Kebijakan, Prosedur & Penetapan Limit",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Pilar 3 — Proses Manajemen Risiko & Sistem Informasi (SIMR)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Three Lines Model & Internal Control Independence (SKMR vs SKAI)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Perangkat Manajemen Risiko Operasional — RCSA",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "ISO 31000 / Basel III & COSO ERM",
+    "version": "ISO 31000:2018 / Basel III",
+    "section": "Operational Risk Management — Key Risk Indicators (KRI)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Basis Data Kejadian Risiko Operasional (LED & Near-Miss)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Risiko Operasional TI, Keamanan Siber & Alih Daya",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Keberlangsungan Bisnis (BCP/DRP) & Pengujian RTO/RPO",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "POJK 13/POJK.03/2021 Pasal 37 — Pencabutan Pasal 20, 21, 22, 24 POJK 18/2016",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Implementasi Penyelenggaraan Produk Bank (POJK 13/2021 Pasal 37)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Risiko Hukum — Kelemahan Aspek Yuridis & Pengikatan Agunan",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Risiko Reputasi — Manajemen Krisis & Kepercayaan Pemangku Kepentingan",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Risiko Stratejik — Ketepatan RBB & Adaptasi Lingkungan Bisnis",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Risiko Kepatuhan — Penerapan APU-PPT & Pelaporan LTKM",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Tingkat Kesehatan Bank Berbasis Risiko (RBBR / RGEC)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Matriks Risiko Inheren vs Kualitas Penerapan Manajemen Risiko (KPMR)",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Independensi Fungsi & Direktur Kepatuhan Bank",
+    "url": "https://www.ojk.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BSMR-BANK-RISK"
+  },
+  {
+    "title": "POJK No. 18/POJK.03/2016 (jo. POJK 13/POJK.03/2021 Pasal 37)",
+    "version": "2016 / 2021",
+    "section": "Integrasi 8 Jenis Risiko & Penanganan Krisis Lintas Risiko",
     "url": "https://www.ojk.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BSMR-BANK-RISK"

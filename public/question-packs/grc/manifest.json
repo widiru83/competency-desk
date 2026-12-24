@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-grc",
   "trackId": "GRC",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33442,
-  "uncompressedSizeBytes": 421240,
-  "sha256": "0e7b6d2049363eedfcd8c24c8046d6d3b14d2f0815c27fef42d0da4d16dea81d",
-  "uncompressedSha256": "6a815819b764fda17d9d25a00cdc7119a8b1b90b7bd4d43975c35fe32d49a395",
+  "compressedSizeBytes": 33441,
+  "uncompressedSizeBytes": 421239,
+  "sha256": "0160bab6d434bf6354751fb789d7b2aeb2adaccc1d4ca9630eb11d5821218103",
+  "uncompressedSha256": "4dbd324d9821405096ceebd65a03007b4e3fb49d8cdd78725c22d8e56e277616",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/grc/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/grc/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

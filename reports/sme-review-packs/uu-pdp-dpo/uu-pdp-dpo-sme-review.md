@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — UU-PDP-DPO (v1.0.11)
+# SME Offline Review Sheet — UU-PDP-DPO (v1.1.0)
 
-- **Generated**: `2026-12-23T13:07:28.932Z`
-- **Package Version**: `v1.0.11`
-- **Package SHA-256**: `164bbbe8a8ecbe3cd01caee4d361eda8c7f11a860873009e4f7cbe80dc8c112a`
+- **Generated**: `2026-12-23T23:56:30.490Z`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `4071ec1ba7668c09e186257e59d0c85680c3065eae1e7d9c9490aef9028f9bb8`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

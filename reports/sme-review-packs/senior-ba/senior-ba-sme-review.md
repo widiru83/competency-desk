@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — SENIOR-BA (v1.0.10)
+# SME Offline Review Sheet — SENIOR-BA (v1.1.0)
 
-- **Generated**: `2026-12-23T12:31:43.283Z`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `7117986d06cbc1404d583df657ec17689742e1b7359d9005ede5047c4031206c`
+- **Generated**: `2026-12-23T23:56:30.480Z`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `82483bf1033bdb4f0d52f0c8901caa122bbb59885cb8c6048cfad72cae4176c0`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 
@@ -16,15 +16,15 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 3 — Plan Business Analysis Approach | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** A rigid predictive BA approach locking a 400-page signed Business Requirements Document (BRD) before any prototype is tested. | **ID:** Pendekatan BA prediktif kaku yang mengunci dokumen BRD 400 halaman bertanda tangan sebelum prototipe diuji.
-  - _Rationale EN_: Upfront requirement lock fails when user behavior drives evolving design.
-  - _Rationale ID_: Mengunci kebutuhan di awal gagal ketika perilaku pengguna mengarahkan desain.
-- [   ] `opt_1`: **EN:** Skipping stakeholder analysis completely so developers write code directly without requirements. | **ID:** Melewatkan analisis pemangku kepentingan sepenuhnya agar pengembang langsung menulis kode tanpa kebutuhan.
-  - _Rationale EN_: Eliminating BA planning creates misaligned features.
-  - _Rationale ID_: Menghilangkan perencanaan BA menghasilkan fitur yang meleset.
-- [   ] `opt_2`: **EN:** Freezing the requirements repository for 12 months while refusing all experiment feedback. | **ID:** Membekukan repositori kebutuhan selama 12 bulan sambil menolak seluruh umpan balik eksperimen.
-  - _Rationale EN_: Defeats iterative experimentation.
-  - _Rationale ID_: Menggagalkan pembelajaran dari eksperimen dua mingguan.
+- [   ] `opt_0`: **EN:** A predictive BA approach locking a comprehensive signed Business Requirements Document (BRD) prior to usability experiments. | **ID:** Pendekatan BA prediktif yang mengunci dokumen BRD menyeluruh bertanda tangan sebelum eksperimen kegunaan dijalankan.
+  - _Rationale EN_: Upfront requirement lock causes rework when biweekly user experiments alter onboarding flows.
+  - _Rationale ID_: Mengunci kebutuhan menyeluruh di awal memicu pengerjaan ulang saat eksperimen dua mingguan mengubah alur.
+- [   ] `opt_1`: **EN:** A hybrid phase-gate baseline that signs off all onboarding validation rules upfront and limits changes to post-launch change requests. | **ID:** Baseline phase-gate hibrida yang menyepakati seluruh aturan validasi onboarding di awal dan membatasi perubahan lewat change request pasca-rilis.
+  - _Rationale EN_: Routing evolving discovery rules through formal post-launch change requests slows biweekly experiment learning.
+  - _Rationale ID_: Menyalurkan perubahan aturan penemuan produk lewat change request formal memperlambat pembelajaran eksperimen.
+- [   ] `opt_2`: **EN:** Outsourcing backlog prioritization to engineering standups based on technical complexity rather than customer discovery outcomes. | **ID:** Menyerahkan prioritas backlog ke rapat teknis pengembang berdasarkan kompleksitas sistem alih-alih hasil eksperimen pelanggan.
+  - _Rationale EN_: Replacing structured BA elicitation with engineering complexity sorting disconnects delivery from customer onboarding value.
+  - _Rationale ID_: Mengganti elisitasi BA dengan urutan kompleksitas teknis memutus keterkaitan fitur dengan nilai pengguna.
 - [KEY] `opt_3`: **EN:** An adaptive BA approach using progressive elaboration and continuous stakeholder feedback. | **ID:** Pendekatan BA adaptif dengan elaborasi progresif dan umpan balik pemangku kepentingan berkelanjutan.
   - _Rationale EN_: Correct: Adaptive BA matches high market/UX discovery uncertainty.
   - _Rationale ID_: Benar: Pendekatan BA adaptif sesuai untuk ketidakpastian penemuan produk yang tinggi.
@@ -103,18 +103,18 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 3 — Plan Business Analysis Governance | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Add five more vice presidents to the unanimous sign-off list. | **ID:** Menambahkan lima wakil presiden lagi ke daftar persetujuan bulat.
-  - _Rationale EN_: Worsens approval paralysis.
-  - _Rationale ID_: Memperparah kemacetan persetujuan.
-- [   ] `opt_1`: **EN:** Hide minor label adjustments from the requirements log so managers never notice. | **ID:** Menyembunyikan perubahan label dari log kebutuhan agar manajer tidak menyadarinya.
-  - _Rationale EN_: Bypassing governance silently damages transparency.
-  - _Rationale ID_: Menyembunyikan perubahan merusak transparansi tata kelola.
+- [   ] `opt_0`: **EN:** Batch minor wording edits into quarterly Steering meetings. | **ID:** Kumpulkan suntingan label ke rapat Komite kuartalan.
+  - _Rationale EN_: Quarterly batching extends delays instead of tailoring approval authority to change impact.
+  - _Rationale ID_: Pengelompokan kuartalan memperpanjang penundaan alih-alih menyesuaikan otoritas persetujuan.
+- [   ] `opt_1`: **EN:** Use Informed notices for post-release review. | **ID:** Pakai notifikasi Informed untuk tinjauan pasca-rilis.
+  - _Rationale EN_: Post-deployment notifications do not define pre-release approval thresholds or decision ownership.
+  - _Rationale ID_: Notifikasi pasca-rilis tidak menggantikan pembagian kewenangan persetujuan terstruktur.
 - [KEY] `opt_2`: **EN:** Plan Business Analysis Governance with tiered decision thresholds. | **ID:** Plan Business Analysis Governance dengan ambang persetujuan bertingkat.
   - _Rationale EN_: Correct: Tailors approval governance so minor changes move fast while strategic/regulatory impacts escalate properly.
   - _Rationale ID_: Benar: Menata kewenangan persetujuan berjenjang agar perubahan kecil bergerak cepat tanpa melemahkan kontrol strategis.
-- [   ] `opt_3`: **EN:** Eliminate all requirement approvals completely, even for statutory legal rules. | **ID:** Menghapus seluruh persetujuan kebutuhan sepenuhnya, termasuk untuk aturan hukum wajib.
-  - _Rationale EN_: Removing all governance compromises compliance.
-  - _Rationale ID_: Menghapus seluruh tata kelola membahayakan kepatuhan.
+- [   ] `opt_3`: **EN:** Delegate all sign-offs solely to UX writers. | **ID:** Serahkan semua persetujuan hanya ke penulis UX.
+  - _Rationale EN_: Single-role delegation without impact tiers leaves regulatory or policy changes unreviewed.
+  - _Rationale ID_: Pendelegasian tunggal tanpa ambang dampak membuat perubahan berdampak regulasi luput dari tinjauan.
 
 - **Explanation (EN)**: Plan Business Analysis Governance defines who holds approval authority by impact tier, preventing 11-way consensus gridlock on low-risk items.
 - **Explanation (ID)**: Tata kelola analisis bisnis menetapkan pemegang otoritas persetujuan berdasarkan tingkat dampak agar tidak terjadi kemacetan birokrasi.
@@ -631,12 +631,12 @@
 - [   ] `opt_1`: **EN:** Proceed immediately with the $500,000 CRM RFP to satisfy the VP’s initial request. | **ID:** Langsung menjalankan tender CRM $500.000 untuk memenuhi permintaan awal VP.
   - _Rationale EN_: Replacing the CRM leaves the 10.5-day manual legal/credit bottleneck untouched.
   - _Rationale ID_: Mengganti CRM tanpa memperbaiki alur hukum/kredit tidak mempercepat persetujuan.
-- [   ] `opt_2`: **EN:** Blame the sales reps for slow typing inside the existing CRM. | **ID:** Menyalahkan tenaga penjualan karena lambat mengetik di CRM lama.
-  - _Rationale EN_: Misattributes a 10.5-day cross-team governance delay.
-  - _Rationale ID_: Salah menyalahkan individu atas penundaan lintas departemen.
-- [   ] `opt_3`: **EN:** Eliminate credit and legal approvals completely without risk review. | **ID:** Menghapus persetujuan kredit dan hukum sepenuhnya tanpa tinjauan risiko.
-  - _Rationale EN_: Eliminating credit/legal controls exposes the business to bad debt and contract liability.
-  - _Rationale ID_: Menghapus kontrol kredit dan hukum menimbulkan risiko gagal bayar dan hukum.
+- [   ] `opt_2`: **EN:** Upgrade CRM database indexes for sub-second lookup. | **ID:** Tingkatkan indeks basis data CRM agar pencarian lebih cepat.
+  - _Rationale EN_: Optimizing a 2-minute CRM query does not resolve a 10.5-day off-system committee email wait.
+  - _Rationale ID_: Mengoptimalkan pencarian 2 menit di CRM tidak mengatasi antrean email komite 10,5 hari di luar sistem.
+- [   ] `opt_3`: **EN:** Automate reminder emails over the manual committee chain. | **ID:** Otomatiskan email pengingat di rantai email komite manual.
+  - _Rationale EN_: Reminder emails fail to address fragmented approvals, missing SLAs, and unstructured handoffs.
+  - _Rationale ID_: Email pengingat belum menata alur persetujuan terfragmentasi, SLA komite, dan serah terima terstruktur.
 
 - **Explanation (EN)**: Analyze Current State (BABOK 6.1) prevents expensive "solution-in-search-of-a-problem" purchases by identifying true root causes across people, processes, policies, and technology.
 - **Explanation (ID)**: Analyze Current State mencegah pemborosan pembelian solusi keliru dengan menelusuri akar masalah lintas proses, kebijakan, dan teknologi.
@@ -663,9 +663,9 @@
 - [   ] `opt_2`: **EN:** Deploy a modern React portal using microservices on Kubernetes by Q4. | **ID:** Meluncurkan portal React modern berbasis microservices di Kubernetes pada Q4.
   - _Rationale EN_: Describes technical implementation output rather than measurable business outcome.
   - _Rationale ID_: Menjelaskan implementasi teknis, bukan hasil bisnis terukur.
-- [   ] `opt_3`: **EN:** Make every customer 100% happy with zero complaints forever. | **ID:** Membuat seluruh pelanggan 100% bahagia tanpa keluhan selamanya.
-  - _Rationale EN_: Unrealistic and unmeasurable aspiration.
-  - _Rationale ID_: Tidak realistis dan tidak terukur.
+- [   ] `opt_3`: **EN:** Improve onboarding efficiency and customer goodwill significantly across all regional branches next fiscal year. | **ID:** Meningkatkan efisiensi onboarding dan kesan baik pelanggan secara signifikan di seluruh cabang regional tahun anggaran depan.
+  - _Rationale EN_: "Significantly" and "goodwill" lack numeric baselines and objective acceptance thresholds.
+  - _Rationale ID_: "Signifikan" dan "kesan baik" tidak memiliki angka dasar maupun ambang keberhasilan objektif.
 
 - **Explanation (EN)**: Define Future State (BABOK 6.2) converts broad strategic intent into SMART business goals and objectives so solution options and post-launch value can be evaluated objectively.
 - **Explanation (ID)**: Define Future State mengubah aspirasi umum menjadi tujuan bisnis SMART yang terukur agar evaluasi solusi dan manfaat pasca-rilis objektif.
@@ -683,18 +683,18 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 6 — Assess Risks | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Exclude cultural readiness from Strategy Analysis because it belongs solely to HR after go-live. | **ID:** Mengecualikan kesiapan budaya dari Strategy Analysis karena hanya urusan HR setelah go-live.
-  - _Rationale EN_: Organizational readiness is central to BABOK Strategy Analysis.
-  - _Rationale ID_: Kesiapan organisasi adalah bagian inti Strategy Analysis dalam BABOK.
-- [   ] `opt_1`: **EN:** Guarantee Option B will have zero delays if developers sign an overtime pledge. | **ID:** Menjamin Opsi B bebas keterlambatan asalkan pengembang menandatangani komitmen lembur.
-  - _Rationale EN_: Overtime pledges do not eliminate enterprise ERP transition risk.
-  - _Rationale ID_: Janji lembur tidak menghilangkan risiko transisi ERP berskala besar.
+- [   ] `opt_0`: **EN:** Defer cultural readiness evaluation to HR post-go-live so Strategy Analysis compares software license costs only. | **ID:** Menyerahkan evaluasi kesiapan budaya ke HR pasca-rilis agar Strategy Analysis hanya membandingkan biaya lisensi.
+  - _Rationale EN_: Organizational readiness and transition disruption are core components of BABOK Strategy Analysis.
+  - _Rationale ID_: Kesiapan organisasi dan gangguan transisi adalah bagian inti Strategy Analysis dalam BABOK.
+- [   ] `opt_1`: **EN:** Add dedicated change-management training to Option B’s budget without re-evaluating peak holiday cutover exposure. | **ID:** Menambahkan anggaran pelatihan change management ke Opsi B tanpa meninjau ulang paparan cutover musim puncak.
+  - _Rationale EN_: Training mitigates user friction but does not eliminate structural cutover exposure during peak volume.
+  - _Rationale ID_: Pelatihan membantu adopsi pengguna, namun tidak meniadakan risiko gangguan sistemik saat volume puncak.
 - [KEY] `opt_2`: **EN:** Option B’s downside risk conflicts with low risk tolerance, favoring Option A. | **ID:** Risiko penurunan Opsi B bertentangan dengan toleransi rendah, mengunggulkan Opsi A.
   - _Rationale EN_: Correct: Assess Risks connects likelihood, consequence magnitude, and organizational risk tolerance.
   - _Rationale ID_: Benar: Assess Risks mengaitkan probabilitas, besaran dampak negatif, dan selera risiko organisasi.
-- [   ] `opt_3`: **EN:** Always recommend whichever option shows the highest best-case NPV regardless of downside risk. | **ID:** Selalu merekomendasikan opsi dengan NPV skenario terbaik tertinggi tanpa melihat risiko kerugian.
-  - _Rationale EN_: Ignoring downside risk and risk tolerance misleads executives.
-  - _Rationale ID_: Mengabaikan risiko penurunan dan toleransi risiko menyesatkan pimpinan.
+- [   ] `opt_3`: **EN:** Recommend Option B solely on its $1.4M upside NPV while treating delay risk as an external project-schedule issue. | **ID:** Merekomendasikan Opsi B berdasarkan NPV $1,4 juta sambil menempatkan risiko keterlambatan sebagai isu jadwal terpisah.
+  - _Rationale EN_: Separating negative financial exposure from Strategy Analysis hides the-$900k peak-season risk.
+  - _Rationale ID_: Memisahkan risiko finansial dari Strategy Analysis menutupi potensi kerugian -$900 ribu pada musim puncak.
 
 - **Explanation (EN)**: Assess Risks (BABOK 6.3) evaluates negative consequences, likelihood, mitigation feasibility, and enterprise risk tolerance to guide rational change strategy.
 - **Explanation (ID)**: Assess Risks menilai kemungkinan, dampak kerugian, kesiapan organisasi, dan toleransi risiko untuk mendukung keputusan strategi perubahan.
@@ -860,15 +860,15 @@
 - [KEY] `opt_0`: **EN:** Set measurable targets: "p95 latency ≤ 250 ms at 1,500 req/s; 99.95% monthly uptime." | **ID:** Tetapkan target terukur: "latensi p95 ≤ 250 ms pada 1.500 req/s; uptime bulanan 99,95%."
   - _Rationale EN_: Correct: Makes performance and availability atomic, unambiguous, and objectively testable.
   - _Rationale ID_: Benar: Menjadikan performa dan ketersediaan spesifik, tidak ambigu, dan dapat diuji secara objektif.
-- [   ] `opt_1`: **EN:** "The mobile loan calculator must feel instantaneous to every user worldwide." | **ID:** "Kalkulator pinjaman seluler harus terasa seketika bagi setiap pengguna di seluruh dunia."
-  - _Rationale EN_: "Feel instantaneous" remains subjective and untestable.
-  - _Rationale ID_: "Terasa seketika" tetap subjektif dan tidak dapat diuji.
-- [   ] `opt_2`: **EN:** "Developers must optimize SQL queries using their best judgment." | **ID:** "Pengembang harus mengoptimalkan kueri SQL sesuai penilaian terbaik mereka."
-  - _Rationale EN_: Prescribes implementation effort rather than verifiable outcome metrics.
-  - _Rationale ID_: Menentukan cara kerja tanpa metrik batas teruji.
-- [   ] `opt_3`: **EN:** "The system shall have 100.000% uptime with zero hardware failures ever." | **ID:** "Sistem wajib memiliki uptime 100,000% tanpa kegagalan perangkat keras selamanya."
-  - _Rationale EN_: 100% absolute perfection is physically/economically unachievable and unrealistic.
-  - _Rationale ID_: 100% mutlak tidak realistis secara teknis maupun ekonomis.
+- [   ] `opt_1`: **EN:** "The loan calculator shall respond promptly during business hours." | **ID:** "Kalkulator pinjaman harus merespons sigap selama jam kerja."
+  - _Rationale EN_: "Promptly" remains subjective and untestable without a numeric latency bound and load profile.
+  - _Rationale ID_: "Secara sigap" tetap subjektif dan tidak teruji tanpa batas waktu dan beban terukur.
+- [   ] `opt_2`: **EN:** "Developers shall optimize SQL queries and caching for speed." | **ID:** "Pengembang wajib mengoptimalkan kueri SQL dan cache."
+  - _Rationale EN_: Prescribes technical design mechanisms without stating verifiable service-level thresholds.
+  - _Rationale ID_: Menetapkan mekanisme implementasi teknis tanpa angka ambang layanan yang dapat diuji.
+- [   ] `opt_3`: **EN:** "The system shall achieve enterprise Tier-1 reliability." | **ID:** "Sistem wajib mencapai keandalan setara kelas Tier-1."
+  - _Rationale EN_: "Tier-1 reliability" is ambiguous unless explicitly mapped to quantified uptime percentages and measurement windows.
+  - _Rationale ID_: "Kelas Tier-1" masih ambigu jika tidak didefinisikan dengan persentase uptime dan periode ukur spesifik.
 
 - **Explanation (EN)**: Per BABOK Ch. 7 (Verify Requirements) and ISO/IEC/IEEE 29148, requirements—especially NFRs—must be unambiguous, measurable, feasible, and testable.
 - **Explanation (ID)**: Menurut BABOK Bab 7 dan ISO/IEC/IEEE 29148, kebutuhan non-fungsional wajib dirumuskan secara terukur, realistis, dan dapat diuji.
@@ -1031,18 +1031,18 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 10 — Use Cases and Scenarios | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Stakeholder Communication Plan. | **ID:** Rencana Komunikasi Pemangku Kepentingan.
-  - _Rationale EN_: Communication plans govern human reporting, not software failure flows.
-  - _Rationale ID_: Rencana komunikasi mengatur pelaporan proyek, bukan alur kesalahan sistem.
-- [   ] `opt_1`: **EN:** Omit them completely so developers invent timeout handling ad hoc. | **ID:** Menghilangkannya agar pengembang mengarang penanganan timeout sendiri.
-  - _Rationale EN_: Undefined error behavior causes double-charging or lost orders.
-  - _Rationale ID_: Penanganan galat tanpa spesifikasi berisiko memicu tagihan ganda.
+- [   ] `opt_0`: **EN:** Business Requirements Context Diagram and Enterprise Scope Statement. | **ID:** Diagram Konteks Kebutuhan Bisnis dan Pernyataan Ruang Lingkup Perusahaan.
+  - _Rationale EN_: Context diagrams show external system boundaries rather than transactional timeout recovery steps.
+  - _Rationale ID_: Diagram konteks memetakan batas sistem eksternal, bukan langkah pemulihan transaksi saat gagal.
+- [   ] `opt_1`: **EN:** Use Case Preconditions and Actor Trigger Definitions section. | **ID:** Bagian Prasyarat (Preconditions) dan Definisi Pemicu Aktor Use Case.
+  - _Rationale EN_: Preconditions state what must hold true before a use case starts, whereas runtime failures belong in Alternate/Exception Flows.
+  - _Rationale ID_: Preconditions menyatakan kondisi awal sebelum skenario berjalan, bukan penanganan galat saat eksekusi.
 - [KEY] `opt_2`: **EN:** Alternate and Exception Flows paired with recovery Postconditions. | **ID:** Alur Alternatif dan Pengecualian disertai Postconditions pemulihan.
   - _Rationale EN_: Correct: Robust Use Cases capture deviations and error recovery explicitly.
   - _Rationale ID_: Benar: Use Case yang lengkap merinci penyimpangan dan pemulihan kesalahan secara eksplisit.
-- [   ] `opt_3`: **EN:** Project Budget Reserve Summary. | **ID:** Ringkasan Cadangan Anggaran Proyek.
-  - _Rationale EN_: Budget reserves do not specify application error handling.
-  - _Rationale ID_: Cadangan anggaran bukan spesifikasi alur aplikasi.
+- [   ] `opt_3`: **EN:** Non-Functional Availability Targets inside the System Architecture Addendum. | **ID:** Target Ketersediaan Non-Fungsional pada Adendum Arsitektur Sistem.
+  - _Rationale EN_: Availability SLAs express aggregate uptime targets, not step-by-step functional error handling in a Use Case.
+  - _Rationale ID_: Target SLA ketersediaan mengatur keandalan agregat, bukan alur fungsional penolakan kartu atau pembatalan OTP.
 
 - **Explanation (EN)**: Use Cases (BABOK 10.47) ensure completeness by documenting Main Flows alongside Alternate (valid variations) and Exception (error/failure) Flows and Postconditions.
 - **Explanation (ID)**: Use Case memastikan kelengkapan skenario melalui Alur Utama, Alur Alternatif, Alur Pengecualian, serta Postconditions.
@@ -1176,15 +1176,15 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 7 — Verify Requirements | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** It is completely valid because shorter single-sentence requirements always save QA time. | **ID:** Pernyataan tersebut sepenuhnya sah karena kalimat tunggal yang singkat selalu menghemat waktu QA.
-  - _Rationale EN_: Ambiguous compound sentences multiply QA interpretation defects.
-  - _Rationale ID_: Kalimat majemuk yang ambigu memperbanyak cacat penafsiran saat QA.
-- [   ] `opt_1`: **EN:** It violates only Concise formatting because it is longer than five words. | **ID:** Hanya melanggar keringkasan karena melebihi lima kata.
-  - _Rationale EN_: Word count is not the issue; ambiguity and compound bundling are.
-  - _Rationale ID_: Masalahnya bukan jumlah kata, melainkan ambiguitas dan penggabungan aturan.
-- [   ] `opt_2`: **EN:** It violates Traceability solely because it mentions the CFO. | **ID:** Melanggar Ketertelusuran semata karena menyebut CFO.
-  - _Rationale EN_: Naming the recipient role is helpful; the defects are vagueness and compound conditions.
-  - _Rationale ID_: Menyebut peran penerima adalah hal baik; cacatnya ada pada ketidakjelasan kriteria.
+- [   ] `opt_0`: **EN:** Consistent and Validated audit consolidation only. | **ID:** Hanya konsolidasi audit Konsisten dan Tervalidasi.
+  - _Rationale EN_: Bundling separate behaviors ("generate report", "email", "SMS") reduces testability rather than improving consistency.
+  - _Rationale ID_: Menggabungkan tiga perilaku berbeda justru merusak ketajaman uji daripada menjaga konsistensi.
+- [   ] `opt_1`: **EN:** Concise formatting because one clause saves space. | **ID:** Keringkasan saja karena satu klausa lebih singkat.
+  - _Rationale EN_: Vague words ("quickly", "suspicious") and compound "and/or" options create ambiguity and untestable acceptance logic.
+  - _Rationale ID_: Kata samar ("dengan cepat", "mencurigakan") dan kata sambung "atau" menimbulkan ambiguitas serta sulit diuji.
+- [   ] `opt_2`: **EN:** Traceability solely by omitting a formal CFO sign-off date. | **ID:** Ketertelusuran semata karena tanggal persetujuan CFO belum ada.
+  - _Rationale EN_: Metadata IDs belong to repository attributes; the textual defects here are vagueness, compound logic, and lack of test thresholds.
+  - _Rationale ID_: ID metadata adalah atribut repositori; cacat teks di sini adalah ketidakjelasan, klausa majemuk, dan tidak teruji.
 - [KEY] `opt_3`: **EN:** Atomic, Unambiguous, and Testable quality criteria. | **ID:** Kriteria kualitas Atomik, Tidak Ambigu, dan Dapat Diuji.
   - _Rationale EN_: Correct: Splitting and quantifying each rule makes requirements cleanly testable.
   - _Rationale ID_: Benar: Memecah dan mengkuantifikasi tiap aturan menjadikannya dapat diuji secara pasti.
@@ -1234,18 +1234,18 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 10 — Business Rules Analysis | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Allow any customer service agent to edit production SQL rows directly without audit logs. | **ID:** Mengizinkan agen layanan pelanggan mana pun menyunting baris SQL produksi langsung tanpa log audit.
-  - _Rationale EN_: Direct un-audited SQL edits create severe financial integrity and security risk.
-  - _Rationale ID_: Penyuntingan SQL langsung tanpa audit berisiko tinggi menimbulkan penyimpangan finansial.
+- [   ] `opt_0`: **EN:** Run ad-hoc SQL updates directly on production tables. | **ID:** Jalankan pembaruan SQL langsung ke tabel produksi.
+  - _Rationale EN_: Direct SQL updates bypass effective-date versioning, peer approval, and audit trails.
+  - _Rationale ID_: Pembaruan SQL langsung melewati pencatatan versi tanggal berlaku, persetujuan berjenjang, dan jejak audit.
 - [KEY] `opt_1`: **EN:** Externalize volatile Business Rules into an audited configurable rule table. | **ID:** Pisahkan Business Rules dinamis ke tabel aturan terkonfigurasi yang diaudit.
   - _Rationale EN_: Correct: Decoupling rules from code reduces release cycle time and prevents frontend/backend drift.
   - _Rationale ID_: Benar: Memisahkan aturan bisnis yang dinamis dari kode inti mempercepat penyesuaian sekaligus menjaga konsistensi.
-- [   ] `opt_2`: **EN:** Keep hardcoding thresholds in multiple files and increase QA headcount. | **ID:** Tetap menanamkan angka di banyak berkas kode dan menambah jumlah staf QA.
-  - _Rationale EN_: Hardcoding volatile policy numbers guarantees recurring deployment drag.
-  - _Rationale ID_: Menanamkan aturan yang sering berubah di kode sumber terus menghambat rilis.
-- [   ] `opt_3`: **EN:** Freeze national lending interest caps for five years so code never needs changes. | **ID:** Membekukan plafon bunga pinjaman selama lima tahun agar kode tidak perlu diubah.
-  - _Rationale EN_: Business policy must respond to market/central-bank conditions.
-  - _Rationale ID_: Kebijakan bisnis harus responsif terhadap dinamika pasar dan regulasi.
+- [   ] `opt_2`: **EN:** Hardcode thresholds in a shared backend library. | **ID:** Tanamkan batas angka di pustaka backend bersama.
+  - _Rationale EN_: Sharing a hardcoded constant still triggers biweekly backend builds/deployments whenever lending caps change.
+  - _Rationale ID_: Menanamkan konstanta di kode backend tetap memaksa build dan deployment berulang setiap plafon berubah.
+- [   ] `opt_3`: **EN:** Batch rate changes into semiannual policy updates. | **ID:** Jadwalkan perubahan bunga ke rilis kebijakan enam bulanan.
+  - _Rationale EN_: Semiannual batching conflicts with biweekly lending policy shifts required by market/regulatory teams.
+  - _Rationale ID_: Penjadwalan enam bulanan gagal mengikuti dinamika kebijakan kredit yang berubah tiap dua minggu.
 
 - **Explanation (EN)**: BABOK Ch. 10 (Business Rules Analysis) advocates cataloguing and externalizing volatile business policies/calculations from static functional workflows.
 - **Explanation (ID)**: BABOK menekankan pemisahan Business Rules yang cepat berubah ke dalam katalog/mesin aturan terstruktur terpisah dari alur fungsional statis.
@@ -1263,12 +1263,12 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 8 — Measure & Analyze Solution Performance | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** Disconnect the call-center phone number so call volume drops mathematically to zero. | **ID:** Memutus nomor telepon call center agar angka volume panggilan otomatis turun menjadi nol.
-  - _Rationale EN_: Gaming metrics by blocking customer channels destroys retention.
-  - _Rationale ID_: Memblokir saluran bantuan pelanggan hanya merusak kepercayaan pelanggan.
-- [   ] `opt_1`: **EN:** Wait two more years without measuring anything further. | **ID:** Menunggu dua tahun lagi tanpa melakukan pengukuran lanjutan.
-  - _Rationale EN_: Passive waiting compounds customer frustration and wasted spend.
-  - _Rationale ID_: Menunggu pasif memperpanjang kerugian dan ketidakpuasan pengguna.
+- [   ] `opt_0`: **EN:** Add an automated IVR menu before logging tickets. | **ID:** Tambah menu IVR otomatis sebelum pencatatan tiket.
+  - _Rationale EN_: Adding IVR friction before understanding why users abandon the portal masks the UX/process root cause.
+  - _Rationale ID_: Menambah menu IVR sebelum memahami penyebab kegagalan klaim mandiri hanya menutupi akar masalah.
+- [   ] `opt_1`: **EN:** Defer inquiry until the next annual IT audit. | **ID:** Tunda penelusuran hingga audit TI tahunan berikutnya.
+  - _Rationale EN_: Assuming external seasonality without checking segmented call logs delays actionable defect discovery.
+  - _Rationale ID_: Menyimpulkan faktor musiman tanpa memeriksa log pemicu panggilan menunda perbaikan masalah nyata.
 - [KEY] `opt_2`: **EN:** Analyze segmented funnel drop-offs and call drivers against baseline targets. | **ID:** Analisis data putus alur tersegmen dan pemicu panggilan terhadap target dasar.
   - _Rationale EN_: Correct: Combines quantitative telemetry with qualitative root-cause inquiry to explain the value gap.
   - _Rationale ID_: Benar: Memadukan metrik operasional tersegmen dan penelusuran penyebab kesenjangan nilai.
@@ -1408,15 +1408,15 @@
 - **Primary Reference**: `REF-IIBA-BABOK-V3` — A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3 (Section: Ch. 8 — Analyze Performance Measures & Assess Limitations | Clause: UNVERIFIED)
 
 **Options & Distractor Rationales:**
-- [   ] `opt_0`: **EN:** The HRIS is delivering 100% of planned automation benefits because users log in daily. | **ID:** HRIS sudah mewujudkan 100% manfaat otomasi karena pengguna login setiap hari.
-  - _Rationale EN_: Login counts are vanity metrics when manual Excel workarounds persist.
-  - _Rationale ID_: Jumlah login menjadi metrik semu ketika proses masih mengandalkan Excel manual.
-- [   ] `opt_1`: **EN:** Remove Excel from HR computers without fixing the HRIS overtime rules. | **ID:** Menghapus Excel dari komputer HR tanpa memperbaiki aturan lembur di HRIS.
-  - _Rationale EN_: Removing the workaround without fixing the gap stalls payroll.
-  - _Rationale ID_: Menghapus alat bantu tanpa memperbaiki sistem justru menghentikan penggajian.
-- [   ] `opt_2`: **EN:** Disable CSV export permanently so HR specialists calculate overtime on paper. | **ID:** Menonaktifkan ekspor CSV selamanya agar staf HR menghitung lembur di atas kertas.
-  - _Rationale EN_: Forces an even worse manual workaround.
-  - _Rationale ID_: Memaksa cara kerja manual yang lebih lambat dan rawan salah.
+- [   ] `opt_0`: **EN:** Adequate HRIS adoption because 99.9% uptime and login telemetry confirm daily system usage. | **ID:** Adopsi HRIS sudah tercapai karena uptime 99,9% dan telemetri login membuktikan pemakaian harian.
+  - _Rationale EN_: Login counts are vanity metrics when manual Excel workarounds handle core overtime logic.
+  - _Rationale ID_: Jumlah login menjadi metrik semu ketika logika lembur inti masih dikerjakan manual di Excel.
+- [   ] `opt_1`: **EN:** An HR change-management resistance issue requiring mandatory refresher training without modifying the HRIS. | **ID:** Masalah resistensi perubahan di HR yang cukup diatasi lewat pelatihan ulang wajib tanpa mengubah HRIS.
+  - _Rationale EN_: Training cannot fix missing or flawed overtime calculation rules inside the HRIS module.
+  - _Rationale ID_: Pelatihan ulang tidak memperbaiki aturan perhitungan lembur yang kurang tepat di modul HRIS.
+- [   ] `opt_2`: **EN:** A bulk CSV-import permission restriction that should be replaced with API access to the same manual files. | **ID:** Pembatasan izin impor CSV massal yang perlu diganti akses API untuk berkas manual yang sama.
+  - _Rationale EN_: Automating uploads of externally calculated spreadsheets treats the symptom instead of fixing overtime rules.
+  - _Rationale ID_: Mengotomatiskan unggahan spreadsheet eksternal hanya menangani gejala, bukan celah aturan lembur di sistem.
 - [KEY] `opt_3`: **EN:** A functional/usability gap in HRIS overtime rules driving shadow spreadsheets. | **ID:** Celah fungsional/kegunaan modul lembur HRIS yang memicu spreadsheet bayangan.
   - _Rationale EN_: Correct: High login + shadow Excel proves technical uptime masks failed end-to-end process support.
   - _Rationale ID_: Benar: Login tinggi disertai Excel bayangan membuktikan uptime teknis menutupi kegagalan dukungan proses nyata.
@@ -1443,12 +1443,12 @@
 - [   ] `opt_1`: **EN:** Only the original purchase price paid 18 years ago (sunk cost). | **ID:** Hanya harga pembelian awal 18 tahun lalu (sunk cost).
   - _Rationale EN_: Historical sunk costs are irrelevant to forward economic decisions.
   - _Rationale ID_: Biaya masa lalu yang sudah hangus (sunk cost) tidak relevan untuk keputusan ke depan.
-- [   ] `opt_2`: **EN:** Only whether the mainframe green-screen UI looks nostalgic to senior staff. | **ID:** Hanya apakah tampilan layar hijau mainframe terasa familier bagi staf senior.
-  - _Rationale EN_: Familiarity does not justify $420k/yr maintenance plus blocked partner integration.
-  - _Rationale ID_: Kebiasaan lama tidak menjustifikasi biaya tahunan tinggi dan hambatan integrasi.
-- [   ] `opt_3`: **EN:** Defer any evaluation until the mainframe vendor shuts down completely. | **ID:** Menunda evaluasi apa pun sampai vendor mainframe tutup total.
-  - _Rationale EN_: Waiting for forced emergency migration multiplies disruption and cost.
-  - _Rationale ID_: Menunggu hingga krisis memperbesar biaya dan risiko transisi darurat.
+- [   ] `opt_2`: **EN:** Only Year-1 software subscription cost of the replacement platform excluding migration and data conversion. | **ID:** Hanya biaya langganan tahun pertama platform pengganti tanpa memperhitungkan migrasi dan konversi data.
+  - _Rationale EN_: Omitting migration and dual-run costs understates true replacement TCO.
+  - _Rationale ID_: Mengabaikan biaya migrasi dan paralelisasi mengaburkan TCO penggantian yang sebenarnya.
+- [   ] `opt_3`: **EN:** Staff familiarity and historical depreciation schedules without quantifying lost partner API value. | **ID:** Kebiasaan staf dan jadwal penyusutan historis tanpa mengkuantifikasi nilai integrasi API mitra yang hilang.
+  - _Rationale EN_: Ignoring opportunity cost and partner-integration friction skews retention economics.
+  - _Rationale ID_: Mengabaikan biaya peluang dan hambatan integrasi mitra membuat evaluasi retensi timpang.
 
 - **Explanation (EN)**: BABOK 8.5 evaluates ongoing value vs. TCO, risk, and opportunity cost—ignoring sunk costs—to recommend whether to optimize, enhance, or retire and replace a solution.
 - **Explanation (ID)**: BABOK 8.5 membandingkan TCO berkelanjutan, risiko, dan biaya peluang—tanpa terjebak sunk cost—untuk memutuskan optimasi atau penggantian solusi.

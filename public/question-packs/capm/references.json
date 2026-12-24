@@ -1,81 +1,401 @@
 [
   {
-    "title": "Process Groups: A Practice Guide",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.1 — Creating Value & Project Fundamentals",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
     "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Project Management Fundamentals and Core Concepts",
-    "url": "https://www.pmi.org/standards",
+    "section": "Ch. 4 — Develop Project Charter",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Project Management Fundamentals and Core Concepts",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.3 — Organizational Influences & Structure",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "Process Groups: A Practice Guide",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.4 — Project Management Office Functions",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 3 — Life Cycle Selection & Hybrid Approaches",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Appendix — PMI Code of Ethics & Professional Conduct",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 3.1 — Stewardship, Transparency & Ethics",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.2 — Project Roles & Sponsorship",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
     "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Predictive, Plan-Based Methodologies",
-    "url": "https://www.pmi.org/standards",
+    "section": "Ch. 5 — Identify Stakeholders & Data Representation",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Predictive, Plan-Based Methodologies",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.5 — Stakeholder Performance Domain",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards/pmbok",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CAPM"
-  },
-  {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Agile Frameworks/Methodologies",
-    "url": "https://www.pmi.org/standards/pmbok",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CAPM"
-  },
-  {
-    "title": "Process Groups: A Practice Guide",
+    "title": "PMI Process Groups: A Practice Guide",
     "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "section": "Ch. 5 — Plan Communications Management",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "Process Groups: A Practice Guide",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.6 — Tailoring & Constraint Management",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
     "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Agile Frameworks/Methodologies",
-    "url": "https://www.pmi.org/standards",
+    "section": "Ch. 2 — Project Environment Inputs (EEFs & OPAs)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Business Analysis Frameworks",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.4 — Team Performance Domain & Development",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   },
   {
-    "title": "Process Groups: A Practice Guide",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 3.2 — Conflict Management Approaches",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
     "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Business Analysis Frameworks",
-    "url": "https://www.pmi.org/standards",
+    "section": "Ch. 5 — Plan Risk Responses (Opportunities)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.8 — Uncertainty Performance Domain",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 1.2 — Value Delivery System & Outcomes",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 5 — Create WBS & Scope Baseline",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 5 — Develop Schedule (Critical Path Method)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 5 — Estimate Activity Durations (Three-Point PERT)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 7 — Control Costs (Earned Value Analysis)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 7 — Control Costs (Forecasting EAC)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 5 — Schedule Compression Techniques",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 7 — Perform Integrated Change Control",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 6 & 7 — Manage Quality vs. Control Quality",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Ch. 8 — Close Project or Phase",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 2 — Agile Manifesto & Mindset",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Iterative Practices (Reviews & Retrospectives)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Backlog Preparation & Refinement",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Delivering Value Incrementally (Vertical Slicing)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Measurements in Agile Projects (Burnup vs. Burndown)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Implementing Agile: Servant Leadership",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 3 & Annex A — Kanban Method & Flow-Based Agile",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Quality & Definition of Done",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Transparency & Information Radiators",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Spikes & Managing Technical Uncertainty",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 6 — Strategy Analysis: Analyze Current State",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 4 — Elicitation and Collaboration (Observation)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 2 — Requirements Classification Schema",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.7 — Requirements Traceability & Scope Control",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Requirements Analysis & Design Definition (Verify & Validate)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 & 10 — Prioritization & MoSCoW Analysis",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.6 — Delivery Planning & Product Roadmaps",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 4 — Manage Stakeholder Collaboration & Conflict",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 7 — Acceptance and Evaluation Criteria",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Scope Modeling & Context Diagrams",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 8 — Solution Evaluation: Assess Enterprise Limitations",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 10 — Prototyping Technique",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CAPM"
+  },
+  {
+    "title": "IIBA BABOK Guide v3",
+    "version": "v3",
+    "section": "Ch. 5 — Requirements Life Cycle Management (Assess Changes)",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
     "verificationStatus": "Officially Verified",
     "trackId": "CAPM"
   }

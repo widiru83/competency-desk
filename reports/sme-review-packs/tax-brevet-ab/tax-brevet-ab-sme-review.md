@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — TAX-BREVET-AB (v1.0.10)
+# SME Offline Review Sheet — TAX-BREVET-AB (v1.1.0)
 
-- **Generated**: `2026-12-23T12:31:43.295Z`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `779a5d7141255506e30eb76b39c078990bb6e311ba7c6095551d86c7549e2c1c`
+- **Generated**: `2026-12-23T23:56:30.493Z`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `23cffcccb65c69d1e1bda1a3f12260321dd17e42e3ff60f7ffbac931a5c62400`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-k8s-terraform-devops",
   "trackId": "K8S-TERRAFORM-DEVOPS",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CKA-TF-2025",
   "effectiveDate": "2025-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "k8s_arch_iac": 13,
     "k8s_workloads": 7,
@@ -16,40 +16,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
+    "foundation": 9,
+    "practitioner": 22,
+    "advanced": 13,
+    "professional": 3,
     "mastery": 3
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 9,
+    "situational_judgment": 24,
+    "analytical": 14,
+    "complex_case": 3
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
+    "1": 9,
+    "2": 22,
+    "3": 13,
+    "4": 3,
     "5": 3
   },
-  "compressedSizeBytes": 34451,
-  "uncompressedSizeBytes": 485967,
-  "sha256": "1e7ce0e522b47e47e5047f5efafef39fefef441b952a3199cf8c52cf5fe444da",
-  "uncompressedSha256": "78a8078c1b995cf14ab85bb592f05ea7545f18aedbd644d62cbd01399233d3f2",
+  "compressedSizeBytes": 64812,
+  "uncompressedSizeBytes": 391681,
+  "sha256": "df384ea0f74febb5e7d8daeb456c1ce1a6bb5587998be9a4bf062ccda3cb4609",
+  "uncompressedSha256": "9a6aa8d327992c45006365136971a55e96fb4bbd87026ab176b49dd6668e910a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/k8s-terraform-devops/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/k8s-terraform-devops/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

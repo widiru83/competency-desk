@@ -1,29 +1,21 @@
 {
-  "generatedAt": "2026-12-23T13:10:04.859Z",
+  "generatedAt": "2026-12-23T23:59:47.701Z",
   "totalPilotTracks": 218,
   "totalPilotQuestions": 10934,
   "totalErrors": 0,
   "totalNearDuplicates": 0,
-  "totalDuplicateReferenceSections": 10500,
-  "tracksWithDuplicateReferenceSections": 210,
-  "tracksWithDistractorBoilerplateWarning": 210,
-  "totalUniqueCrossTrackReusedDistractors": 749,
+  "totalDuplicateReferenceSections": 9900,
+  "tracksWithDuplicateReferenceSections": 198,
+  "tracksWithDistractorBoilerplateWarning": 198,
+  "totalUniqueCrossTrackReusedDistractors": 740,
   "topCrossTrackDistractors": [
     {
-      "tracksCount": 121,
+      "tracksCount": 118,
       "text": "cpi = 0.97 (cost overrun relative to earned output)"
     },
     {
-      "tracksCount": 101,
+      "tracksCount": 99,
       "text": "ale = $250k per year (annualized quantitative risk exposure ceiling)"
-    },
-    {
-      "tracksCount": 51,
-      "text": "ale = $125k per year (annualized quantitative risk exposure ceiling)"
-    },
-    {
-      "tracksCount": 51,
-      "text": "ale = $800k per year (annualized quantitative risk exposure ceiling)"
     },
     {
       "tracksCount": 51,
@@ -39,65 +31,66 @@
     },
     {
       "tracksCount": 50,
-      "text": "ale = $750k per year (annualized quantitative risk exposure ceiling)"
+      "text": "ale = $125k per year (annualized quantitative risk exposure ceiling)"
     },
     {
       "tracksCount": 50,
-      "text": "ale = $625k per year (annualized quantitative risk exposure ceiling)"
+      "text": "ale = $800k per year (annualized quantitative risk exposure ceiling)"
     },
     {
-      "tracksCount": 50,
-      "text": "ale = $1000k per year (annualized quantitative risk exposure ceiling)"
-    },
-    {
-      "tracksCount": 50,
-      "text": "f1 = 0.667 (calibrated harmonic balance between precision and recall)"
-    },
-    {
-      "tracksCount": 50,
-      "text": "f1 = 0.200 (calibrated harmonic balance between precision and recall)"
-    },
-    {
-      "tracksCount": 50,
-      "text": "f1 = 0.801 (calibrated harmonic balance between precision and recall)"
-    },
-    {
-      "tracksCount": 50,
-      "text": "f1 = 0.238 (calibrated harmonic balance between precision and recall)"
-    },
-    {
-      "tracksCount": 50,
-      "text": "f1 = 0.764 (calibrated harmonic balance between precision and recall)"
-    },
-    {
-      "tracksCount": 50,
-      "text": "f1 = 0.615 (calibrated harmonic balance between precision and recall)"
-    },
-    {
-      "tracksCount": 50,
+      "tracksCount": 49,
       "text": "ale = $1600k per year (annualized quantitative risk exposure ceiling)"
     },
     {
-      "tracksCount": 50,
+      "tracksCount": 49,
       "text": "ale = $500k per year (annualized quantitative risk exposure ceiling)"
     },
     {
-      "tracksCount": 49,
-      "text": "f1 = 0.829 (calibrated harmonic balance between precision and recall)"
+      "tracksCount": 48,
+      "text": "f1 = 0.667 (calibrated harmonic balance between precision and recall)"
     },
     {
-      "tracksCount": 49,
-      "text": "f1 = 0.706 (calibrated harmonic balance between precision and recall)"
+      "tracksCount": 48,
+      "text": "f1 = 0.200 (calibrated harmonic balance between precision and recall)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "f1 = 0.801 (calibrated harmonic balance between precision and recall)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "f1 = 0.238 (calibrated harmonic balance between precision and recall)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "f1 = 0.764 (calibrated harmonic balance between precision and recall)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "f1 = 0.615 (calibrated harmonic balance between precision and recall)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "ale = $450k per year (annualized quantitative risk exposure ceiling)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "ale = $375k per year (annualized quantitative risk exposure ceiling)"
+    },
+    {
+      "tracksCount": 48,
+      "text": "ale = $600k per year (annualized quantitative risk exposure ceiling)"
+    },
+    {
+      "tracksCount": 47,
+      "text": "ale = $625k per year (annualized quantitative risk exposure ceiling)"
+    },
+    {
+      "tracksCount": 47,
+      "text": "ale = $1000k per year (annualized quantitative risk exposure ceiling)"
     }
   ],
   "topOffendingBoilerplateTracks": [
-    {
-      "trackId": "CAPM",
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "crossTrackReusedDistractors": 150,
-      "totalDistractors": 150
-    },
     {
       "trackId": "PgMP",
       "dominantDistractorOpener": "maximize isolated department output",
@@ -107,13 +100,6 @@
     },
     {
       "trackId": "PfMP",
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "crossTrackReusedDistractors": 150,
-      "totalDistractors": 150
-    },
-    {
-      "trackId": "PMI-ACP",
       "dominantDistractorOpener": "transfer full accountability for",
       "dominantDistractorOpenerHits": 47,
       "crossTrackReusedDistractors": 150,
@@ -190,7 +176,21 @@
       "totalDistractors": 150
     },
     {
-      "trackId": "PSM-I",
+      "trackId": "PSM-III",
+      "dominantDistractorOpener": "transfer full accountability for",
+      "dominantDistractorOpenerHits": 47,
+      "crossTrackReusedDistractors": 150,
+      "totalDistractors": 150
+    },
+    {
+      "trackId": "PSPO-I",
+      "dominantDistractorOpener": "maximize isolated department output",
+      "dominantDistractorOpenerHits": 47,
+      "crossTrackReusedDistractors": 150,
+      "totalDistractors": 150
+    },
+    {
+      "trackId": "PSPO-II",
       "dominantDistractorOpener": "transfer full accountability for",
       "dominantDistractorOpenerHits": 47,
       "crossTrackReusedDistractors": 150,
@@ -317,32 +317,32 @@
     },
     {
       "trackId": "CAPM",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 19,
-      "repeatedDecisionProblems": 31,
-      "duplicateDecisionProblems": 31,
-      "duplicateReasoningPatterns": 2,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 15,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 150,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "cv 50 000 sv",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.64,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.98,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
@@ -360,51 +360,51 @@
         },
         {
           "name": "Always C",
-          "hits": 13,
-          "total": 50,
-          "pct": 26,
-          "warn": false
-        },
-        {
-          "name": "Always D",
           "hits": 12,
           "total": 50,
           "pct": 24,
           "warn": false
         },
         {
-          "name": "Longest EN",
-          "hits": 1,
+          "name": "Always D",
+          "hits": 13,
           "total": 50,
-          "pct": 2,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 7,
+          "total": 50,
+          "pct": 14,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 1,
+          "hits": 10,
           "total": 50,
-          "pct": 2,
+          "pct": 20,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 1,
+          "hits": 13,
           "total": 50,
-          "pct": 2,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Kw: Escalate",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 14,
           "total": 50,
-          "pct": 26,
+          "pct": 28,
           "warn": false
         },
         {
@@ -423,9 +423,9 @@
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 10,
           "total": 50,
-          "pct": 26,
+          "pct": 20,
           "warn": false
         }
       ],
@@ -668,38 +668,38 @@
     },
     {
       "trackId": "PMI-ACP",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 19,
-      "repeatedDecisionProblems": 31,
-      "duplicateDecisionProblems": 31,
-      "duplicateReasoningPatterns": 2,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 14,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 150,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 6,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "sequence epic beta first",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.64,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.83,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
       "biasReport": [
         {
           "name": "Always A",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -711,9 +711,9 @@
         },
         {
           "name": "Always C",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
@@ -725,58 +725,58 @@
         },
         {
           "name": "Longest EN",
-          "hits": 1,
+          "hits": 10,
           "total": 50,
-          "pct": 2,
+          "pct": 20,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 1,
+          "hits": 13,
           "total": 50,
-          "pct": 2,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 2,
+          "hits": 9,
           "total": 50,
-          "pct": 4,
+          "pct": 18,
           "warn": false
         },
         {
           "name": "Kw: Escalate",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 10,
           "total": 50,
-          "pct": 26,
+          "pct": 20,
           "warn": false
         },
         {
           "name": "Kw: Governance",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Impact Analysis",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 11,
           "total": 50,
-          "pct": 26,
+          "pct": 22,
           "warn": false
         }
       ],
@@ -1955,115 +1955,115 @@
     },
     {
       "trackId": "PSM-I",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 17,
-      "repeatedDecisionProblems": 33,
-      "duplicateDecisionProblems": 33,
-      "duplicateReasoningPatterns": 3,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 10,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 49,
+      "repeatedStemOpeners": 1,
+      "maxStemOpener5Count": 2,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 150,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "ask the scrum master",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.62,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.91,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Always B",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Always C",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Always D",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 10,
+          "total": 50,
+          "pct": 20,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 10,
+          "total": 50,
+          "pct": 20,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 14,
+          "total": 50,
+          "pct": 28,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
           "hits": 12,
           "total": 50,
           "pct": 24,
           "warn": false
         },
         {
-          "name": "Longest EN",
-          "hits": 0,
-          "total": 50,
-          "pct": 0,
-          "warn": false
-        },
-        {
-          "name": "Longest ID",
-          "hits": 0,
-          "total": 50,
-          "pct": 0,
-          "warn": false
-        },
-        {
-          "name": "Shortest EN",
-          "hits": 1,
-          "total": 50,
-          "pct": 2,
-          "warn": false
-        },
-        {
-          "name": "Kw: Escalate",
-          "hits": 13,
-          "total": 50,
-          "pct": 26,
-          "warn": false
-        },
-        {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Governance",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Impact Analysis",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 10,
           "total": 50,
-          "pct": 26,
+          "pct": 20,
           "warn": false
         }
       ],
@@ -4061,38 +4061,38 @@
     },
     {
       "trackId": "COMPTIA-SEC-PLUS",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 21,
-      "repeatedDecisionProblems": 29,
-      "duplicateDecisionProblems": 29,
-      "duplicateReasoningPatterns": 2,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 11,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 150,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "discretionary access control dac",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.65,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.95,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -4111,30 +4111,30 @@
         },
         {
           "name": "Always D",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Longest EN",
-          "hits": 0,
+          "hits": 10,
           "total": 50,
-          "pct": 0,
+          "pct": 20,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 0,
+          "hits": 9,
           "total": 50,
-          "pct": 0,
+          "pct": 18,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 1,
+          "hits": 14,
           "total": 50,
-          "pct": 2,
+          "pct": 28,
           "warn": false
         },
         {
@@ -4146,30 +4146,30 @@
         },
         {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Governance",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Impact Analysis",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 14,
           "total": 50,
-          "pct": 26,
+          "pct": 28,
           "warn": false
         }
       ],
@@ -6401,29 +6401,29 @@
     },
     {
       "trackId": "MS-PL-300",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 17,
-      "repeatedDecisionProblems": 33,
-      "duplicateDecisionProblems": 33,
-      "duplicateReasoningPatterns": 2,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 10,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 150,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 6,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "enable bidirectional cross filtering",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.63,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.91,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
@@ -6437,16 +6437,16 @@
         },
         {
           "name": "Always B",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Always C",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -6458,23 +6458,23 @@
         },
         {
           "name": "Longest EN",
-          "hits": 0,
+          "hits": 8,
           "total": 50,
-          "pct": 0,
+          "pct": 16,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 0,
+          "hits": 7,
           "total": 50,
-          "pct": 0,
+          "pct": 14,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 2,
+          "hits": 7,
           "total": 50,
-          "pct": 4,
+          "pct": 14,
           "warn": false
         },
         {
@@ -6507,9 +6507,9 @@
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         }
       ],
@@ -24302,32 +24302,32 @@
     },
     {
       "trackId": "BNSP-PM",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 7,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 9,
-      "dominantDistractorOpener": "maximize isolated department output",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 6,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "total expected 30 days",
+      "dominantDistractorOpenerHits": 3,
+      "dominantDistractorOpenerPct": 2,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.7,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.93,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
@@ -24359,30 +24359,30 @@
         },
         {
           "name": "Longest EN",
-          "hits": 0,
+          "hits": 4,
           "total": 50,
-          "pct": 0,
+          "pct": 8,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 0,
+          "hits": 5,
           "total": 50,
-          "pct": 0,
+          "pct": 10,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 2,
+          "hits": 14,
           "total": 50,
-          "pct": 4,
+          "pct": 28,
           "warn": false
         },
         {
           "name": "Kw: Escalate",
-          "hits": 13,
+          "hits": 14,
           "total": 50,
-          "pct": 26,
+          "pct": 28,
           "warn": false
         },
         {
@@ -24408,9 +24408,9 @@
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 10,
           "total": 50,
-          "pct": 26,
+          "pct": 20,
           "warn": false
         }
       ],
@@ -24419,115 +24419,115 @@
     },
     {
       "trackId": "BSMR-BANK-RISK",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 10,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 2,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
       "crossTrackReusedDistractors": 0,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 6,
+      "dominantDistractorOpener": "rp 2 5 trillion",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.69,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.82,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Always B",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Always C",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Always D",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 2,
+          "total": 50,
+          "pct": 4,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 4,
+          "total": 50,
+          "pct": 8,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 14,
+          "total": 50,
+          "pct": 28,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
           "hits": 12,
           "total": 50,
           "pct": 24,
           "warn": false
         },
         {
-          "name": "Longest EN",
-          "hits": 0,
-          "total": 50,
-          "pct": 0,
-          "warn": false
-        },
-        {
-          "name": "Longest ID",
-          "hits": 0,
-          "total": 50,
-          "pct": 0,
-          "warn": false
-        },
-        {
-          "name": "Shortest EN",
-          "hits": 0,
-          "total": 50,
-          "pct": 0,
-          "warn": false
-        },
-        {
-          "name": "Kw: Escalate",
-          "hits": 13,
-          "total": 50,
-          "pct": 26,
-          "warn": false
-        },
-        {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Governance",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Impact Analysis",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 7,
           "total": 50,
-          "pct": 26,
+          "pct": 14,
           "warn": false
         }
       ],
@@ -24653,38 +24653,38 @@
     },
     {
       "trackId": "BNSP-K3-HSE",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 7,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
       "crossTrackReusedDistractors": 0,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "dominantDistractorOpener": "regulated by local education",
+      "dominantDistractorOpenerHits": 1,
+      "dominantDistractorOpenerPct": 0.67,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.71,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.99,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
       "biasReport": [
         {
           "name": "Always A",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -24703,44 +24703,44 @@
         },
         {
           "name": "Always D",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 10,
+          "total": 50,
+          "pct": 20,
+          "warn": false
+        },
+        {
+          "name": "Longest ID",
+          "hits": 10,
+          "total": 50,
+          "pct": 20,
+          "warn": false
+        },
+        {
+          "name": "Shortest EN",
+          "hits": 13,
+          "total": 50,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Kw: Escalate",
           "hits": 12,
           "total": 50,
           "pct": 24,
           "warn": false
         },
         {
-          "name": "Longest EN",
-          "hits": 1,
-          "total": 50,
-          "pct": 2,
-          "warn": false
-        },
-        {
-          "name": "Longest ID",
-          "hits": 1,
-          "total": 50,
-          "pct": 2,
-          "warn": false
-        },
-        {
-          "name": "Shortest EN",
-          "hits": 1,
-          "total": 50,
-          "pct": 2,
-          "warn": false
-        },
-        {
-          "name": "Kw: Escalate",
-          "hits": 13,
-          "total": 50,
-          "pct": 26,
-          "warn": false
-        },
-        {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -24752,16 +24752,16 @@
         },
         {
           "name": "Kw: Impact Analysis",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 9,
           "total": 50,
-          "pct": 26,
+          "pct": 18,
           "warn": false
         }
       ],
@@ -24770,38 +24770,38 @@
     },
     {
       "trackId": "KANBAN-PRO-PK1",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 13,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
       "crossTrackReusedDistractors": 0,
-      "dominantDistractorOpener": "maximize isolated department output",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "dominantDistractorOpener": "the kanban guide forbids",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.7,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.99,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
       "biasReport": [
         {
           "name": "Always A",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -24813,9 +24813,9 @@
         },
         {
           "name": "Always C",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
@@ -24827,58 +24827,58 @@
         },
         {
           "name": "Longest EN",
-          "hits": 0,
+          "hits": 6,
           "total": 50,
-          "pct": 0,
+          "pct": 12,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 0,
+          "hits": 8,
           "total": 50,
-          "pct": 0,
+          "pct": 16,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 2,
+          "hits": 12,
           "total": 50,
-          "pct": 4,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Escalate",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Stakeholder",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Governance",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Impact Analysis",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 8,
           "total": 50,
-          "pct": 26,
+          "pct": 16,
           "warn": false
         }
       ],
@@ -24887,29 +24887,29 @@
     },
     {
       "trackId": "AWS-SAA-C03",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 9,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 9,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "amazon elasticache for memcached",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.7,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.97,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
@@ -24923,9 +24923,9 @@
         },
         {
           "name": "Always B",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         },
         {
@@ -24937,30 +24937,30 @@
         },
         {
           "name": "Always D",
-          "hits": 12,
+          "hits": 13,
           "total": 50,
-          "pct": 24,
+          "pct": 26,
           "warn": false
         },
         {
           "name": "Longest EN",
-          "hits": 0,
+          "hits": 7,
           "total": 50,
-          "pct": 0,
+          "pct": 14,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 0,
+          "hits": 4,
           "total": 50,
-          "pct": 0,
+          "pct": 8,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 0,
+          "hits": 12,
           "total": 50,
-          "pct": 0,
+          "pct": 24,
           "warn": false
         },
         {
@@ -24993,9 +24993,9 @@
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 11,
           "total": 50,
-          "pct": 26,
+          "pct": 22,
           "warn": false
         }
       ],
@@ -25018,7 +25018,7 @@
       "distinctRationaleOpeners": 8,
       "duplicateReferenceSectionCount": 50,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 9,
+      "crossTrackReusedDistractors": 0,
       "dominantDistractorOpener": "transfer full accountability for",
       "dominantDistractorOpenerHits": 47,
       "dominantDistractorOpenerPct": 31.33,
@@ -25121,29 +25121,29 @@
     },
     {
       "trackId": "K8S-TERRAFORM-DEVOPS",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 8,
-      "distinctStemOpeners": 35,
-      "repeatedStemOpeners": 15,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
-      "crossTrackReusedDistractors": 9,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 6,
+      "crossTrackReusedDistractors": 0,
+      "dominantDistractorOpener": "12 maximum total pods",
+      "dominantDistractorOpenerHits": 2,
+      "dominantDistractorOpenerPct": 1.33,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.73,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.97,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
       "maxBiasPct": 26,
@@ -25164,37 +25164,37 @@
         },
         {
           "name": "Always C",
-          "hits": 13,
-          "total": 50,
-          "pct": 26,
-          "warn": false
-        },
-        {
-          "name": "Always D",
           "hits": 12,
           "total": 50,
           "pct": 24,
           "warn": false
         },
         {
-          "name": "Longest EN",
-          "hits": 1,
+          "name": "Always D",
+          "hits": 13,
           "total": 50,
-          "pct": 2,
+          "pct": 26,
+          "warn": false
+        },
+        {
+          "name": "Longest EN",
+          "hits": 8,
+          "total": 50,
+          "pct": 16,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 1,
+          "hits": 8,
           "total": 50,
-          "pct": 2,
+          "pct": 16,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 1,
+          "hits": 13,
           "total": 50,
-          "pct": 2,
+          "pct": 26,
           "warn": false
         },
         {
@@ -25227,9 +25227,9 @@
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 11,
           "total": 50,
-          "pct": 26,
+          "pct": 22,
           "warn": false
         }
       ],
@@ -25355,32 +25355,32 @@
     },
     {
       "trackId": "PROMPT-AI-WORKPLACE",
-      "isCurated": false,
+      "isCurated": true,
       "authoredCount": 50,
-      "distinctLearningObjectives": 15,
-      "distinctScenarioFamilies": 19,
-      "distinctDecisionProblems": 9,
-      "repeatedDecisionProblems": 41,
-      "duplicateDecisionProblems": 41,
-      "duplicateReasoningPatterns": 9,
-      "distinctStemOpeners": 34,
-      "repeatedStemOpeners": 16,
-      "maxStemOpener5Count": 10,
-      "distinctRationaleOpeners": 8,
-      "duplicateReferenceSectionCount": 50,
+      "distinctLearningObjectives": 50,
+      "distinctScenarioFamilies": 50,
+      "distinctDecisionProblems": 50,
+      "repeatedDecisionProblems": 0,
+      "duplicateDecisionProblems": 0,
+      "duplicateReasoningPatterns": 0,
+      "distinctStemOpeners": 50,
+      "repeatedStemOpeners": 0,
+      "maxStemOpener5Count": 1,
+      "distinctRationaleOpeners": 50,
+      "duplicateReferenceSectionCount": 0,
       "totalDistractors": 150,
       "crossTrackReusedDistractors": 0,
-      "dominantDistractorOpener": "transfer full accountability for",
-      "dominantDistractorOpenerHits": 47,
-      "dominantDistractorOpenerPct": 31.33,
-      "crossDomainBleedHits": 7,
+      "dominantDistractorOpener": "user messages cannot process",
+      "dominantDistractorOpenerHits": 1,
+      "dominantDistractorOpenerPct": 0.67,
+      "crossDomainBleedHits": 0,
       "boilerplateFieldHits": 0,
-      "medianOptionLengthRatio": 0.73,
-      "distractorBoilerplateWarning": true,
-      "templateRepetitionWarning": true,
+      "medianOptionLengthRatio": 0.84,
+      "distractorBoilerplateWarning": false,
+      "templateRepetitionWarning": false,
       "structuralErrorCount": 0,
       "nearDuplicateCount": 0,
-      "maxBiasPct": 26,
+      "maxBiasPct": 28,
       "biasReport": [
         {
           "name": "Always A",
@@ -25412,23 +25412,23 @@
         },
         {
           "name": "Longest EN",
-          "hits": 0,
+          "hits": 3,
           "total": 50,
-          "pct": 0,
+          "pct": 6,
           "warn": false
         },
         {
           "name": "Longest ID",
-          "hits": 0,
+          "hits": 2,
           "total": 50,
-          "pct": 0,
+          "pct": 4,
           "warn": false
         },
         {
           "name": "Shortest EN",
-          "hits": 0,
+          "hits": 14,
           "total": 50,
-          "pct": 0,
+          "pct": 28,
           "warn": false
         },
         {
@@ -25461,9 +25461,9 @@
         },
         {
           "name": "Kw: Absolute Wording",
-          "hits": 13,
+          "hits": 12,
           "total": 50,
-          "pct": 26,
+          "pct": 24,
           "warn": false
         }
       ],

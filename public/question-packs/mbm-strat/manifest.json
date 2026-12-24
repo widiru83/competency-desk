@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-strat",
   "trackId": "MBM-STRAT",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
     "5": 3
   },
   "compressedSizeBytes": 34769,
-  "uncompressedSizeBytes": 446336,
-  "sha256": "0b5cbd28647e2ecc6a47214a518c63b620dbf73410e99e0b85da38569d14c3f8",
-  "uncompressedSha256": "172a1f2a60845814073b60fa67ca5a839dabdef523388afa87ac2b38d8d33c3f",
+  "uncompressedSizeBytes": 446335,
+  "sha256": "6338f8fc094e78e1274b0f6ecd6b9ca01a44b301c409cd02d882a790ff75f3a4",
+  "uncompressedSha256": "104c0be7580322c94d9a024ecff78593b3d7166421b691ec29407c4b18558e6c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-strat/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/mbm-strat/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

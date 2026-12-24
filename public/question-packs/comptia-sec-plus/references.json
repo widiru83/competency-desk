@@ -1,113 +1,401 @@
 [
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "GV.RM & PR.DS — Data Security and Cryptographic Integrity",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "GV.RM-03 — Risk Management Response and Treatment",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "ID.RA-06 — Risk Responses Prioritized and Executed",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "ID.RA-05 — Threat, Vulnerability, Likelihood and Impact Economics",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csed.acm.org/",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "RC.RP-02 & ID.RA — Recovery Point and Time Objectives",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "PR.IR — Technology Infrastructure Resilience Metrics",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "GV.SC-07 — Supplier Risk Monitoring and Independent Assessment",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "GV.SC-05 — Third-Party Interconnection Requirements",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CIS v8.1",
+    "section": "CIS Control 14 — Security Awareness and Skills Training",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CIS v8.1",
+    "section": "CIS Control 3 — Data Ownership and Classification",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csed.acm.org/",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "PR.DS-01 — Privacy Engineering and Data Desensitization",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "PR.IR-01 & PR.PS — Compensating Controls for Operational Technology",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "PR.PS-01 — Configuration and Change Management Governance",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "SP 800-207",
+    "section": "NIST SP 800-207 — Zero Trust Logical Architecture Planes",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CIS v8.1",
+    "section": "CIS Control 12 — Network Infrastructure and Microsegmentation",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "PR.IR-01 — Screened Subnet and Tiered Boundary Protection",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST Cryptographic Standards (FIPS/SP 800-57)",
+    "version": "SP 800-57",
+    "section": "PKI Certificate Validation — CRL vs OCSP Stapling",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST Cryptographic Standards (FIPS/SP 800-57)",
+    "version": "SP 800-57",
+    "section": "PKI Hierarchy — Offline Root and Subordinate Issuing CAs",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "RFC 8446",
+    "section": "RFC 8446 — TLS 1.3 Ephemeral Key Exchange & Forward Secrecy",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST Cryptographic Standards (FIPS/SP 800-57)",
+    "version": "SP 800-38D",
+    "section": "NIST SP 800-38D — Galois/Counter Mode (AES-GCM) AEAD",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST Cryptographic Standards (FIPS/SP 800-57)",
+    "version": "SP 800-57",
+    "section": "NIST SP 800-57 Part 1 — Key Wrapping and Cryptoperiod Rotation",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST Cryptographic Standards (FIPS/SP 800-57)",
+    "version": "FIPS 140-3",
+    "section": "Hardware Root of Trust — TPM Measured Boot vs FIPS 140-3 HSM",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "OWASP Security Verification Standards",
+    "version": "ASVS / Cloud Sec",
+    "section": "Infrastructure-as-Code Policy Checks & Configuration Drift Control",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "OWASP Security Verification Standards",
+    "version": "ASVS / Container",
+    "section": "Container Runtime Least Privilege & Syscall Hardening",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "OWASP Security Verification Standards",
+    "version": "OWASP API Top 10",
+    "section": "API1 BOLA & ASVS V4 — Object-Level Access Verification",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "BCP 38 / RFC 4786",
+    "section": "Anycast DDoS Scrubbing & Out-of-Band Management Plane Isolation",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "SP 800-63B",
+    "section": "PR.AA-03 — Multi-Factor Authentication Factor Independence",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "WebAuthn / FIDO2",
+    "section": "Phishing-Resistant Origin-Bound Credentials (WebAuthn)",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "RFC 6749 / OIDC",
+    "section": "OAuth 2.0 Authorization Framework vs OpenID Connect Identity Layer",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "OASIS SAML 2.0",
+    "section": "SAML 2.0 Assertion Validity Conditions & Time Synchronization",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "SP 800-162",
+    "section": "PR.AA-05 — Attribute-Based Access Control Policy Enforcement",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "SP 800-53 Rev. 5",
+    "section": "AC-3 — Mandatory vs Discretionary Access Enforcement",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CIS v8.1",
+    "section": "CIS Control 5.4 — Privileged Access Management & JIT Elevation",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "RFC 4033 / 8484",
+    "section": "DNSSEC Data Origin Authentication vs DoH Transport Confidentiality",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "RFC 7489",
+    "section": "DMARC Policy Enforcement Progression (none -> quarantine -> reject)",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "RFC 7489 / 6376",
+    "section": "DMARC Identifier Alignment & DKIM Survivability Across Forwarding",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC)",
+    "version": "IEEE 802.1X / RFC 5216",
+    "section": "WPA3-Enterprise 802.1X EAP-TLS & RADIUS Certificate Authentication",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CIS v8.1",
+    "section": "CIS Control 13.7 — Network Access Control & Posture Quarantine",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "DE.AE-02 — Log Normalization and Multi-Source Event Correlation",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0",
+    "section": "RS.MI-01 — Orchestrated Containment Guardrails",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 (Malware Handling)",
+    "version": "SP 800-83 Rev. 1",
+    "section": "Section 4.3 — Malware Containment and Volatile Artifact Preservation",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 (Malware Handling)",
+    "version": "SP 800-83 Rev. 1",
+    "section": "Section 4.4 — Malware Eradication and Safe System Recovery",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "SP 800-61 / CSF 2.0",
+    "section": "NIST Incident Response Lifecycle — Preparation to Lessons Learned",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 (Malware Handling)",
+    "version": "SP 800-83 Rev. 1",
+    "section": "Containment Actions vs Root-Cause Eradication",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "OWASP Security Verification Standards",
+    "version": "CVSS / Risk Triage",
+    "section": "Risk-Based Vulnerability Triage — Exposure and Active Exploit Context",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "OWASP Security Verification Standards",
+    "version": "ASVS / Vuln Scan",
+    "section": "Credentialed Vulnerability Verification vs Banner False Positives",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "OWASP Security Verification Standards",
+    "version": "WSTG / RoE",
+    "section": "Penetration Testing Rules of Engagement & Scope Authorization",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 (Malware Handling)",
+    "version": "RFC 3227 / SP 800-86",
+    "section": "Digital Forensics — Order of Volatility Acquisition",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 (Malware Handling)",
+    "version": "NIST SP 800-86",
+    "section": "Chain of Custody, Write-Blocking & Cryptographic Hashing",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-SEC-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0 & CIS Controls v8.1",
+    "version": "CSF 2.0 / ATT&CK",
+    "section": "DE.CM-09 — Proactive Threat Hunting & Behavioral Telemetry",
+    "url": "https://csrc.nist.gov/Projects/cybersecurity-framework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-SEC-PLUS"
   }

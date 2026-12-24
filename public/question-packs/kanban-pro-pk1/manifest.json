@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-kanban-pro-pk1",
   "trackId": "KANBAN-PRO-PK1",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "KanbanGuide-2020",
   "effectiveDate": "2020-12-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "pk_principles": 15,
     "pk_system_design": 20,
@@ -14,40 +14,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
+    "foundation": 9,
+    "practitioner": 17,
+    "advanced": 13,
+    "professional": 8,
     "mastery": 3
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 9,
+    "situational_judgment": 19,
+    "analytical": 19,
+    "complex_case": 3
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
+    "1": 9,
+    "2": 17,
+    "3": 13,
+    "4": 8,
     "5": 3
   },
-  "compressedSizeBytes": 33498,
-  "uncompressedSizeBytes": 465241,
-  "sha256": "4e087d444829f13d6caba4e4d5894f56db4cc0ab808814e28dfd5ae0a876fa62",
-  "uncompressedSha256": "d7cac98649108d554b5653fd990ce55957ed6cd659e2058edd63667eb7d9cf2d",
+  "compressedSizeBytes": 64298,
+  "uncompressedSizeBytes": 366683,
+  "sha256": "b7c153d3923244a9e335adffae3b721e5451bfb7cc04b5f91d9a02dffd057400",
+  "uncompressedSha256": "95769e6d0820f593d5d1c20421b5d10d87ab7daecf294daac39b62290520641b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/kanban-pro-pk1/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/kanban-pro-pk1/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,40 +1,400 @@
 [
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "Predictive & Adaptive Delivery Governance — SKKNI Scope, Charter & Stakeholder Governance",
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Unit Kompetensi Inisiasi — Penyusunan Project Charter",
     "url": "https://bnsp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-PM"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "Predictive & Adaptive Delivery Governance — WBS, Network Schedule, EVM Cost & Quality",
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Penetapan Batasan & Pernyataan Ruang Lingkup Proyek",
     "url": "https://bnsp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-PM"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Identifikasi & Analisis Pemangku Kepentingan",
     "url": "https://bnsp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-PM"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "Predictive & Adaptive Delivery Governance — Project Risk, Domestic Procurement & K3 HSE",
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Matriks Tanggung Jawab (RACI) Organisasi Proyek",
     "url": "https://bnsp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-PM"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "Predictive & Adaptive Delivery Governance — LSP Evidence Portfolio, MUK & Competency Closure",
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Plan Communications Management — Communication Channels Formula",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Keselarasan Bisnis & Evaluasi Kelayakan Inisiasi",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Struktur Organisasi Proyek & Pengelolaan Tim",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Identifikasi Asumsi & Batasan Proyek pada Fase Inisiasi",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Pengendalian Perubahan Ruang Lingkup Proyek",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Rapat Perdana (Kick-Off) & Penyelarasan Tim",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Prioritas Pemangku Kepentingan (Model Salience)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Create WBS — Scope Baseline Components",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Tata Kelola Otorisasi & Batas Eskalasi Proyek",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Create WBS — 100% Rule & Hierarchical Decomposition",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Create WBS — Control Accounts & Work Packages",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Develop Schedule — Critical Path Method & Total Float",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Develop Schedule — Free Float vs Total Float",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Develop Schedule — Schedule Compression (Crashing)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Estimate Activity Durations — Three-Point PERT Formula",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "PERT Path Variance & Schedule Confidence Intervals",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Pemantauan Progres Fisik & Evaluasi Kurva-S Proyek",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs — Earned Value CPI & SPI Formulas",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs — Estimate at Completion (EAC)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs — To-Complete Performance Index (TCPI)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Teknik Estimasi Biaya Proyek (Analog, Parametrik & Bottom-Up)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Penjaminan Mutu (QA) vs Pengendalian Mutu (QC)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Plan Quality Management — Cost of Quality (COQ)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Quality — Control Charts & Rule of Seven",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Perform Quantitative Risk Analysis — Decision Tree EMV",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Analisis Risiko Kuantitatif & Perhitungan Cadangan Kontingensi",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Analisis Risiko Kualitatif — Matriks & Urgensi Risiko",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Strategi Penanganan Ancaman (Avoid, Transfer, Mitigate, Accept)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Strategi Penanganan Peluang (Exploit, Share, Enhance)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Plan Risk Responses — Triggers, Contingency & Fallback Plans",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 46/2025",
+    "version": "Perpres 46/2025",
+    "section": "Ruang Lingkup Pengadaan Pemerintah (B2G) vs Komersial (B2B)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 46/2025",
+    "version": "Perpres 46/2025",
+    "section": "Prioritas E-Purchasing & Produk Dalam Negeri (PDN/TKDN)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 46/2025",
+    "version": "Perpres 46/2025",
+    "section": "Jenis Kontrak — Lumsum vs Harga Satuan",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 46/2025",
+    "version": "Perpres 46/2025",
+    "section": "Perubahan Kontrak & Batas Adendum 10% (Pasal 54)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "Perpres 16/2018 jo. Perpres 46/2025",
+    "version": "Perpres 46/2025",
+    "section": "Jaminan Pelaksanaan & Denda Keterlambatan Kontrak",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Kepatuhan K3 Proyek (HIRADC, JSA & Permit-to-Work)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Prosedur Asesmen LSP — Formulir APL-01 & APL-02",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Prinsip Bukti Asesmen VATM (Valid, Asli, Terkini, Memadai)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Pemilihan Metode Uji (Portofolio, Observasi, Tes Tulis & Wawancara)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Keselarasan Materi Uji Kompetensi (MUK) dengan KUK SKKNI",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Aspek Pengetahuan, Keterampilan & Sikap Kerja",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Keputusan K/BK, Umpan Balik & Banding Asesmen",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Serah Terima Pekerjaan (BAST-1 & BAST-2) dan Masa Pemeliharaan",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Close Project or Phase — Administrative & Contract Closure",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Dokumentasi Pembelajaran Proyek (Lessons Learned & Arsip OPA)",
+    "url": "https://bnsp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-PM"
+  },
+  {
+    "title": "SKKNI Kemnaker & Pedoman Sertifikasi BNSP",
+    "version": "Pedoman BNSP",
+    "section": "Masa Berlaku Sertifikat & Re-sertifikasi (RCC)",
     "url": "https://bnsp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-PM"

@@ -1,41 +1,401 @@
 [
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "Workspaces & Licensing — Pro Authors vs Premium/Fabric F64+ Free Viewer Capacity",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-PL-300"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Workspace Governance — PPU License Isolation Rules",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-PL-300"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "VertiPaq Import Storage vs DirectQuery Latency Trade-Offs",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-PL-300"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Composite Models — Dual Storage Mode for Shared Dimensions",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-PL-300"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
-    "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
-    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Data Integration & Reuse — Centralized Power BI Dataflows",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Data Governance — Certified Semantic Models & Thin Report Architecture",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Workspace Roles — Admin, Member, Contributor, and Viewer Boundaries",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "Power BI Apps — Audience Segmentation Views (Up to 10 Audiences)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Data Connectivity Governance — Standard vs Personal Gateway",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Gateway Resilience — High-Availability Cluster Failover",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "Prepare & Model the Data — KPI Requirements Alignment & Metric Grain Definition",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Enterprise Model Lifecycle — Large Semantic Model Format & XMLA",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Data Security & Compliance — Purview Sensitivity Label Inheritance",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Power Query Data Profiling — Entire Dataset vs Top 1000 Rows",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Column Distribution & Profile — Distinct vs Unique Key Validation",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Power Query Folding — Step Ordering & Upstream Predicate Pushdown",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Incremental Query Folding — Database Views & Native Pushdown",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Power Query Transformations — Append Unions vs Merge Joins",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Relational Join Kinds — Left Anti Orphan Key Detection",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Mashup Privacy Boundaries — Formula.Firewall Safe Resolution",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Power Query Parameters — Environment-Agnostic Data Sources",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Power Query Troubleshooting — Upstream Schema Drift Handling",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Data Shaping — Resilient Unpivot Other Columns Normalization",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Dimensional Modeling — Flattening Snowflakes into Star Schemas",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Relationship Cardinality — Conformed Dimensions Over M:M Fact Links",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Role-Playing Dimensions — Inactive Relationships & USERELATIONSHIP",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Time Intelligence — Mark as Date Table & Surrogate Key Rules",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "DAX Time Intelligence — Fiscal Year-End Parameters in TOTALYTD",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "DAX Evaluation Contexts — Row Context vs CALCULATE Context Transition",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "DAX Iterators — Row-by-Row SUMX vs Columnar SUM",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "DAX Filter Removal — Column-Level vs Table-Level REMOVEFILTERS",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "DAX Filter Semantics — KEEPFILTERS Intersection vs Overwrite",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "DAX Error Safety — DIVIDE Function & BLANK Suppression",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Incremental Refresh — RangeStart/RangeEnd Half-Open Bounds",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Row-Level Security — Dynamic USERPRINCIPALNAME() Filtering",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Security Governance — RLS Enforcement & Viewer Role Requirement",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Query Performance — Manage Aggregations in Composite Models",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "VertiPaq Storage Optimization — Cardinality Reduction & Auto Date/Time",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Tabular Modeling — Calculation Groups & SELECTEDMEASURE()",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Multi-Grain Dimensional Modeling — Budget vs Actual Grain Alignment",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Performance Analyzer — Isolating Visual Display vs DAX Query Latency",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "UX & Visualization Design — State-Preserving View Bookmarks",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "Drillthrough Navigation — Keep All Filters Context Propagation",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "Report Usability — Sync Slicers State vs Canvas Visibility",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "Stakeholder Usability — Q&A Linguistic Synonyms & Terminology Mapping",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "Microsoft Power BI Documentation (PL-300)",
+    "version": "Power BI PL-300",
+    "section": "Inclusive Report Standards — Tab Order, Alt Text & WCAG Contrast",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "AI Visual Analytics — Line Chart Anomaly Detection Prerequisites",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Semantics",
+    "version": "Power BI PL-300",
+    "section": "AI Visuals — Key Influencers vs Decomposition Tree",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Operational Monitoring — Refresh Cadence Limits & Failure Alerts",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-PL-300"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Modeling & Governance",
+    "version": "Power BI PL-300",
+    "section": "Application Lifecycle Management — Deployment Pipelines & Stage Rules",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-PL-300"
   }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-cissp",
   "trackId": "CISSP",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CISSP-2024-04",
   "effectiveDate": "2024-04-15",
   "learningObjectivesCount": 50,
@@ -37,20 +37,20 @@
     "4": 2,
     "5": 0
   },
-  "compressedSizeBytes": 60614,
-  "uncompressedSizeBytes": 369850,
-  "sha256": "94489b881a12bbd3354cc40d63774c78591473911dd03b3cb81b66a6fae97bc3",
-  "uncompressedSha256": "d7d2599e00b2793b006fcbc96118e4cef748b6c182b2ae0fb2e95947a544bb1c",
+  "compressedSizeBytes": 60616,
+  "uncompressedSizeBytes": 369855,
+  "sha256": "5c599ed2a1a867201c59eb4a77ba1e23564dda73d2cb18dec219db20f364d336",
+  "uncompressedSha256": "108c67aafb713b8655160174489849cbeaf0f4d226a2b440fd9cc54753dc238f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/cissp/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/cissp/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-data-literacy",
   "trackId": "DATA-LITERACY",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34860,
-  "uncompressedSizeBytes": 424168,
-  "sha256": "7a7540d9d8b5c52498a6d8b9960e3ed5e91a7c03f60f0ae6183e207da81db8a5",
-  "uncompressedSha256": "99e0bda571b70807c7e2adf838aa54af64d0c99abaf3cedd31a3a68d8b62a8d1",
+  "compressedSizeBytes": 34859,
+  "uncompressedSizeBytes": 424167,
+  "sha256": "08a0d8a197eb0762332d82d39a91e0fcd09c51755b0ed948cc8b66dacecf1a5a",
+  "uncompressedSha256": "18e8f45041fffb164c8742ab99b3cf1a8e437f367daec25bd043afd6ac3bf1a9",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-literacy/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/data-literacy/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

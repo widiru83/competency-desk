@@ -1,41 +1,401 @@
 [
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "ISO 31000 Risk Principles, Framework & Process — UU No. 1/1970, PP 50/2012 SMK3 & P2K3 Structure",
-    "url": "https://bnsp.go.id/",
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "UU No. 1/1970 Pasal 1 & Pasal 2 — Ruang Lingkup Tempat Kerja",
+    "url": "https://jdih.kemnaker.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-K3-HSE"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "ISO 31000 Risk Principles, Framework & Process — HIRADC Hazard Control Hierarchy & JSA Analysis",
-    "url": "https://bnsp.go.id/",
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "UU No. 1/1970 Pasal 9 & Pasal 14 — Pembinaan Tenaga Kerja Baru",
+    "url": "https://jdih.kemnaker.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-K3-HSE"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Quantitative Analysis",
-    "url": "https://bnsp.go.id/",
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "UU No. 1/1970 Pasal 12 — Hak & Kewajiban Tenaga Kerja",
+    "url": "https://jdih.kemnaker.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-K3-HSE"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "ISO 31000 Risk Principles, Framework & Process — LOTO Isolation, Confined Space, PPE & Fire Safety",
-    "url": "https://bnsp.go.id/",
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "UU No. 1/1970 Pasal 11 & Permenaker 03/1998 — Pelaporan Kecelakaan",
+    "url": "https://jdih.kemnaker.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-K3-HSE"
   },
   {
-    "title": "Standar Kompetensi Kerja Nasional Indonesia (SKKNI) & Pedoman Sertifikasi BNSP (Manajemen Proyek & Keselamatan Kerja K3 / PP No. 50/2012)",
-    "version": "SKKNI / SMK3 Aktif",
-    "section": "ISO 31000 Risk Principles, Framework & Process — Accident Statistics (FR, SR), Investigation & Audit",
-    "url": "https://bnsp.go.id/",
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Pasal 5 — Kewajiban Penerapan SMK3",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Pasal 6 — Lima Prinsip Penerapan SMK3",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Lampiran II — 12 Elemen Audit SMK3 (Elemen 3)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 04/Men/1987 — Susunan Keanggotaan P2K3",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker 04/1987 Pasal 3 & Permenaker 02/1992 — Sekretaris P2K3",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Lampiran II & Permenaker 26/2014 — Tingkat Audit 64/122/166",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Lampiran II — Penilaian Hasil Audit & Kategori Temuan",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 5/2018 — K3 Lingkungan Kerja & Lima Faktor Bahaya",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "SKKNI K3 BNSP & Permenaker 02/1992 — Sertifikat Kompetensi vs SKP Kemnaker",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "ISO 45001 / Pedoman HIRADC BNSP — Matriks Risiko 5×5",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & Pedoman HIRADC — Pengendalian & Risiko Sisa",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 5/2018 Lampiran — NAB Faktor Kimia (TWA 8 Jam)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 5/2018 — NAB Kebisingan & Laju Tukar 3 dB",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & ISO 45001 — Hierarki Pengendalian (Eliminasi)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & ISO 45001 — Hierarki Pengendalian (Substitusi)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 — Hierarki Pengendalian (Rekayasa Teknik)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker 08/2010 & Permenaker 38/2016 — APD vs Pengaman Mesin",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Pedoman BNSP K3 — Metode Job Safety Analysis (JSA)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & SKKNI K3 — Perbedaan HIRADC dan JSA",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 5/2018 — Pengendalian Faktor Ergonomi & Manual Handling",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Kepmenaker 187/1999 & GHS — Struktur LDKB/SDS 16 Bagian",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker 5/2018 & K3 Fasyankes — Pengendalian Bahaya Biologi",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 5/2018 — Manajemen Kelelahan & Faktor Psikologi Kerja",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 38/2016 — Pengamanan Pesawat Tenaga & Produksi",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Pedoman BNSP K3 & OSHA 1910.147 — Prosedur LOTO & Verifikasi Nol Energi",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Pedoman BNSP K3 — Group LOTO, Lockbox & Pelepasan Gembok Khusus",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Kepdirjen Binwasnaker 113/2006 — Pengujian Gas Ruang Terbatas",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Kepdirjen Binwasnaker 113/2006 — Ambang Batas O2 (19,5%–23,5%) & LEL",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Kepdirjen Binwasnaker 113/2006 — Tugas Petugas Jaga & Penyelamatan Non-Entry",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 9/2016 — K3 Pekerjaan pada Ketinggian & Jarak Bebas Jatuh",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & NFPA 51B — Izin Kerja Panas (Hot Work PTW)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 12/2015 & PUIL — Proteksi Arus Bocor (ELCB 30 mA)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 04/1980 & NFPA 10 — Pemilihan APAR Kelas C",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "NFPA 10 & Pedoman Proteksi Kebakaran — APAR Kelas K (Minyak Masak)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 04/Men/1980 — Pemasangan & Pemeliharaan APAR",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker No. 8/2020 — K3 Pesawat Angkat & Angkut (SIO & Kurva Beban)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker 03/1998 & ANSI Z16.1 — Rumus Frequency Rate (FR)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Permenaker 03/1998 & ANSI Z16.1 — Rumus Severity Rate (SR)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Kepmenaker & Pedoman Penghargaan Kecelakaan Nihil — Safe Man-Hours",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & ANSI Z16.1 — Perbandingan Tren Kinerja K3 Ternormalisasi",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Pedoman BNSP K3 — Piramida Kecelakaan & Budaya Pelaporan Near-Miss",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Pasal 14 — Pemantauan Leading & Lagging Indicators",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 & Pedoman BNSP K3 — Pengamanan Lokasi & Investigasi Kecelakaan",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "Pedoman BNSP K3 — Analisis Akar Masalah (5-Whys & Fishbone)",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Elemen 6 — Prosedur Keadaan Darurat & Titik Kumpul",
+    "url": "https://jdih.kemnaker.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BNSP-K3-HSE"
+  },
+  {
+    "title": "UU No. 1/1970, PP No. 50/2012 (SMK3) & Pedoman BNSP K3",
+    "version": "UU 1/1970 · PP 50/2012",
+    "section": "PP No. 50/2012 Elemen 6 — Evaluasi Simulasi Darurat & Tindak Lanjut",
+    "url": "https://jdih.kemnaker.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "BNSP-K3-HSE"
   }

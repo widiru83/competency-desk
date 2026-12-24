@@ -1,49 +1,401 @@
 [
   {
-    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
-    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
-    "section": "CS2023 Core Computing Foundations & Engineering — Cluster Architecture, Installation & Terraform IaC State",
-    "url": "https://kubernetes.io/docs/home/",
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Control Plane & etcd Consensus",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
-    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
-    "section": "CS2023 Core Computing Foundations & Engineering — Workloads, Scheduling, HPA & Rolling Deployments",
-    "url": "https://kubernetes.io/docs/home/",
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes RBAC — RoleBinding & ClusterRole",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
-    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
-    "section": "CS2023 Core Computing Foundations & Engineering — Services, Ingress, CoreDNS & NetworkPolicies",
-    "url": "https://kubernetes.io/docs/home/",
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes ServiceAccount TokenRequest & Projected Volumes",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
-    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
-    "section": "CS2023 Core Computing Foundations & Engineering — Quantitative Analysis",
-    "url": "https://kubernetes.io/docs/home/",
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "kubeadm Cluster Upgrade Workflow",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
-    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
-    "section": "CS2023 Core Computing Foundations & Engineering — Persistent Storage (PV/PVC) & Remote State Locking",
-    "url": "https://kubernetes.io/docs/home/",
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Refactoring with moved Blocks",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   },
   {
-    "title": "Kubernetes Official Documentation (CNCF CKA Curriculum) & HashiCorp Terraform Associate (004 — Terraform 1.12)",
-    "version": "CKA / Terraform 004 (Effective Jan 8, 2026)",
-    "section": "CS2023 Core Computing Foundations & Engineering — Node/Pod Troubleshooting, Logging & Drift Remediation",
-    "url": "https://kubernetes.io/docs/home/",
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Declarative import & removed Blocks",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Ephemeral Resources & Write-Only Arguments",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Custom Checks, Validations & Lifecycle Conditions",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform Associate 004 — HCP Terraform Policy Sets & Variable Sets",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — for_each vs count Meta-Arguments",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Resource Lifecycle Meta-Arguments",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Admission Control & ValidatingAdmissionPolicy",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Dependency Lock File & Provider Pinning",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Deployments — RollingUpdate Strategy & Rounding",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes StatefulSets & Headless Services",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes DaemonSets & Taints/Tolerations",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes CronJobs — Concurrency Policy",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes HorizontalPodAutoscaler (autoscaling/v2) Behavior",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes PodDisruptionBudgets (PDB)",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Pod QoS Classes & Node-Pressure Eviction",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Services — ClusterIP, NodePort & LoadBalancer",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Gateway API — Gateway & HTTPRoute",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Ingress — TLS Termination & Path Types",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes DNS — CoreDNS & ndots Resolution Tuning",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes NetworkPolicy — Default Deny & DNS Egress",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes NetworkPolicy — Selector AND/OR Semantics",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes kube-proxy — iptables vs IPVS & eBPF",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Headless Services (clusterIP: None)",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Cluster Networking Model & CNI IPAM",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Service — externalTrafficPolicy Local vs Cluster",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes PersistentVolumes — Reclaim Policies",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes StorageClass — WaitForFirstConsumer Topology",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes CSI VolumeSnapshots & PVC Restoration",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — S3 Backend Native Locking (use_lockfile)",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Drift Management (-refresh-only & -replace)",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Pods — OOMKilled (Exit 137) & CrashLoopBackOff",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Pods — CreateContainerConfigError & ImagePullBackOff",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Scheduling — Taints, Tolerations & Node Affinity",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Container Probes — startupProbe, readinessProbe & livenessProbe",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "etcd Snapshot Backup & Static Pod Restore (CKA)",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Worker Nodes — kubelet & containerd",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Services — Endpoints & Selector Alignment",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Storage — PVC Protection Finalizers",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting Scheduling — Node Allocatable Capacity",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — State Lock Recovery (force-unlock)",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Sensitive Outputs & State Security",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Kubernetes Ports & Control-Plane to Kubelet Triage",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting CoreDNS — Forwarding Loop & systemd-resolved",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Terraform 1.12 — Resolving Dependency Graph Cycles",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
+    "verificationStatus": "Officially Verified",
+    "trackId": "K8S-TERRAFORM-DEVOPS"
+  },
+  {
+    "title": "Kubernetes Official Docs & HashiCorp Terraform Associate 004 (Terraform 1.12)",
+    "version": "CKA · TF 004 (1.12)",
+    "section": "Troubleshooting HPA — Metrics Server & CPU Requests",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004",
     "verificationStatus": "Officially Verified",
     "trackId": "K8S-TERRAFORM-DEVOPS"
   }

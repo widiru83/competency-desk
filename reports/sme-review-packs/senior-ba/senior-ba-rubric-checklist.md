@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — SENIOR-BA (v1.0.10)
+# SME Review Rubric Checklist — SENIOR-BA (v1.1.0)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **50** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `SENIOR-BA`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `7117986d06cbc1404d583df657ec17689742e1b7359d9005ede5047c4031206c`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `82483bf1033bdb4f0d52f0c8901caa122bbb59885cb8c6048cfad72cae4176c0`
 - **Total Items in Pack**: `50`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_

@@ -149,17 +149,20 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await expect(page.getByRole('button', { name: /Install Visible \(218 · ~/i })).toBeVisible();
     await psmRow.getByTestId('download-pack-PSM-II').click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.11 installed.*Practice Preview/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.1\.0 installed.*Practice Preview/i);
     await expect(page.getByTestId('post-download-next-steps')).toBeVisible();
     await expect(page.getByTestId('post-download-start-cta')).toBeVisible();
     await expect(page.getByTestId('post-download-study-cta')).toBeVisible();
     await expect(page.getByTestId('start-practice-PSM-II')).toBeVisible();
 
+    await page.getByPlaceholder(/Search track ID/i).fill('AZURE-AZ-104');
+    await expect(page.getByTestId('maturity-badge-AZURE-AZ-104')).toContainText(/Template Draft — refinement in progress/i);
+
     await page.getByPlaceholder(/Search track ID/i).fill('KANBAN-PRO-PK1');
     const kanbanRow = page.getByTestId('pack-row-KANBAN-PRO-PK1');
-    await expect(page.getByTestId('maturity-badge-KANBAN-PRO-PK1')).toContainText(/Template Draft — refinement in progress/i);
+    await expect(page.getByTestId('maturity-badge-KANBAN-PRO-PK1')).toContainText(/Deep-Curated — Practice Preview/i);
     await kanbanRow.getByTestId('download-pack-KANBAN-PRO-PK1').click();
-    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.0\.11 installed/i);
+    await expect(page.getByRole('status')).toContainText(/KANBAN-PRO-PK1 v1\.1\.0 installed/i);
 
     await page.goto('./');
     await expect(page.getByTestId('home-hero-primary-cta')).toContainText(/Start Practice/i);
@@ -251,7 +254,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     await page.goto('./#/downloads');
     const psmRow = page.getByTestId('pack-row-PSM-II');
     await psmRow.getByTestId('download-pack-PSM-II').click();
-    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.0\.11 installed/i);
+    await expect(page.getByRole('status')).toContainText(/PSM-II v1\.1\.0 installed/i);
 
     await page.goto('./#/exam-simulator?track=PSM-II&mode=level_assessment');
     await expect(page.getByText(/Level 1 Certificate Assessment Locked/i)).toBeVisible();

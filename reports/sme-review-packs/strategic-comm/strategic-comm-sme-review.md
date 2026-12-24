@@ -1,8 +1,8 @@
-# SME Offline Review Sheet — STRATEGIC-COMM (v1.0.10)
+# SME Offline Review Sheet — STRATEGIC-COMM (v1.1.0)
 
-- **Generated**: `2026-12-23T12:31:43.286Z`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `beee22e72ea80fc4bab786e7d7c18fd4c020c57816db7e8606d567b6205c96fd`
+- **Generated**: `2026-12-23T23:56:30.483Z`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `af44e4fc87a43b7eb6a47e5f8c57441db189e202357f4dc18e8880416b206130`
 - **Items Count**: `50`
 - **Current Status**: `PENDING_INDEPENDENT_REVIEW` (`practice_preview`)
 

@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-comptia-sec-plus",
   "trackId": "COMPTIA-SEC-PLUS",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance_risk": 13,
     "architecture_eng": 13,
@@ -15,40 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
+    "foundation": 11,
+    "practitioner": 13,
+    "advanced": 15,
     "professional": 5,
-    "mastery": 3
+    "mastery": 6
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
+    "conceptual": 11,
+    "situational_judgment": 23,
     "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "complex_case": 6
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
+    "1": 11,
+    "2": 13,
+    "3": 15,
     "4": 5,
-    "5": 3
+    "5": 6
   },
-  "compressedSizeBytes": 34976,
-  "uncompressedSizeBytes": 417912,
-  "sha256": "b5e169ea349319e81aa19548b9be615b5cac6abd2bc45a9e8f5efd7022214395",
-  "uncompressedSha256": "9039d96734aa271eb18962e85d97291fd3c9e28ec0f741fbb02a86dd9017e447",
+  "compressedSizeBytes": 71645,
+  "uncompressedSizeBytes": 402586,
+  "sha256": "2dd34fd1da1e948d0e3ee44d44b3615748b074b5d39e37cc117564661c19e9c3",
+  "uncompressedSha256": "41a8765cd17e1cd2ccdd3a4ff1f605501cb600af4ade74b1e7cfde23bfd5f54c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/comptia-sec-plus/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/comptia-sec-plus/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

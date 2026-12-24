@@ -1,41 +1,401 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Mindset",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 2 — Empirical Process Control & Mindset",
+    "url": "https://www.pmi.org/certifications/agile-acp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-ACP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Leadership",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 2 — Responding to Change Over Following a Plan",
+    "url": "https://www.pmi.org/certifications/agile-acp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-ACP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Safe Environment & Blameless Learning",
+    "url": "https://www.pmi.org/certifications/agile-acp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-ACP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Product",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 2 — Safe-to-Fail Experimentation",
+    "url": "https://www.pmi.org/certifications/agile-acp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-ACP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Delivery",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Retrospective",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban with Scrum — Flow Optimization & WIP",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 2 & Annex A — Lean Thinking & Waste Reduction",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 3.3 — Systems Thinking & Value Flow",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Theory — Three Pillars of Empiricism",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Agile Team Charter & Ground Rules",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.6 — Value Delivery & Outcome Measurement",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Self-Managing Developers",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 6 — Agile Contracting & Procurement Mindset",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 6 — Organizational Considerations & Compliance",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Servant Leadership Responsibilities",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.4 — Empowering Self-Managing Teams",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Conflict Resolution & Collaborative Problem-Solving",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Geographically Distributed Agile Teams",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 6 — Removing Organizational Impediments",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.8 — Probabilistic Forecasting & Stakeholder Alignment",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 4 — Cross-Functional T-Shaped Teams",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Product Owner Accountability & Coaching",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.7 — Adaptive Measurement & Governance",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Forecasting & Transparent Trade-Offs",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Master Service to the Organization",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 6 — Scaling & Multi-Team Coordination",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Velocity Misuse & Metric Integrity",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Product Vision & Chartering",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.6 — Economic Prioritization & Cost of Delay",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Cost of Delay & Economic Sequencing",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Story Mapping & Release Planning",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.6 — Incremental Value: MVP & MMF",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — User Stories & INVEST Splitting",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Review Adaptation",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Value Prioritization & Kano Analysis",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.6 — Outcome Roadmaps & Progressive Elaboration",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow Metrics & Little’s Law",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Controlling Work in Progress (WIP Limits)",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Four Flow Metrics — Work Item Age & SLE",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Cumulative Flow Diagrams & Flow Analysis",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 & Annex A — Agile Engineering (TDD & BDD)",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Managing Technical Debt & Refactoring",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Section 2.7 — Quality Metrics & Escaped Defects",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Risk-Adjusted Backlog & Risk Burndown",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Continuous Integration & Small Batch Flow",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 — Test Pyramid & Automated Feedback Loops",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017",
+    "section": "Ch. 5 & Annex A — XP Pairing & Continuous Quality",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Commitment: Definition of Done",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Throughput & Probabilistic Forecasting",
+    "url": "https://www.pmi.org/certifications/agile-acp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-ACP"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Artifacts — Sprint Backlog & Sprint Goal Commitment",
+    "url": "https://www.pmi.org/certifications/agile-acp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-ACP"
   }

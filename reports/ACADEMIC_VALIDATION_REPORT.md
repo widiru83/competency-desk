@@ -1,21 +1,33 @@
-# Academic Validation Report (`v1.0.10` — 218 Tracks / 10,934 Items)
+# Academic Validation Report (`v1.1.0` — 218 Tracks / 10,934 Items)
 
 > **Governance Distinction**: Structural validation & anti-repetition heuristics (`10,934 / 10,934 PASS`) are strictly separated from **Independent Human SME Review (`0 / 10,934`)**, **Empirical Psychometrics (`0 / 10,934 PENDING_EMPIRICAL_VALIDATION`)**, and **Community User Reviews** (`TrackReviewModal`).
 
-## 1. Deep-Curated Tracks (`8`) + Template Draft Tracks (`210`) = `218` Tracks (`v1.0.10`)
+## 1. Deep-Curated Tracks (`20` — `1,034` Items) + Template Draft Tracks (`198` — `9,900` Items) = `218` Tracks (`v1.1.0`)
 
 | Scope / Track | Stored Items | Unique Normalized Stems | Duplicate `relevantSection` Cross-Ref | Cross-Track Reused Distractors | Independently Reviewed | Eligible for Certified Exam | Worst Heuristic Bias | Template Repetition Warning |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| `PMP` *(Pilot Cleanup `v1.0.8`)* | 72 | 72 / 72 | **0** | **0** | 0 | 0 | 27.78% (`Longest ID` / `Governance`) | `false` (`repDec=0`, `repOpen=0`) |
-| `PSM-II` *(Pilot Cleanup `v1.0.8`)* | 62 | 62 / 62 | **0** | **0** | 0 | 0 | 27.87% (`Longest EN`) | `false` (`repDec=0`, `repOpen=0`) |
-| `CISSP` *(Pilot Cleanup `v1.0.8`)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% (`Longest EN`) | `false` (`repDec=0`, `repOpen=0`) |
-| `SENIOR-BA` *(Pilot Cleanup `v1.0.8`)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% (`Kw: Escalate`) | `false` (`repDec=0`, `repOpen=0`) |
-| `STRATEGIC-COMM` *(Pilot Cleanup `v1.0.8`)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% (`Always A/C/D`) | `false` (`repDec=0`, `repOpen=0`) |
-| `PBJ-LKPP-L1` *(Wave 1B + `v1.0.8` Polish)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% (`Always A/D`) | `false` (`repDec=0`, `repOpen=0`) |
-| `UU-PDP-DPO` *(Wave 1B + `v1.0.8` Polish)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% (`Kw: Escalate`) | `false` (`repDec=0`, `repOpen=0`) |
-| `TAX-BREVET-AB` *(Cleanup + `v1.0.8` Polish)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% (`Always A/D`) | `false` (`repDec=0`, `repOpen=0`) |
-| **Remaining Template Drafts (`210`)** | **10,500** | **10,500 / 10,500** | **10,500** *(50/track)* | **Flagged** (`749` unique cross-track patterns) | **0** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=37–41`, `repOpen=15`, `distBoilerplate=true`) |
-| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **10,500** (`210` tracks) | `210` flagged (`8` clean) | **0** | **0** | **28.00%** (`0` tracks `>=30%`) | **`210 / 218`** flagged (`8` clean) |
+| `PMP` *(Wave 1 Pilot + `v1.0.9` Crisis)* | 72 | 72 / 72 | **0** | **0** | 0 | 0 | 27.78% (`Longest ID` / `Governance`) | `false` (`repDec=0`, `repOpen=0`) |
+| `PSM-II` *(Wave 1 Pilot)* | 62 | 62 / 62 | **0** | **0** | 0 | 0 | 27.87% (`Longest EN`) | `false` (`repDec=0`, `repOpen=0`) |
+| `CISSP` *(Wave 1 Pilot + `v1.0.11` Clauses)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% (`Longest EN`) | `false` (`repDec=0`, `repOpen=0`) |
+| `SENIOR-BA` *(Wave 1 Pilot + `v1.0.11` Strawmen)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% (`Kw: Escalate`) | `false` (`repDec=0`, `repOpen=0`) |
+| `STRATEGIC-COMM` *(Wave 1 Pilot)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% (`Always A/C/D`) | `false` (`repDec=0`, `repOpen=0`) |
+| `PBJ-LKPP-L1` *(Wave 1B + `v1.0.8/v1.0.11`)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% (`Always A/D`) | `false` (`repDec=0`, `repOpen=0`) |
+| `UU-PDP-DPO` *(Wave 1B + `v1.0.8`)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% (`Kw: Escalate`) | `false` (`repDec=0`, `repOpen=0`) |
+| `TAX-BREVET-AB` *(Wave 1B + `v1.0.8`)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% (`Always A/D`) | `false` (`repDec=0`, `repOpen=0`) |
+| `KANBAN-PRO-PK1` *(Wave 2 Batch 2A)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `PSM-I` *(Wave 2 Batch 2A)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=2`) |
+| `CAPM` *(Wave 2 Batch 2B)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `PMI-ACP` *(Wave 2 Batch 2B)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `BNSP-PM` *(Wave 2 Batch 2C)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `BSMR-BANK-RISK` *(Wave 2 Batch 2C)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=2`) |
+| `BNSP-K3-HSE` *(Wave 2 Batch 2D)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `PROMPT-AI-WORKPLACE` *(Wave 2 Batch 2D)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `AWS-SAA-C03` *(Wave 2 Batch 2E)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `K8S-TERRAFORM-DEVOPS` *(Wave 2 Batch 2E)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `COMPTIA-SEC-PLUS` *(Wave 2 Batch 2F)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `MS-PL-300` *(Wave 2 Batch 2F)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| **Remaining Template Drafts (`198`)** | **9,900** | **9,900 / 9,900** | **9,900** *(50/track)* | **Flagged** (`740` unique cross-track patterns) | **0** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=37–41`, `repOpen=15`, `distBoilerplate=true`) |
+| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **9,900** (`198` tracks) | `198` flagged (`20` clean) | **0** | **0** | **28.00%** (`0` tracks `>=30%`) | **`198 / 218`** flagged (`20` clean) |
 
 ## 2. `v1.0.8` Discipline Distractor Upgrade, Pilot Section Cleanup & Transparency
 - **Eliminated Pilot `dupRefSections` (`77 -> 0` items)**: Updated `content/question-sources/remediate-item.mjs` so secondary framework references receive their own accurate section labels instead of duplicating the primary clause section (`PMP`: `33->0`, `PSM-II`: `20->0`, `STRATEGIC-COMM`: `15->0`, `CISSP`: `5->0`, `SENIOR-BA`: `4->0`).

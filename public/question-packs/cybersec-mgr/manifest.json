@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-cybersec-mgr",
   "trackId": "CYBERSEC-MGR",
-  "version": "1.0.11",
-  "publishedAt": "2026-12-23T13:07:27.343Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-23T23:55:09.746Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
     "5": 3
   },
   "compressedSizeBytes": 35136,
-  "uncompressedSizeBytes": 418568,
-  "sha256": "fb6c7a7fa14b7e15d5fc91653b4e12a9f6dc651bcc910b5295566347570a8c71",
-  "uncompressedSha256": "9677e209e59400c4557382569b47819349b1272ce6161a86b42aaa80b7192750",
+  "uncompressedSizeBytes": 418567,
+  "sha256": "790b86af6137db2151379afe082820ca755f455f58cbc583ae4e02e49e1f4b47",
+  "uncompressedSha256": "95331020ffe2191f994d64af35c1bd557adf778c6ec334229c1a91dda22bceb8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/cybersec-mgr/questions-v1.0.11.json.gz",
+  "downloadPath": "question-packs/cybersec-mgr/questions-v1.1.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.0.11",
+      "version": "1.1.0",
       "date": "2026-12-23",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

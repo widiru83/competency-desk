@@ -1,4 +1,4 @@
-# SME Review Rubric Checklist — STRATEGIC-COMM (v1.0.10)
+# SME Review Rubric Checklist — STRATEGIC-COMM (v1.1.0)
 
 > **Governance Notice**: Offline Sprint 2 SME review template only. All **50** items remain `PENDING_REVIEW` (`practice_preview`) until signed off by an independent Subject Matter Expert. Do NOT commit fabricated reviewer approvals or move packs into `public/` or `dist/`.
 
@@ -19,8 +19,8 @@
 ## Sign-Off Header (Fill Offline Before Archiving Review Pack)
 
 - **Track ID**: `STRATEGIC-COMM`
-- **Package Version**: `v1.0.10`
-- **Package SHA-256**: `beee22e72ea80fc4bab786e7d7c18fd4c020c57816db7e8606d567b6205c96fd`
+- **Package Version**: `v1.1.0`
+- **Package SHA-256**: `af44e4fc87a43b7eb6a47e5f8c57441db189e202357f4dc18e8880416b206130`
 - **Total Items in Pack**: `50`
 - **Reviewer Name / ID**: _Pending assignment_
 - **Reviewer Credentials / Affiliation**: _Pending assignment_

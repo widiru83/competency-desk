@@ -1,33 +1,193 @@
 [
   {
-    "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
-    "version": "KanbanGuide-2020 / PK I",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Understanding Kanban & Optimization of Flow",
-    "url": "https://kanbanguides.org/the-kanban-guide/",
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Why Use Kanban? — Optimizing Value by Optimizing Flow",
+    "url": "https://kanbanguides.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "KANBAN-PRO-PK1"
   },
   {
-    "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
-    "version": "KanbanGuide-2020 / PK I",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Designing & Operating a Kanban System (WIP & Policies)",
-    "url": "https://kanbanguides.org/the-kanban-guide/",
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Kanban Practices",
+    "url": "https://kanbanguides.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "KANBAN-PRO-PK1"
   },
   {
-    "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
-    "version": "KanbanGuide-2020 / PK I",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Quantitative Analysis",
-    "url": "https://kanbanguides.org/the-kanban-guide/",
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Actively Managing Items in a Workflow — Controlling WIP",
+    "url": "https://kanbanguides.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "KANBAN-PRO-PK1"
   },
   {
-    "title": "The Kanban Guide (Official Guide to Kanban & Flow Metrics)",
-    "version": "KanbanGuide-2020 / PK I",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Predictability, Little's Law, SLE & Flow Metrics",
-    "url": "https://kanbanguides.org/the-kanban-guide/",
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Controlling Work in Progress (WIP)",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Actively Managing Items in a Workflow",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Little’s Law",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Why Use Kanban? — Optimizing Flow",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Definition of Kanban",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Improving a Workflow",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Theory & Scrum with Kanban",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Why Use Kanban? — Controlling WIP",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Defining and Visualizing a Workflow",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Scrum Events Using Kanban",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Service Level Expectation (SLE)",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Work in Progress (WIP)",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Practices in Scrum",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Cycle Time",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Work Item Age",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Cycle Time & Flow Efficiency",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — WIP & Cycle Time",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Throughput",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics — Throughput & Forecasting",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide (ProKanban.org)",
+    "version": "2020",
+    "section": "Flow Metrics",
+    "url": "https://kanbanguides.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "KANBAN-PRO-PK1"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Scrum Events Using Kanban — Sprint Retrospective",
+    "url": "https://kanbanguides.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "KANBAN-PRO-PK1"
   }
