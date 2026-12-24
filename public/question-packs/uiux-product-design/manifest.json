@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-uiux-product-design",
   "trackId": "UIUX-PRODUCT-DESIGN",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -35,20 +35,20 @@
     "4": 10,
     "5": 1
   },
-  "compressedSizeBytes": 73871,
+  "compressedSizeBytes": 73874,
   "uncompressedSizeBytes": 398226,
-  "sha256": "fa0c15ea17981c983591b07cfd15ddb95191cadd11e271e90379aded7df83f46",
-  "uncompressedSha256": "b2cb2077f0ba12ee26d53fa84dea4a64cd55cfb35357d09c45a9187227ee45c0",
+  "sha256": "d807abb6367b15b6e454ea62943420df28ac26887574d53192c191be82ae7c22",
+  "uncompressedSha256": "6a6fddeb4fe2e3dacfa5265b0ed0960045d93fb9e163fe947576a9889bf4db6e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/uiux-product-design/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/uiux-product-design/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

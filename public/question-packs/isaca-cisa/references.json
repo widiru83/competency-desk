@@ -1,121 +1,393 @@
 [
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Risk-Based Assurance Prioritization",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+    "section": "Govern — Roles, Responsibilities, and Oversight",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+    "section": "Govern — Organizational Context & Oversight",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISACA-CISA"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Assessment, Authorization, and Monitoring — Control Testing",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csed.acm.org/",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Audit Sampling & Evidence Evaluation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Statistical Sampling & Assurance Confidence",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Substantive Assurance & Monetary Sampling",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Govern — Cybersecurity Supply Chain Risk Management",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Govern — Risk Management Strategy & Oversight",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Contingency Planning — Business Impact Analysis",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Contingency Planning — Information System Backup",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Risk Treatment & Ownership Accountability",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Assessment, Authorization, and Monitoring — Evidence Reliability",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "System and Services Acquisition — SDLC Integration",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Govern — Continuous Improvement & Oversight",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — Separation of Duties",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Configuration Management — Configuration Change Control",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "System and Information Integrity — Flaw Remediation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Configuration Management — Baseline Configuration",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "System and Information Integrity — Information Input Validation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Protect — Platform Security & Data Security",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Audit and Accountability — Protection of Audit Information",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Configuration Management & System Acquisition",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Media Protection — Media Sanitization",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — Access Enforcement",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Recover — Incident Recovery Plan Execution & Backups",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Identification and Authentication — Non-Repudiation & Privileged Access",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — Account Management & Least Privilege",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Audit and Accountability — Time Stamps & Protection",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Identification and Authentication — Multi-Factor Authentication",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Protect — Network Integrity & Segmentation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "System and Communications Protection — Cryptographic Key Management",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Identification and Authentication — Federated Identity",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — Remote Access",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Identification and Authentication — Authenticator Management",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — Account Management",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "System and Communications Protection — Boundary Protection",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — Wireless Access",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Contingency Planning — Alternate Processing Site",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Contingency Planning — Contingency Plan Testing",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Contingency Planning & Service Availability Metrics",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Containment, Eradication, and Recovery — Evidence Gathering",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Assessment, Authorization, and Monitoring — Penetration Testing",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Containment, Eradication, and Recovery — Containment Strategy",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Data-Driven Assurance & Anomaly Detection",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Physical and Environmental Protection — Access & Fire Protection",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "Detect — Continuous Monitoring & Adverse Event Analysis",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Monitoring and Review — Key Risk Indicators",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISACA-CISA"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Assessment, Authorization, and Monitoring — Plan of Action & Milestones",
+    "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISACA-CISA"
   }

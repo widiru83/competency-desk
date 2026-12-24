@@ -1,8 +1,8 @@
-# Academic Validation Report (`v1.2.0` — 218 Tracks / 10,934 Items)
+# Academic Validation Report (`v1.3.0` — 218 Tracks / 10,934 Items)
 
 > **Governance Distinction**: Structural validation & anti-repetition heuristics (`10,934 / 10,934 PASS`) are strictly separated from **Independent Human SME Review (`0 / 10,934`)**, **Empirical Psychometrics (`0 / 10,934 PENDING_EMPIRICAL_VALIDATION`)**, and **Community User Reviews** (`TrackReviewModal`).
 
-## 1. Deep-Curated Tracks (`32` — `1,634` Items) + Template Draft Tracks (`186` — `9,300` Items) = `218` Tracks (`v1.2.0`)
+## 1. Deep-Curated Tracks (`44` — `2,234` Items) + Template Draft Tracks (`174` — `8,700` Items) = `218` Tracks (`v1.3.0`)
 
 | Scope / Track | Stored Items | Unique Normalized Stems | Duplicate `relevantSection` Cross-Ref | Cross-Track Reused Distractors | Independently Reviewed | Eligible for Certified Exam | Worst Heuristic Bias | Template Repetition Warning |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -38,8 +38,20 @@
 | `DIGITAL-MKT-ANALYTICS` *(Wave 3 Batch 3E)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
 | `BASIC-CHIP` *(Wave 3 Batch 3F)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
 | `ANTIVIRUS-EDR` *(Wave 3 Batch 3F)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
-| **Remaining Template Drafts (`186`)** | **9,300** | **9,300 / 9,300** | **9,300** *(50/track)* | **Flagged** (`692` unique cross-track patterns) | **0** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=37–41`, `repOpen=15`, `distBoilerplate=true`) |
-| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **9,300** (`186` tracks) | `186` flagged (`32` clean) | **0** | **0** | **28.00%** (`0` tracks `>=30%`) | **`186 / 218`** flagged (`32` clean) |
+| `BLOCKCHAIN` *(Wave 4 Batch 4A)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `CRYPTOGRAPHY` *(Wave 4 Batch 4A)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `AI-ENG` *(Wave 4 Batch 4B)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `AGENTIC-AI` *(Wave 4 Batch 4B)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `ISACA-CISA` *(Wave 4 Batch 4C)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=2`) |
+| `ISO-27001-LA` *(Wave 4 Batch 4C)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=2`) |
+| `PSPO-II` *(Wave 4 Batch 4D)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `PSM-III` *(Wave 4 Batch 4D)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `PMI-RMP` *(Wave 4 Batch 4E)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `PRINCE2-PRACTITIONER` *(Wave 4 Batch 4E)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=2`) |
+| `DAMA-CDMP` *(Wave 4 Batch 4F)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `ISC2-CCSP` *(Wave 4 Batch 4F)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| **Remaining Template Drafts (`174`)** | **8,700** | **8,700 / 8,700** | **8,700** *(50/track)* | **Flagged** (`692` unique cross-track patterns) | **0** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=37–41`, `repOpen=15`, `distBoilerplate=true`) |
+| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **8,700** (`174` tracks) | `174` flagged (`44` clean) | **0** | **0** | **28.00%** (`0` tracks `>=30%`) | **`174 / 218`** flagged (`44` clean) |
 
 ## 2. `v1.0.8` Discipline Distractor Upgrade, Pilot Section Cleanup & Transparency
 - **Eliminated Pilot `dupRefSections` (`77 -> 0` items)**: Updated `content/question-sources/remediate-item.mjs` so secondary framework references receive their own accurate section labels instead of duplicating the primary clause section (`PMP`: `33->0`, `PSM-II`: `20->0`, `STRATEGIC-COMM`: `15->0`, `CISSP`: `5->0`, `SENIOR-BA`: `4->0`).

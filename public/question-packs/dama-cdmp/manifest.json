@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-dama-cdmp",
   "trackId": "DAMA-CDMP",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance": 13,
     "architecture": 12,
@@ -15,40 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 11,
+    "practitioner": 23,
+    "advanced": 7,
+    "professional": 9,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 11,
+    "situational_judgment": 15,
+    "short_case": 4,
+    "analytical": 13,
+    "quantitative": 7
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 11,
+    "2": 23,
+    "3": 7,
+    "4": 9,
+    "5": 0
   },
-  "compressedSizeBytes": 34917,
-  "uncompressedSizeBytes": 418518,
-  "sha256": "b1b6c68f0d122ebfc265c6c390459949d4d4e35062d77ec4c50564b9df2cda59",
-  "uncompressedSha256": "a3ca012f0e96d61a41bbc66fe1f1b7d2e858db6ba6add5986794dd482bc1f688",
+  "compressedSizeBytes": 62687,
+  "uncompressedSizeBytes": 362176,
+  "sha256": "9a473fa240ce24663dc5bfb8605ab0c31358f1e5538d494ec37fc5ed3d819f51",
+  "uncompressedSha256": "000520828947618083b1a7b355e3b4b2a514e303a0456080a2aee720ab8eb0da",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dama-cdmp/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/dama-cdmp/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

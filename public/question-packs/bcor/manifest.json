@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bcor",
   "trackId": "BCOR",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33525,
   "uncompressedSizeBytes": 430165,
-  "sha256": "5ce3b76a50bc7f9ed6c43750ff15f715bc821102b7999ed444796c46e823349b",
-  "uncompressedSha256": "022ca94243de2e60463eac88a8f36ea3b32937d0692d2d9fb0b61960897d77f0",
+  "sha256": "bc5f9afdfb194d9d80b3fee3d0efb56ca3793b16fc72ce4f044a2a2349008349",
+  "uncompressedSha256": "ac51f4527e58834155a865e5be6787327b7cb95e211389e0ffbdf3973ec05332",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bcor/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/bcor/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

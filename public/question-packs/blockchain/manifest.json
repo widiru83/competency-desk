@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-blockchain",
   "trackId": "BLOCKCHAIN",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "ledger_crypto": 13,
     "consensus": 13,
@@ -15,40 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 13,
+    "practitioner": 18,
+    "advanced": 13,
+    "professional": 6,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 17,
+    "situational_judgment": 15,
+    "quantitative": 7,
+    "analytical": 11
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 13,
+    "2": 18,
+    "3": 13,
+    "4": 6,
+    "5": 0
   },
-  "compressedSizeBytes": 35681,
-  "uncompressedSizeBytes": 442875,
-  "sha256": "d1491c064f9909eb2b1d37875bafef8070c5ec807aae6c92b14e0803785e2ed9",
-  "uncompressedSha256": "a93bc431cfdd38b4f11c599430ad03dadf70200c6d9ca73688a9985c7354cd0e",
+  "compressedSizeBytes": 66356,
+  "uncompressedSizeBytes": 379515,
+  "sha256": "edca453616e5b90fd64df1c920fd283384df71293d0e3129d9abc93ae963ea78",
+  "uncompressedSha256": "074a7a4e5f91fadefbc5e5f20277811bfc1979af3c9ade4700518b26c9d270f5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/blockchain/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/blockchain/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

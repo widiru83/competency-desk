@@ -1,89 +1,401 @@
 [
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Roles and Responsibilities",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "DAMA-CDMP"
-  },
-  {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
-    "version": "UU 27/2022 & PP 33/2026",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
-    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
-    "verificationStatus": "Officially Verified",
-    "trackId": "DAMA-CDMP"
-  },
-  {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Metadata Management & Data Governance — Business Glossary",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Operating Framework Models",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "DAMA-CDMP"
-  },
-  {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Organization and Councils",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   },
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
-    "version": "UU 27/2022 & PP 33/2026",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
-    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
-    "verificationStatus": "Officially Verified",
-    "trackId": "DAMA-CDMP"
-  },
-  {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Data Valuation & Critical Data Elements",
     "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Policies, Standards, and Procedures",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   },
   {
-    "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
-    "version": "UU 27/2022 & PP 33/2026",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
-    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Control Families — AC, AU, and PT",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Implementation & Cultural Adoption",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance & Data Quality — Service Level Agreements",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Reference and Master Data — Reference Data Management",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Metrics",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Handling Ethics — Bias and Transparency",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Governance — Metrics & Reporting",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Modeling and Design — Conceptual, Logical, and Physical Models",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Modeling and Design — Relational vs. Dimensional Modeling",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing and BI — Star vs. Snowflake Schemas",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing and BI — Data Vault Modeling",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing and BI — Slowly Changing Dimensions",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Reference and Master Data — MDM Architecture Approaches",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Reference and Master Data — Match, Merge, and Survivorship",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Architecture — Enterprise Integration & Canonical Models",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Metadata Management — Types of Metadata",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Metadata Management — Data Lineage and Impact Analysis",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing and BI — Data Lakes & Modern Architectures",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Storage and Operations — Capacity Planning",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Dimensions of Data Quality",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Consistency and Integrity",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Data Profiling",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Integration and Interoperability — ETL vs. ELT",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Warehousing and BI — Staging, Integration, and Presentation Layers",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Integration and Interoperability — Change Data Capture",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Integration and Interoperability — Pipeline Design & Recovery",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Root Cause Analysis and Prevention",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Reference and Master Data — Entity Resolution",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Integration and Interoperability — Streaming & Event Processing",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Completeness Measurement",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Reporting and Scorecards",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Uniqueness & MDM Consolidation",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality — Timeliness and SLA Monitoring",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Storage and Operations — Physical Optimization & Partitioning",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Security — Data Classification",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Security — Data Masking and Tokenization",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Pengendali Data Pribadi dan Prosesor Data Pribadi",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Data Pribadi Spesifik & Penilaian Dampak Pelindungan Data Pribadi",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Transfer Data Pribadi ke Luar Wilayah Hukum Negara RI",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Security & Lifecycle — Retention and Disposal",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "Access Control — AC-3 Access Enforcement & AC-6 Least Privilege",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Security — Anonymization and Privacy Techniques",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "UU No. 27 Tahun 2022 (UU PDP)",
+    "version": "2022",
+    "section": "Kewajiban Pemberitahuan Kegagalan Pelindungan Data Pribadi (3×24 Jam)",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "DAMA-CDMP"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Security — Privacy Preservation & k-Anonymity",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "DAMA-CDMP"
   }

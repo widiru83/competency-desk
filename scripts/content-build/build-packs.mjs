@@ -36,7 +36,7 @@ for (const pack of ALL_PACKS) {
 
   const bp = BLUEPRINT_META[pack.trackId];
   const packageId = `pkg-${slug}`;
-  const version = '1.2.0';
+  const version = '1.3.0';
   const domainDistribution = {};
   const countByDifficulty = {
     foundation: 0,

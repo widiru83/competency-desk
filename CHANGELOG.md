@@ -1,5 +1,13 @@
 # Changelog — Competency Desk
 
+## [1.3.0] — 2026-12-24 (Wave 4 Full-Authority Curated Expansion: 12 New Tracks -> 44 Total / 2,234 Items)
+### Added & Remediated
+- **Wave 4 Full-Authority Replacement (`12` New Curated Tracks / `600` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across **Batch 4A** (`BLOCKCHAIN`, `CRYPTOGRAPHY`), **Batch 4B** (`AI-ENG`, `AGENTIC-AI`), **Batch 4C** (`ISACA-CISA`, `ISO-27001-LA`), **Batch 4D** (`PSPO-II`, `PSM-III`), **Batch 4E** (`PMI-RMP`, `PRINCE2-PRACTITIONER`), and **Batch 4F** (`DAMA-CDMP`, `ISC2-CCSP`) with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count <= 2`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `maxBiasPct <= 28%`).
+  - Expanded deep-curated track inventory from **`32` (`1,634` items)** to **`44` (`2,234` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`174` (`8,700` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE4_TRACKS` clean 1-primary-ref resolution (`verifiedClause: null` for descriptive topic labels), added `tests/unit/v130Wave4Curated.test.ts` (Vitest `14` files / `54` tests PASS), exported `12` Wave 4 offline SME packs (`reports/sme-review-packs/`), and synchronized docs/reports to `v1.3.0`.
+
 ## [1.2.0] — 2026-12-24 (Wave 3 Full-Authority Curated Expansion: 12 New Tracks -> 32 Total / 1,634 Items)
 ### Added & Remediated
 - **Wave 3 Full-Authority Replacement (`12` New Curated Tracks / `600` Non-Templated Bilingual Items):**

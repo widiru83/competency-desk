@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-srm",
   "trackId": "SRM",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33283,
   "uncompressedSizeBytes": 416665,
-  "sha256": "88a33719f5594e3e6a5e65868e3166caec58e972e04a7bc4ebe4b85f6fb73328",
-  "uncompressedSha256": "721390f433b0896557f70feb884b6be6f0cd3ac6c53fddf395c4fe4088c688a2",
+  "sha256": "180674fed4cb1108d3837c713195d77f9069464d331ca26e5a0c05e049cfeed4",
+  "uncompressedSha256": "240b90f312527f90499c83eb52744341d5f257655760b706d3c94b1cef37b737",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/srm/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/srm/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

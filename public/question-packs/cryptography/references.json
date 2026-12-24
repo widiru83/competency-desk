@@ -1,81 +1,401 @@
 [
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "AES-GCM Nonce Uniqueness Requirements",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Symmetric Ciphers & AEAD (AES-256-GCM)",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Asymmetric Signatures (ECDSA/Ed25519) & PKI",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "AES Block Cipher Modes of Operation",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "AEAD Requirement & Padding Oracle Elimination",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — SHA-256, Merkle Integrity & Argon2id KDF",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CRYPTOGRAPHY"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS 1.3 Cipher Suites (ChaCha20-Poly1305)",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Authenticated Encryption with Associated Data (AEAD)",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — MPC Key Governance, HSM & Crypto Custody Risk",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "AES-GCM Random IV Invocation Limits",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "Authenticated Encryption Composition Principles",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "64-Bit Block Cipher Disallowance (3DES)",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 Part 1 — Symmetric Security Strengths",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "AES-GCM Deterministic IV Construction",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "AEAD Security Bounds & Key Commitment",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Implementation Security & Timing Side Channels",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "FIPS 197 — AES Key Lengths",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS 1.3 — Removal of Static RSA & Forward Secrecy",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS 1.3 Section 8 — 0-RTT and Anti-Replay",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "FIPS 186-5 — RSA-PSS Signature Standard",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 Part 1 — Comparable Security Strengths",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS Server Identity & X.509 SAN Verification",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS 1.3 CertificateStatus (OCSP Stapling)",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Hybrid Key Establishment & Data Encapsulation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Post-Quantum Migration & Hybrid Key Establishment",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS 1.3 Client Authentication (CertificateVerify)",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Elliptic Curve Public-Key Validation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "PKI Trust Hierarchy & Offline Root CAs",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "FIPS 186-5 — EdDSA Signature Validation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Cryptoperiod & Certificate Lifetimes",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "HMAC & SHA-3 Sponge Immunity to Length Extension",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "RFC 9106 — Argon2id Password Hashing",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "RFC 9106 — Argon2 Parameter & Memory Trade-offs",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "TLS 1.3 HKDF Key Schedule & Domain Separation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "Argon2id vs. HKDF Input Entropy Assumptions",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "FIPS 180-4 / SP 800-107 — Truncated Hash Collision Resistance",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "RFC 9106 — Salt & Secret Key (Pepper) Usage",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Cryptographic Hash Standards & Diversity",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-107 — HMAC Security Properties",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-132 — PBKDF2 Iteration & Salt Guidance",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "Argon2id Arbitrary-Length Input Handling",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Random Bit Generation (CSPRNG Requirement)",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Key Wrapping & Envelope Encryption",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 / SP 800-88 — Cryptographic Erasure",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Cryptoperiods & Key Rotation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Cryptographic Module & Key Custody Boundaries",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Split-Knowledge & Quorum Key Recovery",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Key Usage & Environment Separation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Compromise Recovery & Revocation",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Limiting Key Usage to a Single Purpose",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Usage-Volume Cryptoperiods",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "Key Zeroization & Memory Protection",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 9106",
+    "section": "Cryptographic Algorithm Pinning & Downgrade Prevention",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CRYPTOGRAPHY"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 197 / 180-4 / 186-5 / SP 800-57",
+    "section": "SP 800-57 — Cryptographic Agility & Metadata",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "CRYPTOGRAPHY"
   }

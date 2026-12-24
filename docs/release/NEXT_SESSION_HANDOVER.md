@@ -1,8 +1,8 @@
-# Next Session Handover — Competency Desk (`v1.2.0` -> Wave 4 De-Templating & Sprint 2 SME Execution)
+# Next Session Handover — Competency Desk (`v1.3.0` -> Wave 5 De-Templating & Sprint 2 SME Execution)
 
-1. **Wave 4+ Progressive Replacement Queue (`186` Template Draft Tracks Remaining)**:
-   - Wave 1 (`8` tracks, `434` items), Wave 2 (`12` tracks, `600` items), and Wave 3 (`12` tracks, `600` items) now deliver **`32` Deep-Curated tracks (`1,634` items)** passing `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `crossReuse=0`, `maxBias <= 28%`).
-   - Next batches (`Wave 4` onward) should replace the remaining **`186` Template Draft tracks (`9,300` items)** at **`4–12` tracks per wave** (e.g., `BLOCKCHAIN`, `CRYPTOGRAPHY`, `PSM-III`, `PSPO-II`, `AWS`/`CYBERSEC`/`DAMA-CDMP`/`AGENTIC-AI`), prioritizing high-demand tracks and low-rating (`1–3` star `OPEN`) items from the Google Sheet `Reviews` tab.
+1. **Wave 5+ Progressive Replacement Queue (`174` Template Draft Tracks Remaining)**:
+   - Waves 1–4 now deliver **`44` Deep-Curated tracks (`2,234` items)** passing `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `crossReuse=0`, `maxBias <= 28%`).
+   - Next batches (`Wave 5` onward) should replace the remaining **`174` Template Draft tracks (`8,700` items)** at **`6–12` tracks per wave** (`PgMP`, `PfMP`, `PMI-SP`, `PMI-PBA`, `COMPTIA-CYSA-PLUS`, `GOOGLE-CYBERSEC`, `DATA-ENG`, `MLOPS-LLMOPS`, `SCM`, etc.), prioritizing high-demand tracks and low-rating (`1–3` star `OPEN`) items from the Google Sheet `Reviews` tab.
 2. **Temporal Statutory Reminder (`PP No. 33 Tahun 2026` Effective Date — January 16, 2027)**:
    - **`PP No. 33 Tahun 2026`** (pelaksanaan UU No. 27/2022 PDP) was promulgated July 16, 2026 and **enters into force January 16, 2027** (Art. 225 6-month transition). Current `v1.1.0` wording still notes upcoming entry into force accurately; **schedule an update on/after January 16, 2027** across `UU-PDP-DPO` questions/study guides/reference summaries to reflect `"in force since January 16, 2027"` (preserving the separate `Perpres` mandate notice for `Lembaga PDP` under Art. 58(5) & 61).
 3. **Distribute All `20` Curated SME Review Packs (`SP2-02`)**:

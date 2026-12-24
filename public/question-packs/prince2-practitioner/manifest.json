@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-prince2-practitioner",
   "trackId": "PRINCE2-PRACTITIONER",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "PRINCE2-v7",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "Principles": 5,
     "People": 5,
@@ -15,40 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 17,
+    "practitioner": 21,
+    "advanced": 5,
+    "professional": 7,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 22,
+    "analytical": 6,
+    "conceptual": 17,
+    "quantitative": 5
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 17,
+    "2": 21,
+    "3": 5,
+    "4": 7,
+    "5": 0
   },
-  "compressedSizeBytes": 33228,
-  "uncompressedSizeBytes": 417236,
-  "sha256": "eceff7cf540dd570abb0a16b054a9b4171439007c71ad82fe8bdfd2ee1e200d4",
-  "uncompressedSha256": "d91c936c80d12d311c408a342c4d90fd06ae02d056d0ab01835f9606b36d3a15",
+  "compressedSizeBytes": 61731,
+  "uncompressedSizeBytes": 387528,
+  "sha256": "39ab88cb1be73fde251d94bf08b090263d1104b8af8cc0be78fd0e118b143efc",
+  "uncompressedSha256": "4073e3999af8ccc318e42250ce187e28ff895b304b5aa0a862d0775444451521",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/prince2-practitioner/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/prince2-practitioner/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

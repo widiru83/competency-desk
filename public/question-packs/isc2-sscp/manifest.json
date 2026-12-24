@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-isc2-sscp",
   "trackId": "ISC2-SSCP",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34594,
+  "compressedSizeBytes": 34595,
   "uncompressedSizeBytes": 409405,
-  "sha256": "6a05b47dcc9a9033a42775154859f3c5d5e9ecaa0f792b5034977537bff67b9f",
-  "uncompressedSha256": "2201f91b43a1b645564a26695bf557c20c7948f7b6e5a3589cfa3c71f90ba894",
+  "sha256": "3bf19b978e4be0984126d98e88c86bf3efd58e55c978b2b216cc17ba854d89fb",
+  "uncompressedSha256": "efd712ebceb6e158b463a7656d725088d94fdcc0be2621b1a9b1fb68f364a422",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isc2-sscp/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/isc2-sscp/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

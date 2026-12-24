@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-aws-saa-c03",
   "trackId": "AWS-SAA-C03",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "SAA-C03-2025",
   "effectiveDate": "2025-01-01",
   "learningObjectivesCount": 50,
@@ -36,18 +36,18 @@
   },
   "compressedSizeBytes": 66125,
   "uncompressedSizeBytes": 395402,
-  "sha256": "8819afb4114a9b710b7892d7b980faf5ba03e0e960ce49ccabe38b7e07745c33",
-  "uncompressedSha256": "1302c0f52cd8d04e1920fb19ff3ae3974d80e44741800efd15d01a5da173fd86",
+  "sha256": "aaf667da83b9d3f70a89fe02bf7dfa2ac4326125e524e837a859c57505f35196",
+  "uncompressedSha256": "d08c368e58b1c71a494da1657372fd548cdf654da770f2d4644788ad22f8f3b8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/aws-saa-c03/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/aws-saa-c03/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

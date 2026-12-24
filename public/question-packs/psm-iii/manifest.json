@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-psm-iii",
   "trackId": "PSM-III",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "empiricism": 17,
     "accountabilities": 17,
@@ -14,40 +14,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
+    "foundation": 5,
+    "practitioner": 17,
     "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "professional": 15,
+    "mastery": 5
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
+    "short_case": 6,
+    "situational_judgment": 22,
     "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "quantitative": 6,
+    "conceptual": 6
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
+    "1": 5,
+    "2": 17,
     "3": 8,
-    "4": 5,
-    "5": 3
+    "4": 15,
+    "5": 5
   },
-  "compressedSizeBytes": 32590,
-  "uncompressedSizeBytes": 413776,
-  "sha256": "fa749ce297f282f87822afa0840dfbaf9bd49e8fd48d1a36589832b7bd69edab",
-  "uncompressedSha256": "ee99989c64f1021c41a27a110c0e58a7f7a98bf959a98a5ff7c2901223038b55",
+  "compressedSizeBytes": 65656,
+  "uncompressedSizeBytes": 368313,
+  "sha256": "ae0da43db7ba1a597f66932fd0706f72ba619d29ad565d280ec290e302821636",
+  "uncompressedSha256": "70afd4cdfa8ea7fb85e77910148b342dce6eb80ed476138115b4af4ae3d3abe6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/psm-iii/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/psm-iii/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

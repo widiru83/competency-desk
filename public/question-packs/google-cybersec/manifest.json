@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-google-cybersec",
   "trackId": "GOOGLE-CYBERSEC",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,20 +35,20 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 35344,
+  "compressedSizeBytes": 35345,
   "uncompressedSizeBytes": 436333,
-  "sha256": "f5c5d668a52af3157fbb4da5e396fec40414850ccdda805e44b16cd1f3996181",
-  "uncompressedSha256": "02aae5714db90dd26ec47b60a8971e44f3bc3247f896a707dd4642c0aaa43cf8",
+  "sha256": "4dc9e30f3200fba8645d6fe1f5bcba35af6eba030c6a4cebe9a30b625839305f",
+  "uncompressedSha256": "7b9bd22e9857d8147c226439680f57446262094ca5cdef8dc7ee746cadfafdf5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/google-cybersec/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/google-cybersec/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

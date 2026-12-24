@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-pspo-ii",
   "trackId": "PSPO-II",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "empiricism": 17,
     "accountabilities": 17,
@@ -14,40 +14,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 5,
+    "practitioner": 19,
+    "advanced": 11,
+    "professional": 14,
+    "mastery": 1
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 23,
+    "analytical": 9,
+    "short_case": 3,
+    "quantitative": 7,
+    "conceptual": 8
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 5,
+    "2": 19,
+    "3": 11,
+    "4": 14,
+    "5": 1
   },
-  "compressedSizeBytes": 32720,
-  "uncompressedSizeBytes": 417967,
-  "sha256": "5af8dc29961022ca4f6c5871ab7de0f3ee2ead6a273b54c0358ca07c61f33d68",
-  "uncompressedSha256": "c40790064833fd30731fdd7540454f625b254123788ad64e8332d7efff7d1eb4",
+  "compressedSizeBytes": 66084,
+  "uncompressedSizeBytes": 373575,
+  "sha256": "a189364020347ac40d5dfd9f2a99d4f9672ddfcb427cc8b8d69565b1eee45a53",
+  "uncompressedSha256": "1712f09ad9f47a26d98a25303e32a398b77cdf4fc1f209af688b83ebf86d09b4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pspo-ii/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/pspo-ii/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

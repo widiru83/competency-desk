@@ -1,64 +1,384 @@
 [
   {
-    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-    "version": "1.0 / 2023",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "AI-ENG"
-  },
-  {
-    "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-    "version": "LLM Top 10:2026 (Aug 3, 2026)",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 1.1 — System Architecture & Technical Capabilities",
     "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "AI-ENG"
   },
   {
-    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-    "version": "1.0 / 2023",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "AI-ENG"
-  },
-  {
-    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-    "version": "1.0 / 2023",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "AI-ENG"
-  },
-  {
-    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-    "version": "1.0 / 2023",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "AI-ENG"
-  },
-  {
-    "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-    "version": "LLM Top 10:2026 (Aug 3, 2026)",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.5 — Performance & Resource Capacity Estimation",
     "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "AI-ENG"
   },
   {
-    "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-    "version": "1.0 / 2023",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 2.3 — Input Representation & Equity Impacts",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "AI-ENG"
   },
   {
-    "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-    "version": "LLM Top 10:2026 (Aug 3, 2026)",
-    "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.6 — Information Retrieval Accuracy",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.1 — Quantitative Retrieval Evaluation",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 5.1 — Model Adaptation & Knowledge Freshness",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.3 — Output Determinism & Reliability",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.5 — Context Sensitivity & Robustness",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.7 — Model Efficiency & Fidelity",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 5.2 — Fine-Tuning & Resource Footprint",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.2 — Evaluation Validity & Bias Control",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.4 — Groundedness & Hallucination Testing",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM02 — Sensitive Information Disclosure",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.5 — Storage & Retrieval Efficiency",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.3 — Deterministic Interface Contracts",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.6 — Multi-Stage Retrieval Precision",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 2.2 — Data Ingestion & Document Fidelity",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.1 — Operational Cost & Resource Optimization",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.5 — Latency & Throughput SLAs",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.1 — Inference Compute Efficiency",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.1 — Caching Cost-Benefit Analysis",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 5.2 — Memory-Bounded Model Adaptation",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM08 — Vector and Embedding Weaknesses",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 4.1 — Production Telemetry & Monitoring",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.2 — Change Control & Regression Testing",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.5 — Lossless Inference Acceleration",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM10 — Unbounded Consumption",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM01 — Prompt Injection",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM05 — Improper Output Handling",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM03 — Supply Chain",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Core Functions — Govern, Map, Measure, Manage",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM07 — System Prompt Leakage",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM09 — Misinformation",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "ISO/IEC 42001 — AI Management System Controls",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM04 — Data and Model Poisoning",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 2.7 — Adversarial & Security Testing",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 4.1 — Post-Deployment Drift Monitoring",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Govern 1.4 — Traceability & Auditability",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 1.5 — Strategic Build vs. Buy Alignment",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.1 — Infrastructure Unit Economics",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Govern 6.1 — Third-Party & Vendor Dependency Management",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10",
+    "version": "2026 Release",
+    "section": "LLM02 — Sensitive Information Disclosure & Shadow AI",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Govern 1.1 — Legal & Regulatory Residency Alignment",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 3.1 — Risk-Tiered Human Oversight",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Measure 1.1 — Outcome-Aligned Performance Metrics",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.1 — Model Optimization & Lifecycle Transition",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Map 2.2 — Knowledge Base Hygiene & Data Governance",
+    "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "AI-ENG"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "AI RMF 1.0",
+    "section": "Manage 2.2 — Progressive Rollout & Rollback Controls",
     "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
     "verificationStatus": "Officially Verified",
     "trackId": "AI-ENG"

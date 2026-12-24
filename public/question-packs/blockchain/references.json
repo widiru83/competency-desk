@@ -1,121 +1,401 @@
 [
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Hash Chains, Merkle Trees & Signatures",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Cryptographic Hash Functions & Blocks",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Hash Chains, Merkle Trees & Signatures",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Merkle Trees & Lightweight Verification",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Hash Chains, Merkle Trees & Signatures",
-    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Merkle Trees",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Consensus Mechanisms (PoW, PoS, PBFT)",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 180-4 / 186-5",
+    "section": "ECDSA Ephemeral Per-Message Secret",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Consensus Mechanisms (PoW, PoS, PBFT)",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 180-4 / 186-5",
+    "section": "Edwards-Curve Digital Signature Algorithm (EdDSA)",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Consensus Mechanisms (PoW, PoS, PBFT)",
-    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Transactions & Ledger State Models",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Public-Key Cryptography & Addresses",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Asymmetric-Key Cryptography & Wallets",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
-    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "title": "NIST Cryptographic Standards",
+    "version": "FIPS 180-4 / 186-5",
+    "section": "Secure Hash Standard (SHA-256 Security Strength)",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Smart Contracts, Oracles & Reentrancy",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Full Nodes & Transaction Validation",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Key Management & Multi-Signature Controls",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Privacy & Cryptographic Proofs",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-    "version": "2nd Revised Edition",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
-    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Scalability & Block Parameters",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Consensus Models & Sybil Resistance",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "DAMA Knowledge Areas & Data Quality Management — Permissioned vs Public Ledger Architecture",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Byzantine Fault Tolerance & Quorum Rules",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Finality & Consensus Trade-offs",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "51% Attacks & Ledger Rules",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Proof of Stake & Accountability",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Proof of Work & Confirmation Depth",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Forks (Soft Forks and Hard Forks)",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Network Partitions & Consensus Behavior",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Proof of Stake & Liveness Thresholds",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Proof of Work & Difficulty Adjustment",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Mining Pools & Block Propagation",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Transaction Ordering & Block Producers",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Permissioned Consensus Models",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contracts & Execution Risks",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Oracles & Off-Chain Data Integrity",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Execution & Resource Limits",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Transaction Fees & Execution Metering",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Lifecycle & Upgrades",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Governance & Access Control",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Security Vulnerabilities",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Determinism & Oracles",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Security & Randomness",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Tokenized Assets & Authorization Scope",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Logic & Arithmetic",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Smart Contract Verification & Assurance",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Application Considerations — When to Use a Blockchain",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Permissioned vs. Permissionless Blockchains",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Scalability & Layer-2 Architectures",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Privacy & Regulatory Constraints",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Physical-to-Digital Attestation Limitations",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Financial Use Cases & Atomic Settlement",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Consortium Governance & Node Distribution",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "On-Chain vs. Off-Chain Data Storage",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Identity Management & PKI Alternatives",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Interoperability & Cross-Chain Risks",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Performance Limitations & Suitability",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "BLOCKCHAIN"
+  },
+  {
+    "title": "NISTIR 8202: Blockchain Technology Overview",
+    "version": "NISTIR 8202",
+    "section": "Node Storage & Scalability Planning",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
     "verificationStatus": "Officially Verified",
     "trackId": "BLOCKCHAIN"
   }

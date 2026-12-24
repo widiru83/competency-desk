@@ -1,32 +1,336 @@
 [
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Empiricism & Scrum Theory",
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Theory — Empiricism",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSM-III"
   },
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Accountabilities & Self-Management",
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Artifacts — Integrated Increment",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSM-III"
   },
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Quantitative Analysis",
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Scrum Events Using Kanban — Daily Scrum",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSM-III"
   },
   {
-    "title": "The Scrum Guide: The Definitive Guide to Scrum — The Rules of the Game",
-    "version": "November 2020",
-    "section": "Scrum Empiricism, Accountabilities & Artifacts — Value, Flow & Product Delivery",
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow-Based Perspective — Little’s Law",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Measuring Value — Key Value Areas",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Events — Nexus Sprint Planning",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow Metrics — Throughput & SLE",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Events — Nexus Sprint Review",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Values",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — The Sprint",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Introduction to Evidence-Based Management",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Events — Nexus Daily Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Practices — Improving the Workflow",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Events — Nexus Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Artifact: Increment — Commitment: Definition of Done",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Scrum Master",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Roles — Nexus Integration Team",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Developers & Scrum Master",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Team — Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Roles — Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow Metrics",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Artifacts",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow-Based Perspective",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Artifact: Sprint Backlog — Commitment: Sprint Goal",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Introduction to Nexus",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Ability-to-Innovate (A2I)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Artifact: Product Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Flow Metrics — Cycle Time",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Practices — Controlling WIP",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Time-to-Market (T2M)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Current Value (CV)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Scrum Events — Sprint Review",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Introduction to Nexus — Nexus and Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Practices — Controlling Work in Progress",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Practices — Active Management of Items",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Ability-to-Innovate (A2I) — Innovation Rate",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Nexus Guide",
+    "version": "2021",
+    "section": "Nexus Artifacts — Nexus Sprint Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Kanban Guide for Scrum Teams",
+    "version": "2021",
+    "section": "Kanban Practices — Defining and Visualizing Workflow",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "The Scrum Guide",
+    "version": "2020",
+    "section": "Artifact: Product Backlog — Commitment: Product Goal",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PSM-III"
+  },
+  {
+    "title": "Evidence-Based Management Guide",
+    "version": "2024",
+    "section": "Experimenting to Improve",
     "url": "https://scrumguides.org/scrum-guide.html",
     "verificationStatus": "Officially Verified",
     "trackId": "PSM-III"

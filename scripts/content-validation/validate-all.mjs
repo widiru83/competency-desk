@@ -32,6 +32,18 @@ import { UIUX_PRODUCT_DESIGN_QUESTIONS } from '../../content/question-sources/ui
 import { DIGITAL_MKT_ANALYTICS_QUESTIONS } from '../../content/question-sources/digital-mkt-analytics.mjs';
 import { BASIC_CHIP_QUESTIONS } from '../../content/question-sources/basic-chip.mjs';
 import { ANTIVIRUS_EDR_QUESTIONS } from '../../content/question-sources/antivirus-edr.mjs';
+import { BLOCKCHAIN_QUESTIONS } from '../../content/question-sources/blockchain.mjs';
+import { CRYPTOGRAPHY_QUESTIONS } from '../../content/question-sources/cryptography.mjs';
+import { AI_ENG_QUESTIONS } from '../../content/question-sources/ai-eng.mjs';
+import { AGENTIC_AI_QUESTIONS } from '../../content/question-sources/agentic-ai.mjs';
+import { ISACA_CISA_QUESTIONS } from '../../content/question-sources/isaca-cisa.mjs';
+import { ISO_27001_LA_QUESTIONS } from '../../content/question-sources/iso-27001-la.mjs';
+import { PSPO_II_QUESTIONS } from '../../content/question-sources/pspo-ii.mjs';
+import { PSM_III_QUESTIONS } from '../../content/question-sources/psm-iii.mjs';
+import { PMI_RMP_QUESTIONS } from '../../content/question-sources/pmi-rmp.mjs';
+import { PRINCE2_PRACTITIONER_QUESTIONS } from '../../content/question-sources/prince2-practitioner.mjs';
+import { DAMA_CDMP_QUESTIONS } from '../../content/question-sources/dama-cdmp.mjs';
+import { ISC2_CCSP_QUESTIONS } from '../../content/question-sources/isc2-ccsp.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -70,6 +82,18 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'DIGITAL-MKT-ANALYTICS', questions: remediateTrackQuestions(DIGITAL_MKT_ANALYTICS_QUESTIONS) },
   { trackId: 'BASIC-CHIP', questions: remediateTrackQuestions(BASIC_CHIP_QUESTIONS) },
   { trackId: 'ANTIVIRUS-EDR', questions: remediateTrackQuestions(ANTIVIRUS_EDR_QUESTIONS) },
+  { trackId: 'BLOCKCHAIN', questions: remediateTrackQuestions(BLOCKCHAIN_QUESTIONS) },
+  { trackId: 'CRYPTOGRAPHY', questions: remediateTrackQuestions(CRYPTOGRAPHY_QUESTIONS) },
+  { trackId: 'AI-ENG', questions: remediateTrackQuestions(AI_ENG_QUESTIONS) },
+  { trackId: 'AGENTIC-AI', questions: remediateTrackQuestions(AGENTIC_AI_QUESTIONS) },
+  { trackId: 'ISACA-CISA', questions: remediateTrackQuestions(ISACA_CISA_QUESTIONS) },
+  { trackId: 'ISO-27001-LA', questions: remediateTrackQuestions(ISO_27001_LA_QUESTIONS) },
+  { trackId: 'PSPO-II', questions: remediateTrackQuestions(PSPO_II_QUESTIONS) },
+  { trackId: 'PSM-III', questions: remediateTrackQuestions(PSM_III_QUESTIONS) },
+  { trackId: 'PMI-RMP', questions: remediateTrackQuestions(PMI_RMP_QUESTIONS) },
+  { trackId: 'PRINCE2-PRACTITIONER', questions: remediateTrackQuestions(PRINCE2_PRACTITIONER_QUESTIONS) },
+  { trackId: 'DAMA-CDMP', questions: remediateTrackQuestions(DAMA_CDMP_QUESTIONS) },
+  { trackId: 'ISC2-CCSP', questions: remediateTrackQuestions(ISC2_CCSP_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

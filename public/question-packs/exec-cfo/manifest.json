@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-cfo",
   "trackId": "EXEC-CFO",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33875,
   "uncompressedSizeBytes": 431719,
-  "sha256": "d53fd9f6295100bdb57b3c93bcafc9f22d31ba79baff57f150fdab46ac83dbfb",
-  "uncompressedSha256": "f29c9d9c5ffbebe858dbb6a9fd2f8d0e230a1a20041879a8f6614275d71efeed",
+  "sha256": "85628acca80f37e186e22db6b081c8194db038c3eb6527cfcb5c00cd2085c123",
+  "uncompressedSha256": "101a2e16d6422386f70f81a6542ddc4919186b0dba4a7d10ba4175cc3b586ada",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-cfo/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/exec-cfo/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

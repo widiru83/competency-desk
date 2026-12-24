@@ -1,40 +1,400 @@
 [
   {
-    "title": "PRINCE2 7 Managing Successful Projects — Official Syllabus & Manual Metadata",
+    "title": "PRINCE2 7 Managing Successful Projects",
     "version": "7th Edition",
-    "section": "PRINCE2 7 Principles, People, Practices & Processes — Applying Principles",
+    "section": "Principles — Ensure Continued Business Justification",
     "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
     "verificationStatus": "Officially Verified",
     "trackId": "PRINCE2-PRACTITIONER"
   },
   {
-    "title": "PRINCE2 7 Managing Successful Projects — Official Syllabus & Manual Metadata",
+    "title": "PRINCE2 7 Managing Successful Projects",
     "version": "7th Edition",
-    "section": "PRINCE2 7 Principles, People, Practices & Processes — Applying People",
+    "section": "Principles — Learn from Experience",
     "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
     "verificationStatus": "Officially Verified",
     "trackId": "PRINCE2-PRACTITIONER"
   },
   {
-    "title": "PRINCE2 7 Managing Successful Projects — Official Syllabus & Manual Metadata",
+    "title": "PRINCE2 7 Managing Successful Projects",
     "version": "7th Edition",
-    "section": "PRINCE2 7 Principles, People, Practices & Processes — Applying Practices",
+    "section": "Principles — Manage by Stages",
     "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
     "verificationStatus": "Officially Verified",
     "trackId": "PRINCE2-PRACTITIONER"
   },
   {
-    "title": "PRINCE2 7 Managing Successful Projects — Official Syllabus & Manual Metadata",
+    "title": "PRINCE2 7 Managing Successful Projects",
     "version": "7th Edition",
-    "section": "PRINCE2 7 Principles, People, Practices & Processes — Quantitative Analysis",
+    "section": "Principles — Focus on Products",
     "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
     "verificationStatus": "Officially Verified",
     "trackId": "PRINCE2-PRACTITIONER"
   },
   {
-    "title": "PRINCE2 7 Managing Successful Projects — Official Syllabus & Manual Metadata",
+    "title": "PRINCE2 7 Managing Successful Projects",
     "version": "7th Edition",
-    "section": "PRINCE2 7 Principles, People, Practices & Processes — Applying Processes",
+    "section": "Principles — Tailor to Suit the Project",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "People — Leading Successful Change",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "People — Leading Across Organizational Boundaries",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "People — Leading Successful Teams and Psychological Safety",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "People — Communication and Distributed Collaboration",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "People — Building Capability and Culture",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Business Case (Benefits Realization)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Sustainability Performance Targets and Tolerances",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Organizing (Project Board Roles)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Organizing (Project Assurance)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Issues (Change Authority and Change Budget)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Plans (Product-Based Planning)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Plans (Exception Plan)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Quality (Quality Register)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Quality (Quality Review Technique)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Risk (Risk Budget)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Risk and Issues Alignment",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Issues (Types of Issues)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Issues (Concessions)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Issues (Baseline and Configuration Management)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Progress (Tolerances and Exception Reporting)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Progress (Time-Driven vs Event-Driven Controls)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Progress (Work Package Escalation)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Progress (Tailoring Progress for Agile)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Business Case (Investment Appraisal)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Organizing (Project Support)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Plans (Commercial Considerations)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Risk (Response Strategies)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Digital and Data Management",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Introduction to the Seven Performance Aspects",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Practices — Plans (Scope Tolerance and Prioritization)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Starting Up a Project",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Directing a Project",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Initiating a Project",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Controlling a Stage (Authorize a Work Package)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Managing Product Delivery",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Managing a Stage Boundary",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Managing a Stage Boundary (Produce an Exception Plan)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Closing a Project (Prepare Premature Closure)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Closing a Project (Hand Over Products)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Controlling a Stage (Capture and Examine Issues)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Directing a Project (Authorize Project Closure)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Initiating a Project (Management Approaches)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Controlling a Stage (Take Corrective Action)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Directing a Project (Give Ad-Hoc Direction)",
+    "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PRINCE2-PRACTITIONER"
+  },
+  {
+    "title": "PRINCE2 7 Managing Successful Projects",
+    "version": "7th Edition",
+    "section": "Processes — Starting Up a Project (Project Mandate)",
     "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
     "verificationStatus": "Officially Verified",
     "trackId": "PRINCE2-PRACTITIONER"

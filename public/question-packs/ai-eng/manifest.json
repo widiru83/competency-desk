@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-ai-eng",
   "trackId": "AI-ENG",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-24T06:16:49.281Z",
+  "version": "1.3.0",
+  "publishedAt": "2026-12-24T06:45:13.462Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "foundations": 15,
     "engineering": 13,
@@ -15,40 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
+    "foundation": 12,
+    "practitioner": 29,
+    "advanced": 4,
     "professional": 5,
-    "mastery": 3
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 13,
+    "quantitative": 6,
+    "analytical": 6,
+    "situational_judgment": 23,
+    "short_case": 2
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
+    "1": 12,
+    "2": 29,
+    "3": 4,
     "4": 5,
-    "5": 3
+    "5": 0
   },
-  "compressedSizeBytes": 33934,
-  "uncompressedSizeBytes": 413497,
-  "sha256": "b04174860b48625fe6e2a3303bc5013bf70b04b57df61cafbd699856f84e863a",
-  "uncompressedSha256": "1484575ee5ade653d34bd2d201af208895a801f82ca71d13f20825e09028cb8d",
+  "compressedSizeBytes": 64649,
+  "uncompressedSizeBytes": 358836,
+  "sha256": "0c6d25ce92932f7374d6d3caaaf07f92cb3b421115230c166b5684693fdb2602",
+  "uncompressedSha256": "895f1ee825d28e207d58369d134013e70bed669f6ef14feac8638fddedafa689",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ai-eng/questions-v1.2.0.json.gz",
+  "downloadPath": "question-packs/ai-eng/questions-v1.3.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "date": "2026-12-24",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

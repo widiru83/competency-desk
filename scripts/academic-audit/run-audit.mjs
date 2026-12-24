@@ -41,6 +41,18 @@ const CURATED_TRACKS = new Set([
   'DIGITAL-MKT-ANALYTICS',
   'BASIC-CHIP',
   'ANTIVIRUS-EDR',
+  'BLOCKCHAIN',
+  'CRYPTOGRAPHY',
+  'AI-ENG',
+  'AGENTIC-AI',
+  'ISACA-CISA',
+  'ISO-27001-LA',
+  'PSPO-II',
+  'PSM-III',
+  'PMI-RMP',
+  'PRINCE2-PRACTITIONER',
+  'DAMA-CDMP',
+  'ISC2-CCSP',
 ]);
 
 function normText(text) {

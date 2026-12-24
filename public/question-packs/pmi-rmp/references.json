@@ -1,49 +1,401 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Risk Strategy and Planning",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Risk Appetite, Tolerance, and Thresholds",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-RMP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Risk Identification",
-    "url": "https://www.pmi.org/standards",
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Management — Risk Management Plan Contents",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-RMP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Risk Report and Overall Project Risk",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-RMP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Risk Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Critical Success Factors — Stakeholder Risk Attitudes",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-RMP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Risk Response",
-    "url": "https://www.pmi.org/standards",
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Management — Risk Breakdown Structure",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-RMP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Monitor and Close Risks",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Risk Roles and Responsibilities",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Management — Enterprise Environmental Factors",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Contingency and Management Reserves",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Tailoring for Adaptive and Hybrid Environments",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Critical Success Factors — Open and Honest Communication",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Management — Budgeting and Timing Protocols",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — Risk Metalanguage (Cause–Risk–Effect)",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Assumption and Constraint Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — Delphi Technique",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — Root Cause and Diagramming Techniques",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Root Cause Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — SWOT Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Prompt Lists",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — Documentation Reviews",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Emergent Risks and Iterative Identification",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — Expert Interviews and Bias Reduction",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Team-Based Identification Techniques",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Identify Risks — Outputs to the Risk Register",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Qualitative Risk Analysis — Risk Data Quality Assessment",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Qualitative Assessment Beyond Probability and Impact",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Expected Monetary Value",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Decision Tree Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Probability Distributions",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Monte Carlo Simulation and S-Curves",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Sensitivity Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Correlation and Dependency Modeling",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Schedule Network Merge Bias",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Tailoring Quantitative Risk Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Risk Representation (Bubble Charts)",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Perform Quantitative Risk Analysis — Criticality Index",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Strategies for Threats",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Responses — Strategies for Positive Risks (Opportunities)",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Escalate Strategy",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Responses — Residual and Secondary Risks",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Responses — Contingency and Fallback Plans",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Plan Risk Responses — Cost-Effectiveness of Responses",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Implementing Risk Responses",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Monitor and Control Risks — Risk Audits",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Reserve Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Monitor and Control Risks — Monitoring Triggers",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Monitor and Control Risks — Workarounds and Change Control",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Technical Performance Analysis",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Monitor and Control Risks — Risk Closure and Reserve Review",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Risk Management — Risk Reviews and Meetings",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-RMP"
+  },
+  {
+    "title": "Practice Standard for Project Risk Management",
+    "version": "2009",
+    "section": "Monitor and Control Risks — Updating Organizational Process Assets",
+    "url": "https://www.pmi.org/certifications/risk-management-rmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-RMP"
   }

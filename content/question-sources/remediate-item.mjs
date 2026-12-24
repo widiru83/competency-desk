@@ -15,6 +15,21 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE4_TRACKS = new Set([
+  'BLOCKCHAIN',
+  'CRYPTOGRAPHY',
+  'AI-ENG',
+  'AGENTIC-AI',
+  'ISACA-CISA',
+  'ISO-27001-LA',
+  'PSPO-II',
+  'PSM-III',
+  'PMI-RMP',
+  'PRINCE2-PRACTITIONER',
+  'DAMA-CDMP',
+  'ISC2-CCSP',
+]);
+
 const WAVE3_TRACKS = new Set([
   'AZURE-AZ-104',
   'EXCEL-SQL-MODELING',
@@ -176,12 +191,12 @@ function resolveSubstantiveReferences(q) {
     if (refs.length === 0 || /power bi|pl-300|pro|ppu|capacity|fabric|app|workspace|bookmark|slicer|q&a|alt text|tab order|licensing|stakeholder/i.test(`${title} ${q.stem?.en ?? ''}`)) {
       refs.unshift('REF-MS-PL300-LEARN');
     }
-  } else if (WAVE3_TRACKS.has(track)) {
-    // Wave 3: exactly one primary reference resolved from the authored source title (no padding).
+  } else if (WAVE3_TRACKS.has(track) || WAVE4_TRACKS.has(track)) {
+    // Wave 3 & 4: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
-    else if (track === 'PRINCE2-FOUNDATION') pick('REF-PEOPLECERT-PRINCE2-7');
+    else if (track === 'PRINCE2-FOUNDATION' || track === 'PRINCE2-PRACTITIONER') pick('REF-PEOPLECERT-PRINCE2-7');
     else if (track === 'BASIC-CHIP') pick(/nist/.test(t) ? 'REF-NIST-CRYPTO-SUITE' : 'REF-IEEE-SEMICONDUCTOR-CHIP');
     else if (track === 'PSPO-I') pick(/evidence-based/.test(t) ? 'REF-SCRUM-EBM-2024' : 'REF-SCRUM-GUIDE-2020');
     else if (track === 'IIBA-CBAP') {
@@ -189,7 +204,18 @@ function resolveSubstantiveReferences(q) {
       else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
       else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
       else pick('REF-IIBA-BABOK-V3');
-    } else if (/800-53/.test(t)) pick('REF-NIST-SP800-53R5');
+    } else if (/nistir 8202|blockchain/.test(t)) pick('REF-NIST-8202-BLOCKCHAIN');
+    else if (/nist cryptographic/.test(t)) pick('REF-NIST-CRYPTO-SUITE');
+    else if (/ietf security/.test(t)) pick('REF-IETF-RFC-SEC');
+    else if (/nist ai rmf/.test(t)) pick('REF-NIST-AI-RMF-ISO42001');
+    else if (/owasp genai llm/.test(t)) pick('REF-OWASP-LLM-2026');
+    else if (/evidence-based/.test(t)) pick('REF-SCRUM-EBM-2024');
+    else if (/kanban guide/.test(t)) pick('REF-SCRUM-KANBAN-2021');
+    else if (/nexus guide/.test(t)) pick('REF-SCRUM-NEXUS-2021');
+    else if (/scrum guide/.test(t)) pick('REF-SCRUM-GUIDE-2020');
+    else if (/project risk/.test(t)) pick('REF-PMI-RISK-2009');
+    else if (/pmbok/.test(t)) pick('REF-PMI-PMBOK-8ED-2025');
+    else if (/800-53/.test(t)) pick('REF-NIST-SP800-53R5');
     else if (/800-61/.test(t)) pick('REF-NIST-SP800-61R2');
     else if (/800-83/.test(t)) pick('REF-NIST-SP800-83-MALWARE');
     else if (/800-207/.test(t)) pick('REF-NIST-SP800-207');
@@ -270,10 +296,11 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3 & 4 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
+    !WAVE4_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -450,6 +477,18 @@ function buildDisciplineApplication(q) {
     'DIGITAL-MKT-ANALYTICS': ['growth marketers measuring incremental, consent-compliant campaign results', 'pemasar digital dalam mengukur hasil kampanye yang inkremental dan patuh persetujuan'],
     'BASIC-CHIP': ['hardware engineers reasoning about power, timing, pipelines, and hardware trust', 'insinyur perangkat keras dalam menganalisis daya, timing, pipeline, dan keamanan perangkat keras'],
     'ANTIVIRUS-EDR': ['endpoint defenders tuning detection, containment, and ransomware recovery', 'tim pertahanan endpoint dalam menyetel deteksi, penahanan, dan pemulihan ransomware'],
+    'BLOCKCHAIN': ['distributed ledger engineers evaluating consensus, smart contract safety, and enterprise fit', 'insinyur ledger terdistribusi dalam menilai konsensus, keamanan kontrak pintar, dan kecocokan arsitektur'],
+    'CRYPTOGRAPHY': ['security engineers selecting AEAD ciphers, PKI, KDFs, and KMS custody controls', 'insinyur keamanan dalam memilih sandi AEAD, PKI, KDF, dan tata kelola kunci KMS'],
+    'AI-ENG': ['AI engineers designing RAG pipelines, evaluation harnesses, and NIST AI RMF controls', 'insinyur AI dalam merancang pipeline RAG, kerangka evaluasi, dan kontrol NIST AI RMF'],
+    'AGENTIC-AI': ['agent architects bounding tool autonomy, state loops, and OWASP Excessive Agency', 'arsitek agen AI dalam membatasi otonomi alat, loop status, dan risiko OWASP Excessive Agency'],
+    'ISACA-CISA': ['IS auditors planning risk-based engagements, sampling, and control assurance', 'auditor sistem informasi dalam merencanakan audit berbasis risiko, sampling, dan asuransi kontrol'],
+    'ISO-27001-LA': ['ISMS lead auditors evaluating risk assessments, SoA justification, and corrective actions', 'auditor utama ISMS dalam mengevaluasi penilaian risiko, justifikasi SoA, dan tindakan korektif'],
+    'PSPO-II': ['experienced Product Owners balancing EBM outcomes, pricing, and stakeholder trade-offs', 'Product Owner berpengalaman dalam menyeimbangkan hasil EBM, strategi nilai, dan pemangku kepentingan'],
+    'PSM-III': ['mastery-level Scrum Masters coaching multi-team Nexus scaling and organizational empiricism', 'Scrum Master tingkat ahli dalam membimbing penskalaan Nexus dan empirisme organisasi'],
+    'PMI-RMP': ['project risk specialists modeling EMV, Monte Carlo reserves, and response ownership', 'spesialis risiko proyek dalam memodelkan EMV, cadangan Monte Carlo, dan akuntabilitas respons'],
+    'PRINCE2-PRACTITIONER': ['PRINCE2 practitioners tailoring principles, tolerances, and stage boundaries', 'praktisi PRINCE2 dalam menyesuaikan prinsip, toleransi, dan batas tahap proyek'],
+    'DAMA-CDMP': ['data management leads governing master data, lineage, quality, and UU PDP privacy', 'praktisi manajemen data dalam mengelola master data, lineage, kualitas, dan privasi UU PDP'],
+    'ISC2-CCSP': ['cloud security architects securing IaaS/PaaS/SaaS data lifecycles and KMS custody', 'arsitek keamanan cloud dalam mengamankan siklus data IaaS/PaaS/SaaS dan hak asuh kunci KMS'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];
