@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-uu-pdp-dpo",
   "trackId": "UU-PDP-DPO",
-  "version": "1.3.0",
-  "publishedAt": "2026-12-24T06:45:13.462Z",
+  "version": "1.4.0",
+  "publishedAt": "2026-12-27T23:04:56.848Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -36,19 +36,19 @@
   },
   "compressedSizeBytes": 69632,
   "uncompressedSizeBytes": 398164,
-  "sha256": "05a17b6f2f30ab0f54362b7a353b02e9ae619c492c32407a1c19aed6ee0f2b97",
-  "uncompressedSha256": "a9de7939891081e701e0dc531ccdb2c8a3db82bc37732b95ae183b92a122755a",
+  "sha256": "92cbc2e22b4ad8be11fc16654b7d1ff156c3a3ddc236068ecc499b05bc87ece3",
+  "uncompressedSha256": "b354d680edd3e02fc7be6f6a5989d491628e85edae983f7c3d2e13d40315b90d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/uu-pdp-dpo/questions-v1.3.0.json.gz",
+  "downloadPath": "question-packs/uu-pdp-dpo/questions-v1.4.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.3.0",
-      "date": "2026-12-24",
+      "version": "1.4.0",
+      "date": "2026-12-27",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

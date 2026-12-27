@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-isaca-crisc",
   "trackId": "ISACA-CRISC",
-  "version": "1.3.0",
-  "publishedAt": "2026-12-24T06:45:13.462Z",
+  "version": "1.4.0",
+  "publishedAt": "2026-12-27T23:04:56.848Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance_risk": 13,
     "architecture_eng": 13,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 8,
+    "practitioner": 24,
+    "advanced": 6,
+    "professional": 11,
+    "mastery": 1
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 20,
+    "quantitative": 8,
+    "conceptual": 13,
+    "short_case": 4,
+    "analytical": 5
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 8,
+    "2": 24,
+    "3": 6,
+    "4": 11,
+    "5": 1
   },
-  "compressedSizeBytes": 34347,
-  "uncompressedSizeBytes": 409557,
-  "sha256": "4f8a2e8944dce5c2659d34ab9842de072c92ec78be1b6e1d008291644993899c",
-  "uncompressedSha256": "eec40d6b46639ce37d3c8800447e161dd3aa85ee7bc49979fe14462c18936c94",
+  "compressedSizeBytes": 66879,
+  "uncompressedSizeBytes": 381045,
+  "sha256": "1e3df166f810d1145b46789a6f4c6507be4c6dcb87cd7814eff24a0ea992de9f",
+  "uncompressedSha256": "4e84238aef8cfa9e7acdf9d76c78e55fb6b5b11a9818c5bab1cdb268a9d23b09",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isaca-crisc/questions-v1.3.0.json.gz",
+  "downloadPath": "question-packs/isaca-crisc/questions-v1.4.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.3.0",
-      "date": "2026-12-24",
+      "version": "1.4.0",
+      "date": "2026-12-27",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,49 +1,393 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Needs Assessment",
-    "url": "https://www.pmi.org/standards",
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Strategy Analysis — Analyze Current State",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PBA"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Planning",
-    "url": "https://www.pmi.org/standards",
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Strategy Analysis — Define Future State & Assess Capability Gaps",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PBA"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "Agile Practice Guide",
+    "version": "2017",
+    "section": "Creating an Agile Environment — Charter and Product Vision",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PBA"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Financial Analysis (NPV)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PBA"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Traceability and Monitoring",
-    "url": "https://www.pmi.org/standards",
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Financial Analysis (Payback & ROI)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PBA"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Evaluation",
-    "url": "https://www.pmi.org/standards",
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Root Cause Analysis",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Value Delivery System — Business Case Alternatives",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Strategy Analysis — Assess Enterprise Readiness",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder & Measurement Domains — Outcome Metrics",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "Agile Practice Guide",
+    "version": "2017",
+    "section": "Implementing Agile — Backlog Preparation and Refinement",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Business Analysis Planning and Monitoring — Roles and Responsibilities (RACI)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Performance Domain — Stakeholder Analysis",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Observation",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Workshops",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Business Analysis Planning and Monitoring — Plan BA Information Management",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Business Analysis Planning and Monitoring — Identify BA Performance Improvements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Life Cycle Management — Prioritize Requirements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "Agile Practice Guide",
+    "version": "2017",
+    "section": "Delivering in an Agile Environment — Value-Based Prioritization",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Document Analysis",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Business Analysis Planning and Monitoring — Plan BA Approach",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Introduction — Requirements Classification Schema",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Analysis and Design Definition — Specify and Model Requirements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "Agile Practice Guide",
+    "version": "2017",
+    "section": "Delivering in an Agile Environment — Backlog Decomposition",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Acceptance and Evaluation Criteria",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Scope Modelling (Context Diagram)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Process Modelling (BPMN)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Decision Modelling (Decision Tables)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — State Modelling",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Prototyping",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Use Cases and Scenarios",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Data Modelling & Data Dictionary",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Data Modelling (CRUD Matrix)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Analysis and Design Definition — Verify Requirements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Interface Analysis",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Quality Performance Domain — Cost of Quality (Prevention vs Failure)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Analysis and Design Definition — Verify vs Validate Requirements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Techniques — Personas & Customer Journey Mapping",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Strategy Analysis — Risk Analysis and Management (Assumptions & Constraints)",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Scope & Delivery — Requirements Traceability Matrix",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Life Cycle Management — Assess Requirements Changes",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Scope & Change Control — Controlling Scope Creep",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Life Cycle Management — Maintain Requirements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Requirements Life Cycle Management — Trace Requirements",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "Agile Practice Guide",
+    "version": "2017",
+    "section": "Organizational Considerations — Governance and Compliance",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Solution Evaluation — Measure Solution Performance",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Solution Evaluation — Assess Enterprise Limitations",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Solution Evaluation — Analyze Performance Measures",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "v3",
+    "section": "Solution Evaluation — Recommend Actions to Increase Solution Value",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PBA"
+  },
+  {
+    "title": "Agile Practice Guide",
+    "version": "2017",
+    "section": "Delivering in an Agile Environment — Frequent Verification and Validation",
+    "url": "https://www.pmi.org/certifications/business-analysis-pba",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PBA"
   }

@@ -35,14 +35,14 @@ const NEW_REFS = [
 ];
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.3.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.4.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.3.0 Wave 3 Curated Expansion (12 New Tracks -> 32 Total / 1,634 Items)', () => {
+describe('v1.4.0 Wave 3 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
   it('registers 32 Deep-Curated tracks (1,634 items) and 186 Template Drafts (9,300 items) with 0/10,934 promoted', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(32);
     for (const tid of WAVE_3) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
@@ -134,17 +134,17 @@ describe('v1.3.0 Wave 3 Curated Expansion (12 New Tracks -> 32 Total / 1,634 Ite
     expect(refIdsOf('PRINCE2-FOUNDATION')).toEqual(new Set(['REF-PEOPLECERT-PRINCE2-7']));
   });
 
-  it('renders Deep-Curated badge for AZURE-AZ-104 and Template Draft badge for PgMP', () => {
+  it('renders Deep-Curated badge for AZURE-AZ-104 and Template Draft badge for PMI-CP', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'AZURE-AZ-104', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'PgMP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'PMI-CP', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-AZURE-AZ-104')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-PgMP')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-PMI-CP')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

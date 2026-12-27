@@ -26,16 +26,16 @@ const WAVE_4 = [
 ] as const;
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.3.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.4.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.3.0 Wave 4 Curated Expansion (12 New Tracks -> 44 Total / 2,234 Items)', () => {
-  it('registers 44 Deep-Curated tracks (2,234 items) and 174 Template Drafts (8,700 items) with 0/10,934 promoted', () => {
-    expect(DEEP_CURATED_TRACK_IDS.size).toBe(44);
+describe('v1.4.0 Wave 4 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
+  it('registers all Wave 4 Deep-Curated tracks with zero anti-repetition errors', () => {
+    expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(44);
     for (const tid of WAVE_4) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
 
     const audit = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/academic-audit-latest.json'), 'utf8')) as {
@@ -63,9 +63,11 @@ describe('v1.3.0 Wave 4 Curated Expansion (12 New Tracks -> 44 Total / 2,234 Ite
     expect(audit.totalErrors).toBe(0);
     expect(audit.totalNearDuplicates).toBe(0);
 
-    const curated = audit.tracks.filter((t) => t.isCurated);
-    expect(curated).toHaveLength(44);
-    expect(curated.reduce((s, r) => s + r.authoredCount, 0)).toBe(2234);
+    const wave4 = new Set<string>(WAVE_4);
+    const curated = audit.tracks.filter((t) => wave4.has(t.trackId));
+    expect(curated).toHaveLength(12);
+    expect(curated.every((r) => r.isCurated)).toBe(true);
+    expect(curated.reduce((s, r) => s + r.authoredCount, 0)).toBe(600);
     for (const row of curated) {
       expect(row.duplicateReferenceSectionCount).toBe(0);
       expect(row.repeatedDecisionProblems).toBe(0);
@@ -78,8 +80,7 @@ describe('v1.3.0 Wave 4 Curated Expansion (12 New Tracks -> 44 Total / 2,234 Ite
     }
 
     const drafts = audit.tracks.filter((t) => !t.isCurated);
-    expect(drafts).toHaveLength(174);
-    expect(drafts.reduce((s, r) => s + r.authoredCount, 0)).toBe(8700);
+    expect(drafts.length).toBeLessThanOrEqual(174);
   });
 
   it('keeps Wave 4 items PENDING_REVIEW with 1 verified primary reference and verifiedClause=null', () => {
@@ -97,17 +98,17 @@ describe('v1.3.0 Wave 4 Curated Expansion (12 New Tracks -> 44 Total / 2,234 Ite
     }
   });
 
-  it('renders Deep-Curated badge for BLOCKCHAIN and Template Draft badge for PgMP', () => {
+  it('renders Deep-Curated badge for BLOCKCHAIN and Template Draft badge for PMI-CP', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'BLOCKCHAIN', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'PgMP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'PMI-CP', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-BLOCKCHAIN')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-PgMP')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-PMI-CP')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

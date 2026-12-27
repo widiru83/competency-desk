@@ -1,6 +1,6 @@
-# Curriculum Coverage & Pilot Inventory (`v1.2.0`)
+# Curriculum Coverage & Pilot Inventory (`v1.4.0`)
 
-## Deep-Curated Non-Templated Packages (`32` Tracks / `1,634` Items)
+## Deep-Curated Non-Templated Packages (`49` Tracks / `2,484` Items)
 
 | Track ID | Track Name | Authored Items | Learning Objectives | QA & Anti-Repetition Status | Review & Empirical Status |
 |---|---|---:|---|---|---|
@@ -36,8 +36,25 @@
 | `DIGITAL-MKT-ANALYTICS` *(Wave 3E)* | Digital Marketing Analytics & Experimentation | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 | `BASIC-CHIP` *(Wave 3F)* | Semiconductor Physics, Digital Logic & CPU Pipeline | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 | `ANTIVIRUS-EDR` *(Wave 3F)* | Endpoint Detection, Antivirus & Ransomware IR | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `BLOCKCHAIN` *(Wave 4A)* | Blockchain Architecture & Distributed Ledgers | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `CRYPTOGRAPHY` *(Wave 4A)* | Applied Cryptography & Key Management | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `AI-ENG` *(Wave 4B)* | AI Engineering & Evaluation Harnesses | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `AGENTIC-AI` *(Wave 4B)* | Agentic AI Architecture & Safety Guardrails | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ISACA-CISA` *(Wave 4C)* | Certified Information Systems Auditor (CISA) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=2` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ISO-27001-LA` *(Wave 4C)* | ISO/IEC 27001 Lead Auditor | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=2` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PSPO-II` *(Wave 4D)* | Professional Scrum Product Owner II | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PSM-III` *(Wave 4D)* | Professional Scrum Master III | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PMI-RMP` *(Wave 4E)* | PMI Risk Management Professional (PMI-RMP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PRINCE2-PRACTITIONER` *(Wave 4E)* | PRINCE2 7 Practitioner | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=2` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `DAMA-CDMP` *(Wave 4F)* | Certified Data Management Professional (CDMP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ISC2-CCSP` *(Wave 4F)* | Certified Cloud Security Professional (CCSP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PgMP` *(Wave 5)* | Program Management Professional (PgMP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PfMP` *(Wave 5)* | Portfolio Management Professional (PfMP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PMI-SP` *(Wave 5)* | PMI Scheduling Professional (PMI-SP) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PMI-PBA` *(Wave 5)* | PMI Professional in Business Analysis (PMI-PBA) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ISACA-CRISC` *(Wave 5)* | Certified in Risk and Information Systems Control (CRISC) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=28.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 
 ## Full Catalog Inventory (`218` Downloadable Packs / `10,934` Bilingual Items)
 - **Total Tracks**: `218` (`200` core certification, competency, IT/Business academic, and executive tracks + `#201–#204` emerging tech + `#205–#210` Indonesian regulatory/competency + `#211–#218` ProKanban/global skill tracks).
-- **186 Template Draft Packs (`9,300` Items)**: `50` items each, structurally valid (`0` errors, `0` near-dups, `maxBias <= 26%`), transparently labeled `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`, queued for incremental Wave 4+ rewrites under `ANTI_REPETITION_PROTOCOL.md`.
+- **169 Template Draft Packs (`8,450` Items)**: `50` items each, structurally valid (`0` errors, `0` near-dups, `maxBias <= 26%`), transparently labeled `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`, queued for incremental Wave 6+ rewrites under `ANTI_REPETITION_PROTOCOL.md`.
 - **Certificate Eligibility Gate**: Strictly locked (`0 / 218` tracks unlocked until independent human SME review + L1–L5 quota completion).

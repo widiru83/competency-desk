@@ -1,5 +1,13 @@
 # Changelog — Competency Desk
 
+## [1.4.0] — 2026-12-28 (Wave 5 Daily Curated Expansion: 5 New Tracks -> 49 Total / 2,484 Items)
+### Added & Remediated
+- **Wave 5 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across `PgMP`, `PfMP`, `PMI-SP`, `PMI-PBA`, and `ISACA-CRISC` with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=0.84..1.00`, `maxBiasPct <= 28%` with `Longest EN <= 12`, `Longest ID <= 9`, `Shortest EN <= 14`).
+  - Expanded deep-curated track inventory from **`44` (`2,234` items)** to **`49` (`2,484` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`169` (`8,450` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling, E2E Origin-Lock Compatibility & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE5_TRACKS` clean 1-primary-ref resolution (`verifiedClause: null` for descriptive topic labels), fixed case-insensitive track matching in `scripts/academic-audit/export-sme-pack.mjs` (`PgMP`, `PfMP`), added `VITE_E2E_PREVIEW=1` opt-in in `src/main.tsx` + `playwright.config.ts` (keeping production `dist/` and GitHub Pages strictly locked to `widiru83.github.io`), added `tests/unit/v140Wave5Curated.test.ts` (Vitest `16` files / `61` tests PASS, Playwright `8 / 8` PASS across 4 browsers), exported `5` Wave 5 offline SME packs (`reports/sme-review-packs/`), and synchronized all `9` release/academic docs to `v1.4.0`.
+
 ## [1.3.0] — 2026-12-24 (Wave 4 Full-Authority Curated Expansion: 12 New Tracks -> 44 Total / 2,234 Items)
 ### Added & Remediated
 - **Wave 4 Full-Authority Replacement (`12` New Curated Tracks / `600` Non-Templated Bilingual Items):**

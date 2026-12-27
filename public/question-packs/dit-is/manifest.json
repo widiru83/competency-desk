@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dit-is",
   "trackId": "DIT-IS",
-  "version": "1.3.0",
-  "publishedAt": "2026-12-24T06:45:13.462Z",
+  "version": "1.4.0",
+  "publishedAt": "2026-12-27T23:04:56.848Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34619,
   "uncompressedSizeBytes": 429828,
-  "sha256": "045aebee1601ca408e7190308b96ca0ff55b96345d907ac3b94f0e3f8c92a7d2",
-  "uncompressedSha256": "416fd401bac85ab7d15913abee03e4cdaead85d5f8d3eba0495a10e6e29997fc",
+  "sha256": "d21ee13ff35d64f7487548bd671e086a6ea9f77f143909e7a338db728802828e",
+  "uncompressedSha256": "34c32063f5997dce60f4ebc2c41c774a680db1b1ae8c0713c3cd4b2ecfdc9f3b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dit-is/questions-v1.3.0.json.gz",
+  "downloadPath": "question-packs/dit-is/questions-v1.4.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.3.0",
-      "date": "2026-12-24",
+      "version": "1.4.0",
+      "date": "2026-12-27",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-24T06:45:13.462Z",
+  "generatedAt": "2026-12-27T23:04:56.848Z",
   "totalCatalogReferences": 74,
   "catalog": [
     {
@@ -4121,178 +4121,802 @@
       "trackId": "CAPM"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Strategic Program Management",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Management Fundamentals — Defining a Program",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Strategic Program Management",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Program Business Case",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Program Life Cycle",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Program Charter",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Program Life Cycle",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Program Roadmap",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Economic & Financial Feasibility",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Benefits Management",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Environmental Assessments",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Stakeholder Engagement",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Investment & Financial Metrics",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Stakeholder Engagement",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Strategy Alignment — Program Risk Management Strategy",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Life Cycle — Program Definition Phase",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Governance",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Life Cycle — Program Management Plan",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Governance",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Component Initiation and Transition",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PgMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Strategic Alignment",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Schedule Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Financial & Risk Reserves",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Resource Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Risk Monitoring and Controlling",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Procurement Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Change Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Quality Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Earned Value Forecasting",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Component Transition",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Life Cycle — Component Closure and Program Closure",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Infrastructure Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Scope Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Financial Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Life Cycle — Program Closure Phase",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Life Cycle — Program Closure and Early Termination",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Communications Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Management Fundamentals — Program Components and Subsidiary Programs",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Delivery & Project Work — Continuous Learning and Knowledge Transfer",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Delivery — Program Integration Management",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Benefits Realization Management Life Cycle",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Measuring Benefits Realization — Key Performance Indicators",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Benefits Analysis and Planning — Benefits Register and Ownership",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Benefits Management — Benefits Transition and Sustainment",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Benefits Delivery — Incremental Benefit Realization",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Stakeholder Engagement — Stakeholder Identification",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Stakeholder Engagement — Stakeholder Alignment",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Stakeholder Engagement — Engagement Planning",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Performance Domain — Driving Adoption and Change",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Stakeholder Engagement — Program Sponsor Role",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Stakeholder Engagement — External Stakeholders",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Stakeholder Engagement — Managing Stakeholder Expectations",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Performance Domain — Engage and Monitor Effectiveness",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Program Governance Board Responsibilities",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Phase-Gate Reviews",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Program Governance Plan",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Program Audits and Quality Assurance",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Governance of Program Components",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Program and Portfolio Relationship",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "5th Edition",
+      "section": "Program Governance — Program Management Office (PgMO)",
+      "url": "https://www.pmi.org/certifications/program-management-pgmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PgMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Management Fundamentals — Strategic Alignment",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Strategic Alignment",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Portfolio Strategic Plan",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Governance",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Categorize Portfolio Components",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Governance",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Evaluate and Prioritize Components",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Balance Portfolio",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Portfolio Performance",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Portfolio Optimization and Selection",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Portfolio Performance",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Portfolio Roadmap",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Portfolio Risk Management",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Capacity and Capability Management",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Responding to Strategic Changes",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-      "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-      "section": "Predictive & Adaptive Delivery Governance — Communications Management",
-      "url": "https://www.pmi.org/standards/pmbok",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Efficient Frontier and Balancing",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
     {
-      "title": "Process Groups: A Practice Guide",
-      "version": "2022 Release",
-      "section": "Predictive & Adaptive Delivery Governance — Communications Management",
-      "url": "https://www.pmi.org/standards",
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Management Fundamentals — Portfolio Components",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Portfolio Benefits Alignment and Selection",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Strategic Management — Strategic Alignment Monitoring",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Governing Body Responsibilities",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Portfolio Charter and Management Plan",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Component Authorization, Suspension, and Termination",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Stage-Gate Funding Controls",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Investment Continuation Reviews",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Compliance and Audit Oversight",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Portfolio Management Office (PfMO)",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Out-of-Cycle Portfolio Reviews",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Governance — Decision Transparency and Ethics",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Portfolio Governance — Benefits Reconciliation and Assurance",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Key Performance Indicators",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Financial Value Metrics",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Resource Reallocation",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Capacity and Capability Management — Demand vs Capacity",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Performance Reporting and Variance Analysis",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Portfolio Performance — Benefits Realization Tracking",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Supply and Demand Management",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Portfolio Value Measurement — Financial and Non-Financial Benefits",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Trend Analysis",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Capital Return Metrics",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Portfolio Value Transition and Operational Readiness",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Continuous Improvement and Lessons Learned",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Performance Management — Aggregate Resource and Vendor Oversight",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Aggregate and Systemic Risk",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Risk Appetite and Tolerance",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Component Interdependence",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Quantitative Risk Evaluation",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Portfolio Risk Reserves",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Managing Portfolio Opportunities",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Risk Management — Scenario and Sensitivity Analysis",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Stakeholder Information Needs",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Communicating Governance Decisions",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Portfolio Reporting",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Aligning Delivery Teams",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Confidentiality and Distribution Controls",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Bidirectional Feedback Loops",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PfMP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Portfolio Communications Management — Portfolio Information Management",
+      "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
       "verificationStatus": "Officially Verified",
       "trackId": "PfMP"
     },
@@ -5097,98 +5721,762 @@
       "trackId": "PMI-RMP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Schedule Strategy",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Schedule Planning and Governance",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-SP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Schedule Planning and Development",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Development Approach and Life Cycle Performance Domain",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-SP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Define Activities",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-SP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Schedule Monitoring and Controlling",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Schedule Model Concepts",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-SP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Schedule Closeout",
-      "url": "https://www.pmi.org/standards",
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Develop Schedule",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-SP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Stakeholder Communications Management",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Uncertainty and Schedule Performance — Reserve Analysis",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-SP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Needs Assessment",
-      "url": "https://www.pmi.org/standards",
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Monitoring and Controlling Process Group — Control Schedule",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Sequence Activities",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Sequence Activities (Leads and Lags)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Sequence Activities (Dependency Determination)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Critical Path Method",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Float Calculations",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Estimate Activity Durations (Three-Point Estimating)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Estimate Activity Durations",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Resource Optimization",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Develop Schedule (Schedule Compression)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Schedule Compression",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Uncertainty Performance Domain — Schedule Simulation",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Adaptive Scheduling & Release Planning",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Develop Schedule (Critical Chain Method)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Network Logic Integrity",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Develop Schedule (Schedule Formats)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Earned Schedule",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Earned Schedule Metrics",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Schedule Forecasting",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Monitoring and Controlling Process Group — Control Schedule (Performance Reviews)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Monitoring and Adapting Schedule Logic",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Burn Charts",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Schedule Recovery Analysis",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Monitoring and Controlling Process Group — Control Schedule (Trend Analysis)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Monitoring and Controlling Process Group — Perform Integrated Change Control",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Resource Monitoring and Flow",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Buffer Management",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Monitoring and Controlling Process Group — Control Schedule (What-If Analysis)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Measurement Performance Domain — Trend Charts",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Balancing Constraints",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Schedule Integration",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Closing Process Group — Close Project or Phase",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Schedule Performance Domain — Schedule Records and Closeout",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Performance Domain — Tailored Communication",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Uncertainty Performance Domain — Communicating Schedule Uncertainty",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Planning Process Group — Estimate Activity Durations (Expert Judgment)",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Performance Domain — Transparency and Reporting",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Team Performance Domain — Distributed Team Collaboration",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Performance Domain — Information Radiators",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Executing Process Group — Manage Communications",
+      "url": "https://www.pmi.org/certifications/scheduling-sp",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-SP"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Strategy Analysis — Analyze Current State",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PBA"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Planning",
-      "url": "https://www.pmi.org/standards",
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Strategy Analysis — Define Future State & Assess Capability Gaps",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PBA"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "Agile Practice Guide",
+      "version": "2017",
+      "section": "Creating an Agile Environment — Charter and Product Vision",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PBA"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Financial Analysis (NPV)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PBA"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Traceability and Monitoring",
-      "url": "https://www.pmi.org/standards",
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Financial Analysis (Payback & ROI)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PBA"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Evaluation",
-      "url": "https://www.pmi.org/standards",
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Root Cause Analysis",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Value Delivery System — Business Case Alternatives",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Strategy Analysis — Assess Enterprise Readiness",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder & Measurement Domains — Outcome Metrics",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "Agile Practice Guide",
+      "version": "2017",
+      "section": "Implementing Agile — Backlog Preparation and Refinement",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Business Analysis Planning and Monitoring — Roles and Responsibilities (RACI)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Performance Domain — Stakeholder Analysis",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Observation",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Workshops",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Business Analysis Planning and Monitoring — Plan BA Information Management",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Business Analysis Planning and Monitoring — Identify BA Performance Improvements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Life Cycle Management — Prioritize Requirements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "Agile Practice Guide",
+      "version": "2017",
+      "section": "Delivering in an Agile Environment — Value-Based Prioritization",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Document Analysis",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Business Analysis Planning and Monitoring — Plan BA Approach",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Introduction — Requirements Classification Schema",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Analysis and Design Definition — Specify and Model Requirements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "Agile Practice Guide",
+      "version": "2017",
+      "section": "Delivering in an Agile Environment — Backlog Decomposition",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Acceptance and Evaluation Criteria",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Scope Modelling (Context Diagram)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Process Modelling (BPMN)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Decision Modelling (Decision Tables)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — State Modelling",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Prototyping",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Use Cases and Scenarios",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Data Modelling & Data Dictionary",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Data Modelling (CRUD Matrix)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Analysis and Design Definition — Verify Requirements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Interface Analysis",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Quality Performance Domain — Cost of Quality (Prevention vs Failure)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Analysis and Design Definition — Verify vs Validate Requirements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Techniques — Personas & Customer Journey Mapping",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Strategy Analysis — Risk Analysis and Management (Assumptions & Constraints)",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Scope & Delivery — Requirements Traceability Matrix",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Life Cycle Management — Assess Requirements Changes",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Scope & Change Control — Controlling Scope Creep",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Life Cycle Management — Maintain Requirements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Requirements Life Cycle Management — Trace Requirements",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "Agile Practice Guide",
+      "version": "2017",
+      "section": "Organizational Considerations — Governance and Compliance",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Solution Evaluation — Measure Solution Performance",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Solution Evaluation — Assess Enterprise Limitations",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Solution Evaluation — Analyze Performance Measures",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "v3",
+      "section": "Solution Evaluation — Recommend Actions to Increase Solution Value",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PBA"
+    },
+    {
+      "title": "Agile Practice Guide",
+      "version": "2017",
+      "section": "Delivering in an Agile Environment — Frequent Verification and Validation",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PBA"
     },
@@ -10385,122 +11673,402 @@
       "trackId": "ISACA-CISA"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://www.nist.gov/cyberframework",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Risk Appetite, Risk Tolerance, and Risk Capacity Alignment",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV.RM) — Risk Management Strategy and Roles",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Portfolio View of Risk and Enterprise Risk Capacity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV.SC) — Cybersecurity Supply Chain Risk Management",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Program Management (PM-9) & Planning (PL-2) — Risk Exceptions",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Governance Structure and Assurance Independence",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV.OC & GV.RM) — Organizational Context and Board Oversight",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV.PO) & Protect (PR.DS) — Emerging Technology Data Governance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Governance and Culture — Ethical Behavior and Risk Escalation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Management Process — Maintain and Monitor Risk",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Govern (GV.OC) — Legal, Regulatory, and Contractual Requirements",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Risk Treatment Authority and Escalation Governance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Purpose and Principles — Value Creation and Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISACA-CRISC"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Model — Threats, Vulnerabilities, Likelihood, and Impact",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Assessment Methodology — Quantitative Risk Analysis",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Risk Treatment — Cost-Benefit Evaluation of Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csed.acm.org/",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Risk Treatment Options — Avoiding, Reducing, Sharing, Retaining",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Determine Risk — Mitigating Controls and Residual Exposure",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System and Information Integrity (SI-10) — Information Input Validation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Risk Sharing Limitations and Retained Residual Risk",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Configuration Management (CM-2 & CM-6) — Automated Guardrails",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Risk Assessment Approaches — Qualitative, Quantitative, and Semi-Quantitative",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Identify (ID.AM) & Protect (PR.DS) — Data Classification and Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System and Communications Protection (SC-7) — Compensating Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Identify (ID.RA) & Protect (PR.IR) — Technology Infrastructure Resilience",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Determination — Existing vs. Planned Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control (AC-5) — Separation of Duties",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control (AC-6) — Least Privilege and Privileged Accounts",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control (AC-2) — Account Management and Automated Disablement",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Identification and Authentication (IA-2) — Phishing-Resistant MFA",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System and Communications Protection (SC-7) — Boundary Protection & Segmentation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control (AC-2) — Account Review and Transfer Revocation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Protect (PR.AA) — Identity Management, Authentication, and Remote Access",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Identification and Authentication (IA-5) — Authenticator Management",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System and Communications Protection (SC-12) — Cryptographic Key Establishment and Management",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Identify (ID.AM) & Protect (PR.AA) — Software Asset and Identity Governance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Protect (PR.AA) — Continuous Access Authorization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System and Communications Protection (SC-5) — Denial-of-Service Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Monitoring and Review — Key Risk Indicators vs. Performance Metrics",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV.OV) & Protect (PR.AT) — Risk Monitoring Thresholds",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Assessment, Authorization, and Monitoring (CA-2) — Control Assessments",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Assessment, Authorization, and Monitoring (CA-7) — Continuous Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Threat and Vulnerability Analysis — Contextual Risk Prioritization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Contingency Planning (CP-2) — Recovery Time Objectives and Business Impact",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV.SC) — Supplier Risk Monitoring and Assurance Review",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Respond (RS.AN) & Recover (RC.IM) — Post-Incident Risk Reassessment",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Audit and Accountability (AU-2) & System Monitoring (SI-4)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Contingency Planning (CP-4) — Contingency Plan Testing",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Assessment, Authorization, and Monitoring (CA-8) — Penetration Testing",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISACA-CRISC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Assessment, Authorization, and Monitoring (CA-2) — Sampling and Control Reliance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISACA-CRISC"
     },

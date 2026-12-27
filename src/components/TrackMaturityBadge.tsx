@@ -47,6 +47,11 @@ export const DEEP_CURATED_TRACK_IDS = new Set<string>([
   'PRINCE2-PRACTITIONER',
   'DAMA-CDMP',
   'ISC2-CCSP',
+  'PgMP',
+  'PfMP',
+  'PMI-SP',
+  'PMI-PBA',
+  'ISACA-CRISC',
 ]);
 
 export function isDeepCuratedTrack(trackId: string): boolean {
@@ -74,7 +79,7 @@ export const TrackMaturityBadge: React.FC<TrackMaturityBadgeProps> = ({ trackId,
       title={
         curated
           ? lang === 'id'
-            ? '44 jalur terkurasi mendalam tanpa duplikasi template atau referensi berlebih; tetap menunggu tinjauan SME independen.'
+            ? '49 jalur terkurasi mendalam tanpa duplikasi template atau referensi berlebih; tetap menunggu tinjauan SME independen.'
             : 'Deep-curated track with zero template repetition or copied section labels; pending independent human SME review.'
           : lang === 'id'
             ? 'Paket disusun dari draf template terstruktur; variasi pengecoh dan kedalaman soal disempurnakan bertahap.'

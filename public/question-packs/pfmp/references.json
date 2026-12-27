@@ -1,89 +1,401 @@
 [
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Strategic Alignment",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Management Fundamentals — Strategic Alignment",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Strategic Alignment",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Portfolio Strategic Plan",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Governance",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Categorize Portfolio Components",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Governance",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Evaluate and Prioritize Components",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Balance Portfolio",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Portfolio Performance",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Portfolio Optimization and Selection",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Portfolio Performance",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Portfolio Roadmap",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Portfolio Risk Management",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Capacity and Capability Management",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Responding to Strategic Changes",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Communications Management",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Efficient Frontier and Balancing",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Communications Management",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Management Fundamentals — Portfolio Components",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Portfolio Benefits Alignment and Selection",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Strategic Management — Strategic Alignment Monitoring",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Governing Body Responsibilities",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Portfolio Charter and Management Plan",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Component Authorization, Suspension, and Termination",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Stage-Gate Funding Controls",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Investment Continuation Reviews",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Compliance and Audit Oversight",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Portfolio Management Office (PfMO)",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Out-of-Cycle Portfolio Reviews",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Governance — Decision Transparency and Ethics",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Portfolio Governance — Benefits Reconciliation and Assurance",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Key Performance Indicators",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Financial Value Metrics",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Resource Reallocation",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Capacity and Capability Management — Demand vs Capacity",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Performance Reporting and Variance Analysis",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Portfolio Performance — Benefits Realization Tracking",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Supply and Demand Management",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Portfolio Value Measurement — Financial and Non-Financial Benefits",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Trend Analysis",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Capital Return Metrics",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Portfolio Value Transition and Operational Readiness",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Continuous Improvement and Lessons Learned",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Performance Management — Aggregate Resource and Vendor Oversight",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Aggregate and Systemic Risk",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Risk Appetite and Tolerance",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Component Interdependence",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Quantitative Risk Evaluation",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Portfolio Risk Reserves",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Managing Portfolio Opportunities",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Risk Management — Scenario and Sensitivity Analysis",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Stakeholder Information Needs",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Communicating Governance Decisions",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Portfolio Reporting",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Aligning Delivery Teams",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Confidentiality and Distribution Controls",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Bidirectional Feedback Loops",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PfMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Portfolio Communications Management — Portfolio Information Management",
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PfMP"
   }

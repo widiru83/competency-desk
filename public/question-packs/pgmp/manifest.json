@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-pgmp",
   "trackId": "PgMP",
-  "version": "1.3.0",
-  "publishedAt": "2026-12-24T06:45:13.462Z",
+  "version": "1.4.0",
+  "publishedAt": "2026-12-27T23:04:56.848Z",
   "blueprintVersion": "ECO-PgMP",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "Strategic Program Management": 8,
     "Program Life Cycle": 22,
@@ -16,41 +16,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 11,
+    "practitioner": 20,
+    "advanced": 10,
+    "professional": 9,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 14,
+    "situational_judgment": 17,
+    "analytical": 14,
+    "quantitative": 5
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 11,
+    "2": 20,
+    "3": 10,
+    "4": 9,
+    "5": 0
   },
-  "compressedSizeBytes": 33336,
-  "uncompressedSizeBytes": 411806,
-  "sha256": "5628afd495f4a9c4fab9c8564dce81da0f53bec4794db5b764217da97cab8dec",
-  "uncompressedSha256": "89d531ffa43743f421a47afee01b31a8d8ff34d9e9525c990865657d51bb0dda",
+  "compressedSizeBytes": 63120,
+  "uncompressedSizeBytes": 374960,
+  "sha256": "00f5d0602cd3470b1a7b8912e209b74eaf70016d1114dbc952aff416faee17d3",
+  "uncompressedSha256": "f2f828b7c9224d867c4a5c2ba2b79016a3620fa157a06bf0d833ff30d1ed9347",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pgmp/questions-v1.3.0.json.gz",
+  "downloadPath": "question-packs/pgmp/questions-v1.4.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.3.0",
-      "date": "2026-12-24",
+      "version": "1.4.0",
+      "date": "2026-12-27",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -47,7 +47,7 @@ export function exportSmePack(trackId, outRoot = OUT_ROOT) {
   const registry = JSON.parse(fs.readFileSync(REGISTRY_PATH, 'utf8'));
   const refMap = new Map((registry.catalog ?? []).map((r) => [r.referenceId, r]));
 
-  const pkg = (manifest.packages ?? []).find((p) => p.trackId === trackId);
+  const pkg = (manifest.packages ?? []).find((p) => p.trackId.toUpperCase() === trackId.toUpperCase());
   if (!pkg) {
     throw new Error(`Track "${trackId}" not found in public/catalog/package-manifest.json`);
   }

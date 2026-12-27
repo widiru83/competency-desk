@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-scm",
   "trackId": "SCM",
-  "version": "1.3.0",
-  "publishedAt": "2026-12-24T06:45:13.462Z",
+  "version": "1.4.0",
+  "publishedAt": "2026-12-27T23:04:56.848Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34784,
   "uncompressedSizeBytes": 422064,
-  "sha256": "74f42819dc741a5ec83be7036cee3be4239aa3eb5dd5668df6a72b910cf28a5b",
-  "uncompressedSha256": "9e0c662c000d7dec2303e2fb435e4498d3ec17e1469e739442906146cf26c78f",
+  "sha256": "4d93546cd45e6e0924e27b324ee919070b7357291f3aef9cdf494d23614f586d",
+  "uncompressedSha256": "b086fb95711c137e0560f3fee5f91ed5827d13a0f72800fde601d770e6e0a37d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/scm/questions-v1.3.0.json.gz",
+  "downloadPath": "question-packs/scm/questions-v1.4.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.3.0",
-      "date": "2026-12-24",
+      "version": "1.4.0",
+      "date": "2026-12-27",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

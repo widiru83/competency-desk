@@ -53,6 +53,11 @@ const CURATED_TRACKS = new Set([
   'PRINCE2-PRACTITIONER',
   'DAMA-CDMP',
   'ISC2-CCSP',
+  'PgMP',
+  'PfMP',
+  'PMI-SP',
+  'PMI-PBA',
+  'ISACA-CRISC',
 ]);
 
 function normText(text) {

@@ -15,6 +15,14 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE5_TRACKS = new Set([
+  'PgMP',
+  'PfMP',
+  'PMI-SP',
+  'PMI-PBA',
+  'ISACA-CRISC',
+]);
+
 const WAVE4_TRACKS = new Set([
   'BLOCKCHAIN',
   'CRYPTOGRAPHY',
@@ -191,8 +199,8 @@ function resolveSubstantiveReferences(q) {
     if (refs.length === 0 || /power bi|pl-300|pro|ppu|capacity|fabric|app|workspace|bookmark|slicer|q&a|alt text|tab order|licensing|stakeholder/i.test(`${title} ${q.stem?.en ?? ''}`)) {
       refs.unshift('REF-MS-PL300-LEARN');
     }
-  } else if (WAVE3_TRACKS.has(track) || WAVE4_TRACKS.has(track)) {
-    // Wave 3 & 4: exactly one primary reference resolved from the authored source title (no padding).
+  } else if (WAVE3_TRACKS.has(track) || WAVE4_TRACKS.has(track) || WAVE5_TRACKS.has(track)) {
+    // Wave 3, 4 & 5: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
@@ -204,7 +212,13 @@ function resolveSubstantiveReferences(q) {
       else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
       else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
       else pick('REF-IIBA-BABOK-V3');
-    } else if (/nistir 8202|blockchain/.test(t)) pick('REF-NIST-8202-BLOCKCHAIN');
+    } else if (/standard for program management|portfolio management/.test(t)) pick('REF-PMI-PGMP-PFMP-STD');
+    else if (/benefits realization/.test(t)) pick('REF-PMI-BRM-2019');
+    else if (/process groups/.test(t)) pick('REF-PMI-PROCESS-PG-2022');
+    else if (/agile practice guide/.test(t)) pick('REF-PMI-AGILE-PG-2017');
+    else if (/babok/.test(t)) pick('REF-IIBA-BABOK-V3');
+    else if (/800-30/.test(t)) pick('REF-NIST-SP800-30R1');
+    else if (/nistir 8202|blockchain/.test(t)) pick('REF-NIST-8202-BLOCKCHAIN');
     else if (/nist cryptographic/.test(t)) pick('REF-NIST-CRYPTO-SUITE');
     else if (/ietf security/.test(t)) pick('REF-IETF-RFC-SEC');
     else if (/nist ai rmf/.test(t)) pick('REF-NIST-AI-RMF-ISO42001');
@@ -296,11 +310,12 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3 & 4 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3, 4 & 5 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
     !WAVE4_TRACKS.has(q.trackId) &&
+    !WAVE5_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -489,6 +504,11 @@ function buildDisciplineApplication(q) {
     'PRINCE2-PRACTITIONER': ['PRINCE2 practitioners tailoring principles, tolerances, and stage boundaries', 'praktisi PRINCE2 dalam menyesuaikan prinsip, toleransi, dan batas tahap proyek'],
     'DAMA-CDMP': ['data management leads governing master data, lineage, quality, and UU PDP privacy', 'praktisi manajemen data dalam mengelola master data, lineage, kualitas, dan privasi UU PDP'],
     'ISC2-CCSP': ['cloud security architects securing IaaS/PaaS/SaaS data lifecycles and KMS custody', 'arsitek keamanan cloud dalam mengamankan siklus data IaaS/PaaS/SaaS dan hak asuh kunci KMS'],
+    'PgMP': ['program managers governing inter-component dependencies, benefit realization, and executive oversight', 'manajer program dalam mengelola ketergantungan antarkomponen, realisasi manfaat, dan pengawasan eksekutif'],
+    'PfMP': ['portfolio managers balancing strategic alignment, capital allocation, and enterprise risk appetite', 'manajer portofolio dalam menyeimbangkan keselarasan strategis, alokasi modal, dan selera risiko korporat'],
+    'PMI-SP': ['scheduling specialists maintaining CPM network integrity, float erosion alerts, and Monte Carlo forecasts', 'spesialis penjadwalan dalam menjaga integritas jaringan CPM, peringatan erosi float, dan ramalan Monte Carlo'],
+    'PMI-PBA': ['business analysts eliciting needs, validating traceability matrices, and evaluating solution outcomes', 'analis bisnis dalam menggali kebutuhan, memvalidasi matriks keterlacakan, dan mengevaluasi hasil solusi'],
+    'ISACA-CRISC': ['enterprise IT risk practitioners calibrating KRIs, control assurance, and risk-response trade-offs', 'praktisi risiko TI korporat dalam mengkalibrasi KRI, asuransi kontrol, dan pertimbangan respons risiko'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];

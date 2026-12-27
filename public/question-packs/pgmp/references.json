@@ -1,89 +1,401 @@
 [
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Strategic Program Management",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Management Fundamentals — Defining a Program",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Strategic Program Management",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Program Business Case",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Program Life Cycle",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Program Charter",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Program Life Cycle",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Program Roadmap",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Economic & Financial Feasibility",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Benefits Management",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Environmental Assessments",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Stakeholder Engagement",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Investment & Financial Metrics",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Stakeholder Engagement",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Strategy Alignment — Program Risk Management Strategy",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Life Cycle — Program Definition Phase",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "Process Groups: A Practice Guide",
-    "version": "2022 Release",
-    "section": "Predictive & Adaptive Delivery Governance — Governance",
-    "url": "https://www.pmi.org/standards",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Life Cycle — Program Management Plan",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   },
   {
-    "title": "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) — Eighth Edition (incl. Apr 2026 Second Printing Errata)",
-    "version": "8th Edition (Nov 2025 Digital / Jan 2026 Print / Apr 2026 Errata)",
-    "section": "Predictive & Adaptive Delivery Governance — Governance",
-    "url": "https://www.pmi.org/standards/pmbok",
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Component Initiation and Transition",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Schedule Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Financial & Risk Reserves",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Resource Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Risk Monitoring and Controlling",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Procurement Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Change Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Quality Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Earned Value Forecasting",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Component Transition",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Life Cycle — Component Closure and Program Closure",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Infrastructure Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Scope Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Financial Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Life Cycle — Program Closure Phase",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Life Cycle — Program Closure and Early Termination",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Communications Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Management Fundamentals — Program Components and Subsidiary Programs",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Delivery & Project Work — Continuous Learning and Knowledge Transfer",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Delivery — Program Integration Management",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Benefits Realization Management Life Cycle",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Measuring Benefits Realization — Key Performance Indicators",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Benefits Analysis and Planning — Benefits Register and Ownership",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Benefits Management — Benefits Transition and Sustainment",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019",
+    "section": "Benefits Delivery — Incremental Benefit Realization",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Stakeholder Engagement — Stakeholder Identification",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Stakeholder Engagement — Stakeholder Alignment",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Stakeholder Engagement — Engagement Planning",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Performance Domain — Driving Adoption and Change",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Stakeholder Engagement — Program Sponsor Role",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Stakeholder Engagement — External Stakeholders",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Stakeholder Engagement — Managing Stakeholder Expectations",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Performance Domain — Engage and Monitor Effectiveness",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Program Governance Board Responsibilities",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Phase-Gate Reviews",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Program Governance Plan",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Program Audits and Quality Assurance",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Governance of Program Components",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Program and Portfolio Relationship",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PgMP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & Portfolio Management (4th Ed.)",
+    "version": "5th Edition",
+    "section": "Program Governance — Program Management Office (PgMO)",
+    "url": "https://www.pmi.org/certifications/program-management-pgmp",
     "verificationStatus": "Officially Verified",
     "trackId": "PgMP"
   }

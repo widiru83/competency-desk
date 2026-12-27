@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-cto",
   "trackId": "EXEC-CTO",
-  "version": "1.3.0",
-  "publishedAt": "2026-12-24T06:45:13.462Z",
+  "version": "1.4.0",
+  "publishedAt": "2026-12-27T23:04:56.848Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33908,
   "uncompressedSizeBytes": 432532,
-  "sha256": "bec5c5c85384fda485b15a634abe238619962d2b0a4a416ad84c2c2af8a765a9",
-  "uncompressedSha256": "cc9d31218b4ef29dfcc4bc4592f74fce3b22f519bc1b9bfaae5477f4812ca72f",
+  "sha256": "dbf113039ffeea299d8465495c6253c48712d05fce71066aad4cbcbc7f60fab9",
+  "uncompressedSha256": "b2cb2964f35ca919364d26bf23c262d27262264481b947fe3638b4dbb0a0ca18",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-cto/questions-v1.3.0.json.gz",
+  "downloadPath": "question-packs/exec-cto/questions-v1.4.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.3.0",
-      "date": "2026-12-24",
+      "version": "1.4.0",
+      "date": "2026-12-27",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

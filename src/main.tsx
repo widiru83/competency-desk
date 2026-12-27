@@ -5,7 +5,9 @@ import { App } from './app/App';
 import './index.css';
 
 const ALLOWED_HOSTS = new Set(
-  import.meta.env.DEV ? ['widiru83.github.io', 'localhost', '127.0.0.1'] : ['widiru83.github.io']
+  import.meta.env.DEV || import.meta.env.VITE_E2E_PREVIEW === '1'
+    ? ['widiru83.github.io', 'localhost', '127.0.0.1']
+    : ['widiru83.github.io']
 );
 const isEmbedded = (() => {
   try {

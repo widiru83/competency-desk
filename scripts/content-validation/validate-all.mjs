@@ -44,6 +44,11 @@ import { PMI_RMP_QUESTIONS } from '../../content/question-sources/pmi-rmp.mjs';
 import { PRINCE2_PRACTITIONER_QUESTIONS } from '../../content/question-sources/prince2-practitioner.mjs';
 import { DAMA_CDMP_QUESTIONS } from '../../content/question-sources/dama-cdmp.mjs';
 import { ISC2_CCSP_QUESTIONS } from '../../content/question-sources/isc2-ccsp.mjs';
+import { PGMP_QUESTIONS } from '../../content/question-sources/pgmp.mjs';
+import { PFMP_QUESTIONS } from '../../content/question-sources/pfmp.mjs';
+import { PMI_SP_QUESTIONS } from '../../content/question-sources/pmi-sp.mjs';
+import { PMI_PBA_QUESTIONS } from '../../content/question-sources/pmi-pba.mjs';
+import { ISACA_CRISC_QUESTIONS } from '../../content/question-sources/isaca-crisc.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -94,6 +99,11 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'PRINCE2-PRACTITIONER', questions: remediateTrackQuestions(PRINCE2_PRACTITIONER_QUESTIONS) },
   { trackId: 'DAMA-CDMP', questions: remediateTrackQuestions(DAMA_CDMP_QUESTIONS) },
   { trackId: 'ISC2-CCSP', questions: remediateTrackQuestions(ISC2_CCSP_QUESTIONS) },
+  { trackId: 'PgMP', questions: remediateTrackQuestions(PGMP_QUESTIONS) },
+  { trackId: 'PfMP', questions: remediateTrackQuestions(PFMP_QUESTIONS) },
+  { trackId: 'PMI-SP', questions: remediateTrackQuestions(PMI_SP_QUESTIONS) },
+  { trackId: 'PMI-PBA', questions: remediateTrackQuestions(PMI_PBA_QUESTIONS) },
+  { trackId: 'ISACA-CRISC', questions: remediateTrackQuestions(ISACA_CRISC_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

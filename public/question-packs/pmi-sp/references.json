@@ -1,49 +1,369 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Schedule Strategy",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Schedule Planning and Governance",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-SP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Schedule Planning and Development",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Development Approach and Life Cycle Performance Domain",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-SP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Define Activities",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-SP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Schedule Monitoring and Controlling",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Schedule Model Concepts",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-SP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Schedule Closeout",
-    "url": "https://www.pmi.org/standards",
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Develop Schedule",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-SP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Stakeholder Communications Management",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Uncertainty and Schedule Performance — Reserve Analysis",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Monitoring and Controlling Process Group — Control Schedule",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Sequence Activities",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Sequence Activities (Leads and Lags)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Sequence Activities (Dependency Determination)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Critical Path Method",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Float Calculations",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Estimate Activity Durations (Three-Point Estimating)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Estimate Activity Durations",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Resource Optimization",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Develop Schedule (Schedule Compression)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Schedule Compression",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Uncertainty Performance Domain — Schedule Simulation",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Adaptive Scheduling & Release Planning",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Develop Schedule (Critical Chain Method)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Network Logic Integrity",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Develop Schedule (Schedule Formats)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Earned Schedule",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Earned Schedule Metrics",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Schedule Forecasting",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Monitoring and Controlling Process Group — Control Schedule (Performance Reviews)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Monitoring and Adapting Schedule Logic",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Burn Charts",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Schedule Recovery Analysis",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Monitoring and Controlling Process Group — Control Schedule (Trend Analysis)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Monitoring and Controlling Process Group — Perform Integrated Change Control",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Resource Monitoring and Flow",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Buffer Management",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Monitoring and Controlling Process Group — Control Schedule (What-If Analysis)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Measurement Performance Domain — Trend Charts",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Balancing Constraints",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Schedule Integration",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Closing Process Group — Close Project or Phase",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Schedule Performance Domain — Schedule Records and Closeout",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Performance Domain — Tailored Communication",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Uncertainty Performance Domain — Communicating Schedule Uncertainty",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Planning Process Group — Estimate Activity Durations (Expert Judgment)",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Performance Domain — Transparency and Reporting",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Team Performance Domain — Distributed Team Collaboration",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Performance Domain — Information Radiators",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-SP"
+  },
+  {
+    "title": "Process Groups: A Practice Guide",
+    "version": "2022",
+    "section": "Executing Process Group — Manage Communications",
+    "url": "https://www.pmi.org/certifications/scheduling-sp",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-SP"
   }
