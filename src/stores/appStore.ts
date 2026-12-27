@@ -58,7 +58,7 @@ export const useAppStore = create<AppState>((set, get) => ({
   profile: null,
   settings: {
     language: 'en',
-    theme: 'system',
+    theme: 'light',
     questionFontSize: 'md',
     reduceMotion: false,
   },
@@ -78,7 +78,7 @@ export const useAppStore = create<AppState>((set, get) => ({
         (map.get('language') as Language | undefined) ??
         profile?.preferredLanguage ??
         'en';
-      const theme = (map.get('theme') as ThemeMode | undefined) ?? 'system';
+      const theme = (map.get('theme') as ThemeMode | undefined) ?? 'light';
       const questionFontSize =
         (map.get('questionFontSize') as 'sm' | 'md' | 'lg' | undefined) ?? 'md';
       const reduceMotion = Boolean(map.get('reduceMotion') ?? false);

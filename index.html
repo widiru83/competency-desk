@@ -27,7 +27,7 @@
     <script>
       (function () {
         try {
-          var theme = localStorage.getItem('cd_theme') || 'system';
+          var theme = localStorage.getItem('cd_theme') || 'light';
           var isDark =
             theme === 'dark' ||
             (theme === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
