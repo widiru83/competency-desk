@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
   Play,
@@ -16,6 +16,8 @@ import {
   EyeOff,
   Share2,
   Star,
+  ShieldCheck,
+  ShieldAlert,
 } from 'lucide-react';
 import { db } from '../database/db';
 import { MASTER_CATALOG_MAP } from '../data/masterCatalog';
@@ -43,6 +45,15 @@ import { fetchCommunityHubData, type TrackRatingSummary } from '../utils/communi
 import { TrackMaturityBadge } from '../components/TrackMaturityBadge';
 import { evaluateArithmeticExpression } from '../security/safeArithmetic';
 import { generateUuid } from '../security/crypto';
+import {
+  buildExamWatermarkText,
+  createEmptyIntegrityTelemetry,
+  getIntegrityWarningMessage,
+  incrementIntegrityTelemetry,
+  summarizeIntegrityStatus,
+  useExamIntegrityGuard,
+  type IntegrityEventType,
+} from '../security/examIntegrity';
 import { useAppStore } from '../stores/appStore';
 import { getT } from '../i18n/translations';
 import type {
@@ -102,6 +113,7 @@ export const ExamSimulatorPage: React.FC = () => {
   const [shareModalOpen, setShareModalOpen] = useState(false);
   const [reviewTarget, setReviewTarget] = useState<TrackReviewTarget | null>(null);
   const [ratingSummaries, setRatingSummaries] = useState<Record<string, TrackRatingSummary>>({});
+  const [integrityBanner, setIntegrityBanner] = useState<string | null>(null);
 
   useEffect(() => {
     void fetchCommunityHubData(undefined, false).then((hub) => {
@@ -329,6 +341,7 @@ export const ExamSimulatorPage: React.FC = () => {
         updatedAt: nowIso,
         paused: false,
         status: 'active',
+        integrityTelemetry: createEmptyIntegrityTelemetry(),
       };
 
       await db.examSessions.put(session);
@@ -395,6 +408,28 @@ export const ExamSimulatorPage: React.FC = () => {
 
   // Current active question
   const currentQ = activeSession ? questionMap.get(activeSession.questionIds[activeSession.currentIndex]!) : undefined;
+
+  const handleIntegrityViolation = useCallback(
+    (eventType: IntegrityEventType) => {
+      setIntegrityBanner(getIntegrityWarningMessage(eventType, lang));
+      setActiveSession((prev) => {
+        if (!prev) return prev;
+        const next: ExamSessionRecord = {
+          ...prev,
+          integrityTelemetry: incrementIntegrityTelemetry(prev.integrityTelemetry, eventType),
+          updatedAt: new Date().toISOString(),
+        };
+        void db.examSessions.put(next);
+        return next;
+      });
+    },
+    [lang]
+  );
+
+  useExamIntegrityGuard({
+    active: stage === 'active' && Boolean(activeSession) && !activeSession?.paused,
+    onViolation: handleIntegrityViolation,
+  });
 
   // Keyboard shortcuts during active exam
   useEffect(() => {
@@ -876,6 +911,22 @@ export const ExamSimulatorPage: React.FC = () => {
               {t.exam.calculator}
             </button>
 
+            <span
+              data-testid="exam-integrity-badge"
+              className={`hidden items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold md:inline-flex ${
+                summarizeIntegrityStatus(activeSession.integrityTelemetry, lang).clean
+                  ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                  : 'bg-amber-100 text-amber-900 dark:bg-amber-950/60 dark:text-amber-200'
+              }`}
+            >
+              {summarizeIntegrityStatus(activeSession.integrityTelemetry, lang).clean ? (
+                <ShieldCheck className="h-3.5 w-3.5" />
+              ) : (
+                <ShieldAlert className="h-3.5 w-3.5" />
+              )}
+              {summarizeIntegrityStatus(activeSession.integrityTelemetry, lang).label}
+            </span>
+
             <button
               type="button"
               data-testid="finish-exam-btn"
@@ -928,6 +979,27 @@ export const ExamSimulatorPage: React.FC = () => {
           </div>
         )}
 
+        {/* Integrity Alert Banner */}
+        {integrityBanner && (
+          <div
+            role="alert"
+            data-testid="exam-integrity-alert"
+            className="flex items-center justify-between gap-3 rounded-xl border border-amber-400 bg-amber-50 px-4 py-2.5 text-xs font-semibold text-amber-950 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-100"
+          >
+            <span className="inline-flex items-center gap-2">
+              <ShieldAlert className="h-4 w-4 shrink-0 text-amber-600 dark:text-amber-300" />
+              {integrityBanner}
+            </span>
+            <button
+              type="button"
+              onClick={() => setIntegrityBanner(null)}
+              className="rounded-md border border-amber-300 px-2 py-0.5 text-[11px] hover:bg-amber-100 dark:border-amber-700"
+            >
+              OK
+            </button>
+          </div>
+        )}
+
         {/* Pause privacy curtain */}
         {activeSession.paused ? (
           <div className="flex flex-col items-center justify-center rounded-2xl border border-slate-200 bg-white py-20 text-center dark:border-slate-800 dark:bg-slate-900">
@@ -946,8 +1018,20 @@ export const ExamSimulatorPage: React.FC = () => {
           <div className="grid gap-6 lg:grid-cols-4">
             {/* Main Question Panel */}
             <div className="space-y-4 lg:col-span-3">
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-                <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="exam-protected-surface relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+                <div
+                  aria-hidden="true"
+                  data-testid="exam-session-watermark"
+                  className="pointer-events-none absolute inset-0 flex select-none flex-wrap items-center justify-around gap-10 overflow-hidden opacity-[0.035] dark:opacity-[0.05]"
+                  style={{ transform: 'rotate(-18deg)' }}
+                >
+                  {Array.from({ length: 6 }).map((_, wIdx) => (
+                    <span key={wIdx} className="whitespace-nowrap font-mono text-xs font-bold tracking-widest text-slate-900 dark:text-slate-100">
+                      {buildExamWatermarkText(profile?.displayName || 'Learner', activeSession.sessionId, activeSession.startedAt)}
+                    </span>
+                  ))}
+                </div>
+                <div className="relative z-10 mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
                   <span className="font-semibold text-emerald-700 dark:text-emerald-400">
                     {currentQ.domainKey} · {currentQ.bloomLevel} · {currentQ.id}
                   </span>
@@ -1344,6 +1428,17 @@ export const ExamSimulatorPage: React.FC = () => {
                     ? `PASSED (≥${result.passingThresholdPct}%)`
                     : `Below ${result.passingThresholdPct}%`
                   : 'Practice Score'}
+              </div>
+              <div
+                data-testid="result-integrity-summary"
+                className="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-slate-600 dark:text-slate-300"
+              >
+                {summarizeIntegrityStatus(result.integrityTelemetry, lang).clean ? (
+                  <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
+                ) : (
+                  <ShieldAlert className="h-3.5 w-3.5 text-amber-600" />
+                )}
+                {summarizeIntegrityStatus(result.integrityTelemetry, lang).label}
               </div>
             </div>
           </div>

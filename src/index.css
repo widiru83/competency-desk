@@ -70,8 +70,15 @@
   }
 }
 
+.exam-protected-surface {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
 @media print {
-  .no-print {
+  .no-print,
+  .exam-protected-surface {
     display: none !important;
   }
   .print-only-sheet {

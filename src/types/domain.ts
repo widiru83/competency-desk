@@ -301,6 +301,16 @@ export type ExamMode =
   | 'expert_challenge'
   | 'formula_practice';
 
+export interface ExamIntegrityTelemetry {
+  tabSwitches: number;
+  windowBlurs: number;
+  copyAttempts: number;
+  printAttempts: number;
+  devtoolsShortcuts: number;
+  contextMenuBlocks: number;
+  lastAlertAt?: string;
+}
+
 export interface ExamSessionRecord {
   sessionId: string;
   trackId: string;
@@ -328,6 +338,7 @@ export interface ExamSessionRecord {
   updatedAt: string;
   paused: boolean;
   status: 'active' | 'completed' | 'abandoned';
+  integrityTelemetry?: ExamIntegrityTelemetry;
 }
 
 export interface DomainResultRecord {
@@ -372,6 +383,7 @@ export interface ExamResultRecord {
   domainResults: DomainResultRecord[];
   answersSnapshot: Record<string, string[]>;
   confidenceSnapshot: Record<string, ConfidenceRating>;
+  integrityTelemetry?: ExamIntegrityTelemetry;
   completedAt: string;
 }
 

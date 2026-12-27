@@ -493,6 +493,7 @@ export function scoreExamSession(
     scoredCorrect: Number(scoredCredit.toFixed(2)),
     wrongAll,
     unansweredAll,
+    ...(session.integrityTelemetry ? { integrityTelemetry: session.integrityTelemetry } : {}),
     flaggedCount,
     scoredPct: Number(scoredPct.toFixed(2)),
     rawPct: Number(rawPct.toFixed(2)),
