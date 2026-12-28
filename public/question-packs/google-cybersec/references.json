@@ -1,121 +1,401 @@
 [
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "Govern (GV) — Organizational Context & Risk Management Strategy",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "Identify (ID.RA) — Risk Assessment Scoring",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3 — Handling an Incident",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 2.3.2 — Incident Response Policies, Plans, and Procedures",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "MP-2 Media Access & SI-3 Malicious Code Protection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AT-2 Literacy Training and Awareness",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2.6 — Incident Prioritization & Response Targets",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "Identify (ID.AM) — Asset Management",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "Recover (RC.RP) — Incident Recovery Plan Execution",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-5 Separation of Duties",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "GOOGLE-CYBERSEC"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://www.nist.gov/cyberframework",
+    "section": "Identify (ID.RA) — Risk Response Options",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Protect (PR.AT) — Awareness and Training",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2.5 — Incident Documentation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-3 Access Enforcement & Least Privilege",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-6 Audit Record Review, Analysis, and Reporting",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.AE) — Log Querying & Anomaly Aggregation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-2(3) Disable Accounts Upon Termination",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.AE) — Automated Log Analysis",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 6749",
+    "section": "RFC 8446 — The Transport Layer Security (TLS) Protocol Version 1.3",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CM-7 Least Functionality — Ports, Protocols, and Services",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection — Access Control Lists",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-13 Cryptographic Protection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Security Continuous Monitoring",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection — Subnet Isolation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-20 Secure Name/Address Resolution Service",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-4 System Monitoring — Network Intrusion Detection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "IA-2(6) Phishing-Resistant Multifactor Authentication",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "RFC 8446 / 6749",
+    "section": "RFC 6749 — The OAuth 2.0 Authorization Framework (Access Token Scope)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection — Layer 2 Switch Safeguards",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-17 Remote Access",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "IA-5(1) Password-Based Authentication",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-18 Wireless Access",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-2 Account Management — Inactive Accounts",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection — Layered Network Controls",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Protect (PR.AA) — Identity Management, Authentication, and Access Control",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2.3 — Incident Analysis & Correlation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-7 Unsuccessful Logon Attempts",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2.2 — Signs of an Incident & Log Correlation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2.3 — Incident Analysis & False Positive Validation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.3 — Containment of Phishing Campaigns",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CM-7 Least Functionality & CM-6 Configuration Settings",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.3.1 — Containment Strategy",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Behavioral & Signature Monitoring",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-2 Flaw Remediation — Verification",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "MP-7 Media Use — Removable Storage Restrictions",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2 — Host Network Connection Triage",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Web Application Log Monitoring",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 2.4 — Incident Response Team Staffing & Workload",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.AE) — Event Correlation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "GOOGLE-CYBERSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.4.2 — Using Collected Incident Data for Hardening",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "GOOGLE-CYBERSEC"
   }

@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-ms-sc-900",
   "trackId": "MS-SC-900",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance_risk": 13,
     "architecture_eng": 13,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 23,
+    "practitioner": 23,
+    "advanced": 2,
+    "professional": 2,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 26,
+    "quantitative": 6,
+    "situational_judgment": 15,
+    "analytical": 2,
+    "short_case": 1
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 23,
+    "2": 23,
+    "3": 2,
+    "4": 2,
+    "5": 0
   },
-  "compressedSizeBytes": 35712,
-  "uncompressedSizeBytes": 429130,
-  "sha256": "7fb8e19186543f156deb684a5200c300a495d723b8d427372f41b1eaae746d03",
-  "uncompressedSha256": "5d4d46b2b6eab5efe9a74ec2c5014412a3e579c47c7e0a6cb3995d8f7430b91b",
+  "compressedSizeBytes": 57436,
+  "uncompressedSizeBytes": 362061,
+  "sha256": "101c629b4c58f34c2537b7dd4991f8850a8af7b5c5394d61f3659ae25bbc693a",
+  "uncompressedSha256": "b1cbba1c622e06fb56031053d7d70cbdfd169584dfd821a9c0bf655b36ac03d1",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ms-sc-900/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/ms-sc-900/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-dt-dir",
   "trackId": "EXEC-DT-DIR",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33866,
+  "compressedSizeBytes": 33867,
   "uncompressedSizeBytes": 439486,
-  "sha256": "f091a30957052b82b0fa265b07a7c88620d835fa29370103965285ed2c3998a4",
-  "uncompressedSha256": "6367dad5e7da2e8ff5666307d44d36a5ceac81fd1b29fe1c33a7a618b9f59e89",
+  "sha256": "14bc4528ef188cb6794fda471e5ae88e236e455b3ae64fb7d467725d08dea181",
+  "uncompressedSha256": "7c0ec652c9cb8051c813182cba3953a978b05981f3c509e44d39e70cb921e262",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-dt-dir/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/exec-dt-dir/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

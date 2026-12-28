@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-27T23:04:56.848Z",
+  "generatedAt": "2026-12-28T22:20:27.542Z",
   "totalCatalogReferences": 74,
   "catalog": [
     {
@@ -12073,378 +12073,1202 @@
       "trackId": "ISACA-CRISC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "section": "Identify (ID.RA) — Threat Intelligence & Risk Assessment",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "RA-5 Vulnerability Monitoring and Scanning",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "section": "Identify (ID.RA) — Risk Prioritization",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-5 Security Alerts, Advisories, and Directives",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "COMPTIA-CYSA-PLUS"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "section": "Detect (DE.AE) — Adverse Event Analysis",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.4 — Post-Incident Activity",
+      "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection & Compensating Controls",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
+      "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-4 Audit Log Storage Capacity",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
+      "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "section": "Govern (GV.SC) — Cybersecurity Supply Chain Risk Management",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
+      "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3 — Incident Handling Metrics & Reporting",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
+      "trackId": "COMPTIA-CYSA-PLUS"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GOOGLE-CYBERSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "section": "Detect (DE.CM) — Continuous Monitoring & Hunting",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.3.2 — Evidence Gathering and Handling",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 2.3.3 — Incident Response Coordination",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.AE) — Event Correlation & Telemetry",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "IR-4 Incident Handling — Automated Response Controls",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "Current",
+      "section": "API7:2023 Server-Side Request Forgery (SSRF)",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "Current",
+      "section": "API1:2023 Broken Object Level Authorization",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Network Anomaly Monitoring",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-4 System Monitoring — Encrypted Traffic Metadata",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-8 Spam Protection & Email Authentication",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "Current",
+      "section": "ASVS V5.3 — Output Encoding and Injection Prevention",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Network Service Discovery Monitoring",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-6 Least Privilege & SC-39 Process Isolation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "Current",
+      "section": "ASVS V5.3 & V14.4 — HTTP Security Headers",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-8 Time Stamps",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Active Directory & Deception Telemetry",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-12 Session Termination & IA-2 Identification and Authentication",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Lateral Movement & Authentication Monitoring",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-2 Account Management & AC-3 Access Enforcement",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7(12) Host-Based Protection & Network Segmentation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-6(5) Privileged Accounts & Just-in-Time Access",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.AE) — Credential Attack Pattern Recognition",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection — Egress Filtering",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-8 Transmission Confidentiality and Integrity",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "IA-3 Device Identification and Authentication",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2 — Detection and Analysis",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "IA-5 Authenticator Management",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2.5 — Incident Documentation & Scope Estimation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.3.1 — Containment Strategy",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Endpoint Process & Memory Telemetry",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.3.4 — Eradication and Recovery",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-3 Malicious Code Protection",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "RA-5(5) Privileged Access for Vulnerability Scanning",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CA-8 Penetration Testing & CM-7 Least Functionality",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.3.4 — Recovery Validation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2 — Host Memory & Artifact Analysis",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Respond (RS.AN) — Incident Analysis & Escalation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "RA-5 Vulnerability Scanning & Severity Classification",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Respond (RS.MA) — Incident Management Efficiency",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-9 Protection of Audit Information",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "COMPTIA-CYSA-PLUS"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Govern (GV) — Organizational Context & Risk Management Strategy",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
       "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Identify (ID.RA) — Risk Assessment Scoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
       "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3 — Handling an Incident",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
       "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 2.3.2 — Incident Response Policies, Plans, and Procedures",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "MP-2 Media Access & SI-3 Malicious Code Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AT-2 Literacy Training and Awareness",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2.6 — Incident Prioritization & Response Targets",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Identify (ID.AM) — Asset Management",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Recover (RC.RP) — Incident Recovery Plan Execution",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-5 Separation of Duties",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Identify (ID.RA) — Risk Response Options",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Protect (PR.AT) — Awareness and Training",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csed.acm.org/",
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2.5 — Incident Documentation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-3 Access Enforcement & Least Privilege",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "MS-SC-900"
+      "trackId": "GOOGLE-CYBERSEC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-6 Audit Record Review, Analysis, and Reporting",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
+      "section": "Detect (DE.AE) — Log Querying & Anomaly Aggregation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-2(3) Disable Accounts Upon Termination",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.AE) — Automated Log Analysis",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "RFC 8446 / 6749",
+      "section": "RFC 8446 — The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CM-7 Least Functionality — Ports, Protocols, and Services",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection — Access Control Lists",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-13 Cryptographic Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Security Continuous Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection — Subnet Isolation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-20 Secure Name/Address Resolution Service",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-4 System Monitoring — Network Intrusion Detection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "IA-2(6) Phishing-Resistant Multifactor Authentication",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "RFC 8446 / 6749",
+      "section": "RFC 6749 — The OAuth 2.0 Authorization Framework (Access Token Scope)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection — Layer 2 Switch Safeguards",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-17 Remote Access",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "IA-5(1) Password-Based Authentication",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-18 Wireless Access",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-2 Account Management — Inactive Accounts",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection — Layered Network Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Protect (PR.AA) — Identity Management, Authentication, and Access Control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2.3 — Incident Analysis & Correlation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-7 Unsuccessful Logon Attempts",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2.2 — Signs of an Incident & Log Correlation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2.3 — Incident Analysis & False Positive Validation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.3 — Containment of Phishing Campaigns",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CM-7 Least Functionality & CM-6 Configuration Settings",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.3.1 — Containment Strategy",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Behavioral & Signature Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-2 Flaw Remediation — Verification",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "MP-7 Media Use — Removable Storage Restrictions",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.2 — Host Network Connection Triage",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.CM) — Web Application Log Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 2.4 — Incident Response Team Staffing & Workload",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE.AE) — Event Correlation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.4.2 — Using Collected Incident Data for Hardening",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GOOGLE-CYBERSEC"
+    },
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "version": "SP 800-207",
+      "section": "Core Zero Trust Tenets and Guiding Principles",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-SC-900"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Shared Responsibility in the Cloud",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-SC-900"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview Compliance Manager and Compliance Score",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-SC-900"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csed.acm.org/",
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview Information Protection — Sensitivity Labels",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-SC-900"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview Data Loss Prevention (DLP)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview Insider Risk Management",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview Data Lifecycle Management — Principles of Retention",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview eDiscovery Solutions",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Service Trust Portal and Trust Center",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Privacy Principles and Data Ownership",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Purview Communication Compliance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Core Functions — Govern (GV)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "version": "SP 800-207",
+      "section": "Zero Trust Logical Components and Six-Pillar Coverage",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Defense-in-Depth Security Strategy",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Azure Bastion — Secure Remote VM Connectivity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Azure Network Security — NSG, Azure Firewall, and WAF",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Cloud — Secure Score Calculation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Cloud — CSPM and Workload Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Azure Key Vault — Keys, Secrets, and Certificates",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Azure DDoS Protection Capabilities",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Data Encryption at Rest, in Transit, and in Use",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Azure Policy and Resource Locks Governance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Azure Firewall Features and Hub-Spoke Topology",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "version": "SP 800-207",
+      "section": "Logical Components — Policy Decision Point and Policy Enforcement Point",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Hybrid and Multi-Cloud Security with Azure Arc and Defender for Cloud",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Servers — Coverage and Onboarding",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Identity Concepts — Authentication, Authorization, and Accounting",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra ID Hybrid Identity — PHS, PTA, and Federation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra Conditional Access",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Passwordless Authentication Options in Microsoft Entra ID",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Multi-Factor Authentication Effectiveness and Identity Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra Privileged Identity Management (PIM)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra ID Protection — User Risk and Sign-In Risk",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra ID Governance — Access Reviews",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra Smart Lockout and SSPR",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra Permissions Management (CIEM)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Entra Verified ID and Decentralized Identity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "version": "SP 800-207",
+      "section": "Tenets of Zero Trust — No Implicit Location Trust",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Sentinel — SIEM and SOAR Playbooks",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Sentinel — Security Orchestration and Automation Efficiency",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender XDR Overview",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Office 365 — Safe Links and Safe Attachments",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Endpoint Capabilities",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Identity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender for Cloud Apps (CASB)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Sentinel — Data Connectors and Free Ingestion Sources",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Sentinel — Proactive Threat Hunting with KQL",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "NIST CSF 2.0",
+      "version": "2.0",
+      "section": "Detect (DE) and Respond (RS) Core Functions",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "Microsoft Learn Azure & Security Documentation",
+      "version": "SC-900",
+      "section": "Microsoft Defender XDR — Automatic Attack Disruption",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-SC-900"
+    },
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "version": "SP 800-207",
+      "section": "Assume Breach Operations — Segmentation, Encryption, and Telemetry",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-SC-900"
     },
@@ -18409,90 +19233,402 @@
       "trackId": "DATA-ARCH"
     },
     {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Data Contracts",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Governance & Quality",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Metadata Management — Data Lineage",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Quality — Dimensions of Data Quality",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
-      "version": "UU 27/2022 & PP 33/2026",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Architecture & Modeling",
-      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Reference and Master Data — Survivorship Rules",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Quantitative Analysis",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Architecture — Schema Evolution & Interoperability",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Governance — Business Glossary & Stewardship",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Quality — Preventive Controls & Operational Monitoring",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
-      "version": "UU 27/2022 & PP 33/2026",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Engineering, Analytics & BI",
-      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-11 Audit Record Retention & Media Protection",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "DAMA-DMBOK2 Revised Edition & ISO/IEC 25012 Data Quality Model",
-      "version": "2nd Revised Edition",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
-      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Quality — Service Level Agreements",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CM-3 Configuration Change Control & AU-9 Protection of Audit Information",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
     {
-      "title": "Undang-Undang Republik Indonesia No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) jo. PP No. 33 Tahun 2026",
-      "version": "UU 27/2022 & PP 33/2026",
-      "section": "DAMA Knowledge Areas & Data Quality Management — Data Privacy, Security & Strategy",
-      "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Reference and Master Data — Reference Data Management",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Governance — Lifecycle & Sunset Policies",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Governance — Stewardship & Metadata Standards",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Architecture — Enterprise Streaming & Integration",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Message-Oriented Architecture",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "INSERT — ON CONFLICT Clause & Transaction Semantics",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Stream Processing",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Storage and Operations — Lakehouse & Object Storage",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Storage and Operations — Columnar Storage Optimization",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "Logical Replication & Write-Ahead Logging (WAL)",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Storage and Operations — Capacity Planning",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Architecture — Multi-Zone Lakehouse Design",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Storage and Operations — Physical Storage Tuning",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Parallel Stream Consumption",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Streaming Capacity Sizing",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "MERGE — Conditionally Insert, Update, or Delete Rows",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Modeling and Design — Dimensional Modeling & SCDs",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Batch Orchestration",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Storage and Operations — Lakehouse Maintenance",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Distributed Processing Tuning",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "Table Partitioning — Partition Pruning & Indexes",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "Routine Vacuuming — Autovacuum & MVCC Bloat",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "Window Functions — ROW_NUMBER() & Partitioning",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Storage and Operations — Storage Performance Modeling",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Parallel Execution & SLAs",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Incremental Loading",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Join Strategies",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Error Handling & DLQs",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "WITH Queries (Common Table Expressions) — CTE Materialization",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration and Interoperability — Operational Monitoring",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-3 Access Enforcement & AC-6 Least Privilege",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-12 Cryptographic Key Management & SC-28 Protection of Information at Rest",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "MP-6 Media Sanitization & PII Erasure",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Security — Anonymization & De-Identification",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-13 Cryptographic Protection",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-2 Event Logging & AU-9 Protection of Audit Information",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Security — Regulatory Compliance & Data Residency",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "PM-25 Minimization of PII Used in Testing, Training, and Research",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "SQL Standard & PostgreSQL Documentation",
+      "version": "ISO/IEC 9075 / PG 17",
+      "section": "Row Security Policies (CREATE POLICY)",
+      "url": "https://www.postgresql.org/docs/current/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "DATA-ENG"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-12 Information Management and Retention & Data Minimization",
+      "url": "https://www.postgresql.org/docs/current/",
       "verificationStatus": "Officially Verified",
       "trackId": "DATA-ENG"
     },
@@ -20097,66 +21233,386 @@
       "trackId": "AI-ENG"
     },
     {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MLOPS-LLMOPS"
-    },
-    {
-      "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 3, 2026)",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI & ML Foundations & Modeling",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.5 — AI System Validity & Reliability",
       "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
     {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MLOPS-LLMOPS"
-    },
-    {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — Quantitative Analysis",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MLOPS-LLMOPS"
-    },
-    {
-      "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 3, 2026)",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — LLM, Generative AI & MLOps",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.6 — Data & Feature Integrity",
       "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
     {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "MLOPS-LLMOPS"
-    },
-    {
-      "title": "OWASP Top 10 for Large Language Model & Generative AI Applications (2026 Release)",
-      "version": "LLM Top 10:2026 (Aug 3, 2026)",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Governance, Ethics & Risk (NIST/ISO 42001)",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Govern 1.4 & ISO 42001 — AI System Lifecycle Traceability",
       "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },
     {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0), ISO/IEC 42001:2023 & OECD AI Principles",
-      "version": "1.0 / 2023",
-      "section": "AI RMF 1.0 Govern-Map-Measure-Manage & ISO 42001 — AI Product, Delivery & Transformation",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.4 & 4.1 — Post-Deployment Drift Monitoring",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 4.1 — Quantitative Drift Thresholds",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.4 — Pre-Deployment Validation & Rollback Readiness",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 4.1 — Knowledge Base Currency & Accuracy",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.5 — Retrieval & Embedding Compatibility",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 1.5 — Infrastructure Capacity & Resource Planning",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.3 — TEVV & Golden Evaluation Suites",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.1 — Evaluator Calibration & Bias Mitigation",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.1 — Statistical Power in Evaluation",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.5 — Retrieval Quality & Robustness",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 4.1 — Continuous Monitoring Under Label Delay",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.3 — Validation Split Integrity",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.2 — Inference Runtime Optimization",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.2 — Continuous Batching & Latency SLAs",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.2 — Low-Latency Decoding Strategies",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.4 — Safe Rollout & Staging Controls",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM10:2026 Improper Output Handling",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM02:2026 Sensitive Information Disclosure & Cache Isolation",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM06:2026 Unbounded Consumption & Service Availability",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 1.5 — Operational Cost Modeling",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.2 — Capacity & SLA Engineering",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 4.1 — Runtime Telemetry & Tracing",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.2 — Prefill & Prompt Caching Architecture",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.3 — Compression & Accuracy Trade-off Testing",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM01:2026 Prompt Injection & LLM03:2026 Excessive Agency",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM02:2026 Sensitive Information Disclosure",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM04:2026 Supply Chain Vulnerabilities",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM03:2026 Excessive Agency",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM08:2026 Hidden Context Exposure",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM09:2026 Vector and Embedding Weaknesses",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM06:2026 Unbounded Consumption",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Core Functions — Govern, Map, Measure, Manage",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 1.1 & ISO 42001 — Documentation & Intended Use",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.4 & 4.2 — Deactivation & Incident Response",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM07:2026 Misinformation",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 2.1 — Architecture Selection & Suitability",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Govern 1.3 — Resource Accountability & Cost Tracking",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 1.5 — Cost-Performance Routing Strategy",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Govern 1.6 — Third-Party & Vendor Risk Management",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 1.5 — Build vs Buy Infrastructure Economics",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Govern 3.2 & ISO 42001 — Human Oversight Tiers",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10",
+      "version": "2026 Release",
+      "section": "LLM02:2026 Sensitive Information Disclosure — Enterprise Governance",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Manage 2.4 — Model Retirement & Transition",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Map 1.5 — Right-Sizing Model Complexity",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MLOPS-LLMOPS"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "AI RMF 1.0",
+      "section": "Measure 2.1 — Sociotechnical & Business Impact Evaluation",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
       "verificationStatus": "Officially Verified",
       "trackId": "MLOPS-LLMOPS"
     },

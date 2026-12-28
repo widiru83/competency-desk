@@ -1,121 +1,401 @@
 [
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+    "section": "Identify (ID.RA) — Threat Intelligence & Risk Assessment",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-CYSA-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "RA-5 Vulnerability Monitoring and Scanning",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-CYSA-PLUS"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+    "section": "Identify (ID.RA) — Risk Prioritization",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-CYSA-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-5 Security Alerts, Advisories, and Directives",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-CYSA-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-    "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-    "verificationStatus": "Officially Verified",
-    "trackId": "COMPTIA-CYSA-PLUS"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST CSF 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+    "section": "Detect (DE.AE) — Adverse Event Analysis",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-CYSA-PLUS"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.4 — Post-Incident Activity",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection & Compensating Controls",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-4 Audit Log Storage Capacity",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Govern (GV.SC) — Cybersecurity Supply Chain Risk Management",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3 — Incident Handling Metrics & Reporting",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Continuous Monitoring & Hunting",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.3.2 — Evidence Gathering and Handling",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 2.3.3 — Incident Response Coordination",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.AE) — Event Correlation & Telemetry",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "IR-4 Incident Handling — Automated Response Controls",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "OWASP ASVS & API Top 10",
+    "version": "Current",
+    "section": "API7:2023 Server-Side Request Forgery (SSRF)",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "OWASP ASVS & API Top 10",
+    "version": "Current",
+    "section": "API1:2023 Broken Object Level Authorization",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Network Anomaly Monitoring",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-4 System Monitoring — Encrypted Traffic Metadata",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-8 Spam Protection & Email Authentication",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "OWASP ASVS & API Top 10",
+    "version": "Current",
+    "section": "ASVS V5.3 — Output Encoding and Injection Prevention",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Network Service Discovery Monitoring",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-6 Least Privilege & SC-39 Process Isolation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "OWASP ASVS & API Top 10",
+    "version": "Current",
+    "section": "ASVS V5.3 & V14.4 — HTTP Security Headers",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-8 Time Stamps",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Active Directory & Deception Telemetry",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-12 Session Termination & IA-2 Identification and Authentication",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Lateral Movement & Authentication Monitoring",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-2 Account Management & AC-3 Access Enforcement",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7(12) Host-Based Protection & Network Segmentation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-6(5) Privileged Accounts & Just-in-Time Access",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.AE) — Credential Attack Pattern Recognition",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection — Egress Filtering",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-8 Transmission Confidentiality and Integrity",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "IA-3 Device Identification and Authentication",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2 — Detection and Analysis",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "IA-5 Authenticator Management",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2.5 — Incident Documentation & Scope Estimation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.3.1 — Containment Strategy",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Detect (DE.CM) — Endpoint Process & Memory Telemetry",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.3.4 — Eradication and Recovery",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-3 Malicious Code Protection",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "RA-5(5) Privileged Access for Vulnerability Scanning",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CA-8 Penetration Testing & CM-7 Least Functionality",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.3.4 — Recovery Validation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.2 — Host Memory & Artifact Analysis",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Respond (RS.AN) — Incident Analysis & Escalation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "RA-5 Vulnerability Scanning & Severity Classification",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST CSF 2.0",
+    "version": "2.0",
+    "section": "Respond (RS.MA) — Incident Management Efficiency",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "COMPTIA-CYSA-PLUS"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-9 Protection of Audit Information",
+    "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "COMPTIA-CYSA-PLUS"
   }

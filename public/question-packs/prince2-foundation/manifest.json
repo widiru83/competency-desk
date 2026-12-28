@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-prince2-foundation",
   "trackId": "PRINCE2-FOUNDATION",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "PRINCE2-v7",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 66532,
   "uncompressedSizeBytes": 405563,
-  "sha256": "2d3215796385864bfeb2f90bcb85231c2437764de5f871bd801c197a0cf7a274",
-  "uncompressedSha256": "d3dd51dd0dc25f638d8e22fb6aa7f3db428b23fd69c9071d0a697660c8ae3557",
+  "sha256": "ff1e67b2c9537524a9ae188a9d3a7396372e94699b7997efaad87f1b7669fc20",
+  "uncompressedSha256": "e165692cc89579a5b5652f0ecddaacc14de5f4bb13d766eca85d890878c6d35b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/prince2-foundation/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/prince2-foundation/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

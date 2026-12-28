@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-mlops-llmops",
   "trackId": "MLOPS-LLMOPS",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "foundations": 15,
     "engineering": 13,
@@ -15,41 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 12,
+    "practitioner": 24,
+    "advanced": 6,
+    "professional": 8,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 17,
+    "analytical": 8,
+    "conceptual": 18,
+    "quantitative": 7
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 12,
+    "2": 24,
+    "3": 6,
+    "4": 8,
+    "5": 0
   },
-  "compressedSizeBytes": 34196,
-  "uncompressedSizeBytes": 417672,
-  "sha256": "cc64b336e7bf50fdf440f3af7ae4c4e6e5fd91cd30caa7ecdf3fb27011c64d6a",
-  "uncompressedSha256": "34823b35b03b30774c07420421f613ace96c5aafff83f4894250cb809ebdf0aa",
+  "compressedSizeBytes": 67896,
+  "uncompressedSizeBytes": 374293,
+  "sha256": "eed5aa6c0b466a5b8432b9bfdc883fb308dc9aba23e03ea94b61eb78a11708e2",
+  "uncompressedSha256": "ba57f315e21eb36c6eaca53a4613a305dbb007643edf3a5cd0922cef0e42e1d5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mlops-llmops/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/mlops-llmops/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

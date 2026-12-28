@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-tech-prod-dir",
   "trackId": "EXEC-TECH-PROD-DIR",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 33940,
+  "compressedSizeBytes": 33941,
   "uncompressedSizeBytes": 439108,
-  "sha256": "d0e967aad8df1a640eb59d9832c002bc19d5e518223c596d902d4480e5b37fa8",
-  "uncompressedSha256": "663498b279892468e286d4349b1b5404ada39987a7cb9978a3f6303ab31f2cf9",
+  "sha256": "1ed6e4b4242fc061fd0f2a5e827e242e35cce27f3802681482ad38dd7b6789e0",
+  "uncompressedSha256": "e6529a544e62f5839f71c8245a4fd7331009cfabf593cb5df2e169f0ecda24e4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-tech-prod-dir/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/exec-tech-prod-dir/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

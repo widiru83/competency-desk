@@ -15,6 +15,14 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE6_TRACKS = new Set([
+  'COMPTIA-CYSA-PLUS',
+  'GOOGLE-CYBERSEC',
+  'MS-SC-900',
+  'DATA-ENG',
+  'MLOPS-LLMOPS',
+]);
+
 const WAVE5_TRACKS = new Set([
   'PgMP',
   'PfMP',
@@ -199,8 +207,13 @@ function resolveSubstantiveReferences(q) {
     if (refs.length === 0 || /power bi|pl-300|pro|ppu|capacity|fabric|app|workspace|bookmark|slicer|q&a|alt text|tab order|licensing|stakeholder/i.test(`${title} ${q.stem?.en ?? ''}`)) {
       refs.unshift('REF-MS-PL300-LEARN');
     }
-  } else if (WAVE3_TRACKS.has(track) || WAVE4_TRACKS.has(track) || WAVE5_TRACKS.has(track)) {
-    // Wave 3, 4 & 5: exactly one primary reference resolved from the authored source title (no padding).
+  } else if (
+    WAVE3_TRACKS.has(track) ||
+    WAVE4_TRACKS.has(track) ||
+    WAVE5_TRACKS.has(track) ||
+    WAVE6_TRACKS.has(track)
+  ) {
+    // Wave 3, 4, 5 & 6: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
@@ -223,6 +236,8 @@ function resolveSubstantiveReferences(q) {
     else if (/ietf security/.test(t)) pick('REF-IETF-RFC-SEC');
     else if (/nist ai rmf/.test(t)) pick('REF-NIST-AI-RMF-ISO42001');
     else if (/owasp genai llm/.test(t)) pick('REF-OWASP-LLM-2026');
+    else if (/owasp asvs|api top 10/.test(t)) pick('REF-OWASP-STANDARDS');
+    else if (/microsoft learn azure/.test(t)) pick('REF-MS-AZ104-LEARN');
     else if (/evidence-based/.test(t)) pick('REF-SCRUM-EBM-2024');
     else if (/kanban guide/.test(t)) pick('REF-SCRUM-KANBAN-2021');
     else if (/nexus guide/.test(t)) pick('REF-SCRUM-NEXUS-2021');
@@ -310,12 +325,13 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3, 4 & 5 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3, 4, 5 & 6 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
     !WAVE4_TRACKS.has(q.trackId) &&
     !WAVE5_TRACKS.has(q.trackId) &&
+    !WAVE6_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -509,6 +525,11 @@ function buildDisciplineApplication(q) {
     'PMI-SP': ['scheduling specialists maintaining CPM network integrity, float erosion alerts, and Monte Carlo forecasts', 'spesialis penjadwalan dalam menjaga integritas jaringan CPM, peringatan erosi float, dan ramalan Monte Carlo'],
     'PMI-PBA': ['business analysts eliciting needs, validating traceability matrices, and evaluating solution outcomes', 'analis bisnis dalam menggali kebutuhan, memvalidasi matriks keterlacakan, dan mengevaluasi hasil solusi'],
     'ISACA-CRISC': ['enterprise IT risk practitioners calibrating KRIs, control assurance, and risk-response trade-offs', 'praktisi risiko TI korporat dalam mengkalibrasi KRI, asuransi kontrol, dan pertimbangan respons risiko'],
+    'COMPTIA-CYSA-PLUS': ['SOC and vulnerability analysts triaging detections, IOC pivots, and CVSS/KEV remediation SLAs', 'analis SOC dan kerentanan dalam memilah deteksi, pivot IOC, serta SLA remediasi CVSS/KEV'],
+    'GOOGLE-CYBERSEC': ['cybersecurity analysts executing SIEM correlation, packet triage, and NIST incident response playbooks', 'analis keamanan siber dalam menjalankan korelasi SIEM, triase paket, dan playbook respons insiden NIST'],
+    'MS-SC-900': ['cloud security stakeholders aligning Zero Trust identity, RBAC, and Microsoft Defender/Purview governance', 'pemangku kepentingan keamanan cloud dalam menyelaraskan identitas Zero Trust, RBAC, dan tata kelola Defender/Purview'],
+    'DATA-ENG': ['data engineers designing resilient batch/streaming pipelines, data contracts, CDC, and warehouse modeling', 'insinyur data dalam merancang pipeline batch/streaming, kontrak data, CDC, dan pemodelan gudang data'],
+    'MLOPS-LLMOPS': ['ML and LLM platform engineers governing feature stores, evaluation harnesses, RAG security, and serving SLOs', 'insinyur platform ML dan LLM dalam mengelola feature store, evaluasi, keamanan RAG, dan SLO inferensi'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];

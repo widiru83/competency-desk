@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-google-cybersec",
   "trackId": "GOOGLE-CYBERSEC",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance_risk": 13,
     "architecture_eng": 13,
@@ -15,41 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 18,
+    "practitioner": 22,
+    "advanced": 7,
+    "professional": 3,
+    "mastery": 0
   },
   "countByType": {
     "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "quantitative": 5,
+    "situational_judgment": 16,
+    "analytical": 9
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 18,
+    "2": 22,
+    "3": 7,
+    "4": 3,
+    "5": 0
   },
-  "compressedSizeBytes": 35346,
-  "uncompressedSizeBytes": 436333,
-  "sha256": "9c126135a7d3d77ce92464c34edce214abbf015eef78bec68f324b23da59ac18",
-  "uncompressedSha256": "d6abffd830ba1a0e64a529eed24153606a309d0a063de3f7d02c012a4f3d2495",
+  "compressedSizeBytes": 57582,
+  "uncompressedSizeBytes": 331855,
+  "sha256": "8ebc05b8d4b6728d0b088d4bc8fca271644d13dbc68932b54d0e04cd7756a454",
+  "uncompressedSha256": "67919f921f048fdfbabde2190d306d4ba9670b6b5b520a8fb3aa22aae7cba69e",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/google-cybersec/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/google-cybersec/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -35,14 +35,14 @@ const NEW_REFS = [
 ];
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.4.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.5.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.4.0 Wave 3 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
+describe('v1.5.0 Wave 3 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
   it('registers 32 Deep-Curated tracks (1,634 items) and 186 Template Drafts (9,300 items) with 0/10,934 promoted', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(32);
     for (const tid of WAVE_3) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);

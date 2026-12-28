@@ -1,5 +1,15 @@
 # Changelog — Competency Desk
 
+## [1.5.0] — 2026-12-29 (Wave 6 Daily Curated Expansion: 5 New Tracks -> 54 Total / 2,734 Items)
+### Added & Remediated
+- **Wave 6 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across `COMPTIA-CYSA-PLUS`, `GOOGLE-CYBERSEC`, `MS-SC-900`, `DATA-ENG`, and `MLOPS-LLMOPS` with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=0.90..1.00`, `maxBiasPct <= 28%` with `Longest EN <= 14`, `Longest ID <= 14`, `Shortest EN <= 14`).
+  - Re-aligned all `MLOPS-LLMOPS` OWASP GenAI LLM Top 10 citations/stems/scenario IDs from legacy 2025 v2.0 numbering to official **2026** numbering (`LLM01`–`LLM10:2026`, e.g., `LLM03:2026 Excessive Agency`, `LLM04:2026 Supply Chain`, `LLM06:2026 Unbounded Consumption`, `LLM07:2026 Misinformation`, `LLM08:2026 Hidden Context Exposure`, `LLM09:2026 Vector & Embedding`, `LLM10:2026 Improper Output Handling`).
+  - Expanded deep-curated track inventory from **`49` (`2,484` items)** to **`54` (`2,734` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`164` (`8,200` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE6_TRACKS` clean 1-primary-ref resolution (`REF-OWASP-STANDARDS` for `OWASP ASVS & API Top 10`, `REF-MS-AZ104-LEARN` for `Microsoft Learn Azure & Security Documentation`, `verifiedClause: null` for all descriptive topic labels).
+  - Updated `v140Wave5Curated.test.ts` to regression style, added `tests/unit/v150Wave6Curated.test.ts` (Vitest `17` files / `64` tests PASS, Playwright `8 / 8` PASS across 4 browsers), exported `5` Wave 6 offline SME packs (`reports/sme-review-packs/`), bumped app/packs/`Code.gs` to `v1.5.0`, and synchronized all `9` release/academic docs.
+
 ## [1.4.0] — 2026-12-28 (Wave 5 Daily Curated Expansion: 5 New Tracks -> 49 Total / 2,484 Items)
 ### Added & Remediated
 - **Wave 5 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**

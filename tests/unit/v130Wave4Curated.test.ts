@@ -26,14 +26,14 @@ const WAVE_4 = [
 ] as const;
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.4.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.5.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.4.0 Wave 4 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
+describe('v1.5.0 Wave 4 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
   it('registers all Wave 4 Deep-Curated tracks with zero anti-repetition errors', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(44);
     for (const tid of WAVE_4) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);

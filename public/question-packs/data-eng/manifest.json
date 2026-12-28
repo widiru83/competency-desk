@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-data-eng",
   "trackId": "DATA-ENG",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance": 13,
     "architecture": 12,
@@ -15,41 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
+    "foundation": 8,
+    "practitioner": 29,
     "advanced": 8,
     "professional": 5,
-    "mastery": 3
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 17,
+    "analytical": 12,
+    "conceptual": 15,
+    "quantitative": 6
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
+    "1": 8,
+    "2": 29,
     "3": 8,
     "4": 5,
-    "5": 3
+    "5": 0
   },
-  "compressedSizeBytes": 34767,
-  "uncompressedSizeBytes": 414584,
-  "sha256": "4bcc3c5d932135c2f11aa90040bc079df1ab99e4f644711cceaaa4c608d2e6a6",
-  "uncompressedSha256": "57788580fd5927b929f22ab841e30f8dd49f27fdfc1365ad45ff8a3fb4edbc31",
+  "compressedSizeBytes": 67631,
+  "uncompressedSizeBytes": 374937,
+  "sha256": "c764f0c7c22dd54445f329f262755b96c2a3e0f66e00daa14e341b8189b6bb07",
+  "uncompressedSha256": "71a76024e79a407cdd7024e0dbfe96028718a1db34e2c3d532f8152d7da2d3f8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-eng/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/data-eng/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-google-bi",
   "trackId": "GOOGLE-BI",
-  "version": "1.4.0",
-  "publishedAt": "2026-12-27T23:04:56.848Z",
+  "version": "1.5.0",
+  "publishedAt": "2026-12-28T22:20:27.542Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33487,
   "uncompressedSizeBytes": 426544,
-  "sha256": "66073a379649bd98ebbb730d93814e018510e073c95fd211d315601f67ec6560",
-  "uncompressedSha256": "3a679b902c8060ae1165ce883add6832e0a9e80b0d5f6f94787cc0bda30d3064",
+  "sha256": "7958f14553d841137d56c43091c19b42144d3a2720fee88b6b54167e19abde7d",
+  "uncompressedSha256": "57c8c0140b62b97ad08775270d9f544744b539e33eb0bb48a7a963f2c1a5b67f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/google-bi/questions-v1.4.0.json.gz",
+  "downloadPath": "question-packs/google-bi/questions-v1.5.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.4.0",
-      "date": "2026-12-27",
+      "version": "1.5.0",
+      "date": "2026-12-28",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]
