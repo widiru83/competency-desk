@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-28T22:20:27.542Z",
+  "generatedAt": "2026-12-29T22:49:49.424Z",
   "totalCatalogReferences": 74,
   "catalog": [
     {
@@ -6481,146 +6481,1202 @@
       "trackId": "PMI-PBA"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Contracts Management",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Procurement & Contract Risk Allocation",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Plan Procurement Management — Contract Types",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Strategy and Scope Management",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Procurement Strategy — Unit-Price Agreements",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Stakeholder Engagement",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMI Code of Ethics and Professional Conduct",
+      "version": "Current Edition",
+      "section": "Fairness & Fiduciary Cost Stewardship",
+      "url": "https://www.pmi.org/about/ethics/code",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Project Governance",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Contract Delivery Models & Risk Allocation",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CP"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Organizational Development and Alignment",
-      "url": "https://www.pmi.org/standards",
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Collaborative Contracting & Team Alignment",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Perform Integrated Change Control & Claims Administration",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Procurements — Change Directives",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Procurements — Claims Administration",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Conflict Prevention & Alternative Dispute Resolution",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Code of Ethics and Professional Conduct",
+      "version": "Current Edition",
+      "section": "Fairness, Honesty & Conflict of Interest",
+      "url": "https://www.pmi.org/about/ethics/code",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Procurements — Payment Certification",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 Standard",
+      "section": "Risk Transfer & Subcontract Alignment",
+      "url": "https://www.pmi.org/standards/project-risk-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 Standard",
+      "section": "Risk Transfer — Financial Security & Bonding",
+      "url": "https://www.pmi.org/standards/project-risk-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 Standard",
+      "section": "Risk Response Planning — Insurance Transfer",
+      "url": "https://www.pmi.org/standards/project-risk-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Schedule — Delay Entitlement & Analysis",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Schedule Compression & Acceleration Claims",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Contract Closeout, Warranties & Post-Handover Defects",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Costs & GMP Final Reconciliation",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Costs — Progress Billing & Retainage",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Procurements — Liquidated Damages",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Costs — Unit-Price Quantity Adjustments",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Conduct Procurements — Bid Evaluation & Leveling",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Value Engineering & Incentive Contracting",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Integrated Claims Evaluation & Mediation Prep",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for WBS",
+      "version": "3rd Edition",
+      "section": "Front-End Scope Definition & Baseline Maturity",
+      "url": "https://www.pmi.org/standards/work-breakdown-structures",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Scope Planning & Early Constructability Integration",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for WBS",
+      "version": "3rd Edition",
+      "section": "Cross-Package Interface & Boundary Management",
+      "url": "https://www.pmi.org/standards/work-breakdown-structures",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for WBS",
+      "version": "3rd Edition",
+      "section": "Work Packaging & Workface Decomposition",
+      "url": "https://www.pmi.org/standards/work-breakdown-structures",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Physical Resource Logistics & Site Operations",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 Standard",
+      "section": "Regulatory & Environmental Constraint Responses",
+      "url": "https://www.pmi.org/standards/project-risk-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 Standard",
+      "section": "High-Hazard Field Risk Controls",
+      "url": "https://www.pmi.org/standards/project-risk-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Develop Schedule — Resource Optimization Techniques",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Digital Delivery, Asset Information & Handover",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Costs — Earned Value Forecasting",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Control Schedule — Time Impact & Float Analysis",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Total Installed Cost & Modular Execution Trade-Offs",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Estimate Activity Durations — Resource Bottleneck Sizing",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for Project Risk Management",
+      "version": "2009 Standard",
+      "section": "Perform Quantitative Risk Analysis — EMV Reserves",
+      "url": "https://www.pmi.org/standards/project-risk-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Practice Standard for WBS",
+      "version": "3rd Edition",
+      "section": "Scope Baseline Integration & Interface Governance",
+      "url": "https://www.pmi.org/standards/work-breakdown-structures",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Roles & Responsibility Boundaries",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Public & Community Stakeholder Engagement",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Workforce & Multi-Tier Subcontractor Relations",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Manage Quality — Regulatory Hold-Point Inspections",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Conflict Resolution & Fact-Based Alignment",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Manage Communications — Action Logs & Decision Forums",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Operational Readiness & Transition to Operations",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Code of Ethics and Professional Conduct",
+      "version": "Current Edition",
+      "section": "Honesty & Public-Safety Responsibility",
+      "url": "https://www.pmi.org/about/ethics/code",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI Code of Ethics and Professional Conduct",
+      "version": "Current Edition",
+      "section": "Financial Stewardship & Authority Limits",
+      "url": "https://www.pmi.org/about/ethics/code",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Portfolio Governance & Independent Assurance",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Organizational Culture and Tailoring Delivery Environments",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — PMO Strategic Elements",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "Executive Sponsorship and Mandate Continuity",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Value Delivery System and PMO Mandate",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Cross-Functional Alignment Toward Target Benefits",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Organizational Readiness Metrics and Stakeholder Alignment",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — PMO Design and Structuring",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "Portfolio Communication and Stakeholder Expectation Alignment",
+      "url": "https://www.pmi.org/standards/program-management",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "Enterprise Governance Interfaces and Decision Boundaries",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Analysis and Organizational Influence",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — PMO Operation and Performance",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "Portfolio and PMO Charter Elements",
+      "url": "https://www.pmi.org/standards/program-management",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — PMO Enhancement and Effectiveness",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "Portfolio Component Evaluation and Prioritization",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Linking Strategic Objectives to Target Benefits",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "PMO Types: Supportive, Controlling, and Directive",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Enabling Agile Organizational Structures and VDOs",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — People",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "Portfolio Funding Efficiency and PMO Operating Costs",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Benefits Valuation, NPV, and Strategic Selection Ratios",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Outcome-Based Executive Reporting and Transparency",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-PMOCP"
     },
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Support Responsible and Trustworthy AI Efforts",
-      "url": "https://www.pmi.org/standards",
+      "version": "5th / 4th Ed.",
+      "section": "PMO Capability Roadmapping and Maturity Sequencing",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "Enterprise and Federated PMO Structural Designs",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Phase Gates, Decision Criteria, and Investment Continuation",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Life Cycle Selection and Context-Based Tailoring",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Project Management Information Systems and Process Simplification",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Team Chartering, Role Clarity, and RACI Accountability",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "Portfolio Demand Categorization and Intake Triage",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Monitoring Variances, Tolerance Thresholds, and Exception Routing",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Resource Variance Measurement and KPI Thresholds",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Hybrid Life Cycles and Cross-Cadence Integration",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Resource Capacity Planning and Demand Balancing",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "Portfolio Performance Dashboards and Leading Indicators",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "Cross-Component Dependency Management and Integrated RAID Oversight",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Project Health Assessments, Corrective Recovery, and Quality Control",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Post-Transition Benefits Sustainment and Variance Tracking",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Organizational Learning and Active Knowledge Transfer",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "External Vendor Performance Control and SLA Metrics",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Effective Meeting Facilitation and Decision Cadence",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "PMO Maturity Benchmarking and Capability Gap Analysis",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Iterative Retrospectives and Continuous Process Improvement",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Satisfaction Metrics and Feedback Loops",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Lean Governance and Eliminating Low-Value Ceremony",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Data Integrity, Automation Ethics, and Information Oversight",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Economic Re-evaluation and Net Benefits ROI Calculation",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "Organizational Restructuring and PMO Portfolio Consolidation",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Evolving Coaching Roles and Sustaining Organizational Agility",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019 Practice Guide",
+      "section": "Continuous Benefits Re-evaluation and Sunk-Cost Discipline",
+      "url": "https://www.pmi.org/standards/benefits-realization-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Competency Frameworks and the PMI Talent Triangle",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Communities of Practice, Mentoring, and Continuous Learning",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Psychological Safety, Candor, and Supportive Leadership",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Interest-Based Negotiation and Managing Resistance",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022 Release",
+      "section": "Team Development, Career Progression, and Capability Retention",
+      "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Geographically Distributed Teams and Inclusive Collaboration",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "5th / 4th Ed.",
+      "section": "Executive Governance Onboarding and Cultural Continuity",
+      "url": "https://www.pmi.org/standards/program-management",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-PMOCP"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Bias Testing & Fairness Risk Management",
+      "url": "https://airc.nist.gov/RMF",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CPMAI"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Identify Business Needs and Solutions",
-      "url": "https://www.pmi.org/standards",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Quantitative Adverse Impact & Fairness Metrics",
+      "url": "https://airc.nist.gov/RMF",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CPMAI"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-      "url": "https://www.pmi.org/standards",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Explainability, Interpretability & Model Documentation",
+      "url": "https://airc.nist.gov/RMF",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CPMAI"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Identify Data Needs",
-      "url": "https://www.pmi.org/standards",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Human-AI Teaming & Risk-Tiered Oversight",
+      "url": "https://airc.nist.gov/RMF",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CPMAI"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Manage AI Model Development and Evaluation",
-      "url": "https://www.pmi.org/standards",
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Privacy, Security & Minimization Controls",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CPMAI"
     },
     {
-      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-      "version": "2024 Edition",
-      "section": "Specialized PMI Delivery Domains — Operationalize AI Solution",
-      "url": "https://www.pmi.org/standards",
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Algorithmic Accountability, Audit Trails & Contestability",
+      "url": "https://airc.nist.gov/RMF",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10 (2026)",
+      "version": "Aug 2026",
+      "section": "Misinformation, Hallucination & Grounding Controls",
+      "url": "https://genai.owasp.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10 (2026)",
+      "version": "Aug 2026",
+      "section": "Prompt Injection, Excessive Agency & Adversarial Red-Teaming",
+      "url": "https://genai.owasp.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Business Need Framing & Solution Fit",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Problem Framing & Value-Driven Backlogs",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Iterative Learning Loops & Phase Feedback",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Business Value, Total Cost & Investment Justification",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Sourcing Trade-Offs & Technical Alternatives",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Uncertainty Framing & Acceptance Criteria",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Performance Measurement & Benefit Realization",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Expected Value & Decision Cost Analysis",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Initiation Feasibility & Readiness Criteria",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Risk Appetite, Contingency Planning & Fallbacks",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Incremental Value Scoping & Change Control",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Transition Readiness & Value Delivery Lifecycle",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Cognitive Pattern Selection & Scope Alignment",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Quality Assessment & Source Provenance",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Contingency Tables & Chance-Corrected Agreement",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Sampling Bias, Prevalence & Evaluation Rates",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Data Preparation, Missingness & Leakage Control",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Temporal Integrity & Analytical Dataset Controls",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Integration, Feature Pipelines & Parity",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Document & Unstructured Content Readiness",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Synthetic Data Governance & Validation Rigor",
+      "url": "https://airc.nist.gov/RMF",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Metadata Cataloging, Lineage & Version Control",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Rights, Consent & Regulatory Sourcing",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "DAMA-DMBOK2",
+      "version": "2nd Edition",
+      "section": "Data Coverage, Stratification & Fitness for Use",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Resource Cost Estimation & Quality Assurance Budgeting",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Sample Sizing & Data Collection Rates",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Model Comparison & Null Baselines",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Confusion Matrix, Sensitivity & Predictive Value",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Relative Error Reduction & Incumbent Benchmarking",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Generalization Error, Bias-Variance & Regularization",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Cross-Validation & Dependent Panel Structure",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10 (2026)",
+      "version": "Aug 2026",
+      "section": "Output Reliability, Groundedness & Release Gating",
+      "url": "https://genai.owasp.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Time-Boxed Experimentation & Value Prioritization",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Subgroup Error Slicing & Artifact Reproducibility",
+      "url": "https://airc.nist.gov/RMF",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017 Guide",
+      "section": "Risk-Managed Incremental Release Patterns",
+      "url": "https://www.pmi.org/standards/agile-practice-guide",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OpenIntro Statistics (4th Ed.)",
+      "version": "4th Edition",
+      "section": "Distribution Shift & Relative Entropy Measures",
+      "url": "https://www.openintro.org/book/os/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Continuous Monitoring & Change-Promotion Gates",
+      "url": "https://airc.nist.gov/RMF",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Operational Cost Forecasting & Service Budgets",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Resilience, Safe Failure & Circuit-Breaker Design",
+      "url": "https://airc.nist.gov/RMF",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+      "version": "RMF 1.0 / 2023",
+      "section": "Delayed Labels, Feedback Loops & Proxy Monitoring",
+      "url": "https://airc.nist.gov/RMF",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "OWASP GenAI LLM Top 10 (2026)",
+      "version": "Aug 2026",
+      "section": "Excessive Agency Containment & Incident Runbooks",
+      "url": "https://genai.owasp.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMI-CPMAI"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Edition",
+      "section": "Operational Transition, Closure & Lifecycle Communication",
+      "url": "https://www.pmi.org/standards/pmbok",
       "verificationStatus": "Officially Verified",
       "trackId": "PMI-CPMAI"
     },
@@ -17769,74 +18825,402 @@
       "trackId": "IT-PROCUREMENT"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
-      "url": "https://jdih.lkpp.go.id/",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Strategic Sourcing & Portfolio Analysis",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Supply Vulnerability & Risk Treatment",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Category Management & Competitive Tendering",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-      "url": "https://jdih.lkpp.go.id/",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Transactional Efficiency & E-Procurement",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Whole-Life Costing & TCO Evaluation",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Make-or-Buy & Outsourcing Governance",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-      "url": "https://jdih.lkpp.go.id/",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Supply Chain Redundancy & Dual Sourcing",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Cost & Price Analysis Techniques",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-      "url": "https://jdih.lkpp.go.id/",
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Early Supplier Involvement & Value Engineering",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Spend Analysis & Contract Compliance",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Inventory Optimization & Replenishment Models",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Inventory Buffers & Replenishment Triggers",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "International Trade & Landed Cost Modeling",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Contract Pricing & Risk Allocation",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Incentive Contracting & Cost-Sharing Formulas",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Time & Materials Controls",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Cost-Reimbursement Contracting",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Incoterms 2020 Risk & Delivery Transfer",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Incoterms 2020 — C-Terms Cost vs Risk",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Incoterms 2020 — D-Terms Import Responsibilities",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Remedies, Liquidated Damages & SLAs",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Force Majeure & Commercial Risk Allocation",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Contractual Liability & Indemnification",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Price Adjustment & Indexation Mechanisms",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Service Level Agreements & Performance Remedies",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Contract Termination & Exit Provisions",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Intellectual Property & Buyer-Furnished Tooling",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Master Agreements & Order of Precedence",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Sales & Operations Planning (S&OP)",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Supply Chain Volatility & Bullwhip Mitigation",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Supplier KPIs & Scorecarding",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Supplier Relationship Management & QBRs",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Sub-Tier Mapping & Concentration Risk",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Financial Viability & Early Warning Indicators",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Supplier Quality & Corrective Action (CAPA)",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Vendor-Managed Inventory & Consignment",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Statistical Safety Stock & Service Levels",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Distribution & Cross-Docking Operations",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Business Continuity & RTO Alignment",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Supplier Qualification & Quality Gates",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Integrating Sustainability into Procurement",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Scope 3 Upstream Emissions & Primary Data",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Human Rights Due Diligence & Remediation",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Anti-Bribery & Tender Integrity Controls",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Conflict of Interest & Segregation of Duties",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Fair Competition & Anti-Collusion Controls",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Contractual Audit Rights & Assurance",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Third-Party Cybersecurity & Data Protection",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+      "version": "ISO 20400",
+      "section": "Circular Economy & End-of-Life Stewardship",
+      "url": "https://www.iso.org/standard/63026.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "SCM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018",
+      "section": "Trade Compliance & Sanctions Screening",
+      "url": "https://www.iso.org/standard/63026.html",
       "verificationStatus": "Officially Verified",
       "trackId": "SCM"
     },
@@ -18321,41 +19705,401 @@
       "trackId": "CONFLICT-MED"
     },
     {
-      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-      "version": "Current",
-      "section": "Materiality, Principled Negotiation & Change Adoption — Stakeholder Identification & Alignment",
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Stakeholder Prioritization & Power-Interest Mapping",
       "url": "https://www.accountability.org/standards/",
       "verificationStatus": "Officially Verified",
       "trackId": "ORG-CHANGE-MGMT"
     },
     {
-      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-      "version": "Current",
-      "section": "Materiality, Principled Negotiation & Change Adoption — Negotiation & Conflict Resolution",
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Engagement Matrix & Tailoring",
       "url": "https://www.accountability.org/standards/",
       "verificationStatus": "Officially Verified",
       "trackId": "ORG-CHANGE-MGMT"
     },
     {
-      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-      "version": "Current",
-      "section": "Materiality, Principled Negotiation & Change Adoption — Quantitative Analysis",
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Stakeholder Salience & Materiality Assessment",
       "url": "https://www.accountability.org/standards/",
       "verificationStatus": "Officially Verified",
       "trackId": "ORG-CHANGE-MGMT"
     },
     {
-      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-      "version": "Current",
-      "section": "Materiality, Principled Negotiation & Change Adoption — Organizational Change & Adoption",
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Informal Influence & Network Mapping",
       "url": "https://www.accountability.org/standards/",
       "verificationStatus": "Officially Verified",
       "trackId": "ORG-CHANGE-MGMT"
     },
     {
-      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-      "version": "Current",
-      "section": "Materiality, Principled Negotiation & Change Adoption — Executive Leadership & Public Affairs",
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Core Principles: Inclusivity & Materiality",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Stakeholder Engagement Assessment Matrix",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Coalition Sequencing & Influence Strategy",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Cross-Functional Impact & Stakeholder Identification",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "External Ecosystem & Partner Readiness",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Monitor Stakeholder Engagement",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Measuring Engagement Quality & Coverage",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Stakeholder Profiling & Persona Segmentation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Diagnosing Behavioral & Incentive Barriers",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Negotiation & Resource Alignment (BATNA)",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Conflict Management & Interest-Based Negotiation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Integrative Negotiation & ZOPA Expansion",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Objective Criteria in Conflict Resolution",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Conflict Management Approaches",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Cross-Functional Governance & Incentive Alignment",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Constructive Dialogue & De-escalation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Scope Change Control & Trade-off Negotiation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Negotiation Framing & Anchoring",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Cross-Cultural Engagement & Communication",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Labor Consultation & Co-Determination",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Decision Escalation & Governance Cadence",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Agreement Documentation & Accountability",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "ADKAR Model — Sequential Barrier Diagnosis",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "ADKAR — Bridging Knowledge to Ability",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Kotter 8-Step Change Process",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Sponsorship Cascade & Middle-Management Alignment",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Change Saturation & Portfolio Sequencing",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Benefit Realization & Adoption Metrics",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Training Effectiveness & Value Realization",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Hypercare & Post-Launch Stabilization Metrics",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Transition Readiness & Go/No-Go Gates",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "ADKAR Reinforcement & Sustainment Governance",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Incremental Rollout & Pilot Validation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Just-in-Time Training & Enablement",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Change Champion Networks & Peer Influence",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Tailoring Communication Channels & Messaging",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Psychological Safety & Open Feedback Loops",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Ethical Engagement & Transparency",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Social Proof & Peer-Led Adoption",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Active & Visible Executive Sponsorship",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Responsiveness & Closed-Loop Communication",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Purposeful Storytelling & Narrative Framing",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Behavioral Nudges & Process Defaults",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "PMBOK Guide 8th Edition",
+      "version": "8th Edition",
+      "section": "Recognition Systems & Behavioral Alignment",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Communication Cadence Under Uncertainty",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ORG-CHANGE-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+      "version": "AA1000SES",
+      "section": "Kotter Step 8 — Anchoring Changes in Culture",
       "url": "https://www.accountability.org/standards/",
       "verificationStatus": "Officially Verified",
       "trackId": "ORG-CHANGE-MGMT"

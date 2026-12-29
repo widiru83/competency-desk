@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-llm",
   "trackId": "LLM",
-  "version": "1.5.0",
-  "publishedAt": "2026-12-28T22:20:27.542Z",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-29T22:49:49.424Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34010,
+  "compressedSizeBytes": 34011,
   "uncompressedSizeBytes": 418109,
-  "sha256": "c51ac790a2d1fee8f47c70c32e23762d32359c677e5a0663ebbe0d11974fc996",
-  "uncompressedSha256": "7110ba35d2cc9c80c70261a9cb7418eedda64659c906d6aa025c2755148ddc9f",
+  "sha256": "f3c456149e109adba90dd6a187917d0d837585bec7fb1fcf6dabc13be4bc664e",
+  "uncompressedSha256": "02f8ef47084e0d0ad136e0ab75c5f0a3eaf6a7e643855854f25dd52c173e33a8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/llm/questions-v1.5.0.json.gz",
+  "downloadPath": "question-packs/llm/questions-v1.6.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.5.0",
-      "date": "2026-12-28",
+      "version": "1.6.0",
+      "date": "2026-12-29",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

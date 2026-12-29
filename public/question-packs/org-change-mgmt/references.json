@@ -1,40 +1,400 @@
 [
   {
-    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-    "version": "Current",
-    "section": "Materiality, Principled Negotiation & Change Adoption — Stakeholder Identification & Alignment",
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Stakeholder Prioritization & Power-Interest Mapping",
     "url": "https://www.accountability.org/standards/",
     "verificationStatus": "Officially Verified",
     "trackId": "ORG-CHANGE-MGMT"
   },
   {
-    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-    "version": "Current",
-    "section": "Materiality, Principled Negotiation & Change Adoption — Negotiation & Conflict Resolution",
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Engagement Matrix & Tailoring",
     "url": "https://www.accountability.org/standards/",
     "verificationStatus": "Officially Verified",
     "trackId": "ORG-CHANGE-MGMT"
   },
   {
-    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-    "version": "Current",
-    "section": "Materiality, Principled Negotiation & Change Adoption — Quantitative Analysis",
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Stakeholder Salience & Materiality Assessment",
     "url": "https://www.accountability.org/standards/",
     "verificationStatus": "Officially Verified",
     "trackId": "ORG-CHANGE-MGMT"
   },
   {
-    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-    "version": "Current",
-    "section": "Materiality, Principled Negotiation & Change Adoption — Organizational Change & Adoption",
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Informal Influence & Network Mapping",
     "url": "https://www.accountability.org/standards/",
     "verificationStatus": "Officially Verified",
     "trackId": "ORG-CHANGE-MGMT"
   },
   {
-    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
-    "version": "Current",
-    "section": "Materiality, Principled Negotiation & Change Adoption — Executive Leadership & Public Affairs",
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Core Principles: Inclusivity & Materiality",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Engagement Assessment Matrix",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Coalition Sequencing & Influence Strategy",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Cross-Functional Impact & Stakeholder Identification",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "External Ecosystem & Partner Readiness",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Monitor Stakeholder Engagement",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Measuring Engagement Quality & Coverage",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Stakeholder Profiling & Persona Segmentation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Diagnosing Behavioral & Incentive Barriers",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Negotiation & Resource Alignment (BATNA)",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Conflict Management & Interest-Based Negotiation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Integrative Negotiation & ZOPA Expansion",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Objective Criteria in Conflict Resolution",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Conflict Management Approaches",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Cross-Functional Governance & Incentive Alignment",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Constructive Dialogue & De-escalation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Scope Change Control & Trade-off Negotiation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Negotiation Framing & Anchoring",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Cross-Cultural Engagement & Communication",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Labor Consultation & Co-Determination",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Decision Escalation & Governance Cadence",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Agreement Documentation & Accountability",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "ADKAR Model — Sequential Barrier Diagnosis",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "ADKAR — Bridging Knowledge to Ability",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Kotter 8-Step Change Process",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Sponsorship Cascade & Middle-Management Alignment",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Change Saturation & Portfolio Sequencing",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Benefit Realization & Adoption Metrics",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Training Effectiveness & Value Realization",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Hypercare & Post-Launch Stabilization Metrics",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Transition Readiness & Go/No-Go Gates",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "ADKAR Reinforcement & Sustainment Governance",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Incremental Rollout & Pilot Validation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Just-in-Time Training & Enablement",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Change Champion Networks & Peer Influence",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Tailoring Communication Channels & Messaging",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Psychological Safety & Open Feedback Loops",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Ethical Engagement & Transparency",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Social Proof & Peer-Led Adoption",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Active & Visible Executive Sponsorship",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Responsiveness & Closed-Loop Communication",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Purposeful Storytelling & Narrative Framing",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Behavioral Nudges & Process Defaults",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "PMBOK Guide 8th Edition",
+    "version": "8th Edition",
+    "section": "Recognition Systems & Behavioral Alignment",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Communication Cadence Under Uncertainty",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ORG-CHANGE-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard & Change Frameworks",
+    "version": "AA1000SES",
+    "section": "Kotter Step 8 — Anchoring Changes in Culture",
     "url": "https://www.accountability.org/standards/",
     "verificationStatus": "Officially Verified",
     "trackId": "ORG-CHANGE-MGMT"

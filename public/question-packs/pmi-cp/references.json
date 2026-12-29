@@ -1,41 +1,401 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Contracts Management",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Procurement & Contract Risk Allocation",
+    "url": "https://www.pmi.org/standards/pmbok",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Plan Procurement Management — Contract Types",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Strategy and Scope Management",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Procurement Strategy — Unit-Price Agreements",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Stakeholder Engagement",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI Code of Ethics and Professional Conduct",
+    "version": "Current Edition",
+    "section": "Fairness & Fiduciary Cost Stewardship",
+    "url": "https://www.pmi.org/about/ethics/code",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CP"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Project Governance",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Contract Delivery Models & Risk Allocation",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Collaborative Contracting & Team Alignment",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Perform Integrated Change Control & Claims Administration",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Procurements — Change Directives",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Procurements — Claims Administration",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Conflict Prevention & Alternative Dispute Resolution",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Code of Ethics and Professional Conduct",
+    "version": "Current Edition",
+    "section": "Fairness, Honesty & Conflict of Interest",
+    "url": "https://www.pmi.org/about/ethics/code",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Procurements — Payment Certification",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 Standard",
+    "section": "Risk Transfer & Subcontract Alignment",
+    "url": "https://www.pmi.org/standards/project-risk-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 Standard",
+    "section": "Risk Transfer — Financial Security & Bonding",
+    "url": "https://www.pmi.org/standards/project-risk-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 Standard",
+    "section": "Risk Response Planning — Insurance Transfer",
+    "url": "https://www.pmi.org/standards/project-risk-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Schedule — Delay Entitlement & Analysis",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Schedule Compression & Acceleration Claims",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Contract Closeout, Warranties & Post-Handover Defects",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs & GMP Final Reconciliation",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs — Progress Billing & Retainage",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Procurements — Liquidated Damages",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs — Unit-Price Quantity Adjustments",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Conduct Procurements — Bid Evaluation & Leveling",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Value Engineering & Incentive Contracting",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Integrated Claims Evaluation & Mediation Prep",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for WBS",
+    "version": "3rd Edition",
+    "section": "Front-End Scope Definition & Baseline Maturity",
+    "url": "https://www.pmi.org/standards/work-breakdown-structures",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Scope Planning & Early Constructability Integration",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for WBS",
+    "version": "3rd Edition",
+    "section": "Cross-Package Interface & Boundary Management",
+    "url": "https://www.pmi.org/standards/work-breakdown-structures",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for WBS",
+    "version": "3rd Edition",
+    "section": "Work Packaging & Workface Decomposition",
+    "url": "https://www.pmi.org/standards/work-breakdown-structures",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Physical Resource Logistics & Site Operations",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 Standard",
+    "section": "Regulatory & Environmental Constraint Responses",
+    "url": "https://www.pmi.org/standards/project-risk-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 Standard",
+    "section": "High-Hazard Field Risk Controls",
+    "url": "https://www.pmi.org/standards/project-risk-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Develop Schedule — Resource Optimization Techniques",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Digital Delivery, Asset Information & Handover",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Costs — Earned Value Forecasting",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Control Schedule — Time Impact & Float Analysis",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Total Installed Cost & Modular Execution Trade-Offs",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Estimate Activity Durations — Resource Bottleneck Sizing",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for Project Risk Management",
+    "version": "2009 Standard",
+    "section": "Perform Quantitative Risk Analysis — EMV Reserves",
+    "url": "https://www.pmi.org/standards/project-risk-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Practice Standard for WBS",
+    "version": "3rd Edition",
+    "section": "Scope Baseline Integration & Interface Governance",
+    "url": "https://www.pmi.org/standards/work-breakdown-structures",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Roles & Responsibility Boundaries",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Public & Community Stakeholder Engagement",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Workforce & Multi-Tier Subcontractor Relations",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Manage Quality — Regulatory Hold-Point Inspections",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Conflict Resolution & Fact-Based Alignment",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Manage Communications — Action Logs & Decision Forums",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Operational Readiness & Transition to Operations",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Code of Ethics and Professional Conduct",
+    "version": "Current Edition",
+    "section": "Honesty & Public-Safety Responsibility",
+    "url": "https://www.pmi.org/about/ethics/code",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI Code of Ethics and Professional Conduct",
+    "version": "Current Edition",
+    "section": "Financial Stewardship & Authority Limits",
+    "url": "https://www.pmi.org/about/ethics/code",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Portfolio Governance & Independent Assurance",
+    "url": "https://www.pmi.org/standards/pmbok",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CP"
   }

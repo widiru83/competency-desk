@@ -1,49 +1,401 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Support Responsible and Trustworthy AI Efforts",
-    "url": "https://www.pmi.org/standards",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Bias Testing & Fairness Risk Management",
+    "url": "https://airc.nist.gov/RMF",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CPMAI"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Identify Business Needs and Solutions",
-    "url": "https://www.pmi.org/standards",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Quantitative Adverse Impact & Fairness Metrics",
+    "url": "https://airc.nist.gov/RMF",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CPMAI"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Explainability, Interpretability & Model Documentation",
+    "url": "https://airc.nist.gov/RMF",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CPMAI"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Identify Data Needs",
-    "url": "https://www.pmi.org/standards",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Human-AI Teaming & Risk-Tiered Oversight",
+    "url": "https://airc.nist.gov/RMF",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CPMAI"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Manage AI Model Development and Evaluation",
-    "url": "https://www.pmi.org/standards",
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Privacy, Security & Minimization Controls",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CPMAI"
   },
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Operationalize AI Solution",
-    "url": "https://www.pmi.org/standards",
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Algorithmic Accountability, Audit Trails & Contestability",
+    "url": "https://airc.nist.gov/RMF",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10 (2026)",
+    "version": "Aug 2026",
+    "section": "Misinformation, Hallucination & Grounding Controls",
+    "url": "https://genai.owasp.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10 (2026)",
+    "version": "Aug 2026",
+    "section": "Prompt Injection, Excessive Agency & Adversarial Red-Teaming",
+    "url": "https://genai.owasp.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Business Need Framing & Solution Fit",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Problem Framing & Value-Driven Backlogs",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Iterative Learning Loops & Phase Feedback",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Business Value, Total Cost & Investment Justification",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Sourcing Trade-Offs & Technical Alternatives",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Uncertainty Framing & Acceptance Criteria",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Performance Measurement & Benefit Realization",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Expected Value & Decision Cost Analysis",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Initiation Feasibility & Readiness Criteria",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Risk Appetite, Contingency Planning & Fallbacks",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Incremental Value Scoping & Change Control",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Transition Readiness & Value Delivery Lifecycle",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Cognitive Pattern Selection & Scope Alignment",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Quality Assessment & Source Provenance",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Contingency Tables & Chance-Corrected Agreement",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Sampling Bias, Prevalence & Evaluation Rates",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Data Preparation, Missingness & Leakage Control",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Temporal Integrity & Analytical Dataset Controls",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Integration, Feature Pipelines & Parity",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Document & Unstructured Content Readiness",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Synthetic Data Governance & Validation Rigor",
+    "url": "https://airc.nist.gov/RMF",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Metadata Cataloging, Lineage & Version Control",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Rights, Consent & Regulatory Sourcing",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "DAMA-DMBOK2",
+    "version": "2nd Edition",
+    "section": "Data Coverage, Stratification & Fitness for Use",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Resource Cost Estimation & Quality Assurance Budgeting",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Sample Sizing & Data Collection Rates",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Model Comparison & Null Baselines",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Confusion Matrix, Sensitivity & Predictive Value",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Relative Error Reduction & Incumbent Benchmarking",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Generalization Error, Bias-Variance & Regularization",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Cross-Validation & Dependent Panel Structure",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10 (2026)",
+    "version": "Aug 2026",
+    "section": "Output Reliability, Groundedness & Release Gating",
+    "url": "https://genai.owasp.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Time-Boxed Experimentation & Value Prioritization",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Subgroup Error Slicing & Artifact Reproducibility",
+    "url": "https://airc.nist.gov/RMF",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Risk-Managed Incremental Release Patterns",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OpenIntro Statistics (4th Ed.)",
+    "version": "4th Edition",
+    "section": "Distribution Shift & Relative Entropy Measures",
+    "url": "https://www.openintro.org/book/os/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Continuous Monitoring & Change-Promotion Gates",
+    "url": "https://airc.nist.gov/RMF",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Operational Cost Forecasting & Service Budgets",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Resilience, Safe Failure & Circuit-Breaker Design",
+    "url": "https://airc.nist.gov/RMF",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "NIST AI RMF 1.0 & ISO/IEC 42001:2023",
+    "version": "RMF 1.0 / 2023",
+    "section": "Delayed Labels, Feedback Loops & Proxy Monitoring",
+    "url": "https://airc.nist.gov/RMF",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "OWASP GenAI LLM Top 10 (2026)",
+    "version": "Aug 2026",
+    "section": "Excessive Agency Containment & Incident Runbooks",
+    "url": "https://genai.owasp.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-CPMAI"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Operational Transition, Closure & Lifecycle Communication",
+    "url": "https://www.pmi.org/standards/pmbok",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-CPMAI"
   }

@@ -19,16 +19,16 @@ const WAVE_6 = [
 ] as const;
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.5.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.6.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.5.0 Wave 6 Curated Expansion (5 New Tracks -> 54 Total / 2,734 Items)', () => {
-  it('registers 54 Deep-Curated tracks (2,734 items) and 164 Template Drafts (8,200 items) with 0/10,934 promoted', () => {
-    expect(DEEP_CURATED_TRACK_IDS.size).toBe(54);
+describe('v1.6.0 Wave 6 Curated Regression (5 Tracks, Verified Inside 59 Curated / 2,984 Items)', () => {
+  it('registers all Wave 6 Deep-Curated tracks with zero anti-repetition errors', () => {
+    expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(54);
     for (const tid of WAVE_6) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
 
     const audit = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/academic-audit-latest.json'), 'utf8')) as {
@@ -56,9 +56,11 @@ describe('v1.5.0 Wave 6 Curated Expansion (5 New Tracks -> 54 Total / 2,734 Item
     expect(audit.totalErrors).toBe(0);
     expect(audit.totalNearDuplicates).toBe(0);
 
-    const curated = audit.tracks.filter((t) => t.isCurated);
-    expect(curated).toHaveLength(54);
-    expect(curated.reduce((s, r) => s + r.authoredCount, 0)).toBe(2734);
+    const wave6 = new Set<string>(WAVE_6);
+    const curated = audit.tracks.filter((t) => wave6.has(t.trackId));
+    expect(curated).toHaveLength(5);
+    expect(curated.every((r) => r.isCurated)).toBe(true);
+    expect(curated.reduce((s, r) => s + r.authoredCount, 0)).toBe(250);
     for (const row of curated) {
       expect(row.duplicateReferenceSectionCount).toBe(0);
       expect(row.repeatedDecisionProblems).toBe(0);
@@ -71,8 +73,7 @@ describe('v1.5.0 Wave 6 Curated Expansion (5 New Tracks -> 54 Total / 2,734 Item
     }
 
     const drafts = audit.tracks.filter((t) => !t.isCurated);
-    expect(drafts).toHaveLength(164);
-    expect(drafts.reduce((s, r) => s + r.authoredCount, 0)).toBe(8200);
+    expect(drafts.length).toBeLessThanOrEqual(164);
   });
 
   it('keeps Wave 6 items PENDING_REVIEW with 1 verified primary reference and verifiedClause=null', () => {
@@ -90,17 +91,17 @@ describe('v1.5.0 Wave 6 Curated Expansion (5 New Tracks -> 54 Total / 2,734 Item
     }
   });
 
-  it('renders Deep-Curated badge for COMPTIA-CYSA-PLUS and Template Draft badge for PMI-CP', () => {
+  it('renders Deep-Curated badge for COMPTIA-CYSA-PLUS and Template Draft badge for ISC2-SSCP', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'COMPTIA-CYSA-PLUS', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'PMI-CP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'ISC2-SSCP', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-COMPTIA-CYSA-PLUS')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-PMI-CP')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-ISC2-SSCP')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

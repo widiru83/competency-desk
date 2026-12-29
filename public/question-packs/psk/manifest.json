@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-psk",
   "trackId": "PSK",
-  "version": "1.5.0",
-  "publishedAt": "2026-12-28T22:20:27.542Z",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-29T22:49:49.424Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
   },
   "compressedSizeBytes": 32468,
   "uncompressedSizeBytes": 410233,
-  "sha256": "0682e4b66cebbbddf89ebd81e63b591f4cc04908bcda0d887ed0d8624fe6ecfb",
-  "uncompressedSha256": "ae7f114e8574ceacd6752174fc4535ff769c81b9a7ba0fc191e6f03e06370edb",
+  "sha256": "947218ce4ad19bfad63b15d6058b3d1ffdfbfc89dbdba8452b3ef090540b9b5b",
+  "uncompressedSha256": "7c18f2ccadc5b6dea0fb4b72a20f38cbcdea40b1054724c1c95d768d935604ce",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/psk/questions-v1.5.0.json.gz",
+  "downloadPath": "question-packs/psk/questions-v1.6.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.5.0",
-      "date": "2026-12-28",
+      "version": "1.6.0",
+      "date": "2026-12-29",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

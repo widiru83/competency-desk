@@ -57,6 +57,11 @@ export const DEEP_CURATED_TRACK_IDS = new Set<string>([
   'MS-SC-900',
   'DATA-ENG',
   'MLOPS-LLMOPS',
+  'SCM',
+  'ORG-CHANGE-MGMT',
+  'PMI-CP',
+  'PMI-PMOCP',
+  'PMI-CPMAI',
 ]);
 
 export function isDeepCuratedTrack(trackId: string): boolean {
@@ -84,7 +89,7 @@ export const TrackMaturityBadge: React.FC<TrackMaturityBadgeProps> = ({ trackId,
       title={
         curated
           ? lang === 'id'
-            ? '54 jalur terkurasi mendalam tanpa duplikasi template atau referensi berlebih; tetap menunggu tinjauan SME independen.'
+            ? '59 jalur terkurasi mendalam tanpa duplikasi template atau referensi berlebih; tetap menunggu tinjauan SME independen.'
             : 'Deep-curated track with zero template repetition or copied section labels; pending independent human SME review.'
           : lang === 'id'
             ? 'Paket disusun dari draf template terstruktur; variasi pengecoh dan kedalaman soal disempurnakan bertahap.'

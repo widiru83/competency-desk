@@ -15,6 +15,14 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE7_TRACKS = new Set([
+  'SCM',
+  'ORG-CHANGE-MGMT',
+  'PMI-CP',
+  'PMI-PMOCP',
+  'PMI-CPMAI',
+]);
+
 const WAVE6_TRACKS = new Set([
   'COMPTIA-CYSA-PLUS',
   'GOOGLE-CYBERSEC',
@@ -211,9 +219,10 @@ function resolveSubstantiveReferences(q) {
     WAVE3_TRACKS.has(track) ||
     WAVE4_TRACKS.has(track) ||
     WAVE5_TRACKS.has(track) ||
-    WAVE6_TRACKS.has(track)
+    WAVE6_TRACKS.has(track) ||
+    WAVE7_TRACKS.has(track)
   ) {
-    // Wave 3, 4, 5 & 6: exactly one primary reference resolved from the authored source title (no padding).
+    // Wave 3, 4, 5, 6 & 7: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
@@ -250,6 +259,10 @@ function resolveSubstantiveReferences(q) {
     else if (/800-207/.test(t)) pick('REF-NIST-SP800-207');
     else if (/csf|cybersecurity framework/.test(t)) pick('REF-NIST-CSF-20');
     else if (/iso 31000/.test(t)) pick('REF-ISO-31000-2018');
+    else if (/cips|iso 20400/.test(t)) pick('REF-CIPS-ISO20400');
+    else if (/aa1000|change frameworks/.test(t)) pick('REF-AA1000-NEGOTIATION');
+    else if (/\bwbs\b|work breakdown/.test(t)) pick('REF-PMI-WBS-3ED-2019');
+    else if (/pmi code of ethics/.test(t)) pick('REF-PMI-ETHICS');
     else if (/code of ethics/.test(t)) pick('REF-ISC2-ETHICS');
     else if (/cbk/.test(t)) pick('REF-ISC2-CISSP-CBK-6ED');
     else if (/trustworthy online/.test(t)) pick('REF-KOHAVI-OCE-2020');
@@ -325,13 +338,14 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3, 4, 5 & 6 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3, 4, 5, 6 & 7 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
     !WAVE4_TRACKS.has(q.trackId) &&
     !WAVE5_TRACKS.has(q.trackId) &&
     !WAVE6_TRACKS.has(q.trackId) &&
+    !WAVE7_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -530,6 +544,11 @@ function buildDisciplineApplication(q) {
     'MS-SC-900': ['cloud security stakeholders aligning Zero Trust identity, RBAC, and Microsoft Defender/Purview governance', 'pemangku kepentingan keamanan cloud dalam menyelaraskan identitas Zero Trust, RBAC, dan tata kelola Defender/Purview'],
     'DATA-ENG': ['data engineers designing resilient batch/streaming pipelines, data contracts, CDC, and warehouse modeling', 'insinyur data dalam merancang pipeline batch/streaming, kontrak data, CDC, dan pemodelan gudang data'],
     'MLOPS-LLMOPS': ['ML and LLM platform engineers governing feature stores, evaluation harnesses, RAG security, and serving SLOs', 'insinyur platform ML dan LLM dalam mengelola feature store, evaluasi, keamanan RAG, dan SLO inferensi'],
+    'SCM': ['strategic procurement and supply-chain leads managing Kraljic categories, TCO, contract risk, and trade compliance', 'praktisi pengadaan dan rantai pasok strategis dalam mengelola kategori Kraljic, TCO, risiko kontrak, dan kepatuhan dagang'],
+    'ORG-CHANGE-MGMT': ['organizational change and stakeholder managers driving ADKAR/Kotter adoption, principled negotiation, and sponsorship', 'manajer perubahan organisasi dan pemangku kepentingan dalam mendorong adopsi ADKAR/Kotter, negosiasi berprinsip, dan sponsorship'],
+    'PMI-CP': ['construction project professionals governing capital contracts, claims/delay analysis, constructability, and site safety', 'profesional proyek konstruksi dalam mengelola kontrak modal, analisis klaim/keterlambatan, konstruktabilitas, dan keselamatan lokasi'],
+    'PMI-PMOCP': ['PMO leaders aligning enterprise strategy, governance stage gates, portfolio dashboards, and capability maturity', 'pemimpin PMO dalam menyelaraskan strategi korporat, gerbang tata kelola, dasbor portofolio, dan kematangan kapabilitas'],
+    'PMI-CPMAI': ['cognitive AI project managers framing ML business value, data readiness, model evaluation, and drift monitoring', 'manajer proyek AI kognitif dalam merumuskan nilai bisnis ML, kesiapan data, evaluasi model, dan pemantauan drift'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];

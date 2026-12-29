@@ -1,57 +1,401 @@
 [
   {
-    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Organizational Development and Alignment",
-    "url": "https://www.pmi.org/standards",
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Organizational Culture and Tailoring Delivery Environments",
+    "url": "https://www.pmi.org/standards/pmbok",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   },
   {
     "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — PMO Strategic Elements",
-    "url": "https://www.pmi.org/standards",
+    "version": "5th / 4th Ed.",
+    "section": "Executive Sponsorship and Mandate Continuity",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Value Delivery System and PMO Mandate",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Cross-Functional Alignment Toward Target Benefits",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Organizational Readiness Metrics and Stakeholder Alignment",
+    "url": "https://www.pmi.org/standards/pmbok",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   },
   {
     "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — PMO Design and Structuring",
-    "url": "https://www.pmi.org/standards",
+    "version": "5th / 4th Ed.",
+    "section": "Portfolio Communication and Stakeholder Expectation Alignment",
+    "url": "https://www.pmi.org/standards/program-management",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   },
   {
     "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — Quantitative Analysis",
-    "url": "https://www.pmi.org/standards",
+    "version": "5th / 4th Ed.",
+    "section": "Enterprise Governance Interfaces and Decision Boundaries",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Analysis and Organizational Influence",
+    "url": "https://www.pmi.org/standards/pmbok",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   },
   {
     "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — PMO Operation and Performance",
-    "url": "https://www.pmi.org/standards",
+    "version": "5th / 4th Ed.",
+    "section": "Portfolio and PMO Charter Elements",
+    "url": "https://www.pmi.org/standards/program-management",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   },
   {
     "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — PMO Enhancement and Effectiveness",
-    "url": "https://www.pmi.org/standards",
+    "version": "5th / 4th Ed.",
+    "section": "Portfolio Component Evaluation and Prioritization",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Linking Strategic Objectives to Target Benefits",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "PMO Types: Supportive, Controlling, and Directive",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Enabling Agile Organizational Structures and VDOs",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   },
   {
     "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
-    "version": "2024 Edition",
-    "section": "Specialized PMI Delivery Domains — People",
-    "url": "https://www.pmi.org/standards",
+    "version": "5th / 4th Ed.",
+    "section": "Portfolio Funding Efficiency and PMO Operating Costs",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Benefits Valuation, NPV, and Strategic Selection Ratios",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Outcome-Based Executive Reporting and Transparency",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "PMO Capability Roadmapping and Maturity Sequencing",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "Enterprise and Federated PMO Structural Designs",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Phase Gates, Decision Criteria, and Investment Continuation",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Life Cycle Selection and Context-Based Tailoring",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Project Management Information Systems and Process Simplification",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Team Chartering, Role Clarity, and RACI Accountability",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "Portfolio Demand Categorization and Intake Triage",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Monitoring Variances, Tolerance Thresholds, and Exception Routing",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Resource Variance Measurement and KPI Thresholds",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Hybrid Life Cycles and Cross-Cadence Integration",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Resource Capacity Planning and Demand Balancing",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "Portfolio Performance Dashboards and Leading Indicators",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "Cross-Component Dependency Management and Integrated RAID Oversight",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Project Health Assessments, Corrective Recovery, and Quality Control",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Post-Transition Benefits Sustainment and Variance Tracking",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Organizational Learning and Active Knowledge Transfer",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "External Vendor Performance Control and SLA Metrics",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Effective Meeting Facilitation and Decision Cadence",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "PMO Maturity Benchmarking and Capability Gap Analysis",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Iterative Retrospectives and Continuous Process Improvement",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Stakeholder Satisfaction Metrics and Feedback Loops",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Lean Governance and Eliminating Low-Value Ceremony",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Data Integrity, Automation Ethics, and Information Oversight",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Economic Re-evaluation and Net Benefits ROI Calculation",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "Organizational Restructuring and PMO Portfolio Consolidation",
+    "url": "https://www.pmi.org/standards/program-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Evolving Coaching Roles and Sustaining Organizational Agility",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Benefits Realization Management",
+    "version": "2019 Practice Guide",
+    "section": "Continuous Benefits Re-evaluation and Sunk-Cost Discipline",
+    "url": "https://www.pmi.org/standards/benefits-realization-management",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Competency Frameworks and the PMI Talent Triangle",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Communities of Practice, Mentoring, and Continuous Learning",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Psychological Safety, Candor, and Supportive Leadership",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI PMBOK® Guide — Eighth Edition",
+    "version": "8th Edition",
+    "section": "Interest-Based Negotiation and Managing Resistance",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Process Groups: A Practice Guide",
+    "version": "2022 Release",
+    "section": "Team Development, Career Progression, and Capability Retention",
+    "url": "https://www.pmi.org/standards/process-groups-a-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "PMI Agile Practice Guide",
+    "version": "2017 Guide",
+    "section": "Geographically Distributed Teams and Inclusive Collaboration",
+    "url": "https://www.pmi.org/standards/agile-practice-guide",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PMI-PMOCP"
+  },
+  {
+    "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+    "version": "5th / 4th Ed.",
+    "section": "Executive Governance Onboarding and Cultural Continuity",
+    "url": "https://www.pmi.org/standards/program-management",
     "verificationStatus": "Officially Verified",
     "trackId": "PMI-PMOCP"
   }

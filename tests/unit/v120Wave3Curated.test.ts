@@ -35,14 +35,14 @@ const NEW_REFS = [
 ];
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.5.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.6.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.5.0 Wave 3 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
+describe('v1.6.0 Wave 3 Curated Regression (12 Tracks, Verified Inside 59 Curated / 2,984 Items)', () => {
   it('registers 32 Deep-Curated tracks (1,634 items) and 186 Template Drafts (9,300 items) with 0/10,934 promoted', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(32);
     for (const tid of WAVE_3) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
@@ -134,17 +134,17 @@ describe('v1.5.0 Wave 3 Curated Expansion (12 Tracks, Verified Inside 49 Curated
     expect(refIdsOf('PRINCE2-FOUNDATION')).toEqual(new Set(['REF-PEOPLECERT-PRINCE2-7']));
   });
 
-  it('renders Deep-Curated badge for AZURE-AZ-104 and Template Draft badge for PMI-CP', () => {
+  it('renders Deep-Curated badge for AZURE-AZ-104 and Template Draft badge for ISC2-SSCP', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'AZURE-AZ-104', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'PMI-CP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'ISC2-SSCP', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-AZURE-AZ-104')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-PMI-CP')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-ISC2-SSCP')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

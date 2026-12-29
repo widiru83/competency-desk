@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-proc-fund",
   "trackId": "PROC-FUND",
-  "version": "1.5.0",
-  "publishedAt": "2026-12-28T22:20:27.542Z",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-29T22:49:49.424Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34639,
   "uncompressedSizeBytes": 431531,
-  "sha256": "475ec40ae48b15178412fa741e2cd14095032244abbe35c59662b2c0afc4cc90",
-  "uncompressedSha256": "63e2cf08ce9ece002fe86a00435baad6f3076a57c1e4186d77583afbd3c0b149",
+  "sha256": "016d9a496bdd75d613eb92eb44df339b8f592a14d73bc6569818b0abb9187191",
+  "uncompressedSha256": "e6a12226aab905c1f0ba252a1bee09fae14e48e8f63f557bbdfa67ee08e89896",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/proc-fund/questions-v1.5.0.json.gz",
+  "downloadPath": "question-packs/proc-fund/questions-v1.6.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.5.0",
-      "date": "2026-12-28",
+      "version": "1.6.0",
+      "date": "2026-12-29",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

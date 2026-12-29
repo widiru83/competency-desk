@@ -54,6 +54,11 @@ import { GOOGLE_CYBERSEC_QUESTIONS } from '../../content/question-sources/google
 import { MS_SC_900_QUESTIONS } from '../../content/question-sources/ms-sc-900.mjs';
 import { DATA_ENG_QUESTIONS } from '../../content/question-sources/data-eng.mjs';
 import { MLOPS_LLMOPS_QUESTIONS } from '../../content/question-sources/mlops-llmops.mjs';
+import { SCM_QUESTIONS } from '../../content/question-sources/scm.mjs';
+import { ORG_CHANGE_MGMT_QUESTIONS } from '../../content/question-sources/org-change-mgmt.mjs';
+import { PMI_CP_QUESTIONS } from '../../content/question-sources/pmi-cp.mjs';
+import { PMI_PMOCP_QUESTIONS } from '../../content/question-sources/pmi-pmocp.mjs';
+import { PMI_CPMAI_QUESTIONS } from '../../content/question-sources/pmi-cpmai.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -114,6 +119,11 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'MS-SC-900', questions: remediateTrackQuestions(MS_SC_900_QUESTIONS) },
   { trackId: 'DATA-ENG', questions: remediateTrackQuestions(DATA_ENG_QUESTIONS) },
   { trackId: 'MLOPS-LLMOPS', questions: remediateTrackQuestions(MLOPS_LLMOPS_QUESTIONS) },
+  { trackId: 'SCM', questions: remediateTrackQuestions(SCM_QUESTIONS) },
+  { trackId: 'ORG-CHANGE-MGMT', questions: remediateTrackQuestions(ORG_CHANGE_MGMT_QUESTIONS) },
+  { trackId: 'PMI-CP', questions: remediateTrackQuestions(PMI_CP_QUESTIONS) },
+  { trackId: 'PMI-PMOCP', questions: remediateTrackQuestions(PMI_PMOCP_QUESTIONS) },
+  { trackId: 'PMI-CPMAI', questions: remediateTrackQuestions(PMI_CPMAI_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

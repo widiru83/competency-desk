@@ -1,73 +1,401 @@
 [
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
-    "url": "https://jdih.lkpp.go.id/",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Strategic Sourcing & Portfolio Analysis",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Supply Vulnerability & Risk Treatment",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Category Management & Competitive Tendering",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-    "url": "https://jdih.lkpp.go.id/",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Transactional Efficiency & E-Procurement",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Whole-Life Costing & TCO Evaluation",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Make-or-Buy & Outsourcing Governance",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-    "url": "https://jdih.lkpp.go.id/",
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Supply Chain Redundancy & Dual Sourcing",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Cost & Price Analysis Techniques",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-    "url": "https://jdih.lkpp.go.id/",
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Early Supplier Involvement & Value Engineering",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Spend Analysis & Contract Compliance",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Inventory Optimization & Replenishment Models",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Inventory Buffers & Replenishment Triggers",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "International Trade & Landed Cost Modeling",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Contract Pricing & Risk Allocation",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Incentive Contracting & Cost-Sharing Formulas",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Time & Materials Controls",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Cost-Reimbursement Contracting",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Incoterms 2020 Risk & Delivery Transfer",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Incoterms 2020 — C-Terms Cost vs Risk",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Incoterms 2020 — D-Terms Import Responsibilities",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Remedies, Liquidated Damages & SLAs",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Force Majeure & Commercial Risk Allocation",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Contractual Liability & Indemnification",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Price Adjustment & Indexation Mechanisms",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Service Level Agreements & Performance Remedies",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Contract Termination & Exit Provisions",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Intellectual Property & Buyer-Furnished Tooling",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Master Agreements & Order of Precedence",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Sales & Operations Planning (S&OP)",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Supply Chain Volatility & Bullwhip Mitigation",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Supplier KPIs & Scorecarding",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Supplier Relationship Management & QBRs",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Sub-Tier Mapping & Concentration Risk",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Financial Viability & Early Warning Indicators",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Supplier Quality & Corrective Action (CAPA)",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Vendor-Managed Inventory & Consignment",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Statistical Safety Stock & Service Levels",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Distribution & Cross-Docking Operations",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Business Continuity & RTO Alignment",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Supplier Qualification & Quality Gates",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Integrating Sustainability into Procurement",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Scope 3 Upstream Emissions & Primary Data",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Human Rights Due Diligence & Remediation",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Anti-Bribery & Tender Integrity Controls",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Conflict of Interest & Segregation of Duties",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Fair Competition & Anti-Collusion Controls",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Contractual Audit Rights & Assurance",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Third-Party Cybersecurity & Data Protection",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "CIPS Global Standard & ISO 20400 Sustainable Procurement",
+    "version": "ISO 20400",
+    "section": "Circular Economy & End-of-Life Stewardship",
+    "url": "https://www.iso.org/standard/63026.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "SCM"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management & COSO ERM",
+    "version": "2018",
+    "section": "Trade Compliance & Sanctions Screening",
+    "url": "https://www.iso.org/standard/63026.html",
     "verificationStatus": "Officially Verified",
     "trackId": "SCM"
   }

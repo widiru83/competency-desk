@@ -1,5 +1,14 @@
 # Changelog — Competency Desk
 
+## [1.6.0] — 2026-12-30 (Wave 7 Daily Curated Expansion: 5 New Tracks -> 59 Total / 2,984 Items)
+### Added & Remediated
+- **Wave 7 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across `SCM`, `ORG-CHANGE-MGMT` (rebalanced from `feat/v140-wave5-curated` WIP drafts), `PMI-CP`, `PMI-PMOCP`, and `PMI-CPMAI` with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=0.78..1.00`, `maxBiasPct=26%` with `Longest EN <= 12`, `Longest ID <= 12`, `Shortest EN <= 12`).
+  - Expanded deep-curated track inventory from **`54` (`2,734` items)** to **`59` (`2,984` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`159` (`7,950` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE7_TRACKS` clean 1-primary-ref resolution (`REF-CIPS-ISO20400`, `REF-AA1000-NEGOTIATION`, `REF-PMI-WBS-3ED-2019`, and `REF-PMI-ETHICS` matched before `REF-ISC2-ETHICS`, `verifiedClause: null` for all descriptive topic labels).
+  - Converted `v150Wave6Curated.test.ts` to regression style, updated `Template Draft` badge checks from `PMI-CP` to `ISC2-SSCP` across Wave 2–6 tests and `tests/e2e/app.spec.ts`, added `tests/unit/v160Wave7Curated.test.ts` (Vitest `18` files / `67` tests PASS, Playwright `8 / 8` PASS across 4 browsers), exported `5` Wave 7 offline SME packs (`reports/sme-review-packs/`), bumped app/packs/`Code.gs` to `v1.6.0`, and synchronized all `9` release/academic docs.
+
 ## [1.5.0] — 2026-12-29 (Wave 6 Daily Curated Expansion: 5 New Tracks -> 54 Total / 2,734 Items)
 ### Added & Remediated
 - **Wave 6 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**

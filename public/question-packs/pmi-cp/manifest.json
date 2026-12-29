@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-pmi-cp",
   "trackId": "PMI-CP",
-  "version": "1.5.0",
-  "publishedAt": "2026-12-28T22:20:27.542Z",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-29T22:49:49.424Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "Contracts Management": 25,
     "Strategy and Scope": 15,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 8,
+    "practitioner": 17,
+    "advanced": 14,
+    "professional": 2,
+    "mastery": 9
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 13,
+    "situational_judgment": 17,
+    "expert_judgment": 4,
+    "analytical": 11,
+    "complex_case": 5
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 8,
+    "2": 17,
+    "3": 14,
+    "4": 2,
+    "5": 9
   },
-  "compressedSizeBytes": 33100,
-  "uncompressedSizeBytes": 413675,
-  "sha256": "e1399c49c01ce83e8e085a36e106decd33dbf705007629b2987768e60ba1b75a",
-  "uncompressedSha256": "2f8e8100d3d28e8184205dbbaafd8efe7c1e7cc01d1703d59517a796f803ffaa",
+  "compressedSizeBytes": 77146,
+  "uncompressedSizeBytes": 416860,
+  "sha256": "2f4ee6e09ad117ece532bd3e44ef825d3071a5fbc6098d002d5dd0bc9dd6ee53",
+  "uncompressedSha256": "1ed388241befea3df2542d1a7b0ae946569318e3d5c7faf419cc9297386de04d",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmi-cp/questions-v1.5.0.json.gz",
+  "downloadPath": "question-packs/pmi-cp/questions-v1.6.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.5.0",
-      "date": "2026-12-28",
+      "version": "1.6.0",
+      "date": "2026-12-29",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

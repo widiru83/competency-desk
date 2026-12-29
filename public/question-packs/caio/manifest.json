@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-caio",
   "trackId": "CAIO",
-  "version": "1.5.0",
-  "publishedAt": "2026-12-28T22:20:27.542Z",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-29T22:49:49.424Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 34014,
+  "compressedSizeBytes": 34015,
   "uncompressedSizeBytes": 414011,
-  "sha256": "83d0d321938c6088736fbf165937031f9166d5ce95fbd714a8eab0d77ff4b1e3",
-  "uncompressedSha256": "d22aea2ff84e88fadb447744c8807c62a566ba6a1e74279bc1a841100f69dba5",
+  "sha256": "df0676d64244c7f347cf53a2b0aeb15077e76619bfc174367c57beecadef60c0",
+  "uncompressedSha256": "3284b01d011757e2bff4eb7d1e6ebe582989235791bf937a1e84be4af61202a1",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/caio/questions-v1.5.0.json.gz",
+  "downloadPath": "question-packs/caio/questions-v1.6.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.5.0",
-      "date": "2026-12-28",
+      "version": "1.6.0",
+      "date": "2026-12-29",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

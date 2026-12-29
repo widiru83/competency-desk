@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-org-change-mgmt",
   "trackId": "ORG-CHANGE-MGMT",
-  "version": "1.5.0",
-  "publishedAt": "2026-12-28T22:20:27.542Z",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-29T22:49:49.424Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "mapping": 13,
     "negotiation": 13,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 12,
+    "practitioner": 26,
+    "advanced": 7,
+    "professional": 4,
+    "mastery": 1
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 22,
+    "analytical": 3,
+    "short_case": 4,
+    "conceptual": 16,
+    "quantitative": 5
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 12,
+    "2": 26,
+    "3": 7,
+    "4": 4,
+    "5": 1
   },
-  "compressedSizeBytes": 33440,
-  "uncompressedSizeBytes": 428089,
-  "sha256": "fbf1dd6e2f9ae90f81a1f8b3ea1eadaa1614b755ae66a1692e645b2988ee7328",
-  "uncompressedSha256": "22504e68c2782af4ed76cc3af4c773bcd7c45e4e6fb05523df150bb581b9039a",
+  "compressedSizeBytes": 68805,
+  "uncompressedSizeBytes": 371193,
+  "sha256": "213082fb2a29901a70b80b13666fd53361692421ba6e0b4942d5616e3b75e17b",
+  "uncompressedSha256": "ffb088e9e61babb3d28a5544eb64531466cd24baaa89334ce6893ed0f6a0e33b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/org-change-mgmt/questions-v1.5.0.json.gz",
+  "downloadPath": "question-packs/org-change-mgmt/questions-v1.6.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.5.0",
-      "date": "2026-12-28",
+      "version": "1.6.0",
+      "date": "2026-12-29",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

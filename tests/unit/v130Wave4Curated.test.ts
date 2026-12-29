@@ -26,14 +26,14 @@ const WAVE_4 = [
 ] as const;
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.5.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.6.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.5.0 Wave 4 Curated Expansion (12 Tracks, Verified Inside 49 Curated / 2,484 Items)', () => {
+describe('v1.6.0 Wave 4 Curated Regression (12 Tracks, Verified Inside 59 Curated / 2,984 Items)', () => {
   it('registers all Wave 4 Deep-Curated tracks with zero anti-repetition errors', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(44);
     for (const tid of WAVE_4) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
@@ -98,17 +98,17 @@ describe('v1.5.0 Wave 4 Curated Expansion (12 Tracks, Verified Inside 49 Curated
     }
   });
 
-  it('renders Deep-Curated badge for BLOCKCHAIN and Template Draft badge for PMI-CP', () => {
+  it('renders Deep-Curated badge for BLOCKCHAIN and Template Draft badge for ISC2-SSCP', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'BLOCKCHAIN', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'PMI-CP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'ISC2-SSCP', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-BLOCKCHAIN')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-PMI-CP')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-ISC2-SSCP')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

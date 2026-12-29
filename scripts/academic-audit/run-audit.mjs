@@ -63,6 +63,11 @@ const CURATED_TRACKS = new Set([
   'MS-SC-900',
   'DATA-ENG',
   'MLOPS-LLMOPS',
+  'SCM',
+  'ORG-CHANGE-MGMT',
+  'PMI-CP',
+  'PMI-PMOCP',
+  'PMI-CPMAI',
 ]);
 
 function normText(text) {
