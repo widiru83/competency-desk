@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-crisis-comm-mgr",
   "trackId": "CRISIS-COMM-MGR",
-  "version": "1.6.0",
-  "publishedAt": "2026-12-29T22:49:49.424Z",
+  "version": "1.7.0",
+  "publishedAt": "2026-12-31T00:42:16.146Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34225,
   "uncompressedSizeBytes": 427295,
-  "sha256": "89cac8b0e2c2c78cda01f2e1092f1bb2a0c8df7a8961380db70e07cc0b5cb294",
-  "uncompressedSha256": "c083228758ad3db9c0f2fd4dd1a6dbc5f7c9e4c24091627a213d9971b8e8cc98",
+  "sha256": "24fc5f68d48274a2d8bbf67a57cce379aa230a22f9f9bde9a0c59a60d1408843",
+  "uncompressedSha256": "194a0d351ebf1c854dd0feb0a215492f4e47e0026bca5b4a491f7da9d12e38f7",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/crisis-comm-mgr/questions-v1.6.0.json.gz",
+  "downloadPath": "question-packs/crisis-comm-mgr/questions-v1.7.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.6.0",
-      "date": "2026-12-29",
+      "version": "1.7.0",
+      "date": "2026-12-31",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

@@ -15,6 +15,14 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE8_TRACKS = new Set([
+  'ISC2-SSCP',
+  'ISO-27001-FOUND',
+  'ISO-27001-LI',
+  'CYBERSEC-MGR',
+  'IIBA-ECBA',
+]);
+
 const WAVE7_TRACKS = new Set([
   'SCM',
   'ORG-CHANGE-MGMT',
@@ -220,16 +228,17 @@ function resolveSubstantiveReferences(q) {
     WAVE4_TRACKS.has(track) ||
     WAVE5_TRACKS.has(track) ||
     WAVE6_TRACKS.has(track) ||
-    WAVE7_TRACKS.has(track)
+    WAVE7_TRACKS.has(track) ||
+    WAVE8_TRACKS.has(track)
   ) {
-    // Wave 3, 4, 5, 6 & 7: exactly one primary reference resolved from the authored source title (no padding).
+    // Wave 3, 4, 5, 6, 7 & 8: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
     else if (track === 'PRINCE2-FOUNDATION' || track === 'PRINCE2-PRACTITIONER') pick('REF-PEOPLECERT-PRINCE2-7');
     else if (track === 'BASIC-CHIP') pick(/nist/.test(t) ? 'REF-NIST-CRYPTO-SUITE' : 'REF-IEEE-SEMICONDUCTOR-CHIP');
     else if (track === 'PSPO-I') pick(/evidence-based/.test(t) ? 'REF-SCRUM-EBM-2024' : 'REF-SCRUM-GUIDE-2020');
-    else if (track === 'IIBA-CBAP') {
+    else if (track === 'IIBA-CBAP' || track === 'IIBA-ECBA') {
       if (/bpmn/.test(t)) pick('REF-OMG-BPMN-20');
       else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
       else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
@@ -338,7 +347,7 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3, 4, 5, 6 & 7 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3, 4, 5, 6, 7 & 8 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
@@ -346,6 +355,7 @@ export function remediateSingleQuestion(q) {
     !WAVE5_TRACKS.has(q.trackId) &&
     !WAVE6_TRACKS.has(q.trackId) &&
     !WAVE7_TRACKS.has(q.trackId) &&
+    !WAVE8_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -549,6 +559,11 @@ function buildDisciplineApplication(q) {
     'PMI-CP': ['construction project professionals governing capital contracts, claims/delay analysis, constructability, and site safety', 'profesional proyek konstruksi dalam mengelola kontrak modal, analisis klaim/keterlambatan, konstruktabilitas, dan keselamatan lokasi'],
     'PMI-PMOCP': ['PMO leaders aligning enterprise strategy, governance stage gates, portfolio dashboards, and capability maturity', 'pemimpin PMO dalam menyelaraskan strategi korporat, gerbang tata kelola, dasbor portofolio, dan kematangan kapabilitas'],
     'PMI-CPMAI': ['cognitive AI project managers framing ML business value, data readiness, model evaluation, and drift monitoring', 'manajer proyek AI kognitif dalam merumuskan nilai bisnis ML, kesiapan data, evaluasi model, dan pemantauan drift'],
+    'ISC2-SSCP': ['systems security practitioners implementing access controls, cryptography, network hardening, and incident triage', 'praktisi keamanan sistem dalam menerapkan kontrol akses, kriptografi, pengamanan jaringan, dan triase insiden'],
+    'ISO-27001-FOUND': ['information security learners and stakeholders interpreting ISO/IEC 27001:2022 Clauses 4–10 and Annex A controls', 'pelaku dan pemangku kepentingan keamanan informasi dalam memahami Klausul 4–10 serta kontrol Lampiran A ISO/IEC 27001:2022'],
+    'ISO-27001-LI': ['ISMS lead implementers building scope boundaries, risk treatment plans, SoA justifications, and certification readiness', 'lead implementer ISMS dalam membangun ruang lingkup, rencana penanganan risiko, justifikasi SoA, dan kesiapan sertifikasi'],
+    'CYBERSEC-MGR': ['cybersecurity managers balancing security budgets, ROSI risk metrics, SOC resilience, and board-level governance', 'manajer keamanan siber dalam menyeimbangkan anggaran keamanan, metrik risiko ROSI, ketahanan SOC, dan tata kelola direksi'],
+    'IIBA-ECBA': ['entry-level business analysts applying BACCM core concepts, elicitation techniques, requirements modeling, and traceability', 'business analyst tingkat dasar dalam menerapkan konsep inti BACCM, teknik elisitasi, pemodelan kebutuhan, dan keterlacakan'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];

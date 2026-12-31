@@ -59,6 +59,11 @@ import { ORG_CHANGE_MGMT_QUESTIONS } from '../../content/question-sources/org-ch
 import { PMI_CP_QUESTIONS } from '../../content/question-sources/pmi-cp.mjs';
 import { PMI_PMOCP_QUESTIONS } from '../../content/question-sources/pmi-pmocp.mjs';
 import { PMI_CPMAI_QUESTIONS } from '../../content/question-sources/pmi-cpmai.mjs';
+import { ISC2_SSCP_QUESTIONS } from '../../content/question-sources/isc2-sscp.mjs';
+import { ISO_27001_FOUND_QUESTIONS } from '../../content/question-sources/iso-27001-found.mjs';
+import { ISO_27001_LI_QUESTIONS } from '../../content/question-sources/iso-27001-li.mjs';
+import { CYBERSEC_MGR_QUESTIONS } from '../../content/question-sources/cybersec-mgr.mjs';
+import { IIBA_ECBA_QUESTIONS } from '../../content/question-sources/iiba-ecba.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -124,6 +129,11 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'PMI-CP', questions: remediateTrackQuestions(PMI_CP_QUESTIONS) },
   { trackId: 'PMI-PMOCP', questions: remediateTrackQuestions(PMI_PMOCP_QUESTIONS) },
   { trackId: 'PMI-CPMAI', questions: remediateTrackQuestions(PMI_CPMAI_QUESTIONS) },
+  { trackId: 'ISC2-SSCP', questions: remediateTrackQuestions(ISC2_SSCP_QUESTIONS) },
+  { trackId: 'ISO-27001-FOUND', questions: remediateTrackQuestions(ISO_27001_FOUND_QUESTIONS) },
+  { trackId: 'ISO-27001-LI', questions: remediateTrackQuestions(ISO_27001_LI_QUESTIONS) },
+  { trackId: 'CYBERSEC-MGR', questions: remediateTrackQuestions(CYBERSEC_MGR_QUESTIONS) },
+  { trackId: 'IIBA-ECBA', questions: remediateTrackQuestions(IIBA_ECBA_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

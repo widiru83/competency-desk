@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-digital-mkt-analytics",
   "trackId": "DIGITAL-MKT-ANALYTICS",
-  "version": "1.6.0",
-  "publishedAt": "2026-12-29T22:49:49.424Z",
+  "version": "1.7.0",
+  "publishedAt": "2026-12-31T00:42:16.146Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 76413,
   "uncompressedSizeBytes": 423794,
-  "sha256": "89085ca031c3e8f9f0c17cd87fdb100157e51defc3e2a602f5d207fb732f8888",
-  "uncompressedSha256": "09ea8055250ad6b09e1aeb1683fcf70be7df03b461e0146475187db278508344",
+  "sha256": "43a62db63b0053b0b53168ba8dfe715947e3ab91f49d8631c17518907eec749d",
+  "uncompressedSha256": "9aa211034f30565c1daa164aaaef233a35d93f1c8ab7a756f8931b2bc8a43959",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/digital-mkt-analytics/questions-v1.6.0.json.gz",
+  "downloadPath": "question-packs/digital-mkt-analytics/questions-v1.7.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.6.0",
-      "date": "2026-12-29",
+      "version": "1.7.0",
+      "date": "2026-12-31",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

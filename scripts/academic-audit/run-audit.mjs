@@ -68,6 +68,11 @@ const CURATED_TRACKS = new Set([
   'PMI-CP',
   'PMI-PMOCP',
   'PMI-CPMAI',
+  'ISC2-SSCP',
+  'ISO-27001-FOUND',
+  'ISO-27001-LI',
+  'CYBERSEC-MGR',
+  'IIBA-ECBA',
 ]);
 
 function normText(text) {

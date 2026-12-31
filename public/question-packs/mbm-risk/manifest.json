@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-risk",
   "trackId": "MBM-RISK",
-  "version": "1.6.0",
-  "publishedAt": "2026-12-29T22:49:49.424Z",
+  "version": "1.7.0",
+  "publishedAt": "2026-12-31T00:42:16.146Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34807,
   "uncompressedSizeBytes": 442202,
-  "sha256": "87bf48e5a7273c36efd0674562af2d760c03f75cdce451ad2252da6710a05d00",
-  "uncompressedSha256": "9b0caefedcce1763a82ff7679dfc57ea6094e46a9855e83b3054386526bef0e7",
+  "sha256": "191fcad097c4891361556354d2690d7532b6db113d3b105c2ac0be962009a65c",
+  "uncompressedSha256": "8b4fbfd56858046467a86f19d7968bbb2c0552ca9514ba6f48b72d77ebc8b7e5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-risk/questions-v1.6.0.json.gz",
+  "downloadPath": "question-packs/mbm-risk/questions-v1.7.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.6.0",
-      "date": "2026-12-29",
+      "version": "1.7.0",
+      "date": "2026-12-31",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

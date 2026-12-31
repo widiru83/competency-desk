@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-bti",
   "trackId": "EXEC-BTI",
-  "version": "1.6.0",
-  "publishedAt": "2026-12-29T22:49:49.424Z",
+  "version": "1.7.0",
+  "publishedAt": "2026-12-31T00:42:16.146Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33999,
   "uncompressedSizeBytes": 439320,
-  "sha256": "90f36abd7034ce94785335246cabe2fdb1dd64615ffa13edf68b67f47c68b83b",
-  "uncompressedSha256": "cdcfc6047764726092db0435870bf34e8cca60eee539e200ed13a81c79038347",
+  "sha256": "2e368b328de36ef97581a68ec9581bb988fbf3d91decebcb61887fee7a5ee080",
+  "uncompressedSha256": "6311ce12619a13a194485b6bb695be3f1884c28ad323f96dbbb113ed7294db0a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-bti/questions-v1.6.0.json.gz",
+  "downloadPath": "question-packs/exec-bti/questions-v1.7.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.6.0",
-      "date": "2026-12-29",
+      "version": "1.7.0",
+      "date": "2026-12-31",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

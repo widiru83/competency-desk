@@ -1,129 +1,401 @@
 [
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "ISC2 Code of Ethics",
+    "version": "4 Canons",
+    "section": "Four Mandatory Canons & Conflict Precedence",
+    "url": "https://www.isc2.org/Ethics",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Edition",
+    "section": "Policies, Standards, Procedures & Guidelines",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-30 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Risk Determination & Loss Expectancy",
+    "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-30 Rev. 1",
+    "version": "Rev. 1",
+    "section": "Risk Response Cost-Benefit Analysis",
+    "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+    "section": "GV.OC Organizational Context & Legal Obligations",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CM-3 Configuration Change Control",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "GV.SC Cybersecurity Supply Chain Risk Management",
+    "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csed.acm.org/",
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CP-9 System Backup & RPO Objectives",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "PR.AT Awareness and Training",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Edition",
+    "section": "Data Classification, Roles & Retention Lifecycle",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "PM-9 Risk Management Strategy & Control Waivers",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AU-9 Protection of Audit Information",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "GV.PO & PR.DS Data Privacy Safeguards",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Edition",
+    "section": "Security Architecture & Defense-in-Depth",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-207",
+    "version": "800-207",
+    "section": "Logical Components: PDP (PE/PA) & PEP",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST Cryptographic Standards",
     "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+    "section": "FIPS 197 & SP 800-38D (GCM / AEAD)",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 8446 TLS 1.3 Handshake & Forward Secrecy",
+    "url": "https://datatracker.ietf.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 6066 / 6961 OCSP Stapling & PKI Revocation",
+    "url": "https://datatracker.ietf.org/",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISC2-SSCP"
-  },
-  {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISC2-SSCP"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISC2-SSCP"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISC2-SSCP"
-  },
-  {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ISC2-SSCP"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "title": "NIST Cryptographic Standards",
     "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+    "section": "SP 800-90A CSPRNG & Keyspace Entropy",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "title": "NIST Cryptographic Standards",
+    "version": "2023 Updated",
+    "section": "SP 800-57 Key Management & Crypto-Periods",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "OWASP ASVS & API Top 10",
+    "version": "2023-2024",
+    "section": "ASVS V2.4 Credential Storage Requirements",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "OWASP ASVS & API Top 10",
+    "version": "2023-2024",
+    "section": "API1 BOLA & ASVS V5 Input Validation",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Edition",
+    "section": "Cloud Shared Responsibility (IaaS/PaaS/SaaS)",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-39 Process Isolation & SC-7 Boundary Protection",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SI-7 Software, Firmware & Information Integrity",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-7 Boundary Protection & Wireless Isolation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-3 Access Enforcement & AC-6 Least Privilege",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "WebAuthn / FIDO2 Origin-Bound Authentication",
+    "url": "https://datatracker.ietf.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 6749 OAuth 2.0 & RFC 7636 PKCE",
+    "url": "https://datatracker.ietf.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-6(2) Non-Privileged Access & PAM Controls",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-2 Account Management & Lifecycle Triggers",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "AC-18/SC-7 Network Segmentation & Port Access",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "SC-5 Denial-of-Service Protection & SC-7",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 4301 IPsec & RFC 8446 mTLS",
+    "url": "https://datatracker.ietf.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 7489 DMARC, SPF, DKIM & DNSSEC",
+    "url": "https://datatracker.ietf.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+    "section": "PR.PS Platform Security & Endpoint Hardening",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Edition",
+    "section": "Physical Security, Mantraps & Access Vestibules",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "MP-6 Media Sanitization (referencing SP 800-88)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "DE.AE Adverse Event Analysis & Correlation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3: Incident Response Life Cycle",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 3227 Guidelines for Evidence Collection",
+    "url": "https://datatracker.ietf.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+    "section": "Malware Incident Containment & Recovery",
     "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "ID.RA Vulnerability Prioritization & Remediation",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Detection Indicators & Behavioral Analysis",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "Official ISC2 CISSP/Security CBK",
+    "version": "6th Edition",
+    "section": "Security Assessment & Rules of Engagement",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "IETF Security RFCs",
+    "version": "Current RFCs",
+    "section": "RFC 5425 Syslog/TLS & RFC 8915 NTS/NTP",
+    "url": "https://datatracker.ietf.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 2.4 Testing & Tabletop Exercises",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0",
+    "version": "2.0",
+    "section": "RC.RP & Availability Reliability Metrics",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2",
+    "version": "Rev. 2",
+    "section": "Section 3.4 Post-Incident Activity & Lessons Learned",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ISC2-SSCP"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5",
+    "version": "Rev. 5",
+    "section": "CP-4 Contingency Testing & CP-9 Immutable Backups",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ISC2-SSCP"
   }

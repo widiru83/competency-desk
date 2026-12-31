@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-29T22:49:49.424Z",
+  "generatedAt": "2026-12-31T00:42:16.146Z",
   "totalCatalogReferences": 74,
   "catalog": [
     {
@@ -11009,130 +11009,402 @@
       "trackId": "COMPTIA-SEC-PLUS"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "ISC2 Code of Ethics",
+      "version": "4 Canons",
+      "section": "Four Mandatory Canons & Conflict Precedence",
+      "url": "https://www.isc2.org/Ethics",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Policies, Standards, Procedures & Guidelines",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Risk Determination & Loss Expectancy",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Risk Response Cost-Benefit Analysis",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "section": "GV.OC Organizational Context & Legal Obligations",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CM-3 Configuration Change Control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "GV.SC Cybersecurity Supply Chain Risk Management",
+      "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csed.acm.org/",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CP-9 System Backup & RPO Objectives",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "PR.AT Awareness and Training",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Data Classification, Roles & Retention Lifecycle",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "PM-9 Risk Management Strategy & Control Waivers",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AU-9 Protection of Audit Information",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "GV.PO & PR.DS Data Privacy Safeguards",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Security Architecture & Defense-in-Depth",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Logical Components: PDP (PE/PA) & PEP",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST Cryptographic Standards",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "section": "FIPS 197 & SP 800-38D (GCM / AEAD)",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 8446 TLS 1.3 Handshake & Forward Secrecy",
+      "url": "https://datatracker.ietf.org/",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 6066 / 6961 OCSP Stapling & PKI Revocation",
+      "url": "https://datatracker.ietf.org/",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISC2-SSCP"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISC2-SSCP"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISC2-SSCP"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISC2-SSCP"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISC2-SSCP"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "NIST Cryptographic Standards",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "section": "SP 800-90A CSPRNG & Keyspace Entropy",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cryptographic Standards",
+      "version": "2023 Updated",
+      "section": "SP 800-57 Key Management & Crypto-Periods",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "ASVS V2.4 Credential Storage Requirements",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "API1 BOLA & ASVS V5 Input Validation",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Cloud Shared Responsibility (IaaS/PaaS/SaaS)",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-39 Process Isolation & SC-7 Boundary Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SI-7 Software, Firmware & Information Integrity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-7 Boundary Protection & Wireless Isolation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-3 Access Enforcement & AC-6 Least Privilege",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "WebAuthn / FIDO2 Origin-Bound Authentication",
+      "url": "https://datatracker.ietf.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 6749 OAuth 2.0 & RFC 7636 PKCE",
+      "url": "https://datatracker.ietf.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-6(2) Non-Privileged Access & PAM Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-2 Account Management & Lifecycle Triggers",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "AC-18/SC-7 Network Segmentation & Port Access",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "SC-5 Denial-of-Service Protection & SC-7",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 4301 IPsec & RFC 8446 mTLS",
+      "url": "https://datatracker.ietf.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 7489 DMARC, SPF, DKIM & DNSSEC",
+      "url": "https://datatracker.ietf.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "section": "PR.PS Platform Security & Endpoint Hardening",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Physical Security, Mantraps & Access Vestibules",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "MP-6 Media Sanitization (referencing SP 800-88)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "DE.AE Adverse Event Analysis & Correlation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3: Incident Response Life Cycle",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 3227 Guidelines for Evidence Collection",
+      "url": "https://datatracker.ietf.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "section": "Malware Incident Containment & Recovery",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "ID.RA Vulnerability Prioritization & Remediation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Detection Indicators & Behavioral Analysis",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Security Assessment & Rules of Engagement",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "IETF Security RFCs",
+      "version": "Current RFCs",
+      "section": "RFC 5425 Syslog/TLS & RFC 8915 NTS/NTP",
+      "url": "https://datatracker.ietf.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 2.4 Testing & Tabletop Exercises",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "RC.RP & Availability Reliability Metrics",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Section 3.4 Post-Incident Activity & Lessons Learned",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISC2-SSCP"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "CP-4 Contingency Testing & CP-9 Immutable Backups",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISC2-SSCP"
     },
@@ -14329,258 +14601,802 @@
       "trackId": "MS-SC-900"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "section": "Foundational Security Properties (CIA Triad)",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Establishing Context — Internal and External Factors",
+      "url": "https://www.iso.org/standard/65694.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "section": "Organizational Context & Expectations",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Scope Definition & Interface Dependencies",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Continuous Management System Processes",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Roles, Responsibilities, and Authorities",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Assessment Matrix & Residual Risk Evaluation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "section": "Security Objectives & Performance Metrics",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Change Planning & System Integrity",
+      "url": "https://www.iso.org/standard/65694.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Awareness, Training, and Documentation Control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Management Review Inputs & Continual Decisions",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Supply Chain & External Service Provider Oversight",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Legal, Regulatory, and Contractual Obligations",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Control Taxonomy & Theme Organization",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cryptographic Standards",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "section": "Key Management Lifecycle & Protected Storage",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System Integrity & Development Segregation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Data De-identification & Masking",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Boundary Protection & Egress Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Data Retention & Erasure Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Baseline Configuration & Drift Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Network Access Filtering & Malware Avoidance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Contingency Planning — Backup, Redundancy, RPO & RTO",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Boundary Protection & Network Segregation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Physical Access, Siting & Transmission Cabling",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Session Lock & Unattended Workspace Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "section": "Supply Chain & Outsourced Development Security",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-FOUND"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Personnel Security & Workforce Screening",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Third-Party Personnel Agreements & Confidentiality",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Remote Access & Endpoint Safeguards",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Account Management & Access Reviews",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Least Privilege & Privileged Account Control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Authenticator Management & Initial Allocation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Asset Inventory, Ownership & Acceptable Use",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Information Categorization & Security Marking",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cryptographic Standards",
+      "version": "2023 Updated",
+      "section": "Protected Transmission & Channel Security",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Media Access Restriction & Endpoint Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Time Stamps & Network Service Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Media Sanitization & Termination Asset Return",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Operational Execution & Process Control",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Performance Measurement & Continuous Monitoring",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Assurance & Internal Review Function",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Continuous Improvement Cycle",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Post-Incident Root Cause & Recurrence Prevention",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Events, Weaknesses, and Incident Definitions",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Evidence Gathering & Chain of Custody",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Threat Intelligence Analysis & Sharing",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Vulnerability Scanning & Risk-Based Flaw Remediation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System Capacity Planning & Availability Headroom",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Audit Log Protection & Continuous Monitoring",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Malware Recovery & ICT Continuity Readiness",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-FOUND"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Organizational Strategy, Roles & Sponsorship",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Integration, Design & Implementation Phasing",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Scope Boundaries, Interfaces & Dependencies",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Determination Matrix & Control Effectiveness Estimation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
+      "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Risk Treatment Option Selection & Cost-Benefit",
+      "url": "https://www.iso.org/standard/65694.html",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
+      "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "NIST SP 800-30 Rev. 1",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Response Tracking & Implementation Artifacts",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
+      "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-FOUND"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "section": "Govern & Identify — Control Baseline Traceability",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-LI"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-LI"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-LI"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "section": "Govern — Performance Measurement & Objective Tracking",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-LI"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
+      "section": "Govern — Supply Chain & Organizational Change Integration",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Risk Treatment Cost-Benefit & Transition Prioritization",
+      "url": "https://www.iso.org/standard/65694.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Supply Chain Risk Management — Contractual Agreements",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Policy Lifecycle & Controlled Documentation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Executive Oversight & Continual Improvement Review",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Configuration Management — Baseline Configurations & Drift",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System & Information Integrity — Information Leakage Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Contingency Planning — System Backup & Recovery Objectives",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cryptographic Standards",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "section": "SP 800-57 — Key Management Custody & Separation",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System & Information Integrity — Test Data Protection",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "section": "Supply Chain — Cloud Service Provider Responsibility Split",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Zero Trust Architecture — Micro-Segmentation & Policy Enforcement",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System & Services Acquisition — Secure Development Lifecycle",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Physical & Environmental Protection — Supporting Utilities (UPS)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ISO-27001-LI"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "NIST Cryptographic Standards",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
+      "section": "Media Sanitization & Cryptographic Erasure Verification",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Egress Policy Enforcement & Segmented Access Paths",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Supply Chain & External Developer Security Verification",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Enterprise Architecture Guardrails & Design Integration",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control — Account Management & Periodic Reviews",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Privileged Session Brokering & Dynamic Access Control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Strong Device & Identity Authentication Foundations",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern & Protect — Workforce Security Lifecycle",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Remote Endpoint Posture & Encrypted Transport",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cryptographic Standards",
+      "version": "2023 Updated",
+      "section": "TLS 1.3 Transport Protection & Message Integrity",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Identify — Asset Management & Owner Assignment",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control — Separation of Duties & Compensating Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Protect — Awareness, Training & Reporting Culture",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Access Control — Mobile Device Protection & Selective Wipe",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "External Entity Access & Application-Scoped Brokering",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Media Protection — Marking & Tiered Handling Rules",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Continuous Improvement & Metric Weighting",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Detection & Analysis — Centralized Event Telemetry Integrity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Preparation & Containment — Scenario Playbooks & Notification",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Detection & Analysis — Threat Intelligence Operationalization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Risk Assessment — Vulnerability Scanning & Prioritized Remediation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Assurance Independence & Internal Audit Capacity Planning",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Recover & Govern — Root-Cause Remediation & Verification",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Readiness Artifacts vs. Operational Assurance",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Post-Incident Remediation Tracking & Verification Windows",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Recovery Validation & Operational Continuity Exercises",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Improvement Backlog & Lessons Learned Loop",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ISO-27001-LI"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Monitoring, Review & Lifecycle Maintenance Cadence",
+      "url": "https://www.iso.org/standard/65694.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ISO-27001-LI"
     },
@@ -14985,12 +15801,412 @@
       "trackId": "ISO-27001-LA"
     },
     {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Organizational Context & Cybersecurity Strategy",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Risk Communication & Executive Oversight",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Risk Assessment & Cost-Benefit Evaluation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Risk Financing & Transfer Evaluation",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Enterprise Risk Integration & Third-Party Transitions",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Risk Acceptance & Compensating Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "External Coordination & Notification Protocols",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Roles, Responsibilities & Authorities",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Security Program Budgeting & Staffing Models",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Assurance Boundaries & Organizational Accountability",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Supply Chain Exposure & Residual Risk Analysis",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Risk Appetite, Criteria & Tolerance Thresholds",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Personnel Security & Insider Threat Coordination",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Platform Security & Safeguard Automation",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Zero Trust Migration Strategy & Foundational Tenets",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "System Boundary Protection & Industrial Overlays",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Security Operations Architecture & Lifecycle Costing",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "Application Security Architecture & Developer Enablement",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Asset Discovery & Technology Governance",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Public Key Infrastructure & Key Management Lifecycle",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Cryptographic Agility & Lifecycle Planning",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management & COSO ERM",
+      "version": "2018 / 2020",
+      "section": "Jurisdictional Compliance & Architectural Risk Controls",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Impact Determination & Resilience Prioritization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "Verification Gates & Secure Development Integration",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "Third-Party Component Integrity & Supply Chain Verification",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Quantitative Risk Reduction & Countermeasure Economics",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Cross-Domain Federation & Identity Consolidation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Privileged Account Lifecycle & Least Privilege",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Identity Lifecycle & Authentication Transition",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Partner Trust Boundaries & Continuous Evaluation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Account Management & Automated Termination",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Remote Access & Policy Enforcement Points",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Data Boundary Enforcement & Privacy Safeguards",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "API Authorization & OAuth Token Scoping",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Separation of Duties & Change Control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-207",
+      "version": "800-207",
+      "section": "Incremental Segmentation & Policy Simulation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Mobile Device Governance & Privacy-Preserving Controls",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Asset Management & Criticality Prioritization",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "Official ISC2 CISSP/Security CBK",
+      "version": "6th Edition",
+      "section": "Security Operations Staffing & Resilience Planning",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Incident Metrics & Program Measurement",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Incident Coordination, Legal Counsel & External Communications",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Malware Incident Response & Recovery Governance",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Outsourced Monitoring & Service Coordination",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Detection Validation & Continuous Exercise Improvement",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "section": "Flaw Remediation Prioritization & Vulnerability SLAs",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Detection Tuning & Operational Efficiency",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Incident Response Training & Executive Exercises",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1",
+      "version": "Rev. 1",
+      "section": "Threat-Informed Prevention & Indicator Context",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Incident Improvement & Capital Risk Integration",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
+      "title": "OWASP ASVS & API Top 10",
+      "version": "2023-2024",
+      "section": "Authenticated API Testing & Retest Verification",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CYBERSEC-MGR"
+    },
+    {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
+      "trackId": "ENT-INFOSEC"
     },
     {
       "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
@@ -14998,23 +16214,15 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
       "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
+      "trackId": "ENT-INFOSEC"
     },
     {
       "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
       "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
       "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
       "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
+      "trackId": "ENT-INFOSEC"
     },
     {
       "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
@@ -15022,7 +16230,7 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
       "url": "https://csed.acm.org/",
       "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
+      "trackId": "ENT-INFOSEC"
     },
     {
       "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
@@ -15030,7 +16238,15 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
     },
     {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
@@ -15038,118 +16254,6 @@
       "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CYBERSEC-MGR"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
-      "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
@@ -15217,41 +16321,401 @@
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+      "section": "Introduction — What Is Business Analysis?",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-ECBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+      "section": "Business Analysis Key Concepts — The BACCM",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-ECBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+      "section": "Strategy Analysis — Analyze Current State & Define Future State",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-ECBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+      "section": "Strategy Analysis — Analyze Current State (Business Needs)",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-ECBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+      "section": "Techniques — Financial Analysis (ROI & Payback)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Key Concepts — Stakeholders",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Agile Business Analysis Mindset & Planning Horizon",
+      "url": "https://www.iiba.org/career-resources/agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "BA Planning & Monitoring — Plan Stakeholder Engagement (RACI)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "BA Planning & Monitoring — Plan Stakeholder Engagement",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "BA Planning & Monitoring — Plan BA Information Management",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "BA Planning & Monitoring — Plan Business Analysis Governance",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "BA Planning & Monitoring — Identify BA Performance Improvements",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "BA Planning & Monitoring — Plan BA Approach (Risks)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Prepare for Elicitation",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Interviews",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Workshops & Focus Groups",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Survey or Questionnaire",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Observation",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Document Analysis & Interface Analysis",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Brainstorming & Mind Mapping",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Confirm Elicitation Results",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Communicate BA Information",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Manage Stakeholder Collaboration",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Key Concepts — Requirements Classification Schema",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Techniques — User Stories & Acceptance Criteria",
+      "url": "https://www.iiba.org/career-resources/agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Use Cases and Scenarios",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "OMG BPMN Specification",
+      "version": "2.0.2",
+      "section": "Gateways (Exclusive & Parallel) and Swimlanes",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "OMG BPMN Specification",
+      "version": "2.0.2",
+      "section": "Events — Boundary Events (Interrupting vs Non-Interrupting)",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Data Dictionary, Data Modeling & Data Flow Diagrams",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Decision Analysis / Decision Tables & State Modeling",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Techniques — Prototyping & Storyboarding",
+      "url": "https://www.iiba.org/career-resources/agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Requirements Verification vs Validation & Quality Characteristics",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Techniques — MoSCoW Prioritization",
+      "url": "https://www.iiba.org/career-resources/agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Decision Analysis (Weighted Ranking Matrix)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Techniques — Story Mapping & Backlog Management",
+      "url": "https://www.iiba.org/career-resources/agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Define Requirements Architecture",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "RADD — Define Design Options & Analyze Potential Value",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Requirements Quality — Verifiable Non-Functional Characteristics",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "System Context & Boundary Representation",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Techniques — Glossary, Business Rules Analysis & Conflict Resolution",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Requirements Management — Traceability",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Life Cycle Management — Maintain Requirements",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Life Cycle Management — Assess Requirements Changes",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Requirements Agreement & Baseline Approval Criteria",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Measure Solution Performance (KPI Variance)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Analyze Performance Measures",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Analyze Performance Measures (Quant & Qual)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Assess Solution Limitations",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Assess Enterprise Limitations",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-ECBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Recommend Actions to Increase Solution Value",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-ECBA"

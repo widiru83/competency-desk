@@ -97,7 +97,7 @@ describe('Wave 2 Curated Regression (Wave 1 + Wave 2 = 20 tracks stay clean)', (
     const loadPack = (slug: string) =>
       JSON.parse(
         zlib
-          .gunzipSync(fs.readFileSync(path.join(ROOT, 'public/question-packs', slug, 'questions-v1.6.0.json.gz')))
+          .gunzipSync(fs.readFileSync(path.join(ROOT, 'public/question-packs', slug, 'questions-v1.7.0.json.gz')))
           .toString('utf8')
       ) as { trackId: string; questions: QuestionItem[] };
 
@@ -136,22 +136,22 @@ describe('Wave 2 Curated Regression (Wave 1 + Wave 2 = 20 tracks stay clean)', (
     }
     expect(JSON.stringify(k8sTf.questions)).not.toContain('REF-HASHICORP-TF003-2022');
     expect(JSON.stringify(k8sTf.questions)).not.toContain('003)');
-    expect(MASTER_CATALOG_MAP.get('KANBAN-PRO-PK1')?.packageVersion).toBe('1.6.0');
+    expect(MASTER_CATALOG_MAP.get('KANBAN-PRO-PK1')?.packageVersion).toBe('1.7.0');
   });
 
-  it('renders Deep-Curated badge for KANBAN-PRO-PK1 and Template Draft badge for ISC2-SSCP', () => {
+  it('renders Deep-Curated badge for KANBAN-PRO-PK1 and Template Draft badge for IIBA-CCBA', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'KANBAN-PRO-PK1', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'ISC2-SSCP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'IIBA-CCBA', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-KANBAN-PRO-PK1')).toHaveTextContent(
       /Deep-Curated — Practice Preview/i
     );
-    expect(screen.getByTestId('maturity-badge-ISC2-SSCP')).toHaveTextContent(
+    expect(screen.getByTestId('maturity-badge-IIBA-CCBA')).toHaveTextContent(
       /Template Draft — refinement in progress/i
     );
     r.unmount();

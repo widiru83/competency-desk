@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-dassm",
   "trackId": "DASSM",
-  "version": "1.6.0",
-  "publishedAt": "2026-12-29T22:49:49.424Z",
+  "version": "1.7.0",
+  "publishedAt": "2026-12-31T00:42:16.146Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
   },
   "compressedSizeBytes": 33182,
   "uncompressedSizeBytes": 432748,
-  "sha256": "90e3aa012ca7e3275f433326eba2a2f1582116587ef89d9497a3d887a7ac4352",
-  "uncompressedSha256": "91f1a3482e59f422e1fbff88ce1262d139570fe7ca481b1886cb36011c77bd49",
+  "sha256": "4839f83d0fc38ab79bcccaa799edaa53ab2aef5750a62d87a1945f3f4f9aa6c9",
+  "uncompressedSha256": "de0756174441a5de7cad1d7c97061d7d828cd1677546daa2972b954f3c95c548",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/dassm/questions-v1.6.0.json.gz",
+  "downloadPath": "question-packs/dassm/questions-v1.7.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.6.0",
-      "date": "2026-12-29",
+      "version": "1.7.0",
+      "date": "2026-12-31",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

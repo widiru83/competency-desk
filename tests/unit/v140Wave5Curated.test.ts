@@ -19,14 +19,14 @@ const WAVE_5 = [
 ] as const;
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.6.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.7.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.6.0 Wave 5 Curated Regression (5 Tracks, Verified Inside 59 Curated / 2,984 Items)', () => {
+describe('v1.7.0 Wave 5 Curated Regression (5 Tracks, Verified Inside 64 Curated / 3,234 Items)', () => {
   it('registers all Wave 5 Deep-Curated tracks with zero anti-repetition errors', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(49);
     for (const tid of WAVE_5) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
@@ -91,17 +91,17 @@ describe('v1.6.0 Wave 5 Curated Regression (5 Tracks, Verified Inside 59 Curated
     }
   });
 
-  it('renders Deep-Curated badge for PgMP and Template Draft badge for ISC2-SSCP', () => {
+  it('renders Deep-Curated badge for PgMP and Template Draft badge for IIBA-CCBA', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'PgMP', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'ISC2-SSCP', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'IIBA-CCBA', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-PgMP')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-ISC2-SSCP')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-IIBA-CCBA')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

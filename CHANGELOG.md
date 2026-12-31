@@ -1,5 +1,14 @@
 # Changelog — Competency Desk
 
+## [1.7.0] — 2026-12-31 (Wave 8 Daily Curated Expansion: 5 New Tracks -> 64 Total / 3,234 Items)
+### Added & Remediated
+- **Wave 8 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across `ISC2-SSCP`, `ISO-27001-FOUND`, `ISO-27001-LI`, `CYBERSEC-MGR`, and `IIBA-ECBA` with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=0.90..1.06`, `maxBiasPct=26%` with `Longest EN <= 12`, `Longest ID <= 9`, `Shortest EN <= 12`).
+  - Expanded deep-curated track inventory from **`59` (`2,984` items)** to **`64` (`3,234` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`154` (`7,700` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE8_TRACKS` clean 1-primary-ref resolution (`verifiedClause: null` for all descriptive topic labels; `IIBA-ECBA` aligned with `IIBA-CBAP` ref routing across `REF-IIBA-BABOK-V3`, `REF-IIBA-AGILE-EXT-V2`, `REF-ISO-29148-2018`, and `REF-OMG-BPMN-20`).
+  - Converted `v160Wave7Curated.test.ts` to regression style, updated `Template Draft` badge checks from `ISC2-SSCP` to `IIBA-CCBA` across Wave 2–7 tests and `tests/e2e/app.spec.ts`, updated `highPriorityAudit.test.ts` to `v1.7.0`, added `tests/unit/v170Wave8Curated.test.ts` (Vitest `19` files / `70` tests PASS, Playwright `8 / 8` PASS across 4 browsers), exported `5` Wave 8 offline SME packs (`reports/sme-review-packs/`), bumped app/packs/`Code.gs` to `v1.7.0`, and synchronized all `9` release/academic docs.
+
 ## [1.6.0] — 2026-12-30 (Wave 7 Daily Curated Expansion: 5 New Tracks -> 59 Total / 2,984 Items)
 ### Added & Remediated
 - **Wave 7 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**

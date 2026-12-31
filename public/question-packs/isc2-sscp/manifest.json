@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-isc2-sscp",
   "trackId": "ISC2-SSCP",
-  "version": "1.6.0",
-  "publishedAt": "2026-12-29T22:49:49.424Z",
+  "version": "1.7.0",
+  "publishedAt": "2026-12-31T00:42:16.146Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance_risk": 13,
     "architecture_eng": 13,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 5,
+    "practitioner": 19,
+    "advanced": 12,
+    "professional": 8,
+    "mastery": 6
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "expert_judgment": 2,
+    "conceptual": 7,
+    "analytical": 16,
+    "situational_judgment": 21,
+    "complex_case": 4
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 5,
+    "2": 19,
+    "3": 12,
+    "4": 8,
+    "5": 6
   },
-  "compressedSizeBytes": 34595,
-  "uncompressedSizeBytes": 409405,
-  "sha256": "1867afeaf302f3bc2f541515df57ca13bac5a182779a5b3a3ef51eb752471206",
-  "uncompressedSha256": "ce977804622197026ae510eff929ab78f4c11f20d30cc2b19f96a713f8e6501a",
+  "compressedSizeBytes": 77608,
+  "uncompressedSizeBytes": 405814,
+  "sha256": "b136794be5cf83239d0caeb40aeb6cefff69178b81bd1ad409323aef7d087a2a",
+  "uncompressedSha256": "61b3a9b0f115a1ddbf1f055e6fe0cbb44a34614c2c903d0618d6d600529063d5",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isc2-sscp/questions-v1.6.0.json.gz",
+  "downloadPath": "question-packs/isc2-sscp/questions-v1.7.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.6.0",
-      "date": "2026-12-29",
+      "version": "1.7.0",
+      "date": "2026-12-31",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]
