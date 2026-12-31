@@ -277,11 +277,11 @@
         {
           "title": "Competency Desk Free Web Edition — Remediated E2E & Offline Flow",
           "file": "app.spec.ts",
-          "line": 106,
+          "line": 114,
           "column": 6,
           "specs": [
             {
-              "title": "onboarding, Knowledge Library, Study Mode full learning panel, session recovery, recommendations & offline persistence",
+              "title": "displays 5-second themed splash screen on launch and auto-dismisses",
               "ok": true,
               "tags": [],
               "tests": [
@@ -296,12 +296,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6865,
+                      "duration": 5587,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:42:49.433Z",
+                      "startTime": "2026-12-31T16:24:10.883Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -319,12 +319,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8187,
+                      "duration": 6106,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:43:03.803Z",
+                      "startTime": "2026-12-31T16:24:34.224Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -342,12 +342,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5585,
+                      "duration": 5960,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:43:23.365Z",
+                      "startTime": "2026-12-31T16:25:03.167Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -365,12 +365,115 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6758,
+                      "duration": 5574,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:43:38.021Z",
+                      "startTime": "2026-12-31T16:25:27.041Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c31ff144dc4fee3acd0a-8c7873807b903083e00a",
+              "file": "app.spec.ts",
+              "line": 115,
+              "column": 3
+            },
+            {
+              "title": "onboarding, Knowledge Library, Study Mode full learning panel, session recovery, recommendations & offline persistence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10095,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T16:24:16.721Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11296,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T16:24:41.422Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10064,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T16:25:09.372Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chrome",
+                  "projectName": "mobile-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11166,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T16:25:32.821Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -380,7 +483,7 @@
               ],
               "id": "c31ff144dc4fee3acd0a-87a925fd4fc9059a4929",
               "file": "app.spec.ts",
-              "line": 107,
+              "line": 129,
               "column": 3
             },
             {
@@ -399,12 +502,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6933,
+                      "duration": 7193,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:42:56.666Z",
+                      "startTime": "2026-12-31T16:24:26.819Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -422,12 +525,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9852,
+                      "duration": 10092,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:43:13.184Z",
+                      "startTime": "2026-12-31T16:24:52.720Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -445,12 +548,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8250,
+                      "duration": 7367,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:43:29.541Z",
+                      "startTime": "2026-12-31T16:25:19.439Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -468,12 +571,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6984,
+                      "duration": 7170,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-31T00:43:45.049Z",
+                      "startTime": "2026-12-31T16:25:43.989Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -483,7 +586,7 @@
               ],
               "id": "c31ff144dc4fee3acd0a-b7a377fe494874dc4528",
               "file": "app.spec.ts",
-              "line": 242,
+              "line": 265,
               "column": 3
             }
           ]
@@ -493,9 +596,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-31T00:42:44.293Z",
-    "duration": 67762.177,
-    "expected": 8,
+    "startTime": "2026-12-31T16:24:05.786Z",
+    "duration": 105405.055,
+    "expected": 12,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

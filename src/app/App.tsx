@@ -1,5 +1,6 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { SplashScreen } from '../components/SplashScreen';
 import { AppShell } from '../layouts/AppShell';
 import { useAppStore } from '../stores/appStore';
 
@@ -80,6 +81,8 @@ const PageLoader: React.FC = () => (
 
 export const App: React.FC = () => {
   const { bootstrap, setOnline, setCrossTabWarning } = useAppStore();
+  const [showSplash, setShowSplash] = useState(true);
+  const handleSplashFinish = useCallback(() => setShowSplash(false), []);
 
   useEffect(() => {
     void bootstrap();
@@ -109,6 +112,7 @@ export const App: React.FC = () => {
 
   return (
     <AppErrorBoundary>
+      {showSplash && <SplashScreen onFinish={handleSplashFinish} />}
       <HashRouter>
         <Suspense fallback={<PageLoader />}>
           <Routes>

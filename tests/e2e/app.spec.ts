@@ -103,7 +103,29 @@ function getPsm2SampleQuestions() {
   return JSON.parse(strFromU8(gunzipSync(new Uint8Array(gz))));
 }
 
+async function dismissSplashIfVisible(page: import('@playwright/test').Page) {
+  const skipBtn = page.getByTestId('splash-skip-btn');
+  if (await skipBtn.isVisible({ timeout: 2000 }).catch(() => false)) {
+    await skipBtn.click();
+    await expect(page.getByTestId('splash-screen')).toBeHidden({ timeout: 2000 });
+  }
+}
+
 test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flow', () => {
+  test('displays 5-second themed splash screen on launch and auto-dismisses', async ({ page }) => {
+    await page.goto('./');
+    const splash = page.getByTestId('splash-screen');
+    await expect(splash).toBeVisible();
+
+    const img = page.getByTestId('splash-theme-image');
+    await expect(img).toBeVisible();
+    const loaded = await img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0);
+    expect(loaded).toBe(true);
+
+    // Must remain visible for ~5s and then auto-dismiss
+    await expect(splash).toBeHidden({ timeout: 7000 });
+  });
+
   test('onboarding, Knowledge Library, Study Mode full learning panel, session recovery, recommendations & offline persistence', async ({
     page,
     context,
@@ -112,6 +134,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     expect(psmData.questions.length).toBe(62);
 
     await page.goto('./');
+    await dismissSplashIfVisible(page);
 
     // 1. Onboarding rejects blank/whitespace display name
     const nameInput = page.locator('#onboarding-name');
@@ -243,6 +266,7 @@ test.describe('Competency Desk Free Web Edition — Remediated E2E & Offline Flo
     page,
   }) => {
     await page.goto('./');
+    await dismissSplashIfVisible(page);
     await page.locator('#onboarding-name').fill('Sari Kusuma');
     await page.getByRole('button', { name: /Start Learning Offline/i }).click();
 
