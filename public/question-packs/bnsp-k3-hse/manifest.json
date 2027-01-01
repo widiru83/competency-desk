@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bnsp-k3-hse",
   "trackId": "BNSP-K3-HSE",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -36,18 +36,18 @@
   },
   "compressedSizeBytes": 70929,
   "uncompressedSizeBytes": 398722,
-  "sha256": "9e117f94d1c8ef5e64acb282e52af0aab521542eeb53ca442a4273ec27e978f2",
-  "uncompressedSha256": "00bdb7b66907e7932e04cb1a52435a09461684aef9f51f66345124b63988b266",
+  "sha256": "1c12f1f9da2e48b172d8247e6403314c2245a7c66c5f3502ab245ef271f43c76",
+  "uncompressedSha256": "fdd31d85cd436b844f6a3574459db0c0e5836902ce1d19ee6cdc048ef2ceb8f6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bnsp-k3-hse/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/bnsp-k3-hse/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

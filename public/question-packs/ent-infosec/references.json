@@ -2,120 +2,400 @@
   {
     "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
     "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+    "section": "Govern Function — Cross-Cutting Strategic Alignment",
     "url": "https://www.nist.gov/cyberframework",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Security and Risk Management — Security Charter and Reporting Independence",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "section": "Risk Monitoring — Leading KRIs and Appetite Thresholds",
+    "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+    "title": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
+    "version": "Rev. 1",
+    "section": "Quantitative Risk Modeling — SLE, ARO, and ALE Computation",
+    "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csed.acm.org/",
+    "title": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
+    "version": "Rev. 1",
+    "section": "Risk Treatment Economics — Cost-Benefit and ROSI",
+    "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "title": "NIST SP 800-37 Rev. 2 Risk Management Framework",
+    "version": "Rev. 2",
+    "section": "RMF Authorize Step — ATO and Authorizing Official Accountability",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "Cybersecurity Supply Chain Risk Management — Vendor Tiering",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Supply Chain Risk Management — SBOM and Component Provenance",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Privacy Controls — Impact Assessments and Breach Notification Readiness",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Data Governance — Cross-Border Transfer Controls and Minimization",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "Policy Management — Time-Bound Exceptions and Compensating Controls",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+    "version": "2.0",
+    "section": "Oversight — Executive Risk Reporting and Outcomes",
+    "url": "https://www.nist.gov/cyberframework",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Awareness and Training — Behavioral Effectiveness Metrics",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-207 Zero Trust Architecture",
+    "version": "800-207",
+    "section": "Logical Components — Control Plane vs Data Plane (PE, PA, PEP)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-207 Zero Trust Architecture",
+    "version": "800-207",
+    "section": "Deployment Variations — Micro-Segmentation for East-West Traffic",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Security Architecture and Engineering — Defense in Depth",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Security Operations & Resilience — Availability SLA Calculation",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+    "version": "Current RFCs",
+    "section": "TLS 1.3 Transport Security — Forward Secrecy and Cipher Deprecation",
+    "url": "https://www.rfc-editor.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57",
     "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+    "section": "SP 800-57 Key Management — Envelope Encryption and HSM Custody",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://www.nist.gov/cyberframework",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-    "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-    "version": "2018 Final",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-    "version": "2023 Release",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-    "url": "https://csed.acm.org/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "ENT-INFOSEC"
-  },
-  {
-    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57",
     "version": "2023 Updated",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+    "section": "FIPS 197 / FIPS 186-5 — AEAD Nonces, KDFs, and Signatures",
     "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-    "version": "2.0",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://www.nist.gov/cyberframework",
+    "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57",
+    "version": "2023 Updated",
+    "section": "Entropy Fundamentals — Uniform Random Secret Keyspace",
+    "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   },
   {
-    "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+    "title": "OWASP ASVS & API Security Top 10",
+    "version": "2023-2024",
+    "section": "Architecture & Threat Modeling — STRIDE Across Trust Boundaries",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "OWASP ASVS & API Security Top 10",
+    "version": "2023-2024",
+    "section": "API Authorization — BOLA and Mass Assignment Controls",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "OWASP ASVS & API Security Top 10",
+    "version": "2023-2024",
+    "section": "SSRF Defense — Allowlists, Post-DNS Validation, and IMDSv2",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Security Architecture — Hardware Root of Trust and System Hardening",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Boundary Protection — OT/IT Purdue Model and Level 3.5 IDMZ",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+    "version": "Current RFCs",
+    "section": "OAuth 2.0 & OIDC — PKCE and Token Separation",
+    "url": "https://www.rfc-editor.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Identification and Authentication — Phishing-Resistant MFA",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Access Enforcement — Dynamic ABAC vs Static RBAC",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Identity and Access Management — Segregation of Duties",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Least Privilege — JIT Elevation and Privileged Session Audit",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-207 Zero Trust Architecture",
+    "version": "800-207",
+    "section": "Non-Person Entities — Cryptographic Workload Identity (SPIFFE)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+    "version": "Current RFCs",
+    "section": "DNS Security — DNSSEC Integrity vs DoT/DoH Confidentiality",
+    "url": "https://www.rfc-editor.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+    "version": "Current RFCs",
+    "section": "DMARC, SPF, and DKIM — Alignment and Phased Enforcement",
+    "url": "https://www.rfc-editor.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+    "version": "Current RFCs",
+    "section": "IPsec ESP Tunnel Mode and Mutual TLS Transport Security",
+    "url": "https://www.rfc-editor.org/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-207 Zero Trust Architecture",
+    "version": "800-207",
+    "section": "Remote Access — ZTNA and SASE Brokered Connectivity",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Boundary Protection — DDoS Rate Limiting, NACLs, and WAF Tuning",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Data Protection — Classification Tagging and DLP Egress Policy",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+    "version": "Rev. 2",
+    "section": "Detection & Analysis — SIEM Tuning and Alert Precision",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 Guide to Malware Incident Prevention and Handling",
     "version": "Rev. 1",
-    "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-    "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+    "section": "Malware Handling — EDR Network Isolation vs Host Wiping",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800/83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+    "version": "Rev. 2",
+    "section": "Incident Response Lifecycle — Containment Before Eradication and Recovery",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-83 Rev. 1 Guide to Malware Incident Prevention and Handling",
+    "version": "Rev. 1",
+    "section": "Ransomware Response — Isolation, Immutable Restore, and Coordination",
+    "url": "https://csrc.nist.gov/publications/detail/sp/800/83/rev-1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Business Continuity — 3-2-1-1-0 Backups and RPO/RTO Gap Analysis",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Disaster Recovery — Bandwidth and Restore Throughput Sizing",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+    "version": "Rev. 2",
+    "section": "Evidence Handling — Order of Volatility and Chain of Custody",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+    "version": "Rev. 5",
+    "section": "Flaw Remediation — Risk-Based CVSS, EPSS, and KEV Prioritization",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "ISC2 CISSP CBK (6th Ed.)",
+    "version": "6th Edition",
+    "section": "Security Assessment and Testing — Rules of Engagement and Purple Teaming",
+    "url": "https://www.isc2.org/certifications/references",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+    "version": "Rev. 2",
+    "section": "Metrics — Consistent MTTD and MTTR Reporting",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+    "version": "Rev. 2",
+    "section": "Proactive Detection — Behavioral TTP Threat Hunting",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+    "verificationStatus": "Officially Verified",
+    "trackId": "ENT-INFOSEC"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+    "version": "Rev. 2",
+    "section": "Post-Incident Activity — Blameless Reviews and Resilience Synthesis",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
     "verificationStatus": "Officially Verified",
     "trackId": "ENT-INFOSEC"
   }

@@ -78,6 +78,11 @@ const CURATED_TRACKS = new Set([
   'ERM',
   'GRC',
   'PROC-FUND',
+  'STRAT-PROC',
+  'CONTRACT-MGMT',
+  'ENT-INFOSEC',
+  'IIBA-AAC',
+  'MS-BA-CERT',
 ]);
 
 function normText(text) {

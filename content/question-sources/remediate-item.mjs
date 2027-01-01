@@ -15,6 +15,14 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE10_TRACKS = new Set([
+  'STRAT-PROC',
+  'CONTRACT-MGMT',
+  'ENT-INFOSEC',
+  'IIBA-AAC',
+  'MS-BA-CERT',
+]);
+
 const WAVE9_TRACKS = new Set([
   'IIBA-CCBA',
   'PMO-PRACTITIONER',
@@ -238,16 +246,25 @@ function resolveSubstantiveReferences(q) {
     WAVE6_TRACKS.has(track) ||
     WAVE7_TRACKS.has(track) ||
     WAVE8_TRACKS.has(track) ||
-    WAVE9_TRACKS.has(track)
+    WAVE9_TRACKS.has(track) ||
+    WAVE10_TRACKS.has(track)
   ) {
-    // Wave 3–9: exactly one primary reference resolved from the authored source title (no padding).
+    // Wave 3–10: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
     else if (track === 'PRINCE2-FOUNDATION' || track === 'PRINCE2-PRACTITIONER') pick('REF-PEOPLECERT-PRINCE2-7');
     else if (track === 'BASIC-CHIP') pick(/nist/.test(t) ? 'REF-NIST-CRYPTO-SUITE' : 'REF-IEEE-SEMICONDUCTOR-CHIP');
     else if (track === 'PSPO-I') pick(/evidence-based/.test(t) ? 'REF-SCRUM-EBM-2024' : 'REF-SCRUM-GUIDE-2020');
-    else if (track === 'IIBA-CBAP' || track === 'IIBA-ECBA' || track === 'IIBA-CCBA') {
+    else if (track === 'MS-BA-CERT') {
+      if (/power bi|pl-300/.test(t)) pick('REF-MS-PL300-LEARN');
+      else if (/sql|excel|power query/.test(t)) pick('REF-EXCEL-SQL-PG');
+      else if (/dama|dmbok/.test(t)) pick('REF-DAMA-DMBOK2');
+      else if (/bpmn/.test(t)) pick('REF-OMG-BPMN-20');
+      else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
+      else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
+      else pick('REF-IIBA-BABOK-V3');
+    } else if (track === 'IIBA-CBAP' || track === 'IIBA-ECBA' || track === 'IIBA-CCBA' || track === 'IIBA-AAC') {
       if (/bpmn/.test(t)) pick('REF-OMG-BPMN-20');
       else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
       else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
@@ -358,7 +375,7 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3–9 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3–10 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
@@ -368,6 +385,7 @@ export function remediateSingleQuestion(q) {
     !WAVE7_TRACKS.has(q.trackId) &&
     !WAVE8_TRACKS.has(q.trackId) &&
     !WAVE9_TRACKS.has(q.trackId) &&
+    !WAVE10_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -581,6 +599,11 @@ function buildDisciplineApplication(q) {
     'ERM': ['enterprise risk managers integrating ISO 31000/COSO ERM governance, quantitative exposure modeling, controls, and BIA resilience', 'manajer risiko korporat dalam mengintegrasikan tata kelola ISO 31000/COSO ERM, pemodelan eksposur kuantitatif, kontrol, dan ketahanan BIA'],
     'GRC': ['GRC professionals mapping unified regulatory obligations, testing control effectiveness, managing SoD, and sustaining assurance readiness', 'praktisi GRC dalam memetakan kewajiban regulasi terpadu, menguji efektivitas kontrol, mengelola SoD, dan menjaga kesiapan asuransi'],
     'PROC-FUND': ['procurement practitioners managing Kraljic sourcing, TCO, contract risk allocation, OTIF supplier performance, and ethical compliance', 'praktisi pengadaan dalam mengelola strategi kategori Kraljic, TCO, alokasi risiko kontrak, kinerja pemasok OTIF, dan kepatuhan etis'],
+    'STRAT-PROC': ['strategic procurement leaders executing category charters, should-cost and landed-cost modeling, dual-sourcing resilience, and ISO 20400 governance', 'pemimpin pengadaan strategis dalam menyusun piagam kategori, pemodelan should-cost dan landed cost, ketahanan pemasok ganda, serta tata kelola ISO 20400'],
+    'CONTRACT-MGMT': ['contract and commercial managers drafting liability caps, SLA service credits, change orders, dispute ladders, and regulatory flow-downs', 'manajer kontrak dan komersial dalam merancang batas tanggung jawab, kredit layanan SLA, perintah perubahan, eskalasi sengketa, dan kepatuhan regulasi'],
+    'ENT-INFOSEC': ['enterprise information security architects integrating NIST CSF 2.0 governance, Zero Trust controls, IAM/cryptography, and resilient SecOps', 'arsitek keamanan informasi korporat dalam mengintegrasikan tata kelola NIST CSF 2.0, kontrol Zero Trust, IAM/kriptografi, dan ketahanan SecOps'],
+    'IIBA-AAC': ['agile business analysts aligning Strategy, Initiative, and Delivery horizons through story mapping, BDD examples, WSJF, and validated learning', 'analis bisnis tangkas dalam menyelaraskan horizon Strategi, Inisiatif, dan Pengiriman melalui story mapping, contoh BDD, WSJF, dan pembelajaran tervalidasi'],
+    'MS-BA-CERT': ['business analysts combining BABOK v3 elicitation, BPMN/ISO 29148 specs, SQL/Power Query data prep, and Power BI PL-300 semantic analytics', 'analis bisnis dalam memadukan elisitasi BABOK v3, spesifikasi BPMN/ISO 29148, persiapan data SQL/Power Query, dan analitik semantik Power BI PL-300'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];

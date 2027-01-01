@@ -35,14 +35,14 @@ const NEW_REFS = [
 ];
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.8.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.9.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.8.0 Wave 3 Curated Regression (12 Tracks, Verified Inside 69 Curated / 3,484 Items)', () => {
+describe('v1.9.0 Wave 3 Curated Regression (12 Tracks, Verified Inside 74 Curated / 3,734 Items)', () => {
   it('registers 32 Deep-Curated tracks (1,634 items) and 186 Template Drafts (9,300 items) with 0/10,934 promoted', () => {
     expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(32);
     for (const tid of WAVE_3) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
@@ -134,17 +134,17 @@ describe('v1.8.0 Wave 3 Curated Regression (12 Tracks, Verified Inside 69 Curate
     expect(refIdsOf('PRINCE2-FOUNDATION')).toEqual(new Set(['REF-PEOPLECERT-PRINCE2-7']));
   });
 
-  it('renders Deep-Curated badge for AZURE-AZ-104 and Template Draft badge for STRAT-PROC', () => {
+  it('renders Deep-Curated badge for AZURE-AZ-104 and Template Draft badge for GOOGLE-BI', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'AZURE-AZ-104', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'STRAT-PROC', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'GOOGLE-BI', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-AZURE-AZ-104')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-STRAT-PROC')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-GOOGLE-BI')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

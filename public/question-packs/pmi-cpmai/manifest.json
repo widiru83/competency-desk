@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pmi-cpmai",
   "trackId": "PMI-CPMAI",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "ECO-CPMAI",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -38,18 +38,18 @@
   },
   "compressedSizeBytes": 87012,
   "uncompressedSizeBytes": 449800,
-  "sha256": "555d6e36baca53ace63f6dd52234d9714bb5c1a44991f5aaa79c47de7d86aa00",
-  "uncompressedSha256": "0a15f29c0e5fd26f38513a85df7785096b3190058b32fb85a64b941fc3c83f49",
+  "sha256": "03358a32f877726ec771bebe95b4edfdbe6142da8f691740e3f916eff9a1133c",
+  "uncompressedSha256": "9aca23f789116b7ab268ba904e59a776ee350ee5659a8e82e1357b7f6bbe509a",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmi-cpmai/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/pmi-cpmai/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

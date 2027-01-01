@@ -1,41 +1,401 @@
 [
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+    "section": "Strategy Analysis — Analyzing Current State and Defining Business Needs",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-BA-CERT"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+    "section": "Strategy Analysis — Defining Future State Objectives and Metrics",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-BA-CERT"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+    "section": "Business Analysis Planning and Monitoring — Stakeholder Engagement",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-BA-CERT"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+    "section": "Techniques — Roles and Permissions Matrix (RACI)",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-BA-CERT"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+    "section": "Techniques — Financial Analysis (NPV, Payback, and ROI)",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Business Case and Process Automation Economics",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Strategy Analysis — Assess Capability Gaps Across People, Process, Data, and Tech",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Strategy Analysis — Define Change Strategy and Build-vs-Buy Options",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Techniques — Prioritization Using MoSCoW Timeboxing",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Planning Horizon — Value-Versus-Effort Sequencing",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+    "version": "2nd Edition",
+    "section": "Data Security and Ethics — Privacy-by-Design and Minimization",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Decision Analysis and Weighted Scoring Matrix",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+    "version": "2nd Edition",
+    "section": "Data Governance — Business Data Steward vs Technical Custodian Roles",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Structured Interviews and Open-Ended Questioning",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Facilitated Workshops and Parking-Lot Control",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Observation (Active and Passive Shadowing)",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Document Analysis and Rule Validation",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Techniques — Low-Fidelity Prototyping and Rapid Feedback",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Survey and Questionnaire Validity Design",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Underlying Competencies — Conflict Resolution and Trade-Off Modeling",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Underlying Competencies — Active Listening and Elicitation Communication",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Elicitation and Collaboration — Confirm Elicitation Results",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Elicitation and Collaboration — Prepare for Elicitation and Technique Fit",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "OMG BPMN 2.0.2 Specification",
+    "version": "2.0.2",
+    "section": "Gateways — Parallel (AND) vs Exclusive (XOR) Synchronization Semantics",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "OMG BPMN 2.0.2 Specification",
+    "version": "2.0.2",
+    "section": "Collaboration Diagrams — Pools, Lanes, Sequence Flows, and Message Flows",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "OMG BPMN 2.0.2 Specification",
+    "version": "2.0.2",
+    "section": "Events — Interrupting vs Non-Interrupting Boundary Timer Events",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+    "version": "2018",
+    "section": "Characteristics of Well-Formed Requirements — Verifiability and Precision",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Agile Techniques — User Stories and Behavior-Driven Acceptance Criteria",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+    "version": "2nd Edition",
+    "section": "Data Modeling and Design — Star Schema Grain and SCD Type 2",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "SQL Join Semantics — Multi-Table Fan-Out and Pre-Aggregation CTEs",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "SQL Window Functions — PARTITION BY, LAG, and Running Totals",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "Power Query M — Dynamic Unpivot and Query Folding Order",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "Modern Excel — XLOOKUP Resilience and Dynamic Array Spilling",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "Excel Analytical Modeling — Calculated Fields vs Mean-of-Ratios and Goal Seek",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "Model Data with DAX — Time Intelligence and Safe Division",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "DAX Evaluation Context — Row Context, Filter Context, and Context Transition",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "Deploy and Maintain Assets — Dynamic Row-Level Security and Workspace Roles",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "Configure Semantic Model Refresh — Incremental Refresh Parameters",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "Visualize and Analyze Data — Accessibility (Tab Order, Alt Text, Contrast)",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "Data Visualization — Chart Selection and Baseline Integrity",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+    "version": "2018",
+    "section": "Requirements Management — Bidirectional Traceability Matrix Auditing",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Solution Evaluation — UAT Exit Criteria and Defect Severity Triage",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+    "version": "2nd Edition",
+    "section": "Data Quality — Completeness vs Referential Integrity Metrics",
+    "url": "https://www.dama.org/cpages/body-of-knowledge",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Techniques — Root Cause Analysis (Pareto and 5 Whys)",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "Time-Series Analysis — Trailing Moving Averages and Variance %",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+    "version": "2018",
+    "section": "Verification and Validation — Test Pass Rate and Defect Density Metrics",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Solution Evaluation — Post-Implementation Benefits Realization",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+    "version": "SQL:2023 / Modern Excel",
+    "section": "Analytical KPIs — Cohort Retention, Step Churn, and Cumulative Survival",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+    "version": "3.0",
+    "section": "Strategy Analysis — Transition Requirements and Role-Based Readiness",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "MS-BA-CERT"
+  },
+  {
+    "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+    "version": "PL-300 (Current)",
+    "section": "Deploy and Maintain Assets — Refresh Monitoring, Ownership, and Handover",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
     "verificationStatus": "Officially Verified",
     "trackId": "MS-BA-CERT"
   }

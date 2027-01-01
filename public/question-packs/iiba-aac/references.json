@@ -1,41 +1,401 @@
 [
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "The Three Horizons — Strategy Horizon Purpose and Feedback Loops",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Seven Principles of Agile Analysis — See the Whole",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Seven Principles of Agile Analysis — Analyze to Determine Value",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Seven Principles of Agile Analysis — Avoid Waste",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Seven Principles of Agile Analysis — Think as a Customer and Get Real Feedback",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Seven Principles of Agile Analysis — Stimulate Collaboration and Continuous Improvement",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Strategy Horizon — Outcome-Based Product Roadmaps",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Strategy Horizon — Portfolio Alignment and Outcome Measures",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Value-Based Prioritization — Cost of Delay and CD3 Sequencing",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Strategy Horizon Techniques — Impact Mapping",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Strategy Horizon — Real Options and Last Responsible Moment",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+    "section": "Strategy Analysis and Techniques — Business Capability and Value Stream Mapping",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-AAC"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Product Definition — MVP, MMF, Prototype, and Purpose Alignment",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Discovery Techniques — Collaborative Games",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Discovery Techniques — Personas and Empathy Mapping",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Discovery Techniques — Jobs-to-be-Done Framing",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Discovery Techniques — Story Mapping and Release Slicing",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Discovery Techniques — Continuous Discovery Interviews",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+    "section": "Stakeholder Engagement — Managing Collaboration and Communication Needs",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-AAC"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Delivery and Discovery — Timeboxed Spikes and Experiments",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Collaboration and Specification — Example Mapping",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+    "section": "Elicitation and Collaboration — Facilitated Workshops",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-AAC"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Discovery Techniques — Prototyping for Feedback",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "The Three Horizons — Initiative and Delivery Horizon Integration",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Story Craft — INVEST Quality Criteria",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Backlog Refinement — Vertical Slicing and SPIDR Patterns",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Analysis and Testing — BDD, ATDD, and Given-When-Then",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Backlog Management — Refinement and Progressive Elaboration",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Prioritization Techniques — Weighted Shortest Job First (WSJF)",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Prioritization Techniques — Kano Analysis, Opportunity Scoring, and MoSCoW",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Estimation and Metrics — Relative Sizing and Velocity Misuse",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "OMG BPMN 2.0.2 Specification",
+    "version": "2.0.2",
+    "section": "Gateways — Inclusive, Exclusive, and Parallel Token Semantics",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Value Realization — Story Value-to-Effort and Delivery ROI",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+    "section": "Requirements Analysis Techniques — State Modeling and Transition Guards",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-AAC"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "OMG BPMN 2.0.2 Specification",
+    "version": "2.0.2",
+    "section": "Collaboration Diagrams — Pools, Lanes, Sequence Flows, and Message Flows",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+    "version": "2018",
+    "section": "Quality Characteristics — Unambiguous and Verifiable Non-Functional Requirements",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Flow Metrics — WIP Limits, Cycle Time, and Little’s Law",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Flow Metrics — Kanban Flow Efficiency and Queue Optimization",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Risk and Technical Debt — Risk-Adjusted Slicing Trade-Offs",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Delivery Quality — Definition of Ready and Definition of Done",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Iterative Learning — Build-Measure-Learn and Actionable Metrics",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Feedback Loops — Interactive Sprint Reviews",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Measurement and Experimentation — A/B Testing and Conversion Uplift",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Product Analytics — AARRR Pirate Metrics and Cohort Funnels",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Forecasting and Tracking — Business Value and Release Burn-Up Charts",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Quality Evaluation — Defect Escape Rate and Containment Feedback",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+    "section": "Solution Evaluation — Performance Measures and Retirement Recommendations",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Flow Diagnostics — Cumulative Flow Diagrams and Percentile Forecasting",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "Continuous Improvement — Actionable Retrospectives",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-AAC"
+  },
+  {
+    "title": "Agile Extension to the BABOK Guide v2",
+    "version": "2.0",
+    "section": "The Three Horizons — Feedback Loops and Pivot-or-Persevere Decisions",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-AAC"
   }

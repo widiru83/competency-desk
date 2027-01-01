@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-ms-ba-cert",
   "trackId": "MS-BA-CERT",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "strategy_needs": 13,
     "elicitation": 10,
@@ -15,40 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
+    "foundation": 3,
+    "practitioner": 21,
+    "advanced": 14,
+    "professional": 9,
     "mastery": 3
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 5,
+    "situational_judgment": 26,
+    "analytical": 16,
+    "complex_case": 2,
+    "expert_judgment": 1
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
+    "1": 3,
+    "2": 21,
+    "3": 14,
+    "4": 9,
     "5": 3
   },
-  "compressedSizeBytes": 33592,
-  "uncompressedSizeBytes": 440874,
-  "sha256": "7f00d1645c7e422bfe994c361592bb6de3417a3bb0511ddbb03c97a1c7b0f9fc",
-  "uncompressedSha256": "4840c44fe85e4375ab00eefe73ae2c938c54bc7ca59c9210932a9d24286f51ad",
+  "compressedSizeBytes": 80978,
+  "uncompressedSizeBytes": 433687,
+  "sha256": "111c184ccc877b6e5c99088dfd8a5fd193ad07c6ddb3da5466383c2c954411c1",
+  "uncompressedSha256": "4900eabd46d20c90593acad941d767a6fcd3a8e8038b4eefd10ad966ce795563",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ms-ba-cert/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/ms-ba-cert/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

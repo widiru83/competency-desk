@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ent-data-strat",
   "trackId": "ENT-DATA-STRAT",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34818,
   "uncompressedSizeBytes": 423022,
-  "sha256": "7cde6167d10500d85b67566692e6262a375f7879d2088d9c74ba01358fca8e24",
-  "uncompressedSha256": "741c981b6f2b7e126cf345897215b05700bed182e8937a7d52a92dc7471a0e29",
+  "sha256": "c6052b783dc719b0545d756ea86fe2a48b5d38644633bc2b8a58a59f8fe47ff9",
+  "uncompressedSha256": "4dfb60267af1feab169c14e276cd8baaf5b35613cf8419a4cd29bd2511d0a6b6",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ent-data-strat/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/ent-data-strat/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

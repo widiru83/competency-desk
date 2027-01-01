@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-ent-infosec",
   "trackId": "ENT-INFOSEC",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "governance_risk": 13,
     "architecture_eng": 13,
@@ -15,40 +15,39 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 8,
+    "practitioner": 11,
+    "advanced": 20,
+    "professional": 10,
+    "mastery": 1
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 8,
+    "situational_judgment": 27,
+    "analytical": 14,
+    "expert_judgment": 1
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 8,
+    "2": 11,
+    "3": 20,
+    "4": 10,
+    "5": 1
   },
-  "compressedSizeBytes": 35212,
-  "uncompressedSizeBytes": 426388,
-  "sha256": "f5420e93253be102a72bf3d5e95719b323a913d87dc9c09e9ffbfa66ce80eccb",
-  "uncompressedSha256": "b188730609dc0ed0b0c6cd325d41cc177ba9b7cf6170c32e83fd43dd96eefeff",
+  "compressedSizeBytes": 79641,
+  "uncompressedSizeBytes": 428771,
+  "sha256": "e49bd8ccdbc6872b79672455d4a6180d8e69a86a368e537336751feaceec2590",
+  "uncompressedSha256": "1d360a1aa0cc27affe0f81b6e4e602856cfae533341e03f6c93f65bef8d316f4",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ent-infosec/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/ent-infosec/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

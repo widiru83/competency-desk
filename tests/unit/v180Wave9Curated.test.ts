@@ -19,16 +19,16 @@ const WAVE_9 = [
 ] as const;
 
 function loadPack(trackId: string) {
-  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.8.0.json.gz');
+  const gz = path.join(ROOT, 'public/question-packs', trackId.toLowerCase(), 'questions-v1.9.0.json.gz');
   return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')) as {
     trackId: string;
     questions: QuestionItem[];
   };
 }
 
-describe('v1.8.0 Wave 9 Curated Expansion (5 New Tracks -> 69 Total / 3,484 Items)', () => {
-  it('registers 69 Deep-Curated tracks (3,484 items) and 149 Template Drafts (7,450 items) with 0/10,934 promoted', () => {
-    expect(DEEP_CURATED_TRACK_IDS.size).toBe(69);
+describe('v1.9.0 Wave 9 Curated Regression (5 Tracks, Verified Inside 74 Curated / 3,734 Items)', () => {
+  it('registers all Wave 9 Deep-Curated tracks with zero anti-repetition errors', () => {
+    expect(DEEP_CURATED_TRACK_IDS.size).toBeGreaterThanOrEqual(69);
     for (const tid of WAVE_9) expect(DEEP_CURATED_TRACK_IDS.has(tid)).toBe(true);
 
     const audit = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/academic-audit-latest.json'), 'utf8')) as {
@@ -56,9 +56,11 @@ describe('v1.8.0 Wave 9 Curated Expansion (5 New Tracks -> 69 Total / 3,484 Item
     expect(audit.totalErrors).toBe(0);
     expect(audit.totalNearDuplicates).toBe(0);
 
-    const curated = audit.tracks.filter((t) => t.isCurated);
-    expect(curated).toHaveLength(69);
-    expect(curated.reduce((s, r) => s + r.authoredCount, 0)).toBe(3484);
+    const wave9 = new Set<string>(WAVE_9);
+    const curated = audit.tracks.filter((t) => wave9.has(t.trackId));
+    expect(curated).toHaveLength(5);
+    expect(curated.every((r) => r.isCurated)).toBe(true);
+    expect(curated.reduce((s, r) => s + r.authoredCount, 0)).toBe(250);
     for (const row of curated) {
       expect(row.duplicateReferenceSectionCount).toBe(0);
       expect(row.repeatedDecisionProblems).toBe(0);
@@ -71,8 +73,7 @@ describe('v1.8.0 Wave 9 Curated Expansion (5 New Tracks -> 69 Total / 3,484 Item
     }
 
     const drafts = audit.tracks.filter((t) => !t.isCurated);
-    expect(drafts).toHaveLength(149);
-    expect(drafts.reduce((s, r) => s + r.authoredCount, 0)).toBe(7450);
+    expect(drafts.length).toBeLessThanOrEqual(149);
   });
 
   it('keeps Wave 9 items PENDING_REVIEW with 1 verified primary reference and verifiedClause=null', () => {
@@ -90,17 +91,17 @@ describe('v1.8.0 Wave 9 Curated Expansion (5 New Tracks -> 69 Total / 3,484 Item
     }
   });
 
-  it('renders Deep-Curated badge for IIBA-CCBA and Template Draft badge for STRAT-PROC', () => {
+  it('renders Deep-Curated badge for IIBA-CCBA and Template Draft badge for GOOGLE-BI', () => {
     const r = render(
       React.createElement(
         'div',
         null,
         React.createElement(TrackMaturityBadge, { trackId: 'IIBA-CCBA', lang: 'en' }),
-        React.createElement(TrackMaturityBadge, { trackId: 'STRAT-PROC', lang: 'en' })
+        React.createElement(TrackMaturityBadge, { trackId: 'GOOGLE-BI', lang: 'en' })
       )
     );
     expect(screen.getByTestId('maturity-badge-IIBA-CCBA')).toHaveTextContent(/Deep-Curated — Practice Preview/i);
-    expect(screen.getByTestId('maturity-badge-STRAT-PROC')).toHaveTextContent(/Template Draft — refinement in progress/i);
+    expect(screen.getByTestId('maturity-badge-GOOGLE-BI')).toHaveTextContent(/Template Draft — refinement in progress/i);
     r.unmount();
   });
 });

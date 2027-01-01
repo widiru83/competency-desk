@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-isaca-cism",
   "trackId": "ISACA-CISM",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 75118,
   "uncompressedSizeBytes": 406166,
-  "sha256": "6e1867db98b641ec02ac974802a2026263ed141d6d05e9270375033e50389fe2",
-  "uncompressedSha256": "ca7837a98ab70fcf126188a24a3e7aed8337850922b7361ac7b9c264ba909b8f",
+  "sha256": "29697d6a75ed4906974526abd580056ae9709dcc043410e27cde5519afb43a8c",
+  "uncompressedSha256": "5ce4a6b07cf9879f929777d6891eea9c156db9195c1d3765a8d37a0a38e5b709",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/isaca-cism/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/isaca-cism/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,5 +1,14 @@
 # Changelog — Competency Desk
 
+## [1.9.0] — 2027-01-02 (Wave 10 Daily Curated Expansion: 5 New Tracks -> 74 Total / 3,734 Items)
+### Added & Remediated
+- **Wave 10 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across `STRAT-PROC`, `CONTRACT-MGMT`, `ENT-INFOSEC`, `IIBA-AAC`, and `MS-BA-CERT` with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=0.95..1.00`, `maxBiasPct=28%` with `Longest EN <= 12`, `Longest ID <= 13`, `Shortest EN <= 13`).
+  - Expanded deep-curated track inventory from **`69` (`3,484` items)** to **`74` (`3,734` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`144` (`7,200` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE10_TRACKS` clean 1-primary-ref resolution (`verifiedClause: null` for all descriptive topic labels; dedicated `MS-BA-CERT` routing across `REF-MS-PL300-LEARN`, `REF-EXCEL-SQL-PG`, `REF-DAMA-DMBOK2`, `REF-OMG-BPMN-20`, `REF-ISO-29148-2018`, `REF-IIBA-AGILE-EXT-V2`, and `REF-IIBA-BABOK-V3`; `IIBA-AAC` aligned with `IIBA-CBAP`/`IIBA-ECBA`/`IIBA-CCBA`).
+  - Converted `v180Wave9Curated.test.ts` to regression style, updated `Template Draft` badge checks from `STRAT-PROC` to `GOOGLE-BI` across Wave 2–9 tests and `tests/e2e/app.spec.ts`, added `tests/unit/v190Wave10Curated.test.ts` (Vitest `22` files / `78` tests PASS, Playwright `12 / 12` PASS across 4 browsers), exported `5` Wave 10 offline SME packs (`reports/sme-review-packs/`), bumped app/packs/`Code.gs` to `v1.9.0`, and synchronized all `9` release/academic docs.
+
 ## [1.8.0] — 2027-01-01 (Wave 9 Daily Curated Expansion: 5 New Tracks -> 69 Total / 3,484 Items)
 ### Added & Remediated
 - **Wave 9 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**

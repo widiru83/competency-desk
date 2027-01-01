@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-capm",
   "trackId": "CAPM",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "ECO-2023",
   "effectiveDate": "2023-07-25",
   "learningObjectivesCount": 50,
@@ -36,18 +36,18 @@
   },
   "compressedSizeBytes": 66831,
   "uncompressedSizeBytes": 368921,
-  "sha256": "ec78131cf8a70f5c7389a22a553af1adf1110029a8c617c9c98dbd3b51661d8a",
-  "uncompressedSha256": "6d738f2477961493ad31de51d6f5ce6bc02129c572f9f6b83bd9404a3cbe22b7",
+  "sha256": "e498c61029fb96488ad6b40bdd208b09af0103f19484e4205bb08499ef177fe6",
+  "uncompressedSha256": "f104bab0cb66532b036e0ff80ab283a97f3bbd84e1b8f16d0731854b9f41456f",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/capm/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/capm/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

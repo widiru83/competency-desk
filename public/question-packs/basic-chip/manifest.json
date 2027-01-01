@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-basic-chip",
   "trackId": "BASIC-CHIP",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 72651,
   "uncompressedSizeBytes": 404513,
-  "sha256": "f0e6a9c5d8d7e0da41fe30211a58d1f28fff7b695338e32e0b05b361e19a31cf",
-  "uncompressedSha256": "ff7284e0eaa83f95d7d0ef9045dbd5b2bc19ad357ac7692b7da4762ab3c65a3a",
+  "sha256": "42119bd063c1a4e79dc9011c7a8590cab58c605dc80cdef924a0a4fbac14bb35",
+  "uncompressedSha256": "a508507cf5b0071ea871352561a8752e42011541bbdb8eb77fa09540ba36c65c",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/basic-chip/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/basic-chip/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

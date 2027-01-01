@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-tax-brevet-ab",
   "trackId": "TAX-BREVET-AB",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -36,18 +36,18 @@
   },
   "compressedSizeBytes": 72369,
   "uncompressedSizeBytes": 451626,
-  "sha256": "e345cf141499f9c935f3f4029348a29604681a6458cf958547ef5f2d04249e34",
-  "uncompressedSha256": "99079e0837522e6824b4f7647d1d349499cd0d856b330ab4232d2babb92c3193",
+  "sha256": "cfc919d5d7ece9aee63e2ea49281134f3449d6bb02ffc3190f3fe3a178251742",
+  "uncompressedSha256": "41e11cff1791bf0949c17243462163f4eb972e211d54f01e662bad55d627f6bc",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/tax-brevet-ab/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/tax-brevet-ab/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

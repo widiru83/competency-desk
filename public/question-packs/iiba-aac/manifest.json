@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-iiba-aac",
   "trackId": "IIBA-AAC",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "strategy_needs": 13,
     "elicitation": 10,
@@ -15,40 +15,40 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
+    "foundation": 0,
+    "practitioner": 27,
+    "advanced": 16,
+    "professional": 4,
     "mastery": 3
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
+    "situational_judgment": 33,
     "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 4,
+    "complex_case": 2,
+    "expert_judgment": 1
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
+    "1": 0,
+    "2": 27,
+    "3": 16,
+    "4": 4,
     "5": 3
   },
-  "compressedSizeBytes": 33467,
-  "uncompressedSizeBytes": 428255,
-  "sha256": "a7be8616f1c66e0ac3f0f75c61ab35105ea8d0c2d32afdfe3bc87cbe1ce07c93",
-  "uncompressedSha256": "b071091cbe2f7b0e590a29bd7ea5b59cd8444e10c3d885a228671855221a82cc",
+  "compressedSizeBytes": 81120,
+  "uncompressedSizeBytes": 438789,
+  "sha256": "3c4ea69ebe2f9ccf616a66abb15e205648fdb02343a9634e3d7315292adfd036",
+  "uncompressedSha256": "244d0d992b900bb259d5d8e6a86bbc5e1e73efdaa401ba271678395638d7f265",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/iiba-aac/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/iiba-aac/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

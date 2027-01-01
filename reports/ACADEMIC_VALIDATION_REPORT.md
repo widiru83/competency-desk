@@ -1,8 +1,8 @@
-# Academic Validation Report (`v1.8.0` — 218 Tracks / 10,934 Items)
+# Academic Validation Report (`v1.9.0` — 218 Tracks / 10,934 Items)
 
 > **Governance Distinction**: Structural validation & anti-repetition heuristics (`10,934 / 10,934 PASS`) are strictly separated from **Independent Human SME Review (`0 / 10,934`)**, **Empirical Psychometrics (`0 / 10,934 PENDING_EMPIRICAL_VALIDATION`)**, and **Community User Reviews** (`TrackReviewModal`).
 
-## 1. Deep-Curated Tracks (`69` — `3,484` Items) + Template Draft Tracks (`149` — `7,450` Items) = `218` Tracks (`v1.8.0`)
+## 1. Deep-Curated Tracks (`74` — `3,734` Items) + Template Draft Tracks (`144` — `7,200` Items) = `218` Tracks (`v1.9.0`)
 
 | Scope / Track | Stored Items | Unique Normalized Stems | Duplicate `relevantSection` Cross-Ref | Cross-Track Reused Distractors | Independently Reviewed | Eligible for Certified Exam | Worst Heuristic Bias | Template Repetition Warning |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -75,8 +75,13 @@
 | `ERM` *(Wave 9)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
 | `GRC` *(Wave 9)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
 | `PROC-FUND` *(Wave 9)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
-| **Remaining Template Drafts (`149`)** | **7,450** | **7,450 / 7,450** | **7,450** *(50/track)* | **Flagged** (`632` unique cross-track patterns) | **0** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=29–41`, `repOpen=15`, `distBoilerplate=true`) |
-| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **7,450** (`149` tracks) | `149` flagged (`69` clean) | **0** | **0** | **28.00%** (`0` tracks `>=30%`) | **`149 / 218`** flagged (`69` clean) |
+| `STRAT-PROC` *(Wave 10)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `CONTRACT-MGMT` *(Wave 10)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `ENT-INFOSEC` *(Wave 10)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| `IIBA-AAC` *(Wave 10)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 26.00% | `false` (`repDec=0`, `opener5=1`) |
+| `MS-BA-CERT` *(Wave 10)* | 50 | 50 / 50 | **0** | **0** | 0 | 0 | 28.00% | `false` (`repDec=0`, `opener5=1`) |
+| **Remaining Template Drafts (`144`)** | **7,200** | **7,200 / 7,200** | **7,200** *(50/track)* | **Flagged** (`632` unique cross-track patterns) | **0** | **0** | **26.00%** (`Always A–D`) | **`true`** (`repDec=29–41`, `repOpen=15`, `distBoilerplate=true`) |
+| **ALL 218 TRACKS TOTAL** | **10,934** | **10,934 / 10,934** | **7,200** (`144` tracks) | `144` flagged (`74` clean) | **0** | **0** | **28.00%** (`0` tracks `>=30%`) | **`144 / 218`** flagged (`74` clean) |
 
 ## 2. `v1.0.8` Discipline Distractor Upgrade, Pilot Section Cleanup & Transparency
 - **Eliminated Pilot `dupRefSections` (`77 -> 0` items)**: Updated `content/question-sources/remediate-item.mjs` so secondary framework references receive their own accurate section labels instead of duplicating the primary clause section (`PMP`: `33->0`, `PSM-II`: `20->0`, `STRATEGIC-COMM`: `15->0`, `CISSP`: `5->0`, `SENIOR-BA`: `4->0`).

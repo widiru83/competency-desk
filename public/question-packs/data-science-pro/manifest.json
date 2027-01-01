@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-data-science-pro",
   "trackId": "DATA-SCIENCE-PRO",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34863,
   "uncompressedSizeBytes": 414624,
-  "sha256": "20cc967a74d09a7044550d6e85e467784dccfc22e00dd87db935b4a10a763bd1",
-  "uncompressedSha256": "f0d6bf3b26a6f045269312c916f81b684a913e067e44f91d84196cc56bffa72b",
+  "sha256": "b1f66822c0f8814b2dd521b72e82307beed47279e15e7c76cea8099b52ebc37d",
+  "uncompressedSha256": "38e55a241e5f6142e009f8a39f9cb2d5e659987b86d690bcdf1806d3d4232f32",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/data-science-pro/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/data-science-pro/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

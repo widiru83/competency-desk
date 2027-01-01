@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-mbm-hcm",
   "trackId": "MBM-HCM",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 34884,
   "uncompressedSizeBytes": 448146,
-  "sha256": "771b11971ec00307d6eb1586808b0985edfe2eaeb91d5eb9f9f8ffb244eb08cb",
-  "uncompressedSha256": "c1408c63086027549042a31cfb102cc4e4930f88fd95c67735326664b1d92a89",
+  "sha256": "4e1a00a31c493fa4c46ee16a6bd9cccd91bf59195ef16d08de243897c974506e",
+  "uncompressedSha256": "7d740ced97cef728bbd822dd7943f7b64beb7f9ddbea6f14a5d1444e7ee0b598",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/mbm-hcm/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/mbm-hcm/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

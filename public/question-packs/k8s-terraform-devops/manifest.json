@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-k8s-terraform-devops",
   "trackId": "K8S-TERRAFORM-DEVOPS",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CKA-TF-2025",
   "effectiveDate": "2025-01-01",
   "learningObjectivesCount": 50,
@@ -35,20 +35,20 @@
     "4": 3,
     "5": 3
   },
-  "compressedSizeBytes": 64815,
+  "compressedSizeBytes": 64816,
   "uncompressedSizeBytes": 391681,
-  "sha256": "4bcb6b70ca4a64a7ca8bad384e6d2e11214c3bfcab10b15dce7453f036ae824b",
-  "uncompressedSha256": "3cd4dd2a003c7f684d0eba0312b569ee0b78661e9a5ca54d6f247184b423756b",
+  "sha256": "4b438fb82346714293a238b94deb1d054e4eef59b6380f3b9c3179cfcfa2f19f",
+  "uncompressedSha256": "3e34b62949d1cd301f374784b4b2cc393ad445d45e6fa596834cce7ef2d4dac8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/k8s-terraform-devops/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/k8s-terraform-devops/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

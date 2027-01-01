@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-org-change-mgmt",
   "trackId": "ORG-CHANGE-MGMT",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -35,20 +35,20 @@
     "4": 4,
     "5": 1
   },
-  "compressedSizeBytes": 68808,
+  "compressedSizeBytes": 68809,
   "uncompressedSizeBytes": 371193,
-  "sha256": "ad256b22489a08174c2870faf767d63a4cf6bd410a69ae13336f4cd1c29e1b92",
-  "uncompressedSha256": "5282d090c29c86c171e7385e0dd9c530836d38ad32073003e662d84fbc6e3691",
+  "sha256": "88243c3025e86687997d96b8c4e41e092700adfbd9d7f87df156f412acae0b01",
+  "uncompressedSha256": "283c6e78009e50dc24a04caec24131df0dd5d95d5d69315e7e837bd1f387a9b9",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/org-change-mgmt/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/org-change-mgmt/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

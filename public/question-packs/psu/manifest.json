@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-psu",
   "trackId": "PSU",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,18 +36,18 @@
   },
   "compressedSizeBytes": 32458,
   "uncompressedSizeBytes": 409240,
-  "sha256": "1906f597c9362dccbd4bfd93e516da0fa93cd140fc9c2f055286c63b91b6dc3d",
-  "uncompressedSha256": "2ab3e9ef014b984a03e2b3bb9c6074de67da3b9bca11c7cdf9979fafa9854d3d",
+  "sha256": "c90061a4ec782dbe417fec1a4707bd1671ccfffe2567986d35e0ec66e7998be8",
+  "uncompressedSha256": "c5f8ee09ca91c3e78abb7a73e563d5c1961dfe7e41c39b315b5f4c33fbe7f1dd",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/psu/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/psu/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

@@ -1,65 +1,401 @@
 [
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "section": "Category Management — Multi-Year Category Charter Design",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Evaluation — Total Landed Cost Modeling",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supply Market Analysis — Porter Five Forces Assessment",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Competitive Sourcing — Electronic Auction Design and Selection",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Make-or-Buy Strategy — Breakeven Cost Modeling",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Risk Treatment — Supply Concentration and Dual-Sourcing Strategy",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Specification & Design — Early Supplier Involvement and Value Engineering",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Cost & Price Analysis — Bottom-Up Should-Cost Modeling",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Inclusive Stakeholder Engagement — Specification Harmonization",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Procurement Consolidation — Multi-Unit Aggregation Stages",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+    "section": "Tender Evaluation — Weighted MEAT Scoring Methodology",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Tail-Spend Management — Catalog Consolidation and Buying Channels",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Electronic Purchasing — Mandatory Katalog Elektronik and Mini-Competition",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+    "section": "Contracting for Global Supply — Incoterms 2020 Risk and Insurance Rules",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+    "section": "International Contracting — DDP Importer-of-Record and Tax Risks",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Framework Agreements — Tiered Volume Rebate Structuring",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Pricing Mechanisms — Target-Cost and Pain/Gain Share Structures",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Performance Contracting — Outcome-Based SLAs and Incentives",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Terms — Liquidated Damages and Remedies for Breach",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Principled Negotiation — BATNA, Reservation Point, and ZOPA",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Pricing — Indexation Formulas and Volatility Collars",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Terms — Background vs Foreground Intellectual Property Rights",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Risk — Force Majeure, Hardship, and Price Volatility",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Asset Acquisition — Total Cost of Ownership (Buy vs Rent)",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Risk Policy — Commodity Hedging Governance and Exposure Limits",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Assurance — Open-Book Accounting and Audit Rights",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Lifecycle — Strategic Renewal vs Competitive Re-Tendering",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Conflict Resolution — Structured Commercial Reset and Joint Fact-Finding",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supplier Relationship Management — Portfolio Tiering and Governance",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supply Operations — VMI and Consignment Inventory Controls",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supply Resilience — Expected Monetary Value for Dual-Sourcing",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supplier Development — Capability Building and Incentive Design",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Risk Identification — Sub-Tier Visibility and Hidden Concentration",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Strategic Partnering — Executive Joint Business Planning",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Lock-In Mitigation — Portability and Transition-Out Clauses",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Performance Measurement — Weighted Scorecards and Non-Compensatory Gates",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supplier Qualification — Capacity Auditing and Ramp-Up Readiness",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Performance Remediation — CAPA and Escalation Discipline",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Business Continuity — Supplier Financial Distress Early Warning",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supply Chain Finance — Early Payment Discounts and APR Evaluation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Sustainable Procurement — ISO 20400 Lifecycle Sourcing Criteria",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Procurement Integrity — Detecting and Reporting Bid-Rigging Cartels",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Ethical Conduct — Conflict of Interest Disclosure and Recusal",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Domestic Component Level — Mandatory PDN and TKDN+BMP Thresholds",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+    "section": "Human Rights — Forced Labor Remediation and Supply Chain Due Diligence",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Assurance Governance — IIA Three Lines Segregation of Duties",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Price Preference — HEA Calculation and TKDN Tie-Breaking Above Rp1B",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Anti-Bribery Ethics — Facilitation Payments and Third-Party Controls",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Responsible Accountability — Accessible Grievance Mechanisms",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "STRAT-PROC"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Sanctions and Integrity — Formal Daftar Hitam Due Process",
+    "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "STRAT-PROC"
   }

@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2027-01-01T00:19:23.733Z",
+  "generatedAt": "2027-01-01T22:05:11.201Z",
   "totalCatalogReferences": 74,
   "catalog": [
     {
@@ -16571,120 +16571,400 @@
     {
       "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
       "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
+      "section": "Govern Function — Cross-Cutting Strategic Alignment",
       "url": "https://www.nist.gov/cyberframework",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Security and Risk Management — Security Charter and Reporting Independence",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Risk Monitoring — Leading KRIs and Appetite Thresholds",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Governance, Risk & Compliance",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
+      "title": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Quantitative Risk Modeling — SLE, ARO, and ALE Computation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csed.acm.org/",
+      "title": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Treatment Economics — Cost-Benefit and ROSI",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "NIST SP 800-37 Rev. 2 Risk Management Framework",
+      "version": "Rev. 2",
+      "section": "RMF Authorize Step — ATO and Authorizing Official Accountability",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "Cybersecurity Supply Chain Risk Management — Vendor Tiering",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Supply Chain Risk Management — SBOM and Component Provenance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Privacy Controls — Impact Assessments and Breach Notification Readiness",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Data Governance — Cross-Border Transfer Controls and Minimization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "Policy Management — Time-Bound Exceptions and Compensating Controls",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
+      "version": "2.0",
+      "section": "Oversight — Executive Risk Reporting and Outcomes",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Awareness and Training — Behavioral Effectiveness Metrics",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-207 Zero Trust Architecture",
+      "version": "800-207",
+      "section": "Logical Components — Control Plane vs Data Plane (PE, PA, PEP)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-207 Zero Trust Architecture",
+      "version": "800-207",
+      "section": "Deployment Variations — Micro-Segmentation for East-West Traffic",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Security Architecture and Engineering — Defense in Depth",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Security Operations & Resilience — Availability SLA Calculation",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+      "version": "Current RFCs",
+      "section": "TLS 1.3 Transport Security — Forward Secrecy and Cipher Deprecation",
+      "url": "https://www.rfc-editor.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
+      "section": "SP 800-57 Key Management — Envelope Encryption and HSM Custody",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Quantitative Analysis",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Architecture & Engineering",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://www.nist.gov/cyberframework",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
-      "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NISTIR 8202: Blockchain Technology Overview (Distributed Ledgers, Consensus & Smart Contracts)",
-      "version": "2018 Final",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csrc.nist.gov/publications/detail/nistir/8202/final",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "ACM/IEEE CS2023 Architecture & Organization — Semiconductor Logic, CPU Pipelines & Hardware Root of Trust",
-      "version": "2023 Release",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
-      "url": "https://csed.acm.org/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "ENT-INFOSEC"
-    },
-    {
-      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57 Key Management",
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57",
       "version": "2023 Updated",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Network, IAM & Asset Protection",
+      "section": "FIPS 197 / FIPS 186-5 — AEAD Nonces, KDFs, and Signatures",
       "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0 & CIS Critical Security Controls v8.1",
-      "version": "2.0",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://www.nist.gov/cyberframework",
+      "title": "NIST Cryptographic Standards: FIPS 197 (AES), FIPS 180-4 (SHA), FIPS 186-5 & SP 800-57",
+      "version": "2023 Updated",
+      "section": "Entropy Fundamentals — Uniform Random Secret Keyspace",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
     {
-      "title": "NIST SP 800-83 Rev. 1: Guide to Malware Incident Prevention and Handling & CIS Control 10",
+      "title": "OWASP ASVS & API Security Top 10",
+      "version": "2023-2024",
+      "section": "Architecture & Threat Modeling — STRIDE Across Trust Boundaries",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "OWASP ASVS & API Security Top 10",
+      "version": "2023-2024",
+      "section": "API Authorization — BOLA and Mass Assignment Controls",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "OWASP ASVS & API Security Top 10",
+      "version": "2023-2024",
+      "section": "SSRF Defense — Allowlists, Post-DNS Validation, and IMDSv2",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Security Architecture — Hardware Root of Trust and System Hardening",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Boundary Protection — OT/IT Purdue Model and Level 3.5 IDMZ",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+      "version": "Current RFCs",
+      "section": "OAuth 2.0 & OIDC — PKCE and Token Separation",
+      "url": "https://www.rfc-editor.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Identification and Authentication — Phishing-Resistant MFA",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Access Enforcement — Dynamic ABAC vs Static RBAC",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Identity and Access Management — Segregation of Duties",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Least Privilege — JIT Elevation and Privileged Session Audit",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-207 Zero Trust Architecture",
+      "version": "800-207",
+      "section": "Non-Person Entities — Cryptographic Workload Identity (SPIFFE)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+      "version": "Current RFCs",
+      "section": "DNS Security — DNSSEC Integrity vs DoT/DoH Confidentiality",
+      "url": "https://www.rfc-editor.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+      "version": "Current RFCs",
+      "section": "DMARC, SPF, and DKIM — Alignment and Phased Enforcement",
+      "url": "https://www.rfc-editor.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "IETF Security RFCs (TLS 1.3, OAuth 2.0, DMARC, IPsec)",
+      "version": "Current RFCs",
+      "section": "IPsec ESP Tunnel Mode and Mutual TLS Transport Security",
+      "url": "https://www.rfc-editor.org/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-207 Zero Trust Architecture",
+      "version": "800-207",
+      "section": "Remote Access — ZTNA and SASE Brokered Connectivity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Boundary Protection — DDoS Rate Limiting, NACLs, and WAF Tuning",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Data Protection — Classification Tagging and DLP Egress Policy",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+      "version": "Rev. 2",
+      "section": "Detection & Analysis — SIEM Tuning and Alert Precision",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1 Guide to Malware Incident Prevention and Handling",
       "version": "Rev. 1",
-      "section": "CSF 2.0 Govern-Identify-Protect-Detect-Respond-Recover — Security Operations & Assessment",
-      "url": "https://csrc.nist.gov/publications/detail/sp/800-83/rev-1/final",
+      "section": "Malware Handling — EDR Network Isolation vs Host Wiping",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800/83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+      "version": "Rev. 2",
+      "section": "Incident Response Lifecycle — Containment Before Eradication and Recovery",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-83 Rev. 1 Guide to Malware Incident Prevention and Handling",
+      "version": "Rev. 1",
+      "section": "Ransomware Response — Isolation, Immutable Restore, and Coordination",
+      "url": "https://csrc.nist.gov/publications/detail/sp/800/83/rev-1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Business Continuity — 3-2-1-1-0 Backups and RPO/RTO Gap Analysis",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Disaster Recovery — Bandwidth and Restore Throughput Sizing",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+      "version": "Rev. 2",
+      "section": "Evidence Handling — Order of Volatility and Chain of Custody",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5 Security and Privacy Controls",
+      "version": "Rev. 5",
+      "section": "Flaw Remediation — Risk-Based CVSS, EPSS, and KEV Prioritization",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "ISC2 CISSP CBK (6th Ed.)",
+      "version": "6th Edition",
+      "section": "Security Assessment and Testing — Rules of Engagement and Purple Teaming",
+      "url": "https://www.isc2.org/certifications/references",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+      "version": "Rev. 2",
+      "section": "Metrics — Consistent MTTD and MTTR Reporting",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+      "version": "Rev. 2",
+      "section": "Proactive Detection — Behavioral TTP Threat Hunting",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ENT-INFOSEC"
+    },
+    {
+      "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+      "version": "Rev. 2",
+      "section": "Post-Incident Activity — Blameless Reviews and Resilience Synthesis",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
       "verificationStatus": "Officially Verified",
       "trackId": "ENT-INFOSEC"
     },
@@ -17873,82 +18153,802 @@
       "trackId": "IIBA-CBAP"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "The Three Horizons — Strategy Horizon Purpose and Feedback Loops",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Seven Principles of Agile Analysis — See the Whole",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Seven Principles of Agile Analysis — Analyze to Determine Value",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Seven Principles of Agile Analysis — Avoid Waste",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Seven Principles of Agile Analysis — Think as a Customer and Get Real Feedback",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Seven Principles of Agile Analysis — Stimulate Collaboration and Continuous Improvement",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Strategy Horizon — Outcome-Based Product Roadmaps",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Strategy Horizon — Portfolio Alignment and Outcome Measures",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Value-Based Prioritization — Cost of Delay and CD3 Sequencing",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Strategy Horizon Techniques — Impact Mapping",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Strategy Horizon — Real Options and Last Responsible Moment",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+      "section": "Strategy Analysis and Techniques — Business Capability and Value Stream Mapping",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-AAC"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Product Definition — MVP, MMF, Prototype, and Purpose Alignment",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Discovery Techniques — Collaborative Games",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Discovery Techniques — Personas and Empathy Mapping",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Discovery Techniques — Jobs-to-be-Done Framing",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Discovery Techniques — Story Mapping and Release Slicing",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Discovery Techniques — Continuous Discovery Interviews",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+      "section": "Stakeholder Engagement — Managing Collaboration and Communication Needs",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-AAC"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Delivery and Discovery — Timeboxed Spikes and Experiments",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Collaboration and Specification — Example Mapping",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+      "section": "Elicitation and Collaboration — Facilitated Workshops",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-AAC"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Discovery Techniques — Prototyping for Feedback",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "The Three Horizons — Initiative and Delivery Horizon Integration",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Story Craft — INVEST Quality Criteria",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Backlog Refinement — Vertical Slicing and SPIDR Patterns",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Analysis and Testing — BDD, ATDD, and Given-When-Then",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Backlog Management — Refinement and Progressive Elaboration",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Prioritization Techniques — Weighted Shortest Job First (WSJF)",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Prioritization Techniques — Kano Analysis, Opportunity Scoring, and MoSCoW",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Estimation and Metrics — Relative Sizing and Velocity Misuse",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "OMG BPMN 2.0.2 Specification",
+      "version": "2.0.2",
+      "section": "Gateways — Inclusive, Exclusive, and Parallel Token Semantics",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Value Realization — Story Value-to-Effort and Delivery ROI",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+      "section": "Requirements Analysis Techniques — State Modeling and Transition Guards",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-AAC"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "OMG BPMN 2.0.2 Specification",
+      "version": "2.0.2",
+      "section": "Collaboration Diagrams — Pools, Lanes, Sequence Flows, and Message Flows",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+      "version": "2018",
+      "section": "Quality Characteristics — Unambiguous and Verifiable Non-Functional Requirements",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Flow Metrics — WIP Limits, Cycle Time, and Little’s Law",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Flow Metrics — Kanban Flow Efficiency and Queue Optimization",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Risk and Technical Debt — Risk-Adjusted Slicing Trade-Offs",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Delivery Quality — Definition of Ready and Definition of Done",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Iterative Learning — Build-Measure-Learn and Actionable Metrics",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Feedback Loops — Interactive Sprint Reviews",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Measurement and Experimentation — A/B Testing and Conversion Uplift",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Product Analytics — AARRR Pirate Metrics and Cohort Funnels",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Forecasting and Tracking — Business Value and Release Burn-Up Charts",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Quality Evaluation — Defect Escape Rate and Containment Feedback",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+      "section": "Solution Evaluation — Performance Measures and Retirement Recommendations",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-AAC"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Flow Diagnostics — Cumulative Flow Diagrams and Percentile Forecasting",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Continuous Improvement — Actionable Retrospectives",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "The Three Horizons — Feedback Loops and Pivot-or-Persevere Decisions",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-AAC"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+      "section": "Strategy Analysis — Analyzing Current State and Defining Business Needs",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-BA-CERT"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+      "section": "Strategy Analysis — Defining Future State Objectives and Metrics",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-BA-CERT"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+      "section": "Business Analysis Planning and Monitoring — Stakeholder Engagement",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-BA-CERT"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+      "section": "Techniques — Roles and Permissions Matrix (RACI)",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-BA-CERT"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+      "section": "Techniques — Financial Analysis (NPV, Payback, and ROI)",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Business Case and Process Automation Economics",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Strategy Analysis — Assess Capability Gaps Across People, Process, Data, and Tech",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Strategy Analysis — Define Change Strategy and Build-vs-Buy Options",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Techniques — Prioritization Using MoSCoW Timeboxing",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Planning Horizon — Value-Versus-Effort Sequencing",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+      "version": "2nd Edition",
+      "section": "Data Security and Ethics — Privacy-by-Design and Minimization",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Decision Analysis and Weighted Scoring Matrix",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+      "version": "2nd Edition",
+      "section": "Data Governance — Business Data Steward vs Technical Custodian Roles",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Structured Interviews and Open-Ended Questioning",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Facilitated Workshops and Parking-Lot Control",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Observation (Active and Passive Shadowing)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Document Analysis and Rule Validation",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Techniques — Low-Fidelity Prototyping and Rapid Feedback",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Survey and Questionnaire Validity Design",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Underlying Competencies — Conflict Resolution and Trade-Off Modeling",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Underlying Competencies — Active Listening and Elicitation Communication",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Elicitation and Collaboration — Confirm Elicitation Results",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Elicitation and Collaboration — Prepare for Elicitation and Technique Fit",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "OMG BPMN 2.0.2 Specification",
+      "version": "2.0.2",
+      "section": "Gateways — Parallel (AND) vs Exclusive (XOR) Synchronization Semantics",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "OMG BPMN 2.0.2 Specification",
+      "version": "2.0.2",
+      "section": "Collaboration Diagrams — Pools, Lanes, Sequence Flows, and Message Flows",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "OMG BPMN 2.0.2 Specification",
+      "version": "2.0.2",
+      "section": "Events — Interrupting vs Non-Interrupting Boundary Timer Events",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+      "version": "2018",
+      "section": "Characteristics of Well-Formed Requirements — Verifiability and Precision",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Agile Extension to the BABOK Guide v2",
+      "version": "2.0",
+      "section": "Agile Techniques — User Stories and Behavior-Driven Acceptance Criteria",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+      "version": "2nd Edition",
+      "section": "Data Modeling and Design — Star Schema Grain and SCD Type 2",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "SQL Join Semantics — Multi-Table Fan-Out and Pre-Aggregation CTEs",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "SQL Window Functions — PARTITION BY, LAG, and Running Totals",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "Power Query M — Dynamic Unpivot and Query Folding Order",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "Modern Excel — XLOOKUP Resilience and Dynamic Array Spilling",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "Excel Analytical Modeling — Calculated Fields vs Mean-of-Ratios and Goal Seek",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "Model Data with DAX — Time Intelligence and Safe Division",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "DAX Evaluation Context — Row Context, Filter Context, and Context Transition",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "Deploy and Maintain Assets — Dynamic Row-Level Security and Workspace Roles",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "Configure Semantic Model Refresh — Incremental Refresh Parameters",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "Visualize and Analyze Data — Accessibility (Tab Order, Alt Text, Contrast)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "Data Visualization — Chart Selection and Baseline Integrity",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+      "version": "2018",
+      "section": "Requirements Management — Bidirectional Traceability Matrix Auditing",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Solution Evaluation — UAT Exit Criteria and Defect Severity Triage",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "DAMA-DMBOK2 — Data Management Body of Knowledge",
+      "version": "2nd Edition",
+      "section": "Data Quality — Completeness vs Referential Integrity Metrics",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Techniques — Root Cause Analysis (Pareto and 5 Whys)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "Time-Series Analysis — Trailing Moving Averages and Variance %",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148:2018 Requirements Engineering",
+      "version": "2018",
+      "section": "Verification and Validation — Test Pass Rate and Defect Density Metrics",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Solution Evaluation — Post-Implementation Benefits Realization",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "SQL Standard, Power Query & DAX Tabular Analytical Semantics",
+      "version": "SQL:2023 / Modern Excel",
+      "section": "Analytical KPIs — Cohort Retention, Step Churn, and Cumulative Survival",
+      "url": "https://www.postgresql.org/docs/current/sql.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+      "version": "3.0",
+      "section": "Strategy Analysis — Transition Requirements and Role-Based Readiness",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "MS-BA-CERT"
+    },
+    {
+      "title": "Microsoft Learn PL-300 Power BI Data Analyst",
+      "version": "PL-300 (Current)",
+      "section": "Deploy and Maintain Assets — Refresh Monitoring, Ownership, and Handover",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
       "verificationStatus": "Officially Verified",
       "trackId": "MS-BA-CERT"
     },
@@ -21753,130 +22753,802 @@
       "trackId": "PROC-FUND"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "section": "Category Management — Multi-Year Category Charter Design",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Evaluation — Total Landed Cost Modeling",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supply Market Analysis — Porter Five Forces Assessment",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Competitive Sourcing — Electronic Auction Design and Selection",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Make-or-Buy Strategy — Breakeven Cost Modeling",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Risk Treatment — Supply Concentration and Dual-Sourcing Strategy",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Specification & Design — Early Supplier Involvement and Value Engineering",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Cost & Price Analysis — Bottom-Up Should-Cost Modeling",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Inclusive Stakeholder Engagement — Specification Harmonization",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Procurement Consolidation — Multi-Unit Aggregation Stages",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "section": "Tender Evaluation — Weighted MEAT Scoring Methodology",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Tail-Spend Management — Catalog Consolidation and Buying Channels",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Electronic Purchasing — Mandatory Katalog Elektronik and Mini-Competition",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+      "section": "Contracting for Global Supply — Incoterms 2020 Risk and Insurance Rules",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "section": "International Contracting — DDP Importer-of-Record and Tax Risks",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-      "url": "https://jdih.lkpp.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "STRAT-PROC"
-    },
-    {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "section": "Framework Agreements — Tiered Volume Rebate Structuring",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "STRAT-PROC"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "section": "Pricing Mechanisms — Target-Cost and Pain/Gain Share Structures",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Performance Contracting — Outcome-Based SLAs and Incentives",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Terms — Liquidated Damages and Remedies for Breach",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Principled Negotiation — BATNA, Reservation Point, and ZOPA",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Pricing — Indexation Formulas and Volatility Collars",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Terms — Background vs Foreground Intellectual Property Rights",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Risk — Force Majeure, Hardship, and Price Volatility",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Asset Acquisition — Total Cost of Ownership (Buy vs Rent)",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Risk Policy — Commodity Hedging Governance and Exposure Limits",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Assurance — Open-Book Accounting and Audit Rights",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Lifecycle — Strategic Renewal vs Competitive Re-Tendering",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Conflict Resolution — Structured Commercial Reset and Joint Fact-Finding",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supplier Relationship Management — Portfolio Tiering and Governance",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supply Operations — VMI and Consignment Inventory Controls",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supply Resilience — Expected Monetary Value for Dual-Sourcing",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supplier Development — Capability Building and Incentive Design",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Risk Identification — Sub-Tier Visibility and Hidden Concentration",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Strategic Partnering — Executive Joint Business Planning",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Lock-In Mitigation — Portability and Transition-Out Clauses",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Performance Measurement — Weighted Scorecards and Non-Compensatory Gates",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supplier Qualification — Capacity Auditing and Ramp-Up Readiness",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Performance Remediation — CAPA and Escalation Discipline",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Business Continuity — Supplier Financial Distress Early Warning",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supply Chain Finance — Early Payment Discounts and APR Evaluation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Sustainable Procurement — ISO 20400 Lifecycle Sourcing Criteria",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Procurement Integrity — Detecting and Reporting Bid-Rigging Cartels",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Ethical Conduct — Conflict of Interest Disclosure and Recusal",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Domestic Component Level — Mandatory PDN and TKDN+BMP Thresholds",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Human Rights — Forced Labor Remediation and Supply Chain Due Diligence",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Assurance Governance — IIA Three Lines Segregation of Duties",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Price Preference — HEA Calculation and TKDN Tie-Breaking Above Rp1B",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Anti-Bribery Ethics — Facilitation Payments and Third-Party Controls",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Responsible Accountability — Accessible Grievance Mechanisms",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Sanctions and Integrity — Formal Daftar Hitam Due Process",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "STRAT-PROC"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Pre-Award Commercial Strategy — Drafting Contract Terms in Solicitation Packages",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Pricing Models — Firm Fixed Price Applicability",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Pricing Models — Time & Materials Controls and NTE Ceilings",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Pricing Models — Cost-Reimbursable Variants and Incentive Alignment",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Pricing Models — CPIF Share-Line Calculations",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Unit-Rate Contracts — Unbalanced Bidding and Quantity Sensitivity",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Bid Evaluation — Weighted Commercial and Technical Scoring Models",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Principled Negotiation — BATNA, Reservation Prices, and ZOPA Creation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Principled Negotiation — Interest-Based Packaging and MESOs",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Formation — Letters of Intent and Pre-Contract Mobilization Controls",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Pre-Award Confidentiality — NDA Scope, Residuals Clauses, and Survival",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Architecture — Entire Agreement and Order of Precedence Clauses",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Risk Treatment — Optimal Risk Allocation in Commercial Term Sheets",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Contractual Risk Transfer — General Caps, Super-Caps, and Indemnity Carve-Outs",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Terms — Consequential Damages Waivers and Direct-Loss Definitions",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Risk Allocation — Third-Party IP Infringement Indemnities and Cure Options",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Disruption Risk — Force Majeure Impossibility vs Economic Hardship Clauses",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Remedies — Liquidated Damages Pre-Estimation vs Unenforceable Penalties",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Remedies — Liquidated Damages Calculation, Grace Periods, and Caps",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Intellectual Property — Background vs Foreground IP and Source-Code Escrow",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Payment & Pricing — Formulaic Price Escalation and Index Weighting",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Payment Mechanisms — Retention Caps, Milestone Releases, and DLP Set-Offs",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Pricing — Retrospective Rebates and Year-End Clawback Reconciliation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Quality & Warranties — Defects Liability Resets and Longstop Dates",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Termination — Convenience vs Default Settlement Principles",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Continuity Controls — Step-In Rights and Emergency Intervention Triggers",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Exit — Disengagement Assistance and Transition-Out Controls",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Sub-Contracting — Consent Rules, Prime Liability, and Flow-Down Clauses",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Service Level Management — Availability Calculations and Credit Schedules",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "SLA Governance — Service Credit Earn-Backs and Chronic Breach Triggers",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Enforcement — Material Breach, Cure Notices, and Non-Waiver Rights",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Administration — Formal Variation Orders and Change Authority",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Claims — Constructive Changes and Owner-Directed Acceleration",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Administration — Obligation Registers and Auto-Renewal Controls",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Assurance Controls — Performance Bonds, PCGs, and Insurance Certificate Tracking",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Claims Management — Condition-Precedent Time-Bars and Record Hygiene",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Dispute Resolution — Multi-Tiered Escalation Ladders and DAB Mechanisms",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "Current",
+      "section": "Mediation Practice — Without-Prejudice Privilege and Continuity During Disputes",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Public Contract Changes — Addendum Scope and 10% Cumulative Value Ceiling",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+      "section": "Contract Closeout — Final Account Settlement, Lien Waivers, and Surviving Duties",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Third-Party Assurance — Open-Book Pricing Audit Rights and Cost Disallowance",
+      "url": "https://www.iso.org/standard/65694.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+      "section": "Ethical Contracting — Anti-Bribery, Intermediary Controls, and Audit Hooks",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Data Privacy Contracting — DPAs, Cross-Border Safeguards, and Regulatory Transition Clauses",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Governance — Authority to Bind and Conflict-of-Interest Remedies",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Electronic Contracting — SPPBJ Sequencing, e-Kontrak, and Audit Archives",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CONTRACT-MGMT"
-    },
-    {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CONTRACT-MGMT"
-    },
-    {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Delay Penalties — 1‰ Daily Rate and Opportunity-to-Complete Discretion",
       "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Administrative Sanctions — Daftar Hitam Grounds and Due-Process Procedures",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Contract Securities — Jaminan Pelaksanaan Validity and State Forfeiture",
+      "url": "https://jdih.lkpp.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Regulatory Flow-Down — Export Controls, Sanctions Screening, and Exit Rights",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CONTRACT-MGMT"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018",
+      "section": "Contract Governance — Record Retention, Legal Holds, and Three Lines Assurance",
+      "url": "https://www.iso.org/standard/65694.html",
       "verificationStatus": "Officially Verified",
       "trackId": "CONTRACT-MGMT"
     },

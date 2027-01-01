@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-contract-mgmt",
   "trackId": "CONTRACT-MGMT",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "sourcing": 13,
     "contracts": 15,
@@ -15,40 +15,38 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 3,
+    "practitioner": 31,
+    "advanced": 10,
+    "professional": 6,
+    "mastery": 0
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "situational_judgment": 35,
+    "conceptual": 3,
+    "analytical": 12
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 3,
+    "2": 31,
+    "3": 10,
+    "4": 6,
+    "5": 0
   },
-  "compressedSizeBytes": 34574,
-  "uncompressedSizeBytes": 422664,
-  "sha256": "8813264ccc92697195fc4bfc6bcca85445a3cd2556ebd08db8119c3b052024fe",
-  "uncompressedSha256": "a2803b0457e1bd0ca66fb38ad96de0f036638bf659e58f49fccb0a2539b6b09a",
+  "compressedSizeBytes": 80633,
+  "uncompressedSizeBytes": 444484,
+  "sha256": "36bcbd490ec32107f8649e38006e29c852ece994adb40bc0502d4becc4332405",
+  "uncompressedSha256": "633956ef052678fc305a57435efa6afec0eab11f460dae4f2e83aea66e26122b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/contract-mgmt/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/contract-mgmt/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

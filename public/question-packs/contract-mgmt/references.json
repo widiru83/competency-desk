@@ -1,65 +1,401 @@
 [
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "section": "Pre-Award Commercial Strategy — Drafting Contract Terms in Solicitation Packages",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "CONTRACT-MGMT"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Pricing Models — Firm Fixed Price Applicability",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Pricing Models — Time & Materials Controls and NTE Ceilings",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Pricing Models — Cost-Reimbursable Variants and Incentive Alignment",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Pricing Models — CPIF Share-Line Calculations",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Unit-Rate Contracts — Unbalanced Bidding and Quantity Sensitivity",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Bid Evaluation — Weighted Commercial and Technical Scoring Models",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Principled Negotiation — BATNA, Reservation Prices, and ZOPA Creation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Principled Negotiation — Interest-Based Packaging and MESOs",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Formation — Letters of Intent and Pre-Contract Mobilization Controls",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Pre-Award Confidentiality — NDA Scope, Residuals Clauses, and Survival",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Architecture — Entire Agreement and Order of Precedence Clauses",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Risk Treatment — Optimal Risk Allocation in Commercial Term Sheets",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Contractual Risk Transfer — General Caps, Super-Caps, and Indemnity Carve-Outs",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Terms — Consequential Damages Waivers and Direct-Loss Definitions",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Risk Allocation — Third-Party IP Infringement Indemnities and Cure Options",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Disruption Risk — Force Majeure Impossibility vs Economic Hardship Clauses",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Remedies — Liquidated Damages Pre-Estimation vs Unenforceable Penalties",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Remedies — Liquidated Damages Calculation, Grace Periods, and Caps",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Intellectual Property — Background vs Foreground IP and Source-Code Escrow",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Payment & Pricing — Formulaic Price Escalation and Index Weighting",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Payment Mechanisms — Retention Caps, Milestone Releases, and DLP Set-Offs",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Pricing — Retrospective Rebates and Year-End Clawback Reconciliation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Quality & Warranties — Defects Liability Resets and Longstop Dates",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Termination — Convenience vs Default Settlement Principles",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Continuity Controls — Step-In Rights and Emergency Intervention Triggers",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Exit — Disengagement Assistance and Transition-Out Controls",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Sub-Contracting — Consent Rules, Prime Liability, and Flow-Down Clauses",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Service Level Management — Availability Calculations and Credit Schedules",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "SLA Governance — Service Credit Earn-Backs and Chronic Breach Triggers",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Enforcement — Material Breach, Cure Notices, and Non-Waiver Rights",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Administration — Formal Variation Orders and Change Authority",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Claims — Constructive Changes and Owner-Directed Acceleration",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Administration — Obligation Registers and Auto-Renewal Controls",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Assurance Controls — Performance Bonds, PCGs, and Insurance Certificate Tracking",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Claims Management — Condition-Precedent Time-Bars and Record Hygiene",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Dispute Resolution — Multi-Tiered Escalation Ladders and DAB Mechanisms",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "Current",
+    "section": "Mediation Practice — Without-Prejudice Privilege and Continuity During Disputes",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Public Contract Changes — Addendum Scope and 10% Cumulative Value Ceiling",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CONTRACT-MGMT"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
+    "section": "Contract Closeout — Final Account Settlement, Lien Waivers, and Surviving Duties",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "CONTRACT-MGMT"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Third-Party Assurance — Open-Book Pricing Audit Rights and Cost Disallowance",
+    "url": "https://www.iso.org/standard/65694.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
+    "section": "Ethical Contracting — Anti-Bribery, Intermediary Controls, and Audit Hooks",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "CONTRACT-MGMT"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Data Privacy Contracting — DPAs, Cross-Border Safeguards, and Regulatory Transition Clauses",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Governance — Authority to Bind and Conflict-of-Interest Remedies",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Electronic Contracting — SPPBJ Sequencing, e-Kontrak, and Audit Archives",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "CONTRACT-MGMT"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CONTRACT-MGMT"
-  },
-  {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
-    "verificationStatus": "Officially Verified",
-    "trackId": "CONTRACT-MGMT"
-  },
-  {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Delay Penalties — 1‰ Daily Rate and Opportunity-to-Complete Discretion",
     "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Administrative Sanctions — Daftar Hitam Grounds and Due-Process Procedures",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Contract Securities — Jaminan Pelaksanaan Validity and State Forfeiture",
+    "url": "https://jdih.lkpp.go.id/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Regulatory Flow-Down — Export Controls, Sanctions Screening, and Exit Rights",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "CONTRACT-MGMT"
+  },
+  {
+    "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+    "version": "2018",
+    "section": "Contract Governance — Record Retention, Legal Holds, and Three Lines Assurance",
+    "url": "https://www.iso.org/standard/65694.html",
     "verificationStatus": "Officially Verified",
     "trackId": "CONTRACT-MGMT"
   }

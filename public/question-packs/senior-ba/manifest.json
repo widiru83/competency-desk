@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-senior-ba",
   "trackId": "SENIOR-BA",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "BABOK-v3-Aligned",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 50,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 61466,
   "uncompressedSizeBytes": 372792,
-  "sha256": "66ef93ca14ea78ef2f24e1558863a8705b7ea6629a0c8f2db1586afabe7f1fe2",
-  "uncompressedSha256": "223ead62125fc73ff2265bd413233d74a186b1a0332330af6ddf34bcb160bc62",
+  "sha256": "6eafeab557de95816b80e753ba3fc36819a32ea8789705a60d6aa9f21eb682ab",
+  "uncompressedSha256": "cdbd119a58575f460582f9e178ed3ddf6c506637422176ae6288d8c231102486",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/senior-ba/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/senior-ba/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

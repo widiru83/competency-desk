@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-frm-gen",
   "trackId": "FRM-GEN",
-  "version": "1.8.0",
-  "publishedAt": "2027-01-01T00:19:23.733Z",
+  "version": "1.9.0",
+  "publishedAt": "2027-01-01T22:05:11.201Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,18 +37,18 @@
   },
   "compressedSizeBytes": 33143,
   "uncompressedSizeBytes": 417981,
-  "sha256": "92fc6fb8d4d9652c899026aa74a4c4b8f26d922a994433800b7e9254d1f71e47",
-  "uncompressedSha256": "5352766a67f34432127a8945060711cf974454085eae18776ff11226151c4e1e",
+  "sha256": "9833c2664f8f57b18881026c7caa3815fc0702c89ca53e5616d2e4698a721817",
+  "uncompressedSha256": "5cbb2bfb0274568cfce99a23773d0fa3ed29af4af3069c609291691216a5d5e3",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/frm-gen/questions-v1.8.0.json.gz",
+  "downloadPath": "question-packs/frm-gen/questions-v1.9.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.8.0",
+      "version": "1.9.0",
       "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }

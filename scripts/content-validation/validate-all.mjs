@@ -69,6 +69,11 @@ import { PMO_PRACTITIONER_QUESTIONS } from '../../content/question-sources/pmo-p
 import { ERM_QUESTIONS } from '../../content/question-sources/erm.mjs';
 import { GRC_QUESTIONS } from '../../content/question-sources/grc.mjs';
 import { PROC_FUND_QUESTIONS } from '../../content/question-sources/proc-fund.mjs';
+import { STRAT_PROC_QUESTIONS } from '../../content/question-sources/strat-proc.mjs';
+import { CONTRACT_MGMT_QUESTIONS } from '../../content/question-sources/contract-mgmt.mjs';
+import { ENT_INFOSEC_QUESTIONS } from '../../content/question-sources/ent-infosec.mjs';
+import { IIBA_AAC_QUESTIONS } from '../../content/question-sources/iiba-aac.mjs';
+import { MS_BA_CERT_QUESTIONS } from '../../content/question-sources/ms-ba-cert.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -144,6 +149,11 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'ERM', questions: remediateTrackQuestions(ERM_QUESTIONS) },
   { trackId: 'GRC', questions: remediateTrackQuestions(GRC_QUESTIONS) },
   { trackId: 'PROC-FUND', questions: remediateTrackQuestions(PROC_FUND_QUESTIONS) },
+  { trackId: 'STRAT-PROC', questions: remediateTrackQuestions(STRAT_PROC_QUESTIONS) },
+  { trackId: 'CONTRACT-MGMT', questions: remediateTrackQuestions(CONTRACT_MGMT_QUESTIONS) },
+  { trackId: 'ENT-INFOSEC', questions: remediateTrackQuestions(ENT_INFOSEC_QUESTIONS) },
+  { trackId: 'IIBA-AAC', questions: remediateTrackQuestions(IIBA_AAC_QUESTIONS) },
+  { trackId: 'MS-BA-CERT', questions: remediateTrackQuestions(MS_BA_CERT_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);
