@@ -8,7 +8,7 @@ import type {
   Language,
 } from '../types/domain';
 
-export const APP_PUBLIC_URL = 'https://widiru83.github.io/competency-desk/';
+export const APP_PUBLIC_URL = 'https://competency.widirustudio.com/';
 
 export const CERTIFICATE_LEVEL_NAMES: Record<CompetencyLevel, BilingualText> = {
   1: { en: 'Level 1 — Foundation', id: 'Level 1 — Fondasi' },

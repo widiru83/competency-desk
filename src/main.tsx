@@ -6,8 +6,8 @@ import './index.css';
 
 const ALLOWED_HOSTS = new Set(
   import.meta.env.DEV || import.meta.env.VITE_E2E_PREVIEW === '1'
-    ? ['widiru83.github.io', 'localhost', '127.0.0.1']
-    : ['widiru83.github.io']
+    ? ['competency.widirustudio.com', 'widiru83.github.io', 'localhost', '127.0.0.1']
+    : ['competency.widirustudio.com', 'widiru83.github.io']
 );
 const isEmbedded = (() => {
   try {
@@ -29,7 +29,7 @@ if (!isAuthorizedOrigin) {
       <p style={{ color: '#475569', fontSize: 14 }}>
         Competency Desk is proprietary software by Widiru Studio. Access is permitted only from the official origin.
       </p>
-      <a href="https://widiru83.github.io/competency-desk/" style={{ color: '#0066cc', fontWeight: 600 }}>
+      <a href="https://competency.widirustudio.com/" style={{ color: '#0066cc', fontWeight: 600 }}>
         Open Official Competency Desk
       </a>
     </div>
