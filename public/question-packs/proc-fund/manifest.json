@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-proc-fund",
   "trackId": "PROC-FUND",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "sourcing": 13,
     "contracts": 15,
@@ -15,41 +15,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 9,
+    "practitioner": 21,
+    "advanced": 11,
+    "professional": 4,
+    "mastery": 5
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 11,
+    "analytical": 9,
+    "situational_judgment": 26,
+    "complex_case": 3,
+    "expert_judgment": 1
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 9,
+    "2": 21,
+    "3": 11,
+    "4": 4,
+    "5": 5
   },
-  "compressedSizeBytes": 34639,
-  "uncompressedSizeBytes": 431531,
-  "sha256": "e69c3708766a762ea82ba416a3a00b10945598962c03f0f76ecd2cc17e5b7daf",
-  "uncompressedSha256": "c67795da74f048d016146ae021f710e8f0b7aed338a4902d7bc6d2bbb5e1490f",
+  "compressedSizeBytes": 77662,
+  "uncompressedSizeBytes": 414766,
+  "sha256": "1c315855bb1d15f44dbe3f9e4122319eb1171cf4e4bb31e73eadcc5b73fd6922",
+  "uncompressedSha256": "32f105215b871469704105270dd8818efcc99bf48607d2045c865a94add2d9cf",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/proc-fund/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/proc-fund/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

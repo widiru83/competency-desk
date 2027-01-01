@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-tech-biz-cons",
   "trackId": "EXEC-TECH-BIZ-CONS",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34043,
   "uncompressedSizeBytes": 442694,
-  "sha256": "6125ee6af5f08fd8a95694cbb9a649f807d48fffbac39525f9bf59dcd3ec2c39",
-  "uncompressedSha256": "c11797e7def4b398921242ef2fb48ab2a8dd142a9002c55c50039c270eda90df",
+  "sha256": "a6ffbbe47060a6ff91d89dfa3349a47257e70842dcb143f3f1341c197ff187e6",
+  "uncompressedSha256": "3b1a276e8f0c45b0f05e5a76562a54e185616db43f611ced287fa1e1ff94c763",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-tech-biz-cons/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/exec-tech-biz-cons/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

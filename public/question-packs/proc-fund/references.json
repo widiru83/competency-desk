@@ -1,64 +1,400 @@
 [
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
     "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "section": "Procurement Cycle — Need Identification and Specification Definition",
     "url": "https://www.cips.org/intelligence-hub/global-standard",
     "verificationStatus": "Officially Verified",
     "trackId": "PROC-FUND"
   },
   {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Category Management — Spend Cube Analysis and Pareto ABC Profiling",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Portfolio Segmentation — Kraljic Matrix Bottleneck Strategies",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Sourcing Decisions — Make-vs-Buy Breakeven Modeling",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Tendering Process — Selecting RFI, RFP, and RFQ Instruments",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "2015 / Standing",
+    "section": "Collaborative Engagement — Early Supplier Design Reviews and Mutual Value",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "2015 / Standing",
+    "section": "Inclusive Pre-Tender Engagement — Neutral Market Sounding Practices",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Developing Specifications — Performance vs Conformance Outputs",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Whole-Life Costing — Total Cost of Ownership Evaluation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Sustainable Procurement — Embedding ISO 20400 Across Sourcing Stages",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supply Market Risk — Dual-Sourcing Split Awards and Resilience",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "E-Sourcing — Reverse Auction Readiness and Market Criteria",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Agreement Types — Framework Agreements and Call-Off Mechanics",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Types — Fixed-Price, Time-and-Materials, and Cost-Reimbursable Risk",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Formation — Battle of the Forms and Precedence",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Logistics and Trade Terms — Incoterms 2020 FOB and Risk Transfer",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Logistics and Trade Terms — Incoterms 2020 DDP Seller Obligations",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Terms — Liquidated Damages and Enforceable Remedies",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Risk Allocation — Indemnities, Liability Caps, and Super-Cap Carve-Outs",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "2015 / Standing",
+    "section": "Principled Negotiation — Objective Criteria and Fair Indexation",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Service-Level Agreements — Credits, Chronic Failure, and Remedies",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Administration — Formal Change Control and Variation Orders",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Risk and Disruption — Force Majeure Notice, Causation, and Mitigation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Bid Evaluation — Weighted Multi-Criteria Scoring Methodology",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Monitoring — Purchase Price Variance Analysis",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Closure — Termination for Convenience vs Default",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Registers — Managing Evergreen Auto-Renewal Notice Windows",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Commercial Protections — Retention, Bonds, Confidentiality, and IP Rights",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supplier Performance KPIs — OTIF Calculation and Overlap Hygiene",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Performance Management — Balanced Supplier Scorecard Design",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Inventory Control — Safety Stock and Reorder Point Variability",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Inventory Optimization — Economic Order Quantity Calculation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Procure-to-Pay Controls — Three-Way Invoice Matching",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Expediting Control — Addressing Root Causes Over Rush Freight",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Inventory Arrangements — Consignment Title vs VMI Replenishment",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Supply Risk Mapping — Sub-Tier Concentration Visibility",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "2015 / Standing",
+    "section": "Strategic Dialogue — Two-Way Joint Business Review Agendas",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Contract Exit — Transition-Out Sequencing and Parallel Running",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Quality Management — Defect PPM Tracking and Chargeback Controls",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Vendor Management — Risk-Tiered Onboarding and Fraud Prevention",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Internal Controls — Segregation of Duties in Procure-to-Pay",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Ethical Conduct — Bid Rigging, Cover Pricing, and Market Allocation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Ethical Conduct — Conflict-of-Interest Disclosure and Recusal",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Ethical Conduct — Gift Thresholds and Tender Hospitality Blackouts",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+    "version": "2015 / Standing",
+    "section": "Adoption and Change Enablement — Addressing Root Causes of Maverick Spend",
+    "url": "https://www.accountability.org/standards/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Competition Policy — Sole-Source Waivers and Price Benchmarking",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Records and Sustainability — Audit Trails and Lifecycle Environmental Evidence",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+    "version": "2024 Aligned",
+    "section": "Ethical Sourcing — Modern Slavery Due Diligence and Remediation",
+    "url": "https://www.cips.org/intelligence-hub/global-standard",
+    "verificationStatus": "Officially Verified",
+    "trackId": "PROC-FUND"
+  },
+  {
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Public Procurement Principles — E-Purchasing and P3DN/TKDN Priority",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PROC-FUND"
   },
   {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
-    "verificationStatus": "Officially Verified",
-    "trackId": "PROC-FUND"
-  },
-  {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
-    "verificationStatus": "Officially Verified",
-    "trackId": "PROC-FUND"
-  },
-  {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-    "url": "https://jdih.lkpp.go.id/",
-    "verificationStatus": "Officially Verified",
-    "trackId": "PROC-FUND"
-  },
-  {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
-    "verificationStatus": "Officially Verified",
-    "trackId": "PROC-FUND"
-  },
-  {
-    "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-    "version": "2024 Aligned",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-    "url": "https://www.cips.org/intelligence-hub/global-standard",
-    "verificationStatus": "Officially Verified",
-    "trackId": "PROC-FUND"
-  },
-  {
-    "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-    "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-    "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+    "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+    "version": "2025 Amended",
+    "section": "Village Procurement (APBDes) — Thresholds and Anti-Splitting Integrity",
     "url": "https://jdih.lkpp.go.id/",
     "verificationStatus": "Officially Verified",
     "trackId": "PROC-FUND"

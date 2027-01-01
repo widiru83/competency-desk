@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-pspo-iii",
   "trackId": "PSPO-III",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "ScrumGuide-2020",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -36,19 +36,19 @@
   },
   "compressedSizeBytes": 32788,
   "uncompressedSizeBytes": 419731,
-  "sha256": "96c343099ea2ce93e2262a5bb04c19416b70516f5d76d4166b5e60dcbdf2bc6a",
-  "uncompressedSha256": "852ba6db6439ef7a145471d053fd8a131413baeb99fb31d5427dc57cfc40986c",
+  "sha256": "d0d3528ea4f80bc79096d55f21ecca1b3c6b1a694413cfd713c7951bde6f6f52",
+  "uncompressedSha256": "65934e0102cb3ec30b44b9d51c8aa6e944b74a18099c83f04700e701bac0e174",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pspo-iii/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/pspo-iii/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

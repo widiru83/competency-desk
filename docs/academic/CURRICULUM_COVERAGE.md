@@ -1,6 +1,6 @@
-# Curriculum Coverage & Pilot Inventory (`v1.7.0`)
+# Curriculum Coverage & Pilot Inventory (`v1.8.0`)
 
-## Deep-Curated Non-Templated Packages (`64` Tracks / `3,234` Items)
+## Deep-Curated Non-Templated Packages (`69` Tracks / `3,484` Items)
 
 | Track ID | Track Name | Authored Items | Learning Objectives | QA & Anti-Repetition Status | Review & Empirical Status |
 |---|---|---:|---|---|---|
@@ -68,8 +68,13 @@
 | `ISO-27001-LI` *(Wave 8)* | ISO/IEC 27001 Lead Implementer | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 | `CYBERSEC-MGR` *(Wave 8)* | Cybersecurity Manager | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 | `IIBA-ECBA` *(Wave 8)* | IIBA ECBA — Entry Certificate in Business Analysis | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `IIBA-CCBA` *(Wave 9)* | IIBA CCBA — Certification of Capability in Business Analysis | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PMO-PRACTITIONER` *(Wave 9)* | PMO Practitioner | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `ERM` *(Wave 9)* | Enterprise Risk Management (ERM) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `GRC` *(Wave 9)* | Governance, Risk & Compliance (GRC) | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
+| `PROC-FUND` *(Wave 9)* | Procurement Management Fundamentals | 50 | 50 Distinct | `0` err · `0` near-dup · `dupSec=0` · `opener5=1` · `maxBias=26.00%` | `PENDING_REVIEW` / `PENDING_EMPIRICAL_VALIDATION` |
 
 ## Full Catalog Inventory (`218` Downloadable Packs / `10,934` Bilingual Items)
 - **Total Tracks**: `218` (`200` core certification, competency, IT/Business academic, and executive tracks + `#201–#204` emerging tech + `#205–#210` Indonesian regulatory/competency + `#211–#218` ProKanban/global skill tracks).
-- **154 Template Draft Packs (`7,700` Items)**: `50` items each, structurally valid (`0` errors, `0` near-dups, `maxBias <= 26%`), transparently labeled `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`, queued for incremental Wave 9+ rewrites under `ANTI_REPETITION_PROTOCOL.md`.
+- **149 Template Draft Packs (`7,450` Items)**: `50` items each, structurally valid (`0` errors, `0` near-dups, `maxBias <= 26%`), transparently labeled `Draft Template — penyempurnaan bertahap` / `Template Draft — refinement in progress`, queued for incremental Wave 10+ rewrites under `ANTI_REPETITION_PROTOCOL.md`.
 - **Certificate Eligibility Gate**: Strictly locked (`0 / 218` tracks unlocked until independent human SME review + L1–L5 quota completion).

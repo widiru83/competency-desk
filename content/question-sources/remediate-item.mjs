@@ -15,6 +15,14 @@ const LEVEL_TO_DIFFICULTY = {
   5: 'mastery',
 };
 
+const WAVE9_TRACKS = new Set([
+  'IIBA-CCBA',
+  'PMO-PRACTITIONER',
+  'ERM',
+  'GRC',
+  'PROC-FUND',
+]);
+
 const WAVE8_TRACKS = new Set([
   'ISC2-SSCP',
   'ISO-27001-FOUND',
@@ -229,16 +237,17 @@ function resolveSubstantiveReferences(q) {
     WAVE5_TRACKS.has(track) ||
     WAVE6_TRACKS.has(track) ||
     WAVE7_TRACKS.has(track) ||
-    WAVE8_TRACKS.has(track)
+    WAVE8_TRACKS.has(track) ||
+    WAVE9_TRACKS.has(track)
   ) {
-    // Wave 3, 4, 5, 6, 7 & 8: exactly one primary reference resolved from the authored source title (no padding).
+    // Wave 3–9: exactly one primary reference resolved from the authored source title (no padding).
     const t = String(q.referenceTitle || '').toLowerCase();
     const pick = (id) => refs.push(id);
     if (track === 'AZURE-AZ-104') pick('REF-MS-AZ104-LEARN');
     else if (track === 'PRINCE2-FOUNDATION' || track === 'PRINCE2-PRACTITIONER') pick('REF-PEOPLECERT-PRINCE2-7');
     else if (track === 'BASIC-CHIP') pick(/nist/.test(t) ? 'REF-NIST-CRYPTO-SUITE' : 'REF-IEEE-SEMICONDUCTOR-CHIP');
     else if (track === 'PSPO-I') pick(/evidence-based/.test(t) ? 'REF-SCRUM-EBM-2024' : 'REF-SCRUM-GUIDE-2020');
-    else if (track === 'IIBA-CBAP' || track === 'IIBA-ECBA') {
+    else if (track === 'IIBA-CBAP' || track === 'IIBA-ECBA' || track === 'IIBA-CCBA') {
       if (/bpmn/.test(t)) pick('REF-OMG-BPMN-20');
       else if (/29148/.test(t)) pick('REF-ISO-29148-2018');
       else if (/agile extension/.test(t)) pick('REF-IIBA-AGILE-EXT-V2');
@@ -249,6 +258,8 @@ function resolveSubstantiveReferences(q) {
     else if (/agile practice guide/.test(t)) pick('REF-PMI-AGILE-PG-2017');
     else if (/babok/.test(t)) pick('REF-IIBA-BABOK-V3');
     else if (/800-30/.test(t)) pick('REF-NIST-SP800-30R1');
+    else if (/800-37/.test(t)) pick('REF-NIST-SP800-37R2');
+    else if (/perpres no\. 16|lkpp/.test(t)) pick('REF-LKPP-PBJ-ID');
     else if (/nistir 8202|blockchain/.test(t)) pick('REF-NIST-8202-BLOCKCHAIN');
     else if (/nist cryptographic/.test(t)) pick('REF-NIST-CRYPTO-SUITE');
     else if (/ietf security/.test(t)) pick('REF-IETF-RFC-SEC');
@@ -347,7 +358,7 @@ export function remediateSingleQuestion(q) {
   const blueprintRefId = BLUEPRINT_BY_TRACK[q.trackId] || substantiveRefs[0];
   const primaryRefId = substantiveRefs[0] || blueprintRefId || '';
 
-  // Wave 3, 4, 5, 6, 7 & 8 section labels are descriptive topic labels authored without clause-level source access,
+  // Wave 3–9 section labels are descriptive topic labels authored without clause-level source access,
   // so they are never presented as verified clauses.
   const isOpenClause =
     !WAVE3_TRACKS.has(q.trackId) &&
@@ -356,6 +367,7 @@ export function remediateSingleQuestion(q) {
     !WAVE6_TRACKS.has(q.trackId) &&
     !WAVE7_TRACKS.has(q.trackId) &&
     !WAVE8_TRACKS.has(q.trackId) &&
+    !WAVE9_TRACKS.has(q.trackId) &&
     (primaryRefId.startsWith('REF-SCRUM') ||
       (primaryRefId.startsWith('REF-NIST') &&
         primaryRefId !== 'REF-NIST-AI-RMF-ISO42001' &&
@@ -564,6 +576,11 @@ function buildDisciplineApplication(q) {
     'ISO-27001-LI': ['ISMS lead implementers building scope boundaries, risk treatment plans, SoA justifications, and certification readiness', 'lead implementer ISMS dalam membangun ruang lingkup, rencana penanganan risiko, justifikasi SoA, dan kesiapan sertifikasi'],
     'CYBERSEC-MGR': ['cybersecurity managers balancing security budgets, ROSI risk metrics, SOC resilience, and board-level governance', 'manajer keamanan siber dalam menyeimbangkan anggaran keamanan, metrik risiko ROSI, ketahanan SOC, dan tata kelola direksi'],
     'IIBA-ECBA': ['entry-level business analysts applying BACCM core concepts, elicitation techniques, requirements modeling, and traceability', 'business analyst tingkat dasar dalam menerapkan konsep inti BACCM, teknik elisitasi, pemodelan kebutuhan, dan keterlacakan'],
+    'IIBA-CCBA': ['mid-level business analysts coordinating strategy analysis, stakeholder elicitation, requirements modeling, and solution evaluation', 'business analyst tingkat menengah dalam menyelaraskan analisis strategi, elisitasi, pemodelan kebutuhan, dan evaluasi solusi'],
+    'PMO-PRACTITIONER': ['PMO practitioners balancing governance guardrails, capacity/dependency rollups, RAG candor, and measurable portfolio value', 'praktisi PMO dalam menyeimbangkan tata kelola, agregasi kapasitas/dependensi, kejujuran status RAG, dan nilai portofolio'],
+    'ERM': ['enterprise risk managers integrating ISO 31000/COSO ERM governance, quantitative exposure modeling, controls, and BIA resilience', 'manajer risiko korporat dalam mengintegrasikan tata kelola ISO 31000/COSO ERM, pemodelan eksposur kuantitatif, kontrol, dan ketahanan BIA'],
+    'GRC': ['GRC professionals mapping unified regulatory obligations, testing control effectiveness, managing SoD, and sustaining assurance readiness', 'praktisi GRC dalam memetakan kewajiban regulasi terpadu, menguji efektivitas kontrol, mengelola SoD, dan menjaga kesiapan asuransi'],
+    'PROC-FUND': ['procurement practitioners managing Kraljic sourcing, TCO, contract risk allocation, OTIF supplier performance, and ethical compliance', 'praktisi pengadaan dalam mengelola strategi kategori Kraljic, TCO, alokasi risiko kontrak, kinerja pemasok OTIF, dan kepatuhan etis'],
   };
   if (WAVE3_APPLICATION[tid]) {
     const [roleEn, roleId] = WAVE3_APPLICATION[tid];

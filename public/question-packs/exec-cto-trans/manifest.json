@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-cto-trans",
   "trackId": "EXEC-CTO-TRANS",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33954,
   "uncompressedSizeBytes": 438443,
-  "sha256": "acf1c7b0c7bcc04f4d178511e7a1490dca93f0b6a51c4e482204009af87a45c3",
-  "uncompressedSha256": "23b4055cdf0bd158e82e2a66e3aebea3ad6d1cd3d3ac3627c480565f897b77b3",
+  "sha256": "09a42b7a5150ed15fd33b14719638f74fbb3466a97ab27d6991d5edc492d0226",
+  "uncompressedSha256": "fb13145266e70050ca3a3bbc641b2a93d10a3a73fa73fa0a60dfb773255c0017",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-cto-trans/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/exec-cto-trans/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

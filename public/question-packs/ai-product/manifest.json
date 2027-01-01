@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ai-product",
   "trackId": "AI-PRODUCT",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34290,
   "uncompressedSizeBytes": 420166,
-  "sha256": "0e0db640087b2f8b6903aba0952320c2c0c97c3b5e457ddf43a0bcfe3128c158",
-  "uncompressedSha256": "41ef586414d2fbc34beb2cca517a275c0fa79c9858f95b5060e097a8db9cf3db",
+  "sha256": "fd5b0a6b03c6e0f6da6a98783da61ab4ec3ddd4d89ed047cb83684a3fd60f5ec",
+  "uncompressedSha256": "6ff28f4ff8e0faf44df2a73af915c1cbdc44e69d6ed596ced042fdd6e3c04cbf",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ai-product/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/ai-product/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

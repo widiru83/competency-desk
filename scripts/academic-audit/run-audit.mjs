@@ -73,6 +73,11 @@ const CURATED_TRACKS = new Set([
   'ISO-27001-LI',
   'CYBERSEC-MGR',
   'IIBA-ECBA',
+  'IIBA-CCBA',
+  'PMO-PRACTITIONER',
+  'ERM',
+  'GRC',
+  'PROC-FUND',
 ]);
 
 function normText(text) {

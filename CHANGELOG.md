@@ -1,5 +1,15 @@
 # Changelog — Competency Desk
 
+## [1.8.0] — 2027-01-01 (Wave 9 Daily Curated Expansion: 5 New Tracks -> 69 Total / 3,484 Items)
+### Added & Remediated
+- **Wave 9 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**
+  - Replaced all template-generated items across `IIBA-CCBA`, `PMO-PRACTITIONER`, `ERM`, `GRC`, and `PROC-FUND` with substantively distinct, scenario-rich EN/ID questions aligned with `ANTI_REPETITION_PROTOCOL.md` (`dupSec=0`, `repDec=0`, `dupRP=0`, `maxStemOpener5Count=1`, `crossReuse=0`, `bleed=0`, `boilerplate=0`, `medianOptionLengthRatio=1.00..1.01`, `maxBiasPct=26%` with `Longest EN <= 11`, `Longest ID <= 11`, `Shortest EN <= 12`).
+  - Expanded deep-curated track inventory from **`64` (`3,234` items)** to **`69` (`3,484` items)** (`DEEP_CURATED_TRACK_IDS`, `HAND_AUTHORED_PACKS`, `CURATED_TRACKS`), leaving **`149` (`7,450` items)** transparently labeled `Template Draft — refinement in progress`. Certificate Eligibility Gate remains strictly locked (`0 / 10,934` promoted out of `PENDING_REVIEW`).
+- **Tooling & Test Verification:**
+  - Extended `content/question-sources/remediate-item.mjs` with `WAVE9_TRACKS` clean 1-primary-ref resolution (`verifiedClause: null` for all descriptive topic labels; added `REF-NIST-SP800-37R2` and `REF-LKPP-PBJ-ID` matching plus `IIBA-CCBA` aligned with `IIBA-CBAP`/`IIBA-ECBA`).
+  - Normalized `ERM` `questionType` values to strict `QuestionType` enum values (`analytical` / `situational_judgment`).
+  - Converted `v170Wave8Curated.test.ts` to regression style, updated `Template Draft` badge checks from `IIBA-CCBA` to `STRAT-PROC` across Wave 2–8 tests and `tests/e2e/app.spec.ts`, added `tests/unit/v180Wave9Curated.test.ts` (Vitest `21` files / `75` tests PASS, Playwright `12 / 12` PASS across 4 browsers), exported `5` Wave 9 offline SME packs (`reports/sme-review-packs/`), bumped app/packs/`Code.gs` to `v1.8.0`, and synchronized all `9` release/academic docs.
+
 ## [1.7.0] — 2026-12-31 (Wave 8 Daily Curated Expansion: 5 New Tracks -> 64 Total / 3,234 Items)
 ### Added & Remediated
 - **Wave 8 Full-Authority Replacement (`5` New Curated Tracks / `250` Non-Templated Bilingual Items):**

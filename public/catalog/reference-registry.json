@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0-rc.2",
-  "generatedAt": "2026-12-31T00:42:16.146Z",
+  "generatedAt": "2027-01-01T00:19:23.733Z",
   "totalCatalogReferences": 74,
   "catalog": [
     {
@@ -10113,9 +10113,25 @@
       "trackId": "PRINCE2-PRACTITIONER"
     },
     {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "PMO Charter & Organizational Mandate",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "PMO Archetypes — Supportive, Controlling, and Directive Models",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
       "version": "2024 Edition",
-      "section": "PMO Value Design & Portfolio Alignment — Core Principles & Governance",
+      "section": "Portfolio Governance — Stage-Gate Investment Decisions",
       "url": "https://www.pmi.org/standards",
       "verificationStatus": "Officially Verified",
       "trackId": "PMO-PRACTITIONER"
@@ -10123,7 +10139,95 @@
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
       "version": "2024 Edition",
-      "section": "PMO Value Design & Portfolio Alignment — Execution & Delivery Management",
+      "section": "Enterprise vs Departmental PMO Alignment",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Life Cycle Selection — Tailoring Predictive and Adaptive Delivery",
+      "url": "https://www.pmi.org/standards/agile",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Organizational Considerations — Hybrid PMO Governance",
+      "url": "https://www.pmi.org/standards/agile",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Portfolio Financial Management — Funding Guardrails",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Resource Management — Shared Pool Governance in Matrix Teams",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Integration & Communication — Decision-Rights & Escalation Thresholds",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Stewardship, Ethics, and Transparent Performance Reporting",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "PMO Operating Models — Centralized vs Federated Structures",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Organizational Capability & Maturity Progression",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Organizational Process Assets & Knowledge Management",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Project Roles — Sponsor, Project Manager, and PMO Boundaries",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Governance Tailoring — Crisis Turnaround & Transition Criteria",
       "url": "https://www.pmi.org/standards",
       "verificationStatus": "Officially Verified",
       "trackId": "PMO-PRACTITIONER"
@@ -10131,7 +10235,7 @@
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
       "version": "2024 Edition",
-      "section": "PMO Value Design & Portfolio Alignment — Quantitative Analysis",
+      "section": "Portfolio Economics — PMO Cost-to-Managed-Portfolio Ratio",
       "url": "https://www.pmi.org/standards",
       "verificationStatus": "Officially Verified",
       "trackId": "PMO-PRACTITIONER"
@@ -10139,7 +10243,271 @@
     {
       "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
       "version": "2024 Edition",
-      "section": "PMO Value Design & Portfolio Alignment — Stakeholder Alignment & Value",
+      "section": "PMO Charter Lifecycle — Restructuring & Re-Ratification",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Assurance Independence & Conflict-of-Interest Safeguards",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Portfolio Intake — Demand Screening & Readiness Gates",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Portfolio Optimization — Weighted Multi-Criteria Scoring Model",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Portfolio Capacity Management — Demand Leveling & Sequencing",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Resource Planning — Net Capacity & Utilization Analysis",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Portfolio Risk & RAID Aggregation — Correlated Exposure",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Program Interdependencies — Giver/Receiver Handoff Boards",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Monitoring & Controlling — Objective RAG Status Criteria",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Performance Measurement — Leading Indicators & Status Integrity",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Cost Control — Portfolio Earned Value Rollup & TCPI",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Schedule Control — Crashing vs Fast-Tracking Trade-Offs",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Procurement Control — Consolidated Vendor SLA Oversight",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Scaled Agile & Portfolio Cadence Synchronization",
+      "url": "https://www.pmi.org/standards/agile",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Integrated Change Control — Baseline Protection",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Cost Baseline — Contingency vs Management Reserves",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Quality Management — Process Assurance vs Output Control",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Portfolio Information Systems — Data Quality & Single Source",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Issue Management — Severity-Based Triage & SLA Governance",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Portfolio Rebalancing — Shock Response & Re-Baselining",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Schedule Buffer Monitoring — Burn Rate vs Completion",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Financial Governance — Hybrid Accruals & Flow Metrics",
+      "url": "https://www.pmi.org/standards/agile",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Sustainment & Transition — Operational Benefit Ownership",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Benefits Monitoring — Variance & Realization Rate Analysis",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "The Standard for Program Management (5th Ed.) & The Standard for Portfolio Management (4th Ed.)",
+      "version": "2024 Edition",
+      "section": "Strategic Alignment — Line-of-Sight OKR/KPI Mapping",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Information Architecture — Exception-Based Executive Dashboards",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Measuring Value — Outcome KPIs vs Output Activity Counts",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Enabling Change — Absorption Capacity & Rollout Pacing",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Process Groups: A Practice Guide",
+      "version": "2022",
+      "section": "Knowledge Integration — Closed-Loop Lessons Learned",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Team Enablement — Communities of Practice & Coaching",
+      "url": "https://www.pmi.org/standards/agile",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI PMBOK® Guide — Eighth Edition",
+      "version": "8th Ed.",
+      "section": "Stakeholder Engagement — Candor & Credibility Recovery",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Agile Practice Guide",
+      "version": "2017",
+      "section": "Lean Governance — Value-Stream Pruning of Ceremonies",
+      "url": "https://www.pmi.org/standards/agile",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Post-Implementation Evaluation — Discounted NPV & BCR",
+      "url": "https://www.pmi.org/standards",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PMO-PRACTITIONER"
+    },
+    {
+      "title": "PMI Benefits Realization Management",
+      "version": "2019",
+      "section": "Portfolio Value Management — PMO Service Renewal & Customer Audits",
       "url": "https://www.pmi.org/standards",
       "verificationStatus": "Officially Verified",
       "trackId": "PMO-PRACTITIONER"
@@ -16721,42 +17089,402 @@
       "trackId": "IIBA-ECBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+      "section": "Strategy Analysis — Analyze Current State",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-CCBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+      "section": "Strategy Analysis — Define Future State",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-CCBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+      "section": "Strategy Analysis — Capability Mapping & Gap Analysis",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-CCBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+      "section": "Strategy Analysis — Assess Risks",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-CCBA"
     },
     {
-      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+      "title": "IIBA BABOK Guide",
       "version": "3.0",
-      "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+      "section": "Strategy Analysis — Define Change Strategy",
       "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Strategy Analysis — Business Case & Financial Analysis",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Planning & Monitoring — Plan Stakeholder Engagement",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Strategy Analysis — Scope Modeling & Solution Boundaries",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Planning & Monitoring — Plan Business Analysis Governance",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Planning & Monitoring — Plan Business Analysis Information Management",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Planning & Monitoring — Plan Business Analysis Approach",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Business Analysis Planning & Monitoring — Identify BA Performance Improvements",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Life Cycle Processes — Business or Mission Analysis (OpsCon/ConOps)",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Facilitated Workshops",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Observation",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Prototyping",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Document Analysis",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Interface Analysis",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Confirm Elicitation Results",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Manage Stakeholder Collaboration",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Survey or Questionnaire",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Prepare for Elicitation",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Elicitation & Collaboration — Communicate Business Analysis Information",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Define Requirements Architecture",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "OMG BPMN Specification",
+      "version": "2.0.2",
+      "section": "Collaborations — Pools, Lanes, and Message Flows",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "OMG BPMN Specification",
+      "version": "2.0.2",
+      "section": "Process Modeling — Gateways (XOR, AND, OR)",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Data Modelling",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — State Modelling",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Decision Modelling",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Delivery Horizon — User Stories & Acceptance Criteria",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Non-Functional Requirements",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Delivery Horizon — Prioritization & Sequencing (WSJF)",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Requirements Engineering — Characteristics of Individual Requirements",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "section": "Requirements Engineering — Characteristics of a Set of Requirements",
+      "url": "https://www.iso.org/standard/72089.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Delivery Horizon — Backlog Refinement & Story Mapping",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Life Cycle Management — Trace Requirements",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Life Cycle Management — Assess Changes & Approve Requirements",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Strategy & Initiative Horizon — MoSCoW Prioritization",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Define Design Options",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Requirements Analysis & Design Definition — Analyze Potential Value & NPV",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Measure Solution Performance",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Benchmarking & Performance Normalization",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Assess Enterprise Limitations (Readiness)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Solution vs Enterprise Limitations",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Analyze Performance Measures (Quality & Uplift)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Transition Readiness & Phased Validation",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Root Cause Analysis",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Analyze Performance Measures (Value Variance)",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA BABOK Guide",
+      "version": "3.0",
+      "section": "Solution Evaluation — Recommend Actions to Increase Solution Value",
+      "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "IIBA-CCBA"
+    },
+    {
+      "title": "IIBA Agile Extension to the BABOK Guide",
+      "version": "2.0",
+      "section": "Initiative Horizon — Continuous Learning & Value Realization",
+      "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
       "verificationStatus": "Officially Verified",
       "trackId": "IIBA-CCBA"
     },
@@ -19427,7 +20155,7 @@
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
       "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Governance & Framework",
+      "section": "ISO 31000 Principles — Value Creation and Dynamic Integration",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ERM"
@@ -19435,7 +20163,7 @@
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
       "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Identification & Quantitative Analysis",
+      "section": "ISO 31000 Framework — Leadership, Integration, and Accountability",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ERM"
@@ -19443,7 +20171,7 @@
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
       "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Quantitative Analysis",
+      "section": "ISO 31000 Process — Establishing Scope, Context, and Criteria",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ERM"
@@ -19451,7 +20179,7 @@
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
       "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Response & Controls",
+      "section": "COSO ERM Framework — Five Components and Strategy Integration",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ERM"
@@ -19459,7 +20187,367 @@
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
       "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Resilience, Monitoring & Reporting",
+      "section": "IIA Three Lines Model — Role Separation and Audit Independence",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "COSO ERM — Risk Capacity, Appetite, and Tolerance Definitions",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Board Risk Committee Charter and Management Delegation",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "COSO ERM — Desired Culture, Incentives, and Behavioral Signals",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Emerging Risk Identification and Strategic Horizon Scanning",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Taxonomy Harmonization and Cause-Event-Impact Coding",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Reporting Criteria, Thresholds, and Notification SLAs",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "ISO 31000 Framework — Risk Owner Authority and Accountability",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "ISO 31000 Framework — Evaluation and Continual Improvement",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Assessment Techniques — Bow-Tie Causes, Barriers, and Consequences",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Assessment Preparation — Component Failure Identification Methods",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Model Elements — Threat Sources, Events, and Adverse Impacts",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Analysis Dimensions — Velocity, Persistence, and Interconnectivity",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Quantitative Impact Analysis — SLE, ALE, and Control Value",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Quantitative Risk Metrics — Value at Risk and Expected Shortfall",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Simulation Analysis — Monte Carlo Forecasts and Tornado Sensitivity",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Analysis — Dependency Modeling and Correlated Threat Events",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Statistical Assumptions — Heavy Tails vs Normal Approximations",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Semi-Quantitative Matrices — Limitations of Ordinal Score Aggregation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Workshop Facilitation — Anchoring, Optimism, and Reference Classes",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Cognitive Biases in Risk Analysis — Availability Heuristic",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Assessment Scenarios — Multi-Factor Threat Event Modeling",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Likelihood Determination — Initiation and Adverse Impact Factors",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Expert Elicitation — Iterative Anonymous Delphi Consensus",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Treatment Options — Avoid, Reduce, Share, Accept, and Pursue",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Evaluation — ALARP Principle and Proportionality Justification",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk-Adjusted Performance and Economic Capital Allocation",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Mitigation — Inherent vs Residual Exposure Across Layered Controls",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Treatment — Secondary Risk Assessment and Trade-Offs",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Financial Risk Transfer — Natural Operational Hedges vs Derivatives",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Transfer — Deductibles, Retention, and Aggregate Stop-Loss Caps",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Control Taxonomy — Preventive, Detective, and Corrective Safeguards",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Control Assessment — Design Adequacy vs Operating Effectiveness",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Response Execution — Remediation Prioritization and Resource Limits",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Supply Concentration Limits and Diversification Controls",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Retention — Authorized, Time-Bound Acceptance Documentation",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Business Continuity (ISO 22301 Alignment) — Business Impact Analysis",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Continuity Metrics — Valid Alignment of MTPD, RTO, and RPO",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Appetite Monitoring — Buffer Utilization and Early-Warning Limits",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Ongoing Monitoring — Leading Key Risk Indicators vs Lagging Metrics",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Resilience Validation — Tabletop Exercises vs Live Failover Drills",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "BIA Quantitative Recovery Gap — RTO, MTPD, and Avoided Downtime Loss",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Stress Testing — Reverse Stress Test Methodology and Breaking Points",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Communication and Reporting — Board Aggregation and Clarity",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments",
+      "version": "Rev. 1",
+      "section": "Risk Assessment Maintenance — Event-Driven Dynamic Update Triggers",
+      "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "ERM"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Monitoring and Assurance — External Feedback and Post-Incident Learning",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
       "trackId": "ERM"
@@ -19787,10 +20875,410 @@
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
       "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Governance & Framework",
+      "section": "Risk Leadership, Integration & Principled Performance",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
       "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Organizational Context & Legal/Contractual Obligations",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Policy Hierarchy, Lifecycle & Version Control",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Governing Body Oversight & Independent Ethics Channels",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "IIA Three Lines Model — Independence & Assurance Boundaries",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Regulatory Change Tracking & Context Maintenance",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Risk Assessment & Policy Exception Tracking (PM / RA Controls)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "version": "2022 / PP No. 33/2026",
+      "section": "Cross-Border Personal Data Transfer & Legal Conflict Analysis",
+      "url": "https://peraturan.bpk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "COSO ERM — Desired Culture, Incentives & Tone at the Top",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "IIA Three Lines Model — Coordination & Combined Assurance Charter",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Ethical Conduct, Transparency & External Supervisory Communication",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Cybersecurity Supply Chain Risk Management (GV.SC)",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "version": "2022 / PP No. 33/2026",
+      "section": "Controller, Processor & DPO (PPDP) Independence",
+      "url": "https://peraturan.bpk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-37 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Prepare & Categorize — Authorization Boundary & Applicability Scoping",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Control Selection, Tailoring & Cross-Framework Mapping",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Assessment — Inherent, Residual & Target Risk Analysis",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Control Assessment & Information Completeness Verification (CA)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Control Assessment Sampling & Deviation Rate Evaluation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "COSO Control Deficiency Evaluation & Severity Thresholds",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Supply Chain Criticality Assessment & Tiering",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "version": "2022 / PP No. 33/2026",
+      "section": "Data Mapping, Biometric Data & DPIA Mandatory Triggers",
+      "url": "https://peraturan.bpk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "version": "2022 / PP No. 33/2026",
+      "section": "Administrative Fine Ceiling & Quantitative Risk Exposure",
+      "url": "https://peraturan.bpk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Analysis Criteria — Integrity & Conflict-of-Interest Exposure",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Identify — Asset Management & Shadow SaaS Discovery (ID.AM)",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Identification & Systemic Root-Cause Analysis",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Automated vs Manual Control Reliability & Assessment Depth",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Analysis Limitations — Ordinal Scales vs Quantitative Calibration",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Treatment Modeling — Multiplicative Layered Controls",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-37 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Monitor — Continuous Control Monitoring & Telemetry",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Separation of Duties & Compensating Controls (AC-5)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Configuration Change Control & Emergency Procedures (CM-3)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Account Management & Periodic Privilege Review (AC-2)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Protection of Audit Information & Chain of Custody (AU-9)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-37 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Monitor — Corrective Action Closure & Verification",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Contractual Risk & Audit Clauses (GV.SC)",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Ethical Safeguards — COI Disclosures & Recusal Controls",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Configuration Baseline Automation & Policy-as-Code (CM-2 / CM-6)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Ethical Culture — Speak-Up & Anti-Retaliation Controls",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "version": "2022 / PP No. 33/2026",
+      "section": "Data Minimization, Purpose Limitation & Retention Controls",
+      "url": "https://peraturan.bpk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern & Improve — Control Rationalization & Testing Efficiency",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Govern — Oversight Reporting & Exception Visibility",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-37 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Monitor — Authorization Conditions & POA&M Tracking",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-37 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Monitor — Ongoing Assessment & Examination Evidence Packages",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Monitoring — Whistleblowing Triage & Severity Prioritization",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "version": "2022 / PP No. 33/2026",
+      "section": "Breach Notification 3×24 Hours & PP 33/2026 Effective Date",
+      "url": "https://peraturan.bpk.go.id/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk Monitoring — KRI vs KCI Selection & Thresholds",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "Risk-Based Assurance Planning & Resource Prioritization",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-37 Rev. 2",
+      "version": "Rev. 2",
+      "section": "Authorize — Executive Risk Acceptance & Attestation Integrity",
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "version": "2.0",
+      "section": "Improve — Streamlining Controls & Sustainable Assurance",
+      "url": "https://www.nist.gov/cyberframework",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5 upd. 1",
+      "section": "Security & Privacy Assessment — Post-Remediation Re-Testing (CA-2 / CA-5)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "verificationStatus": "Officially Verified",
+      "trackId": "GRC"
+    },
+    {
+      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
+      "version": "2018 / 2020",
+      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Governance & Framework",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "verificationStatus": "Officially Verified",
+      "trackId": "CRO"
     },
     {
       "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
@@ -19798,46 +21286,6 @@
       "section": "ISO 31000 Risk Principles, Framework & Process — Risk Identification & Quantitative Analysis",
       "url": "https://www.iso.org/iso-31000-risk-management.html",
       "verificationStatus": "Officially Verified",
-      "trackId": "GRC"
-    },
-    {
-      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
-      "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Quantitative Analysis",
-      "url": "https://www.iso.org/iso-31000-risk-management.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GRC"
-    },
-    {
-      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
-      "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Response & Controls",
-      "url": "https://www.iso.org/iso-31000-risk-management.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GRC"
-    },
-    {
-      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
-      "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Resilience, Monitoring & Reporting",
-      "url": "https://www.iso.org/iso-31000-risk-management.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "GRC"
-    },
-    {
-      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
-      "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Governance & Framework",
-      "url": "https://www.iso.org/iso-31000-risk-management.html",
-      "verificationStatus": "Officially Verified",
-      "trackId": "CRO"
-    },
-    {
-      "title": "ISO 31000:2018 Risk Management Guidelines & COSO ERM / IIA Three Lines Model",
-      "version": "2018 / 2020",
-      "section": "ISO 31000 Risk Principles, Framework & Process — Risk Identification & Quantitative Analysis",
-      "url": "https://www.iso.org/iso-31000-risk-management.html",
-      "verificationStatus": "Officially Verified",
       "trackId": "CRO"
     },
     {
@@ -19905,65 +21353,401 @@
       "trackId": "GARP-FRM-PREP"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
       "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "section": "Procurement Cycle — Need Identification and Specification Definition",
       "url": "https://www.cips.org/intelligence-hub/global-standard",
       "verificationStatus": "Officially Verified",
       "trackId": "PROC-FUND"
     },
     {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Category & Strategic Sourcing",
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Category Management — Spend Cube Analysis and Pareto ABC Profiling",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Portfolio Segmentation — Kraljic Matrix Bottleneck Strategies",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Sourcing Decisions — Make-vs-Buy Breakeven Modeling",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Tendering Process — Selecting RFI, RFP, and RFQ Instruments",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "2015 / Standing",
+      "section": "Collaborative Engagement — Early Supplier Design Reviews and Mutual Value",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "2015 / Standing",
+      "section": "Inclusive Pre-Tender Engagement — Neutral Market Sounding Practices",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Developing Specifications — Performance vs Conformance Outputs",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Whole-Life Costing — Total Cost of Ownership Evaluation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Sustainable Procurement — Embedding ISO 20400 Across Sourcing Stages",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supply Market Risk — Dual-Sourcing Split Awards and Resilience",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "E-Sourcing — Reverse Auction Readiness and Market Criteria",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Agreement Types — Framework Agreements and Call-Off Mechanics",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Types — Fixed-Price, Time-and-Materials, and Cost-Reimbursable Risk",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Formation — Battle of the Forms and Precedence",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Logistics and Trade Terms — Incoterms 2020 FOB and Risk Transfer",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Logistics and Trade Terms — Incoterms 2020 DDP Seller Obligations",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Terms — Liquidated Damages and Enforceable Remedies",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Risk Allocation — Indemnities, Liability Caps, and Super-Cap Carve-Outs",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "2015 / Standing",
+      "section": "Principled Negotiation — Objective Criteria and Fair Indexation",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Service-Level Agreements — Credits, Chronic Failure, and Remedies",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Administration — Formal Change Control and Variation Orders",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Risk and Disruption — Force Majeure Notice, Causation, and Mitigation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Bid Evaluation — Weighted Multi-Criteria Scoring Methodology",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Monitoring — Purchase Price Variance Analysis",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Closure — Termination for Convenience vs Default",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Registers — Managing Evergreen Auto-Renewal Notice Windows",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Commercial Protections — Retention, Bonds, Confidentiality, and IP Rights",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supplier Performance KPIs — OTIF Calculation and Overlap Hygiene",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Performance Management — Balanced Supplier Scorecard Design",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Inventory Control — Safety Stock and Reorder Point Variability",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Inventory Optimization — Economic Order Quantity Calculation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Procure-to-Pay Controls — Three-Way Invoice Matching",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Expediting Control — Addressing Root Causes Over Rush Freight",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Inventory Arrangements — Consignment Title vs VMI Replenishment",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Supply Risk Mapping — Sub-Tier Concentration Visibility",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "2015 / Standing",
+      "section": "Strategic Dialogue — Two-Way Joint Business Review Agendas",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Contract Exit — Transition-Out Sequencing and Parallel Running",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Quality Management — Defect PPM Tracking and Chargeback Controls",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Vendor Management — Risk-Tiered Onboarding and Fraud Prevention",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Internal Controls — Segregation of Duties in Procure-to-Pay",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Ethical Conduct — Bid Rigging, Cover Pricing, and Market Allocation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Ethical Conduct — Conflict-of-Interest Disclosure and Recusal",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Ethical Conduct — Gift Thresholds and Tender Hospitality Blackouts",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "AA1000 Stakeholder Engagement Standard, Principled Negotiation & Change Frameworks",
+      "version": "2015 / Standing",
+      "section": "Adoption and Change Enablement — Addressing Root Causes of Maverick Spend",
+      "url": "https://www.accountability.org/standards/",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Competition Policy — Sole-Source Waivers and Price Benchmarking",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Records and Sustainability — Audit Trails and Lifecycle Environmental Evidence",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400",
+      "version": "2024 Aligned",
+      "section": "Ethical Sourcing — Modern Slavery Due Diligence and Remediation",
+      "url": "https://www.cips.org/intelligence-hub/global-standard",
+      "verificationStatus": "Officially Verified",
+      "trackId": "PROC-FUND"
+    },
+    {
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Public Procurement Principles — E-Purchasing and P3DN/TKDN Priority",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROC-FUND"
     },
     {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
-      "verificationStatus": "Officially Verified",
-      "trackId": "PROC-FUND"
-    },
-    {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Quantitative Analysis",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
-      "verificationStatus": "Officially Verified",
-      "trackId": "PROC-FUND"
-    },
-    {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Contracting & Commercial Management",
-      "url": "https://jdih.lkpp.go.id/",
-      "verificationStatus": "Officially Verified",
-      "trackId": "PROC-FUND"
-    },
-    {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Supplier Performance & Supply Chain",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
-      "verificationStatus": "Officially Verified",
-      "trackId": "PROC-FUND"
-    },
-    {
-      "title": "CIPS Global Standard for Procurement & Supply and ISO 20400 / Indonesian LKPP Guidance",
-      "version": "2024 Aligned",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
-      "url": "https://www.cips.org/intelligence-hub/global-standard",
-      "verificationStatus": "Officially Verified",
-      "trackId": "PROC-FUND"
-    },
-    {
-      "title": "Peraturan Presiden No. 16 Tahun 2018, Perpres No. 12 Tahun 2021 & Perubahan Kedua Perpres No. 46 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah (LKPP)",
-      "version": "Perpres 46/2025 (Efektif 30 Apr 2025)",
-      "section": "CIPS Procurement Cycle, TCO & Contract Management — Procurement Governance & Ethics",
+      "title": "Peraturan Presiden No. 16 Tahun 2018 jo. Perpres No. 46 Tahun 2025 (LKPP)",
+      "version": "2025 Amended",
+      "section": "Village Procurement (APBDes) — Thresholds and Anti-Splitting Integrity",
       "url": "https://jdih.lkpp.go.id/",
       "verificationStatus": "Officially Verified",
       "trackId": "PROC-FUND"

@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-proc-risk-comp",
   "trackId": "PROC-RISK-COMP",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34691,
   "uncompressedSizeBytes": 432615,
-  "sha256": "a1894cdb696dc52efd4c7b5f1522d60c8074f84e13fbdd6946ebda4f4c04ebd7",
-  "uncompressedSha256": "e3e8e48a95334cda0df042dbfbf338516c0db2d1a1287496ac0ffe8465d5cd51",
+  "sha256": "91f52c2743024a37ec52d2e3b78342f4d964ec187d90f6eb7af1eb654d9d10a4",
+  "uncompressedSha256": "4f9c06f1f9bd1049fceb624d3694f1744fa3a39787d9fea2fed8e5786b16c2be",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/proc-risk-comp/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/proc-risk-comp/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

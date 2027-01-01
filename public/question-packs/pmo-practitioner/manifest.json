@@ -1,11 +1,11 @@
 {
   "packageId": "pkg-pmo-practitioner",
   "trackId": "PMO-PRACTITIONER",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
-  "learningObjectivesCount": 15,
+  "learningObjectivesCount": 50,
   "domainDistribution": {
     "core": 18,
     "execution": 20,
@@ -14,41 +14,41 @@
   "availableQuestionCount": 50,
   "validatedQuestionCount": 50,
   "countByDifficulty": {
-    "foundation": 20,
-    "practitioner": 14,
-    "advanced": 8,
-    "professional": 5,
-    "mastery": 3
+    "foundation": 8,
+    "practitioner": 15,
+    "advanced": 9,
+    "professional": 4,
+    "mastery": 14
   },
   "countByType": {
-    "conceptual": 20,
-    "situational_judgment": 12,
-    "analytical": 10,
-    "complex_case": 5,
-    "expert_judgment": 3
+    "conceptual": 8,
+    "situational_judgment": 17,
+    "analytical": 12,
+    "complex_case": 6,
+    "expert_judgment": 7
   },
   "countByLevel": {
-    "1": 20,
-    "2": 14,
-    "3": 8,
-    "4": 5,
-    "5": 3
+    "1": 8,
+    "2": 15,
+    "3": 9,
+    "4": 4,
+    "5": 14
   },
-  "compressedSizeBytes": 32829,
-  "uncompressedSizeBytes": 409109,
-  "sha256": "4b91f56f6a6fe64f896e2f2185784d40b67ddeb29d9789e5ecbf1f575e7ec8b8",
-  "uncompressedSha256": "0f0dcc8cb52763014ad78286283f65a9685406798732b2ee550469ae104298ad",
+  "compressedSizeBytes": 81276,
+  "uncompressedSizeBytes": 421794,
+  "sha256": "cd1cc8a7138809a3a797f334da633398d11bcf877c04b74941de761fbc872889",
+  "uncompressedSha256": "b66351e6b64b096f1faaaf44577437f5812130192d886c74d8bad41d09a1f6dc",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/pmo-practitioner/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/pmo-practitioner/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

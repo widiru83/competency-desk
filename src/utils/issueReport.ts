@@ -82,7 +82,7 @@ export function createQuestionIssueInput(
   return {
     trackId: q.trackId,
     questionId: q.id,
-    packageVersion: packageVersion || q.version || '1.7.0',
+    packageVersion: packageVersion || q.version || '1.8.0',
     language,
     category,
     note,

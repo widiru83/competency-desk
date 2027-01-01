@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-exec-corp-gov",
   "trackId": "EXEC-CORP-GOV",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 33951,
   "uncompressedSizeBytes": 439610,
-  "sha256": "355ad8350df114d91f083f2ebe9c92b7ed88221238dc97ebfab382b280b85d50",
-  "uncompressedSha256": "93ae18d5126e6f1330dfa16720afb697067be943d71070f03592435e4a0aac17",
+  "sha256": "8112a597bc787037759b76c146f5ba3dfc09a88b9d31ff445f87dd2175cd11a4",
+  "uncompressedSha256": "96b00902d11ea7af8ecba503a873f406662ec5d8194c96de1ab244d684b2ed4b",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/exec-corp-gov/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/exec-corp-gov/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

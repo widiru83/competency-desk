@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-bus-intel",
   "trackId": "BUS-INTEL",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34654,
   "uncompressedSizeBytes": 418696,
-  "sha256": "abae7207ba74ca895609063f69f2fe04105d6f98de2e30366d616c314039ff9b",
-  "uncompressedSha256": "7adc790b35f33aa0016070c5c2371494349b5e0a2c33671c1a99b7382c516bfc",
+  "sha256": "1532418aa2326446c96f628ee5506e10f3fb8344ff9e07ff8cbe81c416c383aa",
+  "uncompressedSha256": "69bb4cf5f8d8b151e4e747a51b8f2786bfc2bcfc47aa574eaabd8cf618b732c8",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/bus-intel/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/bus-intel/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

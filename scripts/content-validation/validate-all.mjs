@@ -64,6 +64,11 @@ import { ISO_27001_FOUND_QUESTIONS } from '../../content/question-sources/iso-27
 import { ISO_27001_LI_QUESTIONS } from '../../content/question-sources/iso-27001-li.mjs';
 import { CYBERSEC_MGR_QUESTIONS } from '../../content/question-sources/cybersec-mgr.mjs';
 import { IIBA_ECBA_QUESTIONS } from '../../content/question-sources/iiba-ecba.mjs';
+import { IIBA_CCBA_QUESTIONS } from '../../content/question-sources/iiba-ccba.mjs';
+import { PMO_PRACTITIONER_QUESTIONS } from '../../content/question-sources/pmo-practitioner.mjs';
+import { ERM_QUESTIONS } from '../../content/question-sources/erm.mjs';
+import { GRC_QUESTIONS } from '../../content/question-sources/grc.mjs';
+import { PROC_FUND_QUESTIONS } from '../../content/question-sources/proc-fund.mjs';
 
 export const PILOT_PACKS = [
   { trackId: 'PMP', questions: remediateTrackQuestions(PMP_QUESTIONS) },
@@ -134,6 +139,11 @@ export const HAND_AUTHORED_PACKS = [
   { trackId: 'ISO-27001-LI', questions: remediateTrackQuestions(ISO_27001_LI_QUESTIONS) },
   { trackId: 'CYBERSEC-MGR', questions: remediateTrackQuestions(CYBERSEC_MGR_QUESTIONS) },
   { trackId: 'IIBA-ECBA', questions: remediateTrackQuestions(IIBA_ECBA_QUESTIONS) },
+  { trackId: 'IIBA-CCBA', questions: remediateTrackQuestions(IIBA_CCBA_QUESTIONS) },
+  { trackId: 'PMO-PRACTITIONER', questions: remediateTrackQuestions(PMO_PRACTITIONER_QUESTIONS) },
+  { trackId: 'ERM', questions: remediateTrackQuestions(ERM_QUESTIONS) },
+  { trackId: 'GRC', questions: remediateTrackQuestions(GRC_QUESTIONS) },
+  { trackId: 'PROC-FUND', questions: remediateTrackQuestions(PROC_FUND_QUESTIONS) },
 ];
 
 export const ALL_PACKS = buildAll200TrackPacks(HAND_AUTHORED_PACKS);

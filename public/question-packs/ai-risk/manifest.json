@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ai-risk",
   "trackId": "AI-RISK",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -37,19 +37,19 @@
   },
   "compressedSizeBytes": 34026,
   "uncompressedSizeBytes": 417293,
-  "sha256": "60d0339a08e6feaa96159f40df3ebcd06f0cf00ac4d252f35c64eb109d51fcd9",
-  "uncompressedSha256": "4ab5482c7e390df477d6831ff2d8fbf98713c72cff4c456c61dfdb0782836a5a",
+  "sha256": "9c5795a75d82d81d23dfc23203b9edf71824d8addb86fac9b867c75c3d988a25",
+  "uncompressedSha256": "d03174d4702ed5a1d4021ec4efe88a04462a0762e455422dd02c1b5fb707feb1",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ai-risk/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/ai-risk/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]

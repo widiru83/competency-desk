@@ -1,41 +1,401 @@
 [
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "IIBA BABOK Guide",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Strategy & Needs Assessment",
+    "section": "Strategy Analysis — Analyze Current State",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-CCBA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "IIBA BABOK Guide",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Elicitation & Stakeholder Collaboration",
+    "section": "Strategy Analysis — Define Future State",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-CCBA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "IIBA BABOK Guide",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Quantitative Analysis",
+    "section": "Strategy Analysis — Capability Mapping & Gap Analysis",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-CCBA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "IIBA BABOK Guide",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Requirements Analysis & Design",
+    "section": "Strategy Analysis — Assess Risks",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-CCBA"
   },
   {
-    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) — Version 3",
+    "title": "IIBA BABOK Guide",
     "version": "3.0",
-    "section": "BABOK v3 Knowledge Areas & Requirements Lifecycle — Traceability & Solution Evaluation",
+    "section": "Strategy Analysis — Define Change Strategy",
     "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Strategy Analysis — Business Case & Financial Analysis",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Business Analysis Planning & Monitoring — Plan Stakeholder Engagement",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Strategy Analysis — Scope Modeling & Solution Boundaries",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Business Analysis Planning & Monitoring — Plan Business Analysis Governance",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Business Analysis Planning & Monitoring — Plan Business Analysis Information Management",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Business Analysis Planning & Monitoring — Plan Business Analysis Approach",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Business Analysis Planning & Monitoring — Identify BA Performance Improvements",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148",
+    "version": "2018",
+    "section": "Life Cycle Processes — Business or Mission Analysis (OpsCon/ConOps)",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Facilitated Workshops",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Observation",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Prototyping",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Document Analysis",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Interface Analysis",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Confirm Elicitation Results",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Manage Stakeholder Collaboration",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Survey or Questionnaire",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Prepare for Elicitation",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Elicitation & Collaboration — Communicate Business Analysis Information",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — Define Requirements Architecture",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "OMG BPMN Specification",
+    "version": "2.0.2",
+    "section": "Collaborations — Pools, Lanes, and Message Flows",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "OMG BPMN Specification",
+    "version": "2.0.2",
+    "section": "Process Modeling — Gateways (XOR, AND, OR)",
+    "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — Data Modelling",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — State Modelling",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — Decision Modelling",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA Agile Extension to the BABOK Guide",
+    "version": "2.0",
+    "section": "Delivery Horizon — User Stories & Acceptance Criteria",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — Non-Functional Requirements",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA Agile Extension to the BABOK Guide",
+    "version": "2.0",
+    "section": "Delivery Horizon — Prioritization & Sequencing (WSJF)",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148",
+    "version": "2018",
+    "section": "Requirements Engineering — Characteristics of Individual Requirements",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "ISO/IEC/IEEE 29148",
+    "version": "2018",
+    "section": "Requirements Engineering — Characteristics of a Set of Requirements",
+    "url": "https://www.iso.org/standard/72089.html",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA Agile Extension to the BABOK Guide",
+    "version": "2.0",
+    "section": "Delivery Horizon — Backlog Refinement & Story Mapping",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Life Cycle Management — Trace Requirements",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Life Cycle Management — Assess Changes & Approve Requirements",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA Agile Extension to the BABOK Guide",
+    "version": "2.0",
+    "section": "Strategy & Initiative Horizon — MoSCoW Prioritization",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — Define Design Options",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Requirements Analysis & Design Definition — Analyze Potential Value & NPV",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Measure Solution Performance",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Benchmarking & Performance Normalization",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Assess Enterprise Limitations (Readiness)",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Solution vs Enterprise Limitations",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Analyze Performance Measures (Quality & Uplift)",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Transition Readiness & Phased Validation",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Root Cause Analysis",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Analyze Performance Measures (Value Variance)",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA BABOK Guide",
+    "version": "3.0",
+    "section": "Solution Evaluation — Recommend Actions to Increase Solution Value",
+    "url": "https://www.iiba.org/career-resources/a-guide-to-the-business-analysis-body-of-knowledge-babok-guide/",
+    "verificationStatus": "Officially Verified",
+    "trackId": "IIBA-CCBA"
+  },
+  {
+    "title": "IIBA Agile Extension to the BABOK Guide",
+    "version": "2.0",
+    "section": "Initiative Horizon — Continuous Learning & Value Realization",
+    "url": "https://www.iiba.org/career-resources/the-agile-extension-to-the-babok-guide/",
     "verificationStatus": "Officially Verified",
     "trackId": "IIBA-CCBA"
   }

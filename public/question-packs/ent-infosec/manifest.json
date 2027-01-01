@@ -1,8 +1,8 @@
 {
   "packageId": "pkg-ent-infosec",
   "trackId": "ENT-INFOSEC",
-  "version": "1.7.0",
-  "publishedAt": "2026-12-31T00:42:16.146Z",
+  "version": "1.8.0",
+  "publishedAt": "2027-01-01T00:19:23.733Z",
   "blueprintVersion": "CD-BP-1.0",
   "effectiveDate": "2026-01-01",
   "learningObjectivesCount": 15,
@@ -35,21 +35,21 @@
     "4": 5,
     "5": 3
   },
-  "compressedSizeBytes": 35213,
+  "compressedSizeBytes": 35212,
   "uncompressedSizeBytes": 426388,
-  "sha256": "8b47780b08def8d49da737257d5c9224daa7ca13f23aab86698ba306f6327be6",
-  "uncompressedSha256": "4a90fb49281f6fcc4daddbcddb60e0322382c42fea1d4d7ce2dc8bfab6470866",
+  "sha256": "f5420e93253be102a72bf3d5e95719b323a913d87dc9c09e9ffbfa66ce80eccb",
+  "uncompressedSha256": "b188730609dc0ed0b0c6cd325d41cc177ba9b7cf6170c32e83fd43dd96eefeff",
   "requiredAppVersion": "1.0.0-rc.2",
   "contentReviewStatus": "PREVIEW_PRACTICE_ONLY · PENDING_INDEPENDENT_REVIEW · PENDING_EMPIRICAL_VALIDATION",
   "languages": [
     "en",
     "id"
   ],
-  "downloadPath": "question-packs/ent-infosec/questions-v1.7.0.json.gz",
+  "downloadPath": "question-packs/ent-infosec/questions-v1.8.0.json.gz",
   "updateHistory": [
     {
-      "version": "1.7.0",
-      "date": "2026-12-31",
+      "version": "1.8.0",
+      "date": "2027-01-01",
       "summary": "Initial pilot release (50 independent bilingual items, SHA-256 verified)."
     }
   ]
