@@ -22,7 +22,7 @@ export default defineConfig({
   webServer: process.env.E2E_BASE_URL
     ? undefined
     : {
-        command: 'VITE_E2E_PREVIEW=1 pnpm build && pnpm preview --host 127.0.0.1 --port 4197 --strictPort',
+        command: 'VITE_E2E_PREVIEW=1 VITE_BASE_PATH=/competency-desk/ pnpm build && VITE_E2E_PREVIEW=1 VITE_BASE_PATH=/competency-desk/ pnpm preview --host 127.0.0.1 --port 4197 --strictPort',
         url: 'http://127.0.0.1:4197/competency-desk/',
         reuseExistingServer: true,
         timeout: 30000,

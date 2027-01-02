@@ -44,6 +44,7 @@ jobs:
 
       - name: Production Build
         env:
+          VITE_BASE_PATH: /competency-desk/
           VITE_COMMUNITY_SCOREBOARD_ENDPOINT: ${{ vars.VITE_COMMUNITY_SCOREBOARD_ENDPOINT }}
         run: pnpm build
 
